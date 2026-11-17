@@ -12,4 +12,4 @@ size_categories: [n<1K]
 
 **Not for.** Estimating real costs, returns or the frequency of the artefact in real data; any trading decision.
 
-**Integrity.** SHA-256 in `releases/r0/EXPORT-MANIFEST.json`; regenerate with `make_synthetic_stream.py --check`. **Code:** repository commit named in the manifest. **Citation:** `CITATION.cff`.
+**Integrity.** SHA-256 in `releases/r1/EXPORT-MANIFEST.json` (file unchanged since r0); regenerate with `make_synthetic_stream.py --check`. **Code:** repository commit named in the manifest. **Citation:** `CITATION.cff`.

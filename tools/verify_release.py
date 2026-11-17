@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Verify this checkout against its release manifest, and (optionally) the manifest's signature. stdlib + the system `ssh-keygen` for signatures.
 
-    python tools/verify_release.py                                   # file hashes and tree hash vs releases/r0/EXPORT-MANIFEST.json
+    python tools/verify_release.py                                   # file hashes and tree hash vs the newest releases/rN/EXPORT-MANIFEST.json
+    python tools/verify_release.py --release r1                      # a specific release manifest (an older release verifies only on its own tag)
     python tools/verify_release.py --allowed-signers FILE --sig FILE [--identity NAME] [--namespace NS]   # plus: signature of the manifest
 
 Trust: the signature proves the manifest was made by the holder of the key listed in `allowed_signers`. Obtain that public key from at least two
@@ -15,7 +16,12 @@ import subprocess
 import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-MAN = os.path.join(ROOT, "releases", "r0", "EXPORT-MANIFEST.json")
+
+
+def newest_release():
+    rels = [d for d in os.listdir(os.path.join(ROOT, "releases")) if d.startswith("r") and d[1:].isdigit()
+            and os.path.exists(os.path.join(ROOT, "releases", d, "EXPORT-MANIFEST.json"))]
+    return max(rels, key=lambda d: int(d[1:]))
 
 
 def main():
@@ -24,7 +30,11 @@ def main():
     ap.add_argument("--sig")
     ap.add_argument("--identity", default="alphamorph-release")
     ap.add_argument("--namespace", default="alphamorph-release")
+    ap.add_argument("--release", help="release directory under releases/ (default: the newest, e.g. r1)")
     a = ap.parse_args()
+    rel_dir = a.release or newest_release()
+    man_rel = "releases/%s/EXPORT-MANIFEST.json" % rel_dir
+    MAN = os.path.join(ROOT, man_rel)
     with open(MAN, "rb") as f:
         raw = f.read()
     man = json.loads(raw.decode())
@@ -34,7 +44,7 @@ def main():
         dn[:] = sorted(d for d in dn if d not in (".git", "__pycache__", "scratch"))
         for f in sorted(fn):
             rel = os.path.relpath(os.path.join(dp, f), ROOT)
-            if rel != "releases/r0/EXPORT-MANIFEST.json" and not rel.endswith((".pyc", ".sig")):
+            if rel != man_rel and not rel.endswith((".pyc", ".sig")):
                 on_disk.add(rel)
     for rel, h in man["files"].items():
         p = os.path.join(ROOT, rel)
@@ -48,7 +58,7 @@ def main():
     tree = hashlib.sha256("".join("%s %s\n" % (k, man["files"][k]) for k in sorted(man["files"])).encode()).hexdigest()
     if tree != man["tree_sha256"]:
         bad.append("tree hash does not match the manifest's own file list")
-    print("files in manifest: %d | problems: %d | tree sha256: %s" % (len(man["files"]), len(bad), tree))
+    print("files in manifest: %d | problems: %d | tree sha256: %s | release: %s" % (len(man["files"]), len(bad), tree, rel_dir))
     for b in bad[:20]:
         print("  " + b)
     sig_ok = None

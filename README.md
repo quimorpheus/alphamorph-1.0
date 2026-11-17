@@ -1,13 +1,15 @@
 # AlphaMorph Research: Evaluation Integrity & Reproducibility Toolkit
 
-> **Research Release 0 (r0), published by AlphaMorph Research.** Code: Apache-2.0; documentation and results: CC-BY-4.0; synthetic fixtures: CC0 (see [NOTICE](NOTICE) and [DATA.md](DATA.md)).
+> **Research Release 1 (r1), published by AlphaMorph Research.** Builds on Research Release 0 (tag `r0`), adding E4, E5 and a [technical report](docs/TECHNICAL-REPORT.md). Code: Apache-2.0; documentation and results: CC-BY-4.0; synthetic fixtures: CC0 (see [NOTICE](NOTICE) and [DATA.md](DATA.md)).
 
-Small, deterministic, standard-library-only tools for **checking the evaluation pipeline of rule-based paper-trading studies**, extracted from a larger private project. They address four questions an outside reader should be able to test:
+Small, deterministic, standard-library-only tools for **checking the evaluation pipeline of rule-based paper-trading studies**, extracted from a larger private project. They address six questions an outside reader should be able to test:
 
 1. Can a replay ledger be shown to be intact, and is tampering detected? (E0)
 2. How can an unvalidated market state produce phantom profit in a paper book, and how does a validator plus capped pricing stop it? (E1)
 3. Does a strategy-search harness find an edge that was planted, and reject a world with none? (E2)
 4. Are the published benchmark artefacts the ones that were produced, and what did they conclude? (E3)
+5. Over many seeds, how often does the search promote something in a null world, find a planted edge, or promote a generator artefact, and does evolution beat random search at an equal budget? (E4)
+6. What do the published artefacts record per class and per policy? (E5, `docs/BENCHMARK-TABLES.md`)
 
 **This release does not demonstrate profitable trading, successful evolutionary learning, or the project's full architecture.** The only performance numbers it contains are stored benchmark results in which no strategy beat its reference after costs.
 
@@ -18,17 +20,19 @@ Small, deterministic, standard-library-only tools for **checking the evaluation 
 | E1 phantom pricing | On a **fully synthetic** graduation-shaped token history, legacy pricing pays the whole virtual quote reserve (1,680,000 micro on a 20,000-micro position, +1,626,380) and capped pricing pays nothing; the validator flags the five phantom-shaped rows. | That the artefact occurred in real data, or any real-data figure (withheld: CLAIMS C5). |
 | E2 synthetic controls | The lab promotes 3 genomes with a positive held-out interval in a planted-edge world and none in a null world (seed 1). | A market edge, or a false-positive rate (one seed only). |
 | E3 artefact integrity | The four published benchmark artefacts match their recorded hashes; every run's overall verdict is `NO_IMPROVEMENT`. | A rerun of the benchmark (needs a private database), or the integrity of the unredacted originals. |
+| E4 search controls | Over 50 seeds on synthetic worlds: 0/50 promotions in a true null, the planted edge found in 42/50 seeds, a generator artefact promoted in about half the seeds; evolution not significantly better than random search at an equal budget. | Anything about real markets, other search budgets, or the private engine. |
+| E5 benchmark tables | Per-class and per-policy TEST-window figures copied from the four artefacts, with the benchmark's own evidence labels. | A ranking of models, providers or hosts; most model-following cells are `INSUFFICIENT_EVIDENCE`. |
 
 ## Reproduce (Python >= 3.9, standard library only, no network, no credentials)
 ```bash
 python3 -m unittest discover -s tests -t . -p 'test_*.py'        # unit tests, about 2 minutes
-bash reproduce.sh                                                  # E0-E3 against the stored expected outputs
+bash reproduce.sh                                                  # E0-E5 against the stored expected outputs (E4: seeds 1-3; FULL_E4=1 for 50)
 python3 tools/check_stdlib_only.py && python3 tools/claim_check.py # imports and claims consistency
 ```
 Details, interpreters and timings: [REPRODUCING.md](REPRODUCING.md). Claims and their evidence: [CLAIMS.md](CLAIMS.md). Methods and limits per experiment: [EXPERIMENTS.md](EXPERIMENTS.md).
 
 ## Layout
-`degenbrain/` library (store and ledger, paper book, validator, cost model, `lab/`) · `tools/` (ledger verifier, checks, synthetic-parameter generator, release verifier) · `experiments/` E0-E3 · `fixtures/phantom/` synthetic token history · `results/` published benchmark artefacts · `tests/` · `hf/` artefact-card drafts.
+`degenbrain/` library (store and ledger, paper book, validator, cost model, `lab/`) · `tools/` (ledger verifier, checks, synthetic-parameter generator, release verifier) · `experiments/` E0-E5 · `docs/` (technical report, benchmark tables) · `fixtures/phantom/` synthetic token history · `results/` published benchmark artefacts · `tests/` · `hf/` artefact-card drafts.
 
 ## Provenance, AI assistance, security
 [PROVENANCE.md](PROVENANCE.md) · [AI_ASSISTANCE.md](AI_ASSISTANCE.md) (the code and documents were produced with extensive AI assistance; that file states what has and has not been reviewed) · [DATA.md](DATA.md) · [SECURITY.md](SECURITY.md) · [CITATION.cff](CITATION.cff).

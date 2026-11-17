@@ -10,7 +10,9 @@ import unittest
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
 
-@unittest.skipUnless(os.path.exists(os.path.join(ROOT, "releases", "r0", "EXPORT-MANIFEST.json")), "no manifest in this checkout")
+@unittest.skipUnless(os.path.isdir(os.path.join(ROOT, "releases")) and any(
+    os.path.exists(os.path.join(ROOT, "releases", d, "EXPORT-MANIFEST.json")) for d in os.listdir(os.path.join(ROOT, "releases"))),
+    "no manifest in this checkout")
 class ReleaseManifest(unittest.TestCase):
     def _run(self, root):
         return subprocess.run([sys.executable, os.path.join(root, "tools", "verify_release.py")], capture_output=True, text=True)
