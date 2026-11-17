@@ -1,0 +1,2 @@
+# Interactive Space (PLAN; to be built only after reproducibility is independently confirmed)
+A static-input demo: pick the tamper type and watch the ledger verifier fail at the right row (E0); step through the 72 anonymised rows and see the validator and the two pricing rules (E1). Every panel is labelled REAL FIXTURE or SYNTHETIC. No live feed, no network calls, no keys, no profit chart, no telemetry, pinned stdlib-only code.

@@ -1,0 +1,141 @@
+{
+ "all_published_files_match": true,
+ "runs": [
+  {
+   "bench_version": "bench-1",
+   "class_B_paper_executed": {
+    "evolution_window": {
+     "ci95_ppm": [
+      -99637.7,
+      -29334.0
+     ],
+     "closed_trades": 5084,
+     "evidence": "OK",
+     "mean_return_per_trade_ppm": -64485.8
+    },
+    "test_window": {
+     "ci95_ppm": [
+      -165691.1,
+      -71289.1
+     ],
+     "closed_trades": 3632,
+     "evidence": "OK",
+     "mean_return_per_trade_ppm": -118490.1
+    }
+   },
+   "matches_meta": true,
+   "nodes_removed_before_release": 904,
+   "obs_id_max": 62363,
+   "original_result_hash_attributed": "2b0b9d9116588d7a0431f113cd196dab7e4019db1c3d6279156dd4ec12860d34",
+   "overall_verdict": "NO_IMPROVEMENT",
+   "published_body_sha256": "18c596d56a2471e4390bcfcf5b04b1aeb74c9b020ce38ea04fbd3cc0dab348d4",
+   "run": 1,
+   "verdict_counts": {
+    "INSUFFICIENT_EVIDENCE": 115,
+    "NO_IMPROVEMENT": 11
+   }
+  },
+  {
+   "bench_version": "bench-2",
+   "class_B_paper_executed": {
+    "evolution_window": {
+     "ci95_ppm": [
+      -102298.9,
+      -33120.6
+     ],
+     "closed_trades": 5354,
+     "evidence": "OK",
+     "mean_return_per_trade_ppm": -67709.8
+    },
+    "test_window": {
+     "ci95_ppm": [
+      -157352.5,
+      -67082.0
+     ],
+     "closed_trades": 3930,
+     "evidence": "OK",
+     "mean_return_per_trade_ppm": -112217.2
+    }
+   },
+   "matches_meta": true,
+   "nodes_removed_before_release": 912,
+   "obs_id_max": 66470,
+   "original_result_hash_attributed": "abedcc5f87c114e3c785e00994a2b3412b7c96cda96a3b94630543d7e5985a7c",
+   "overall_verdict": "NO_IMPROVEMENT",
+   "published_body_sha256": "1cecff4efdd0ff655537354939ae3072e6e728928248c13b04ee0a978518e698",
+   "run": 2,
+   "verdict_counts": {
+    "INSUFFICIENT_EVIDENCE": 122,
+    "NO_IMPROVEMENT": 14
+   }
+  },
+  {
+   "bench_version": "bench-2",
+   "class_B_paper_executed": {
+    "evolution_window": {
+     "ci95_ppm": [
+      -118862.1,
+      -52906.1
+     ],
+     "closed_trades": 6417,
+     "evidence": "OK",
+     "mean_return_per_trade_ppm": -85884.1
+    },
+    "test_window": {
+     "ci95_ppm": [
+      -127005.7,
+      -44438.1
+     ],
+     "closed_trades": 3976,
+     "evidence": "OK",
+     "mean_return_per_trade_ppm": -85721.9
+    }
+   },
+   "matches_meta": true,
+   "nodes_removed_before_release": 924,
+   "obs_id_max": 76826,
+   "original_result_hash_attributed": "e6dbb89ca505955c2b8ee165fecc9a96c6c940416fba39860f8ef8663844f501",
+   "overall_verdict": "NO_IMPROVEMENT",
+   "published_body_sha256": "dd6c173b78219424c0d1af68652808eb933ea777218feb4c707c69fafa0aa946",
+   "run": 3,
+   "verdict_counts": {
+    "INSUFFICIENT_EVIDENCE": 133,
+    "NO_IMPROVEMENT": 15
+   }
+  },
+  {
+   "bench_version": "bench-2",
+   "class_B_paper_executed": {
+    "evolution_window": {
+     "ci95_ppm": [
+      -120528.1,
+      -61451.4
+     ],
+     "closed_trades": 8018,
+     "evidence": "OK",
+     "mean_return_per_trade_ppm": -90989.8
+    },
+    "test_window": {
+     "ci95_ppm": [
+      -115555.5,
+      -36429.7
+     ],
+     "closed_trades": 4691,
+     "evidence": "OK",
+     "mean_return_per_trade_ppm": -75992.6
+    }
+   },
+   "matches_meta": true,
+   "nodes_removed_before_release": 944,
+   "obs_id_max": 93652,
+   "original_result_hash_attributed": "10cd2cd154d3924cd1c6aa7c46fd7a5c6033246d1fc558068883c8be0c190354",
+   "overall_verdict": "NO_IMPROVEMENT",
+   "published_body_sha256": "7b33cbaff182014fe1ced90263b020d1679fd541c24efcd929deda16c4c52fff",
+   "run": 4,
+   "verdict_counts": {
+    "INSUFFICIENT_EVIDENCE": 153,
+    "NO_IMPROVEMENT": 20
+   }
+  }
+ ]
+}

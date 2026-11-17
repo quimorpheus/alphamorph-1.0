@@ -1,0 +1,27 @@
+{
+ "entries": 200,
+ "expectations_hold": true,
+ "head": "c30798f1b2fc46924b00d889599d7c2663f28f58e490ef5e66db40db7fc4264d",
+ "tamper": {
+  "delete_row": {
+   "field": "seq",
+   "first_bad_seq": 150,
+   "ok": false
+  },
+  "flip_body_byte": {
+   "field": "body",
+   "first_bad_seq": 117,
+   "ok": false
+  },
+  "swap_content": {
+   "field": "hash",
+   "first_bad_seq": 40,
+   "ok": false
+  }
+ },
+ "verify_clean": {
+  "head": "c30798f1b2fc46924b00d889599d7c2663f28f58e490ef5e66db40db7fc4264d",
+  "ok": true,
+  "rows": 200
+ }
+}

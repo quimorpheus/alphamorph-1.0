@@ -1,0 +1,14 @@
+{
+  "_comment": "IMMUTABLE paper risk limits. Pinned by sha256 in degenbrain/config.py; any edit makes the engine refuse to start. bps = basis points of equity.",
+  "per_token_bps": 200,
+  "gross_bps": 1000,
+  "depth_order_bps": 100,
+  "depth_impact_bps": 500,
+  "daily_loss_bps": 300,
+  "drawdown_bps": 1000,
+  "leverage": 0,
+  "initial_equity_micro": 1000000000,
+  "fee_bps": 200,
+  "gas_micro": 10,
+  "min_order_micro": 100
+}

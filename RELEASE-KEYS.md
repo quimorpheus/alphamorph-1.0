@@ -1,0 +1,16 @@
+# Release integrity and verification
+
+Research Release 0 is published **without a cryptographic signature**. Its integrity rests on published hashes:
+
+- `releases/r0/EXPORT-MANIFEST.json` lists the SHA-256 of every file and a tree hash.
+- The git commit id, the tree hash and the SHA-256 of the release tarball are published on both distribution channels: the Twigpine git repository and the Hugging Face release archive.
+
+1. **Verify a copy.** Run `python3 tools/verify_release.py`. Expected output: `problems: 0` and the announced tree hash. For a git copy, also check that `git rev-parse HEAD` equals the announced commit id.
+2. **Compare channels.** The commit id, tree hash and tarball SHA-256 must be identical on every channel. If they differ, do not trust either copy until the difference is explained.
+3. **What this proves and what it does not.**
+   - It proves that the files match the manifest, and that the copies are identical to each other and to the hashes you recorded.
+   - It does **not** prove who published them. Anyone who controls every distribution channel could publish a different tree with its own consistent manifest.
+   - Hashes recorded independently at publication time, for example by a reader or an archive, are the strongest check available for this release.
+4. **Corrections.** Published releases are not rewritten. A correction is a new release whose manifest names the tree hash it supersedes.
+
+`tools/verify_release.py` can also check an SSH signature over the manifest (`--allowed-signers`, `--sig`). This release does not use that option. If a later release is signed, its public key will be announced on both channels.

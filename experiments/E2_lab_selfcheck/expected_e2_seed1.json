@@ -1,0 +1,64 @@
+{
+ "null": {
+  "opps": 6842,
+  "promoted": []
+ },
+ "planted": {
+  "champion": {
+   "entry": {
+    "conds": [
+     {
+      "f": "buy_flow_30s_bps",
+      "null": "pass",
+      "op": ">=",
+      "w": 2,
+      "x": 9272
+     },
+     {
+      "f": "median_trade_bps",
+      "null": "pass",
+      "op": "<=",
+      "w": 2,
+      "x": 9247
+     }
+    ],
+    "max_entries_per_token": 0,
+    "min_score": 0,
+    "mode": "all"
+   },
+   "exit": {
+    "flow_rev": null,
+    "grad": "unquoted_last",
+    "sl_bps": 5000,
+    "time_s": 120,
+    "tp_bps": null,
+    "trail_bps": null
+   },
+   "regime": {
+    "conds": []
+   },
+   "schema": "lab.genome.v1",
+   "size": {
+    "mode": "fixed",
+    "notional_wei": 1000000000000000
+   }
+  },
+  "holdout_entries": 58,
+  "holdout_hot_share_of_entries": 0.9310344827586207,
+  "holdout_value_per_opp_micro_eth": {
+   "ci95": [
+    2.340346952439099,
+    21.892949838113193
+   ],
+   "lcb95": 3.9485485397857922,
+   "mean": 12.116648395276144,
+   "tokens": 51
+  },
+  "opps": 6856,
+  "promoted": [
+   "665ea7a716b95eec",
+   "ace458a3c0f2a3ce",
+   "136e988fe9a4e47f"
+  ]
+ }
+}

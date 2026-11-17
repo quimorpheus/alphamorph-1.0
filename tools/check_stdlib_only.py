@@ -1,0 +1,56 @@
+#!/usr/bin/env python3
+"""Static check: every module under degenbrain/, experiments/ and tools/ imports only the standard library or this package, and none imports a
+network module (urllib.parse is allowed: string quoting only); inside degenbrain/ also no process-spawning or ctypes module. Exit 0 when clean.  usage: python tools/check_stdlib_only.py"""
+import ast
+import os
+import sys
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+FORBIDDEN = {"socket", "ssl", "urllib.request", "urllib.error", "urllib.robotparser", "http", "ftplib", "smtplib", "xmlrpc", "asyncio", "requests", "web3", "eth_account", "coincurve"}
+# additionally forbidden inside the library itself (tools/ and tests/ may call subprocess, e.g. tools/verify_release.py runs ssh-keygen):
+LIBRARY_ONLY = {"subprocess", "ctypes", "multiprocessing"}
+def _is_std(name):
+    """Standard-library test: sys.stdlib_module_names (3.10+), else the module's origin lies under the stdlib directory and not in site-packages."""
+    if hasattr(sys, "stdlib_module_names"):
+        return name in sys.stdlib_module_names
+    import importlib.util
+    import sysconfig
+    if name in sys.builtin_module_names:
+        return True
+    try:
+        spec = importlib.util.find_spec(name)
+    except (ImportError, ValueError):
+        return False
+    origin = getattr(spec, "origin", None) or ""
+    return bool(spec) and (origin in ("built-in", "frozen") or (origin.startswith(sysconfig.get_paths()["stdlib"]) and "site-packages" not in origin))
+
+
+LOCAL = {"degenbrain", "tests", "tools", "experiments"}
+
+
+def scan():
+    bad = []
+    for top in ("degenbrain", "experiments", "tools", "tests"):
+        for dp, dn, fn in os.walk(os.path.join(ROOT, top)):
+            for f in fn:
+                if not f.endswith(".py"):
+                    continue
+                p = os.path.join(dp, f)
+                with open(p) as fh:
+                    tree = ast.parse(fh.read())
+                for n in ast.walk(tree):
+                    names = [a.name for a in n.names] if isinstance(n, ast.Import) else [n.module or ""] if isinstance(n, ast.ImportFrom) and not n.level else []
+                    for x in names:
+                        t = x.split(".")[0]
+                        banned = FORBIDDEN | (LIBRARY_ONLY if top == "degenbrain" else set())
+                        if any(x == f or x.startswith(f + ".") for f in banned) or (t and t not in LOCAL and not _is_std(t)):
+                            bad.append((os.path.relpath(p, ROOT), x))
+    return sorted(set(bad))
+
+
+if __name__ == "__main__":
+    bad = scan()
+    for b in bad:
+        print("NOT ALLOWED: %s imports %s" % b)
+    print("stdlib-only check: %s" % ("FAIL" if bad else "OK"))
+    sys.exit(1 if bad else 0)

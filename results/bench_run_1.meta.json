@@ -1,0 +1,11 @@
+{
+ "bench_version": "bench-1",
+ "inputs_hash": "685a379692fd48620c3df1ff51edec97f18760316529ec6d858093c66252f482",
+ "original_result_hash_attributed": "2b0b9d9116588d7a0431f113cd196dab7e4019db1c3d6279156dd4ec12860d34",
+ "published_body_sha256": "18c596d56a2471e4390bcfcf5b04b1aeb74c9b020ce38ea04fbd3cc0dab348d4",
+ "redaction": {
+  "nodes_removed": 904,
+  "rule": "keys LIVE_EXECUTED (aggregates of real project trades) and inference_spend / inference_spend_micro / inference_cost_micro (operational cost of hosted-model calls) removed"
+ },
+ "run": 1
+}

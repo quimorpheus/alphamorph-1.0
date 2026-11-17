@@ -1,0 +1,84 @@
+{
+ "close_on_last_valid_state": {
+  "cost_micro": 20010,
+  "mark_micro": 19081,
+  "payout_capped_at_real_reserve": false,
+  "pnl_micro": -939,
+  "sell_quote_micro": 19470
+ },
+ "close_on_phantom_state": {
+  "legacy_v0_quote_floor_none": {
+   "cost_micro": 20010,
+   "mark_micro": 1646400,
+   "payout_capped_at_real_reserve": false,
+   "pnl_micro": 1626380,
+   "sell_quote_micro": 1680000
+  },
+  "quality_v1_quote_floor_set": {
+   "cost_micro": 20010,
+   "mark_micro": 0,
+   "payout_capped_at_real_reserve": true,
+   "pnl_micro": -20020,
+   "sell_quote_micro": 0
+  }
+ },
+ "first_phantom_state_orig_id": 17,
+ "flag_counts": {
+  "nonpositive_vtoken": 5
+ },
+ "graduation_threshold_wei": 4200000000000000000,
+ "kinds": {
+  "created": 1,
+  "graduated": 2,
+  "trade": 20
+ },
+ "last_valid_state": {
+  "orig_id": 16,
+  "vQuote": 5580006000000000000,
+  "vToken": 301074945080704214296543767
+ },
+ "nonpositive_vtoken_rows_are_phantom_shaped": true,
+ "phantom_quote_wei": 1680000000000000000,
+ "position": {
+  "opened_at_orig_id": 16,
+  "size_micro": 20000
+ },
+ "rows": 23,
+ "rows_flagged_by_validator": [
+  {
+   "kind": "trade",
+   "orig_id": 17,
+   "reason": "nonpositive_vtoken",
+   "vQuote": 1680000000000000000,
+   "vToken": 0
+  },
+  {
+   "kind": "trade",
+   "orig_id": 18,
+   "reason": "nonpositive_vtoken",
+   "vQuote": 1680000000000000000,
+   "vToken": 0
+  },
+  {
+   "kind": "trade",
+   "orig_id": 19,
+   "reason": "nonpositive_vtoken",
+   "vQuote": 1680000000000000000,
+   "vToken": 0
+  },
+  {
+   "kind": "trade",
+   "orig_id": 20,
+   "reason": "nonpositive_vtoken",
+   "vQuote": 1680000000000000000,
+   "vToken": 0
+  },
+  {
+   "kind": "trade",
+   "orig_id": 21,
+   "reason": "nonpositive_vtoken",
+   "vQuote": 1680000000000000000,
+   "vToken": 0
+  }
+ ]
+}
