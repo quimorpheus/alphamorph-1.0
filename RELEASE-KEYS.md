@@ -1,6 +1,6 @@
 # Release integrity and verification
 
-AlphaMorph Research releases (r0, r1) are published **without a cryptographic signature**. Their integrity rests on published hashes:
+AlphaMorph Research releases (r0, r1, r2) are published **without a cryptographic signature**. Their integrity rests on published hashes:
 
 - `releases/<tag>/EXPORT-MANIFEST.json` lists the SHA-256 of every file of that release and its tree hash (`releases/r0/` is kept as the historical record of r0; `tools/verify_release.py` checks the newest manifest by default, and an older release verifies only on its own tag, e.g. `git checkout r0`).
 - The git commit id, the tree hash and the SHA-256 of the release tarball are published on both distribution channels: the Twigpine git repository and the Hugging Face release archive.

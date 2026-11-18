@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Runs E0-E5 (E4: seeds 1-3 of the stored 50; FULL_E4=1 for all 50) and compares each output with the stored expectation. Exit 0 only if every comparison matches.
+# Runs E0-E6 (E4: seeds 1-3 of the stored 50; FULL_E4=1 for all 50) and compares each output with the stored expectation. Exit 0 only if every comparison matches.
 set -u
 cd "$(dirname "${BASH_SOURCE[0]}")"
 PY="${PYTHON:-python3}"
@@ -17,6 +17,7 @@ if "$PY" tools/compare_json.py experiments/E2_lab_selfcheck/expected_e2_seed1.js
 E4S="1-3"; [ "${FULL_E4:-0}" = 1 ] && E4S="1-50"
 if "$PY" experiments/E4_search_controls/run_e4.py --seeds "$E4S" --workers "${WORKERS:-1}" --check-against experiments/E4_search_controls/expected_e4_seeds1-50.json >/dev/null; then echo "MATCH  E4 search controls (seeds $E4S)"; else echo "DIFF   E4 search controls (seeds $E4S)"; fail=1; fi
 if "$PY" experiments/E5_benchmark_tables/make_tables.py --check >/dev/null; then echo "MATCH  E5 benchmark tables"; else echo "DIFF   E5 benchmark tables"; fail=1; fi
+if "$PY" experiments/E6_brain_core/run_e6.py --check >/dev/null; then echo "MATCH  E6 brain core (expected_e6.json and sample_traces.txt)"; else echo "DIFF   E6 brain core"; fail=1; fi
 rm -rf "$T"
 [ $fail = 0 ] && echo "ALL EXPERIMENT OUTPUTS MATCH" || echo "MISMATCH"
 exit $fail

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Checks that CLAIMS.md is consistent with the repository: (1) every claim row has a known status; (2) every backticked path or test name in its evidence
-column exists; (3) 'Supported' and 'Negative' rows cite an experiment (E0-E5) or a test; (4) 'Attributed' rows say they are not reproducible;
+column exists; (3) 'Supported' and 'Negative' rows cite an experiment (E0-E6) or a test; (4) 'Attributed' rows say they are not reproducible;
 (5) numbers quoted in EXPERIMENTS.md / README.md equal the stored experiment outputs. Exit 0 when everything holds. usage: python tools/claim_check.py"""
 import json
 import os
@@ -38,7 +38,7 @@ def problems():
                 path = tok.split(" ")[0]
                 if not os.path.exists(os.path.join(ROOT, path)) and "private" not in ev:
                     bad.append("%s: evidence path missing: %s" % (cid, path))
-        if st in ("Supported", "Negative") and not re.search(r"\bE[0-5]\b|tests/|tools/", ev):
+        if st in ("Supported", "Negative") and not re.search(r"\bE[0-6]\b|tests/|tools/", ev):
             bad.append("%s: %s claim without an experiment, test or tool reference" % (cid, st))
         if st == "Attributed" and "not reproducible" not in status.lower() + claim.lower() + ev.lower():
             bad.append("%s: attributed claim must say it is not reproducible here" % cid)
@@ -94,6 +94,32 @@ def problems():
              (tr, "%d have enough paper-executed trades" % sum(r["paper_evidence"] == "OK" for r in c5)),
              (tr, "%d have an `OK` counterfactual" % sum(r["cf_evidence"] == "OK" for r in c5))]
     want.append((ex, "%d policy rows over the four runs" % sum(1 for r in t5["rows"] if "policy" in r)))
+    e6 = js("experiments/E6_brain_core/expected_e6.json")["arms"]
+    p6, n6, f6 = e6["planted"], e6["null"], e6["planted_fee200"]
+    r6 = p6["decision_path"]["c0_rates_by_hidden_type"]
+    c0 = next(c for c in p6["evolution"]["candidates"] if c["id"] == "c0")
+    want += [(ex, "{:,} (planted), {:,} (null), {:,} (planted_fee200)".format(
+                 p6["decision_path"]["decisions"], n6["decision_path"]["decisions"], f6["decision_path"]["decisions"])),
+             (ex, "`%s...`" % p6["decision_path"]["chain_head"][:16]),
+             (ex, "{:,} ppm of its decisions on hot tokens, {:,} ppm on cold tokens and {:,} on rug tokens".format(
+                 r6["hot"]["accepted_ppm"], r6["cold"]["accepted_ppm"], r6["rug"]["accepted_ppm"])),
+             (ex, "inhibited at {:,} ppm, against {:,} ppm for cold tokens".format(r6["rug"]["inhibited_ppm"],
+                                                                                   r6["cold"]["inhibited_ppm"])),
+             (ex, "mean value {:+,.1f} ppm per decision, lower bound {:+,.1f} ppm".format(
+                 p6["selection"]["oracle_control"]["mean_value_ppm"], p6["selection"]["oracle_control"]["lcb_ppm"])),
+             (ex, "null world (mean {:,.1f} ppm) or at the 2% fee (mean {:,.1f} ppm)".format(
+                 n6["selection"]["oracle_control"]["mean_value_ppm"], f6["selection"]["oracle_control"]["mean_value_ppm"])),
+             (ex, "mean {:+,.1f} ppm in the planted world, {:,.1f} in the null world".format(
+                 p6["selection"]["baselines"]["fixed_rule"]["mean_ppm"], n6["selection"]["baselines"]["fixed_rule"]["mean_ppm"])),
+             (ex, "%d performance and %d research generations in the planted arm, %d candidates" % (
+                 p6["evolution"]["performance_generations"], p6["evolution"]["research_generations"],
+                 len(p6["evolution"]["candidates"]))),
+             (ex, "c0: {:,} ppm per closed trade".format(c0["mean_ret_ppm"]))]
+    if not (p6["selection"]["oracle_control"]["promotable"] and not n6["selection"]["oracle_control"]["promotable"]
+            and not f6["selection"]["oracle_control"]["promotable"]):
+        bad.append("E6 oracle-control promotability differs from EXPERIMENTS.md")
+    if any(a["selection"]["promotable"] or a["evolution"]["leading"] for a in (p6, n6, f6)):
+        bad.append("E6: a circuit candidate is promotable, contradicting C24")
     for doc, s in want:
         if s not in doc:
             bad.append("number %r not found where expected" % s)

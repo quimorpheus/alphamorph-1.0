@@ -1,0 +1,3517 @@
+{
+ "arms": {
+  "null": {
+   "decision_path": {
+    "c0_outcome_by_hidden_type": {
+     "flat": {
+      "ACCEPTED": 8,
+      "INHIBITED": 150,
+      "REJECTED": 1108
+     }
+    },
+    "c0_rates_by_hidden_type": {
+     "flat": {
+      "accepted_ppm": 6319,
+      "decisions": 1266,
+      "inhibited_ppm": 118483
+     }
+    },
+    "c0_reason_counts": {
+     "acc_conflict": 34,
+     "no_plan": 107,
+     "nogo": 18,
+     "sensory_only": 8,
+     "sensory_only:no_attention": 12,
+     "sensory_only:no_plan": 989,
+     "sensory_only:nogo": 98
+    },
+    "chain_head": "69688c697093d72dfaadc245500050834ca508f9d3f4a1ad7aa9f9804af49f99",
+    "chain_records": 5036,
+    "decisions": 4325,
+    "outcome_by_candidate": {
+     "c0": {
+      "ACCEPTED": 8,
+      "INHIBITED": 150,
+      "REJECTED": 1108
+     },
+     "c1": {
+      "ACCEPTED": 6,
+      "INHIBITED": 51,
+      "REJECTED": 421
+     },
+     "c2": {
+      "ACCEPTED": 7,
+      "INHIBITED": 72,
+      "REJECTED": 624
+     },
+     "c3": {
+      "ACCEPTED": 6,
+      "INHIBITED": 92,
+      "REJECTED": 705
+     },
+     "c4": {
+      "ACCEPTED": 10,
+      "INHIBITED": 62,
+      "REJECTED": 515
+     },
+     "c5": {
+      "ACCEPTED": 8,
+      "INHIBITED": 42,
+      "REJECTED": 315
+     },
+     "c6": {
+      "ACCEPTED": 9,
+      "INHIBITED": 8,
+      "REJECTED": 106
+     }
+    },
+    "record_types": {
+     "baseline_close": 55,
+     "counterfactual": 581,
+     "decision": 4325,
+     "evolution": 6,
+     "generation": 15,
+     "learning": 54
+    },
+    "traces_verified": 4325
+   },
+   "evolution": {
+    "benchmark_view": {
+     "candidates": [
+      {
+       "abstain_rate": 0.9937,
+       "born_gen": 0,
+       "closed": 8,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 59723,
+        "band95_ppm": [
+         -60931,
+         -57793
+        ],
+        "closed": 159,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -59363,
+        "missed_opportunity_ppm": 361,
+        "n": 159,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "frozen_baseline",
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower",
+         "abstention_pathology"
+        ],
+        "passes": false
+       },
+       "decisions": 1266,
+       "evaluated_opps": 167,
+       "fitness": {
+        "base_mean_ppm": -46303,
+        "ci_lower_ppm": -54258,
+        "closed": 8,
+        "ens_mean_ppm": -42077,
+        "mean_ret_ppm": -46304,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -1691
+       },
+       "frozen": true,
+       "id": "c0",
+       "inference": {
+        "missing": 843,
+        "not_requested": 264,
+        "present": 159
+       },
+       "kind": "root",
+       "mean_ret_ppm": -46304,
+       "missed_opportunity_ppm": 361,
+       "off_regime": 0,
+       "parent_id": null,
+       "regime": "any",
+       "retired_reason": null,
+       "status": "shadow",
+       "welch_t_vs_ensemble": -1.691,
+       "win_rate": 0.0
+      },
+      {
+       "abstain_rate": 0.9874,
+       "born_gen": 0,
+       "closed": 6,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 60533,
+        "band95_ppm": [
+         -61750,
+         -59315
+        ],
+        "closed": 65,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -60534,
+        "missed_opportunity_ppm": 0,
+        "n": 65,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower",
+         "abstention_pathology"
+        ],
+        "passes": false
+       },
+       "decisions": 478,
+       "evaluated_opps": 71,
+       "fitness": {
+        "base_mean_ppm": -46811,
+        "ci_lower_ppm": -54472,
+        "closed": 6,
+        "ens_mean_ppm": -41753,
+        "mean_ret_ppm": -45415,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -1303
+       },
+       "frozen": false,
+       "id": "c1",
+       "inference": {
+        "missing": 328,
+        "not_requested": 92,
+        "present": 58
+       },
+       "kind": "research",
+       "mean_ret_ppm": -45415,
+       "missed_opportunity_ppm": 0,
+       "off_regime": 0,
+       "parent_id": "c0",
+       "regime": "any",
+       "retired_reason": "retired:cap:oldest_with>=60_opps:no_improvement_evidence",
+       "status": "retired",
+       "welch_t_vs_ensemble": -1.303,
+       "win_rate": 0.0
+      },
+      {
+       "abstain_rate": 0.99,
+       "born_gen": 1,
+       "closed": 7,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 60158,
+        "band95_ppm": [
+         -60988,
+         -59329
+        ],
+        "closed": 96,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -60159,
+        "missed_opportunity_ppm": 0,
+        "n": 96,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower",
+         "abstention_pathology"
+        ],
+        "passes": false
+       },
+       "decisions": 703,
+       "evaluated_opps": 103,
+       "fitness": {
+        "base_mean_ppm": -46811,
+        "ci_lower_ppm": -52772,
+        "closed": 7,
+        "ens_mean_ppm": -41753,
+        "mean_ret_ppm": -45001,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -1343
+       },
+       "frozen": false,
+       "id": "c2",
+       "inference": {
+        "missing": 468,
+        "not_requested": 147,
+        "present": 88
+       },
+       "kind": "performance",
+       "mean_ret_ppm": -45001,
+       "missed_opportunity_ppm": 0,
+       "off_regime": 0,
+       "parent_id": "c1",
+       "regime": "any",
+       "retired_reason": "retired:cap:oldest_with>=60_opps:no_improvement_evidence",
+       "status": "retired",
+       "welch_t_vs_ensemble": -1.343,
+       "win_rate": 0.0
+      },
+      {
+       "abstain_rate": 0.9925,
+       "born_gen": 2,
+       "closed": 6,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 59660,
+        "band95_ppm": [
+         -61388,
+         -56878
+        ],
+        "closed": 109,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -59134,
+        "missed_opportunity_ppm": 526,
+        "n": 109,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower",
+         "abstention_pathology"
+        ],
+        "passes": false
+       },
+       "decisions": 803,
+       "evaluated_opps": 115,
+       "fitness": {
+        "base_mean_ppm": -46811,
+        "ci_lower_ppm": -54496,
+        "closed": 6,
+        "ens_mean_ppm": -41842,
+        "mean_ret_ppm": -45486,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -1300
+       },
+       "frozen": false,
+       "id": "c3",
+       "inference": {
+        "missing": 531,
+        "not_requested": 169,
+        "present": 103
+       },
+       "kind": "performance",
+       "mean_ret_ppm": -45486,
+       "missed_opportunity_ppm": 526,
+       "off_regime": 0,
+       "parent_id": "c1",
+       "regime": "any",
+       "retired_reason": "retired:cap:oldest_with>=60_opps:no_improvement_evidence",
+       "status": "retired",
+       "welch_t_vs_ensemble": -1.3,
+       "win_rate": 0.0
+      },
+      {
+       "abstain_rate": 0.983,
+       "born_gen": 4,
+       "closed": 10,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 58829,
+        "band95_ppm": [
+         -61031,
+         -55173
+        ],
+        "closed": 79,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -58103,
+        "missed_opportunity_ppm": 726,
+        "n": 79,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower",
+         "abstention_pathology"
+        ],
+        "passes": false
+       },
+       "decisions": 587,
+       "evaluated_opps": 89,
+       "fitness": {
+        "base_mean_ppm": -42621,
+        "ci_lower_ppm": -42760,
+        "closed": 10,
+        "ens_mean_ppm": -42123,
+        "mean_ret_ppm": -42628,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -833
+       },
+       "frozen": false,
+       "id": "c4",
+       "inference": {
+        "missing": 379,
+        "not_requested": 134,
+        "present": 74
+       },
+       "kind": "research",
+       "mean_ret_ppm": -42628,
+       "missed_opportunity_ppm": 726,
+       "off_regime": 0,
+       "parent_id": "c0",
+       "regime": "any",
+       "retired_reason": null,
+       "status": "shadow",
+       "welch_t_vs_ensemble": -0.833,
+       "win_rate": 0.0
+      },
+      {
+       "abstain_rate": 0.9781,
+       "born_gen": 5,
+       "closed": 8,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 58513,
+        "band95_ppm": [
+         -61928,
+         -52845
+        ],
+        "closed": 51,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -57388,
+        "missed_opportunity_ppm": 1125,
+        "n": 51,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower",
+         "abstention_pathology"
+        ],
+        "passes": false
+       },
+       "decisions": 365,
+       "evaluated_opps": 59,
+       "fitness": {
+        "base_mean_ppm": -42621,
+        "ci_lower_ppm": -42687,
+        "closed": 8,
+        "ens_mean_ppm": -42529,
+        "mean_ret_ppm": -42578,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -54
+       },
+       "frozen": false,
+       "id": "c5",
+       "inference": {
+        "missing": 239,
+        "not_requested": 81,
+        "present": 45
+       },
+       "kind": "research",
+       "mean_ret_ppm": -42578,
+       "missed_opportunity_ppm": 1125,
+       "off_regime": 0,
+       "parent_id": "c0",
+       "regime": "any",
+       "retired_reason": null,
+       "status": "shadow",
+       "welch_t_vs_ensemble": -0.054,
+       "win_rate": 0.0
+      },
+      {
+       "abstain_rate": 0.9268,
+       "born_gen": 7,
+       "closed": 9,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 56345,
+        "band95_ppm": [
+         -63532,
+         -45198
+        ],
+        "closed": 22,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -54366,
+        "missed_opportunity_ppm": 1980,
+        "n": 22,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower"
+        ],
+        "passes": false
+       },
+       "decisions": 123,
+       "evaluated_opps": 31,
+       "fitness": {
+        "base_mean_ppm": -42557,
+        "ci_lower_ppm": -42769,
+        "closed": 9,
+        "ens_mean_ppm": -41328,
+        "mean_ret_ppm": -42657,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -25763
+       },
+       "frozen": false,
+       "id": "c6",
+       "inference": {
+        "missing": 77,
+        "not_requested": 30,
+        "present": 16
+       },
+       "kind": "research",
+       "mean_ret_ppm": -42657,
+       "missed_opportunity_ppm": 1980,
+       "off_regime": 0,
+       "parent_id": "c0",
+       "regime": "any",
+       "retired_reason": null,
+       "status": "shadow",
+       "welch_t_vs_ensemble": -25.763,
+       "win_rate": 0.0
+      }
+     ],
+     "criteria": {
+      "ci_required": true,
+      "cost_budget_micro": 150,
+      "evolve_every": 1,
+      "max_abstain_ppm": 950000,
+      "max_alive": 4,
+      "min_closed": 20,
+      "min_decisions": 20,
+      "min_mean_ret_ppm": 1,
+      "multiple_testing": true,
+      "reject_closed": 40,
+      "t_crit": null
+     },
+     "ensemble": {
+      "closed": 55,
+      "cost_micro_per_decision": 30,
+      "mean_ret_ppm": -42078,
+      "win_rate": 0.0
+     },
+     "label": "SHADOW_PAPER_NET_OF_FEES",
+     "t_crit": 2.7
+    },
+    "candidates": [
+     {
+      "born_gen": 0,
+      "born_obs": 0,
+      "cf_closed": 159,
+      "closed": 8,
+      "decisions": 1266,
+      "entered": 8,
+      "fails": [
+       "frozen_baseline",
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower",
+       "abstention_pathology"
+      ],
+      "ghash": "7416a56ddc575182",
+      "id": "c0",
+      "kind": "root",
+      "mean_ret_ppm": -46304,
+      "mutation": {
+       "kind": "root"
+      },
+      "parent": null,
+      "parent_hash": null,
+      "reason": null,
+      "status": "shadow"
+     },
+     {
+      "born_gen": 0,
+      "born_obs": 822,
+      "cf_closed": 65,
+      "closed": 6,
+      "decisions": 478,
+      "entered": 6,
+      "fails": [
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower",
+       "abstention_pathology"
+      ],
+      "ghash": "4d1cde7133763807",
+      "id": "c1",
+      "kind": "research",
+      "mean_ret_ppm": -45415,
+      "mutation": {
+       "attempt": 0,
+       "changes": {
+        "enter_ppm": [
+         550000,
+         590000
+        ]
+       },
+       "family": "entry_threshold",
+       "kind": "research:entry_threshold",
+       "param": "enter_ppm",
+       "rgen": 1
+      },
+      "parent": "c0",
+      "parent_hash": "7416a56ddc575182",
+      "reason": "retired:cap:oldest_with>=60_opps:no_improvement_evidence",
+      "status": "retired"
+     },
+     {
+      "born_gen": 1,
+      "born_obs": 835,
+      "cf_closed": 96,
+      "closed": 7,
+      "decisions": 703,
+      "entered": 7,
+      "fails": [
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower",
+       "abstention_pathology"
+      ],
+      "ghash": "0ad1a3d653ee3443",
+      "id": "c2",
+      "kind": "performance",
+      "mean_ret_ppm": -45001,
+      "mutation": {
+       "changes": {
+        "basal_ganglia_nogo>amygdala": [
+         150000,
+         141628
+        ],
+        "cerebellum>basal_ganglia_go": [
+         258534,
+         154331
+        ]
+       },
+       "kind": "weights"
+      },
+      "parent": "c1",
+      "parent_hash": "4d1cde7133763807",
+      "reason": "retired:cap:oldest_with>=60_opps:no_improvement_evidence",
+      "status": "retired"
+     },
+     {
+      "born_gen": 2,
+      "born_obs": 1430,
+      "cf_closed": 109,
+      "closed": 6,
+      "decisions": 803,
+      "entered": 6,
+      "fails": [
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower",
+       "abstention_pathology"
+      ],
+      "ghash": "b91ae5b1a098ba12",
+      "id": "c3",
+      "kind": "performance",
+      "mean_ret_ppm": -45486,
+      "mutation": {
+       "changes": {
+        "basal_ganglia_go>basal_ganglia_nogo": [
+         300000,
+         152710
+        ],
+        "cerebellum>basal_ganglia_go": [
+         274179,
+         126022
+        ]
+       },
+       "kind": "weights"
+      },
+      "parent": "c1",
+      "parent_hash": "4d1cde7133763807",
+      "reason": "retired:cap:oldest_with>=60_opps:no_improvement_evidence",
+      "status": "retired"
+     },
+     {
+      "born_gen": 4,
+      "born_obs": 3040,
+      "cf_closed": 79,
+      "closed": 10,
+      "decisions": 587,
+      "entered": 10,
+      "fails": [
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower",
+       "abstention_pathology"
+      ],
+      "ghash": "50111afaffed5381",
+      "id": "c4",
+      "kind": "research",
+      "mean_ret_ppm": -42628,
+      "mutation": {
+       "attempt": 0,
+       "changes": {
+        "mem_k": [
+         5,
+         7
+        ]
+       },
+       "family": "memory",
+       "kind": "research:memory",
+       "param": "mem_k",
+       "rgen": 3
+      },
+      "parent": "c0",
+      "parent_hash": "7416a56ddc575182",
+      "reason": null,
+      "status": "shadow"
+     },
+     {
+      "born_gen": 5,
+      "born_obs": 4065,
+      "cf_closed": 51,
+      "closed": 8,
+      "decisions": 365,
+      "entered": 8,
+      "fails": [
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower",
+       "abstention_pathology"
+      ],
+      "ghash": "4d35a2d0b4ceb7fb",
+      "id": "c5",
+      "kind": "research",
+      "mean_ret_ppm": -42578,
+      "mutation": {
+       "attempt": 0,
+       "changes": {
+        "basal_ganglia_nogo>basal_ganglia_go": [
+         300000,
+         232732
+        ]
+       },
+       "family": "inhibitory",
+       "kind": "research:inhibitory",
+       "param": "edge:basal_ganglia_nogo>basal_ganglia_go",
+       "rgen": 4
+      },
+      "parent": "c0",
+      "parent_hash": "7416a56ddc575182",
+      "reason": null,
+      "status": "shadow"
+     },
+     {
+      "born_gen": 7,
+      "born_obs": 5125,
+      "cf_closed": 22,
+      "closed": 9,
+      "decisions": 123,
+      "entered": 9,
+      "fails": [
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower"
+      ],
+      "ghash": "630ed17ac497db96",
+      "id": "c6",
+      "kind": "research",
+      "mean_ret_ppm": -42657,
+      "mutation": {
+       "attempt": 0,
+       "changes": {
+        "nogo_bias_ppm": [
+         100000,
+         0
+        ]
+       },
+       "family": "nogo_bias",
+       "kind": "research:nogo_bias",
+       "param": "nogo_bias_ppm",
+       "rgen": 5
+      },
+      "parent": "c0",
+      "parent_hash": "7416a56ddc575182",
+      "reason": null,
+      "status": "shadow"
+     }
+    ],
+    "leading": null,
+    "lineage_problems": [],
+    "performance_generations": 10,
+    "promotion_records": [],
+    "research_generations": 5,
+    "research_skips": {
+     "population_full_none_retirable": 1
+    }
+   },
+   "obs_sha256": "08343a7ca0b380c580a2a1baa1e4ff2252ddf5e7fefd30a3bb0d2307aab24c01",
+   "observations": 5792,
+   "seed": 1,
+   "selection": {
+    "alpha_each": 0.00714,
+    "baselines": {
+     "always_hold": {
+      "available": true,
+      "mean_ppm": 0.0,
+      "n": 1103,
+      "n_tokens": 160
+     },
+     "fixed_rule": {
+      "available": true,
+      "mean_ppm": -879.4,
+      "n": 1103,
+      "n_tokens": 160
+     },
+     "paper_champion": {
+      "available": false
+     }
+    },
+    "candidates": {
+     "c0": {
+      "entered": 8,
+      "evidence_rule": {
+       "mean_ppm": 111.9,
+       "n_tokens": 160,
+       "n_valid": 1101,
+       "reasons": [
+        "not_demonstrably_worse_than_every_baseline (ucb {'always_hold': 1027.1, 'fixed_rule': 6263.5} at alpha 0.00450)"
+       ],
+       "status": "RANKABLE"
+      },
+      "halves": {
+       "agree_positive": true,
+       "first_ppm": 95.3,
+       "second_ppm": 128.5
+      },
+      "lcb_ppm": -1124.3,
+      "mean_value_ppm": 111.9,
+      "n_evaluated": 1101,
+      "n_tokens": 160,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -758.1 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -4093.0 ppm at alpha 0.0071)"
+      ],
+      "row_status": {
+       "pending": 6,
+       "resolved": 1260
+      },
+      "rows": 1266,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -758.1,
+        "diff_mean_ppm": 111.9
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -4093.0,
+        "diff_mean_ppm": 973.2
+       }
+      }
+     },
+     "c1": {
+      "entered": 6,
+      "evidence_rule": {
+       "mean_ppm": -696.9,
+       "n_tokens": 66,
+       "n_valid": 420,
+       "reasons": [
+        "below_cull_floor: distinct_tokens 66 < 120"
+       ],
+       "status": "RANKABLE"
+      },
+      "halves": {
+       "agree_positive": false,
+       "first_ppm": -883.8,
+       "second_ppm": -509.9
+      },
+      "lcb_ppm": -2556.7,
+      "mean_value_ppm": -696.9,
+      "n_evaluated": 420,
+      "n_tokens": 66,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -2457.5 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -6918.6 ppm at alpha 0.0071)",
+       "mean_value_after_costs_not_positive",
+       "walk_forward_halves_disagree_or_not_positive"
+      ],
+      "row_status": {
+       "resolved": 478
+      },
+      "rows": 478,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -2457.5,
+        "diff_mean_ppm": -696.9
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -6918.6,
+        "diff_mean_ppm": 993.8
+       }
+      }
+     },
+     "c2": {
+      "entered": 7,
+      "evidence_rule": {
+       "mean_ppm": -296.1,
+       "n_tokens": 96,
+       "n_valid": 615,
+       "reasons": [
+        "below_cull_floor: distinct_tokens 96 < 120"
+       ],
+       "status": "RANKABLE"
+      },
+      "halves": {
+       "agree_positive": false,
+       "first_ppm": -215.8,
+       "second_ppm": -376.0
+      },
+      "lcb_ppm": -1870.2,
+      "mean_value_ppm": -296.1,
+      "n_evaluated": 615,
+      "n_tokens": 96,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -1617.2 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -5326.2 ppm at alpha 0.0071)",
+       "mean_value_after_costs_not_positive",
+       "walk_forward_halves_disagree_or_not_positive"
+      ],
+      "row_status": {
+       "resolved": 703
+      },
+      "rows": 703,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -1617.2,
+        "diff_mean_ppm": -296.1
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -5326.2,
+        "diff_mean_ppm": 934.7
+       }
+      }
+     },
+     "c3": {
+      "entered": 6,
+      "evidence_rule": {
+       "mean_ppm": -213.2,
+       "n_tokens": 110,
+       "n_valid": 700,
+       "reasons": [
+        "below_cull_floor: distinct_tokens 110 < 120"
+       ],
+       "status": "RANKABLE"
+      },
+      "halves": {
+       "agree_positive": false,
+       "first_ppm": -406.5,
+       "second_ppm": -19.9
+      },
+      "lcb_ppm": -1687.8,
+      "mean_value_ppm": -213.2,
+      "n_evaluated": 700,
+      "n_tokens": 110,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -1342.9 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -4665.5 ppm at alpha 0.0071)",
+       "mean_value_after_costs_not_positive",
+       "walk_forward_halves_disagree_or_not_positive"
+      ],
+      "row_status": {
+       "resolved": 803
+      },
+      "rows": 803,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -1342.9,
+        "diff_mean_ppm": -213.2
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -4665.5,
+        "diff_mean_ppm": 1236.3
+       }
+      }
+     },
+     "c4": {
+      "entered": 10,
+      "evidence_rule": {
+       "mean_ppm": 85.3,
+       "n_tokens": 81,
+       "n_valid": 507,
+       "reasons": [
+        "below_cull_floor: distinct_tokens 81 < 120"
+       ],
+       "status": "RANKABLE"
+      },
+      "halves": {
+       "agree_positive": false,
+       "first_ppm": 271.7,
+       "second_ppm": -100.3
+      },
+      "lcb_ppm": -1675.3,
+      "mean_value_ppm": 85.3,
+      "n_evaluated": 507,
+      "n_tokens": 81,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -2023.7 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -6330.0 ppm at alpha 0.0071)",
+       "walk_forward_halves_disagree_or_not_positive"
+      ],
+      "row_status": {
+       "pending": 6,
+       "resolved": 581
+      },
+      "rows": 587,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -2023.7,
+        "diff_mean_ppm": 85.3
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -6330.0,
+        "diff_mean_ppm": 784.8
+       }
+      }
+     },
+     "c5": {
+      "entered": 8,
+      "evidence_rule": {
+       "mean_ppm": -387.3,
+       "n_tokens": 52,
+       "n_valid": 314,
+       "reasons": [
+        "below_cull_floor: distinct_tokens 52 < 120"
+       ],
+       "status": "RANKABLE"
+      },
+      "halves": {
+       "agree_positive": false,
+       "first_ppm": -990.7,
+       "second_ppm": 216.1
+      },
+      "lcb_ppm": -2542.0,
+      "mean_value_ppm": -387.3,
+      "n_evaluated": 314,
+      "n_tokens": 52,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -3459.6 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -9165.2 ppm at alpha 0.0071)",
+       "mean_value_after_costs_not_positive",
+       "walk_forward_halves_disagree_or_not_positive"
+      ],
+      "row_status": {
+       "pending": 6,
+       "resolved": 359
+      },
+      "rows": 365,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -3459.6,
+        "diff_mean_ppm": -387.3
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -9165.2,
+        "diff_mean_ppm": 113.2
+       }
+      }
+     },
+     "c6": {
+      "entered": 9,
+      "evidence_rule": {
+       "mean_ppm": 200.8,
+       "n_tokens": 22,
+       "n_valid": 103,
+       "reasons": [
+        "below_rank_floor: distinct_tokens 22 < 30"
+       ],
+       "status": "EVALUATING"
+      },
+      "halves": {
+       "agree_positive": false,
+       "first_ppm": 1774.7,
+       "second_ppm": -1342.8
+      },
+      "lcb_ppm": -3866.4,
+      "mean_value_ppm": 200.8,
+      "n_evaluated": 103,
+      "n_tokens": 22,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -8275.7 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -16092.6 ppm at alpha 0.0071)",
+       "walk_forward_halves_disagree_or_not_positive"
+      ],
+      "row_status": {
+       "pending": 4,
+       "resolved": 119
+      },
+      "rows": 123,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -8275.7,
+        "diff_mean_ppm": 200.8
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -16092.6,
+        "diff_mean_ppm": -1517.1
+       }
+      }
+     }
+    },
+    "funded_empty_reason": "no_model_beats_every_frozen_baseline_with_confidence",
+    "m_eff": 7,
+    "oracle_control": {
+     "definition": "enter on a fixed ~30% placebo token subset (no planted type exists)",
+     "entered": 312,
+     "lcb_ppm": -6308.6,
+     "mean_value_ppm": -3223.4,
+     "n_evaluated": 1101,
+     "promotable": false,
+     "reasons": [
+      "does_not_beat_always_hold (diff lcb -6119.0 ppm at alpha 0.0500)",
+      "does_not_beat_fixed_rule (diff lcb -6181.9 ppm at alpha 0.0500)",
+      "mean_value_after_costs_not_positive",
+      "walk_forward_halves_disagree_or_not_positive"
+     ],
+     "vs_baseline": {
+      "always_hold": {
+       "diff_lcb_ppm": -6119.0,
+       "diff_mean_ppm": -3223.4
+      },
+      "fixed_rule": {
+       "diff_lcb_ppm": -6181.9,
+       "diff_mean_ppm": -2362.1
+      }
+     }
+    },
+    "promotable": [],
+    "regime_cuts": [
+     13,
+     23
+    ],
+    "rule": "promotable iff lcb(model - every frozen baseline) > 0 (Bonferroni over m_eff) and mean>0 after costs and both walk-forward halves > 0"
+   },
+   "token_types": {
+    "flat": 160
+   },
+   "world": "null"
+  },
+  "planted": {
+   "decision_path": {
+    "c0_outcome_by_hidden_type": {
+     "cold": {
+      "ACCEPTED": 1,
+      "INHIBITED": 28,
+      "REJECTED": 538
+     },
+     "hot": {
+      "ACCEPTED": 14,
+      "INHIBITED": 190,
+      "REJECTED": 169
+     },
+     "rug": {
+      "INHIBITED": 87,
+      "REJECTED": 197
+     }
+    },
+    "c0_rates_by_hidden_type": {
+     "cold": {
+      "accepted_ppm": 1763,
+      "decisions": 567,
+      "inhibited_ppm": 49382
+     },
+     "hot": {
+      "accepted_ppm": 37533,
+      "decisions": 373,
+      "inhibited_ppm": 509383
+     },
+     "rug": {
+      "accepted_ppm": 0,
+      "decisions": 284,
+      "inhibited_ppm": 306338
+     }
+    },
+    "c0_reason_counts": {
+     "acc_conflict": 22,
+     "no_plan": 62,
+     "nogo": 37,
+     "risk_veto": 36,
+     "sensory_only": 15,
+     "sensory_only:no_attention": 10,
+     "sensory_only:no_plan": 832,
+     "sensory_only:nogo": 198,
+     "threat_veto": 12
+    },
+    "chain_head": "641e2a29167209cec1c93274e3851296f061bc3c2d6e6b982f9bfb1e87b1ed6f",
+    "chain_records": 5249,
+    "decisions": 4494,
+    "outcome_by_candidate": {
+     "c0": {
+      "ACCEPTED": 15,
+      "INHIBITED": 305,
+      "REJECTED": 904
+     },
+     "c1": {
+      "ACCEPTED": 7,
+      "INHIBITED": 147,
+      "REJECTED": 429
+     },
+     "c2": {
+      "ACCEPTED": 9,
+      "INHIBITED": 170,
+      "REJECTED": 480
+     },
+     "c3": {
+      "ACCEPTED": 11,
+      "INHIBITED": 223,
+      "REJECTED": 642
+     },
+     "c4": {
+      "ACCEPTED": 11,
+      "INHIBITED": 130,
+      "REJECTED": 465
+     },
+     "c5": {
+      "ACCEPTED": 9,
+      "INHIBITED": 81,
+      "REJECTED": 302
+     },
+     "c6": {
+      "ACCEPTED": 7,
+      "INHIBITED": 20,
+      "REJECTED": 127
+     }
+    },
+    "record_types": {
+     "baseline_close": 53,
+     "counterfactual": 610,
+     "decision": 4494,
+     "evolution": 6,
+     "generation": 17,
+     "learning": 69
+    },
+    "traces_verified": 4494
+   },
+   "evolution": {
+    "benchmark_view": {
+     "candidates": [
+      {
+       "abstain_rate": 0.9877,
+       "born_gen": 0,
+       "closed": 15,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 58472,
+        "band95_ppm": [
+         -59911,
+         -54776
+        ],
+        "closed": 157,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -57344,
+        "missed_opportunity_ppm": 1128,
+        "n": 157,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "frozen_baseline",
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower",
+         "abstention_pathology"
+        ],
+        "passes": false
+       },
+       "decisions": 1224,
+       "evaluated_opps": 172,
+       "fitness": {
+        "base_mean_ppm": -35362,
+        "ci_lower_ppm": -58598,
+        "closed": 15,
+        "ens_mean_ppm": -35298,
+        "mean_ret_ppm": -35363,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -8
+       },
+       "frozen": true,
+       "id": "c0",
+       "inference": {
+        "missing": 893,
+        "not_requested": 174,
+        "present": 157
+       },
+       "kind": "root",
+       "mean_ret_ppm": -35363,
+       "missed_opportunity_ppm": 1128,
+       "off_regime": 0,
+       "parent_id": null,
+       "regime": "any",
+       "retired_reason": null,
+       "status": "shadow",
+       "welch_t_vs_ensemble": -0.008,
+       "win_rate": 0.0667
+      },
+      {
+       "abstain_rate": 0.988,
+       "born_gen": 1,
+       "closed": 7,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 58152,
+        "band95_ppm": [
+         -60863,
+         -52233
+        ],
+        "closed": 79,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -56549,
+        "missed_opportunity_ppm": 1604,
+        "n": 79,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower",
+         "abstention_pathology"
+        ],
+        "passes": false
+       },
+       "decisions": 583,
+       "evaluated_opps": 86,
+       "fitness": {
+        "base_mean_ppm": -42450,
+        "ci_lower_ppm": -42596,
+        "closed": 7,
+        "ens_mean_ppm": -37013,
+        "mean_ret_ppm": -42448,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -1773
+       },
+       "frozen": false,
+       "id": "c1",
+       "inference": {
+        "missing": 434,
+        "not_requested": 75,
+        "present": 74
+       },
+       "kind": "performance",
+       "mean_ret_ppm": -42448,
+       "missed_opportunity_ppm": 1604,
+       "off_regime": 0,
+       "parent_id": "c0",
+       "regime": "any",
+       "retired_reason": "retired:cap:oldest_with>=60_opps:no_improvement_evidence",
+       "status": "retired",
+       "welch_t_vs_ensemble": -1.773,
+       "win_rate": 0.0
+      },
+      {
+       "abstain_rate": 0.9863,
+       "born_gen": 2,
+       "closed": 9,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 58202,
+        "band95_ppm": [
+         -60632,
+         -52891
+        ],
+        "closed": 88,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -56763,
+        "missed_opportunity_ppm": 1440,
+        "n": 88,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower",
+         "abstention_pathology"
+        ],
+        "passes": false
+       },
+       "decisions": 659,
+       "evaluated_opps": 97,
+       "fitness": {
+        "base_mean_ppm": -42423,
+        "ci_lower_ppm": -43399,
+        "closed": 9,
+        "ens_mean_ppm": -36478,
+        "mean_ret_ppm": -42711,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -1871
+       },
+       "frozen": false,
+       "id": "c2",
+       "inference": {
+        "missing": 484,
+        "not_requested": 91,
+        "present": 84
+       },
+       "kind": "performance",
+       "mean_ret_ppm": -42711,
+       "missed_opportunity_ppm": 1440,
+       "off_regime": 0,
+       "parent_id": "c0",
+       "regime": "any",
+       "retired_reason": "retired:cap:oldest_with>=60_opps:no_improvement_evidence",
+       "status": "retired",
+       "welch_t_vs_ensemble": -1.871,
+       "win_rate": 0.0
+      },
+      {
+       "abstain_rate": 0.9874,
+       "born_gen": 2,
+       "closed": 11,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 58043,
+        "band95_ppm": [
+         -59964,
+         -53093
+        ],
+        "closed": 117,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -56529,
+        "missed_opportunity_ppm": 1514,
+        "n": 117,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower",
+         "abstention_pathology"
+        ],
+        "passes": false
+       },
+       "decisions": 876,
+       "evaluated_opps": 128,
+       "fitness": {
+        "base_mean_ppm": -42423,
+        "ci_lower_ppm": -42575,
+        "closed": 11,
+        "ens_mean_ppm": -36478,
+        "mean_ret_ppm": -42453,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -1797
+       },
+       "frozen": false,
+       "id": "c3",
+       "inference": {
+        "missing": 642,
+        "not_requested": 122,
+        "present": 112
+       },
+       "kind": "research",
+       "mean_ret_ppm": -42453,
+       "missed_opportunity_ppm": 1514,
+       "off_regime": 0,
+       "parent_id": "c0",
+       "regime": "any",
+       "retired_reason": "retired:cap:oldest_with>=60_opps:no_improvement_evidence",
+       "status": "retired",
+       "welch_t_vs_ensemble": -1.797,
+       "win_rate": 0.0
+      },
+      {
+       "abstain_rate": 0.9818,
+       "born_gen": 6,
+       "closed": 11,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 58823,
+        "band95_ppm": [
+         -60776,
+         -55682
+        ],
+        "closed": 85,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -58230,
+        "missed_opportunity_ppm": 594,
+        "n": 85,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower",
+         "abstention_pathology"
+        ],
+        "passes": false
+       },
+       "decisions": 606,
+       "evaluated_opps": 96,
+       "fitness": {
+        "base_mean_ppm": -42391,
+        "ci_lower_ppm": -42628,
+        "closed": 11,
+        "ens_mean_ppm": -36880,
+        "mean_ret_ppm": -42441,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -1259
+       },
+       "frozen": false,
+       "id": "c4",
+       "inference": {
+        "missing": 433,
+        "not_requested": 95,
+        "present": 78
+       },
+       "kind": "research",
+       "mean_ret_ppm": -42441,
+       "missed_opportunity_ppm": 594,
+       "off_regime": 0,
+       "parent_id": "c0",
+       "regime": "any",
+       "retired_reason": null,
+       "status": "shadow",
+       "welch_t_vs_ensemble": -1.259,
+       "win_rate": 0.0
+      },
+      {
+       "abstain_rate": 0.977,
+       "born_gen": 8,
+       "closed": 9,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 58552,
+        "band95_ppm": [
+         -61416,
+         -53947
+        ],
+        "closed": 58,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -57682,
+        "missed_opportunity_ppm": 870,
+        "n": 58,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower",
+         "abstention_pathology"
+        ],
+        "passes": false
+       },
+       "decisions": 392,
+       "evaluated_opps": 67,
+       "fitness": {
+        "base_mean_ppm": -42342,
+        "ci_lower_ppm": -46285,
+        "closed": 9,
+        "ens_mean_ppm": -34804,
+        "mean_ret_ppm": -43395,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -1311
+       },
+       "frozen": false,
+       "id": "c5",
+       "inference": {
+        "missing": 277,
+        "not_requested": 64,
+        "present": 51
+       },
+       "kind": "research",
+       "mean_ret_ppm": -43395,
+       "missed_opportunity_ppm": 870,
+       "off_regime": 0,
+       "parent_id": "c0",
+       "regime": "any",
+       "retired_reason": null,
+       "status": "shadow",
+       "welch_t_vs_ensemble": -1.311,
+       "win_rate": 0.0
+      },
+      {
+       "abstain_rate": 0.9545,
+       "born_gen": 10,
+       "closed": 7,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 59406,
+        "band95_ppm": [
+         -59406,
+         -59406
+        ],
+        "closed": 26,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -59406,
+        "missed_opportunity_ppm": 0,
+        "n": 26,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower",
+         "abstention_pathology"
+        ],
+        "passes": false
+       },
+       "decisions": 154,
+       "evaluated_opps": 33,
+       "fitness": {
+        "base_mean_ppm": -42342,
+        "ci_lower_ppm": -43077,
+        "closed": 7,
+        "ens_mean_ppm": -41240,
+        "mean_ret_ppm": -42434,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -5929
+       },
+       "frozen": false,
+       "id": "c6",
+       "inference": {
+        "missing": 103,
+        "not_requested": 32,
+        "present": 19
+       },
+       "kind": "research",
+       "mean_ret_ppm": -42434,
+       "missed_opportunity_ppm": 0,
+       "off_regime": 0,
+       "parent_id": "c0",
+       "regime": "any",
+       "retired_reason": null,
+       "status": "shadow",
+       "welch_t_vs_ensemble": -5.929,
+       "win_rate": 0.0
+      }
+     ],
+     "criteria": {
+      "ci_required": true,
+      "cost_budget_micro": 150,
+      "evolve_every": 1,
+      "max_abstain_ppm": 950000,
+      "max_alive": 4,
+      "min_closed": 20,
+      "min_decisions": 20,
+      "min_mean_ret_ppm": 1,
+      "multiple_testing": true,
+      "reject_closed": 40,
+      "t_crit": null
+     },
+     "ensemble": {
+      "closed": 53,
+      "cost_micro_per_decision": 30,
+      "mean_ret_ppm": -35299,
+      "win_rate": 0.0566
+     },
+     "label": "SHADOW_PAPER_NET_OF_FEES",
+     "t_crit": 2.7
+    },
+    "candidates": [
+     {
+      "born_gen": 0,
+      "born_obs": 0,
+      "cf_closed": 157,
+      "closed": 15,
+      "decisions": 1224,
+      "entered": 15,
+      "fails": [
+       "frozen_baseline",
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower",
+       "abstention_pathology"
+      ],
+      "ghash": "7416a56ddc575182",
+      "id": "c0",
+      "kind": "root",
+      "mean_ret_ppm": -35363,
+      "mutation": {
+       "kind": "root"
+      },
+      "parent": null,
+      "parent_hash": null,
+      "reason": null,
+      "status": "shadow"
+     },
+     {
+      "born_gen": 1,
+      "born_obs": 121,
+      "cf_closed": 79,
+      "closed": 7,
+      "decisions": 583,
+      "entered": 7,
+      "fails": [
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower",
+       "abstention_pathology"
+      ],
+      "ghash": "957e9f84d0dd8071",
+      "id": "c1",
+      "kind": "performance",
+      "mean_ret_ppm": -42448,
+      "mutation": {
+       "changes": {
+        "mem_k": [
+         5,
+         4
+        ]
+       },
+       "kind": "memory"
+      },
+      "parent": "c0",
+      "parent_hash": "7416a56ddc575182",
+      "reason": "retired:cap:oldest_with>=60_opps:no_improvement_evidence",
+      "status": "retired"
+     },
+     {
+      "born_gen": 2,
+      "born_obs": 785,
+      "cf_closed": 88,
+      "closed": 9,
+      "decisions": 659,
+      "entered": 9,
+      "fails": [
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower",
+       "abstention_pathology"
+      ],
+      "ghash": "051d3d378e2992cf",
+      "id": "c2",
+      "kind": "performance",
+      "mean_ret_ppm": -42711,
+      "mutation": {
+       "changes": {
+        "top_k": [
+         4,
+         3
+        ]
+       },
+       "kind": "topk"
+      },
+      "parent": "c0",
+      "parent_hash": "7416a56ddc575182",
+      "reason": "retired:cap:oldest_with>=60_opps:no_improvement_evidence",
+      "status": "retired"
+     },
+     {
+      "born_gen": 2,
+      "born_obs": 840,
+      "cf_closed": 117,
+      "closed": 11,
+      "decisions": 876,
+      "entered": 11,
+      "fails": [
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower",
+       "abstention_pathology"
+      ],
+      "ghash": "4d1cde7133763807",
+      "id": "c3",
+      "kind": "research",
+      "mean_ret_ppm": -42453,
+      "mutation": {
+       "attempt": 0,
+       "changes": {
+        "enter_ppm": [
+         550000,
+         590000
+        ]
+       },
+       "family": "entry_threshold",
+       "kind": "research:entry_threshold",
+       "param": "enter_ppm",
+       "rgen": 1
+      },
+      "parent": "c0",
+      "parent_hash": "7416a56ddc575182",
+      "reason": "retired:cap:oldest_with>=60_opps:no_improvement_evidence",
+      "status": "retired"
+     },
+     {
+      "born_gen": 6,
+      "born_obs": 2845,
+      "cf_closed": 85,
+      "closed": 11,
+      "decisions": 606,
+      "entered": 11,
+      "fails": [
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower",
+       "abstention_pathology"
+      ],
+      "ghash": "50111afaffed5381",
+      "id": "c4",
+      "kind": "research",
+      "mean_ret_ppm": -42441,
+      "mutation": {
+       "attempt": 0,
+       "changes": {
+        "mem_k": [
+         5,
+         7
+        ]
+       },
+       "family": "memory",
+       "kind": "research:memory",
+       "param": "mem_k",
+       "rgen": 3
+      },
+      "parent": "c0",
+      "parent_hash": "7416a56ddc575182",
+      "reason": null,
+      "status": "shadow"
+     },
+     {
+      "born_gen": 8,
+      "born_obs": 3865,
+      "cf_closed": 58,
+      "closed": 9,
+      "decisions": 392,
+      "entered": 9,
+      "fails": [
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower",
+       "abstention_pathology"
+      ],
+      "ghash": "4d35a2d0b4ceb7fb",
+      "id": "c5",
+      "kind": "research",
+      "mean_ret_ppm": -43395,
+      "mutation": {
+       "attempt": 0,
+       "changes": {
+        "basal_ganglia_nogo>basal_ganglia_go": [
+         300000,
+         232732
+        ]
+       },
+       "family": "inhibitory",
+       "kind": "research:inhibitory",
+       "param": "edge:basal_ganglia_nogo>basal_ganglia_go",
+       "rgen": 4
+      },
+      "parent": "c0",
+      "parent_hash": "7416a56ddc575182",
+      "reason": null,
+      "status": "shadow"
+     },
+     {
+      "born_gen": 10,
+      "born_obs": 4912,
+      "cf_closed": 26,
+      "closed": 7,
+      "decisions": 154,
+      "entered": 7,
+      "fails": [
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower"
+      ],
+      "ghash": "630ed17ac497db96",
+      "id": "c6",
+      "kind": "research",
+      "mean_ret_ppm": -42434,
+      "mutation": {
+       "attempt": 0,
+       "changes": {
+        "nogo_bias_ppm": [
+         100000,
+         0
+        ]
+       },
+       "family": "nogo_bias",
+       "kind": "research:nogo_bias",
+       "param": "nogo_bias_ppm",
+       "rgen": 5
+      },
+      "parent": "c0",
+      "parent_hash": "7416a56ddc575182",
+      "reason": null,
+      "status": "shadow"
+     }
+    ],
+    "leading": null,
+    "lineage_problems": [],
+    "performance_generations": 12,
+    "promotion_records": [],
+    "research_generations": 5,
+    "research_skips": {
+     "population_full_none_retirable": 1
+    }
+   },
+   "obs_sha256": "4032bf4cc70e55f37df349131544952798e8fb7bb7e1dd750c2bfd7316cebb85",
+   "observations": 5773,
+   "seed": 1,
+   "selection": {
+    "alpha_each": 0.00714,
+    "baselines": {
+     "always_hold": {
+      "available": true,
+      "mean_ppm": 0.0,
+      "n": 1082,
+      "n_tokens": 160
+     },
+     "fixed_rule": {
+      "available": true,
+      "mean_ppm": 3027.1,
+      "n": 1082,
+      "n_tokens": 160
+     },
+     "paper_champion": {
+      "available": false
+     }
+    },
+    "candidates": {
+     "c0": {
+      "entered": 15,
+      "evidence_rule": {
+       "mean_ppm": 443.6,
+       "n_tokens": 160,
+       "n_valid": 1063,
+       "reasons": [
+        "not_demonstrably_worse_than_every_baseline (ucb {'always_hold': 1971.8, 'fixed_rule': 3564.8} at alpha 0.00450)"
+       ],
+       "status": "RANKABLE"
+      },
+      "halves": {
+       "agree_positive": true,
+       "first_ppm": 878.1,
+       "second_ppm": 9.9
+      },
+      "lcb_ppm": -1103.8,
+      "mean_value_ppm": 443.6,
+      "n_evaluated": 1063,
+      "n_tokens": 160,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -1038.3 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -7951.4 ppm at alpha 0.0071)"
+      ],
+      "row_status": {
+       "pending": 4,
+       "resolved": 1220
+      },
+      "rows": 1224,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -1038.3,
+        "diff_mean_ppm": 443.6
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -7951.4,
+        "diff_mean_ppm": -2530.4
+       }
+      }
+     },
+     "c1": {
+      "entered": 7,
+      "evidence_rule": {
+       "mean_ppm": 315.7,
+       "n_tokens": 80,
+       "n_valid": 509,
+       "reasons": [
+        "below_cull_floor: distinct_tokens 80 < 120"
+       ],
+       "status": "RANKABLE"
+      },
+      "halves": {
+       "agree_positive": true,
+       "first_ppm": 556.6,
+       "second_ppm": 75.8
+      },
+      "lcb_ppm": -1880.9,
+      "mean_value_ppm": 315.7,
+      "n_evaluated": 509,
+      "n_tokens": 80,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -1549.8 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -10988.6 ppm at alpha 0.0071)"
+      ],
+      "row_status": {
+       "resolved": 583
+      },
+      "rows": 583,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -1549.8,
+        "diff_mean_ppm": 315.7
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -10988.6,
+        "diff_mean_ppm": -2948.0
+       }
+      }
+     },
+     "c2": {
+      "entered": 9,
+      "evidence_rule": {
+       "mean_ppm": 577.7,
+       "n_tokens": 90,
+       "n_valid": 575,
+       "reasons": [
+        "below_cull_floor: distinct_tokens 90 < 120"
+       ],
+       "status": "RANKABLE"
+      },
+      "halves": {
+       "agree_positive": true,
+       "first_ppm": 876.6,
+       "second_ppm": 279.9
+      },
+      "lcb_ppm": -1515.2,
+      "mean_value_ppm": 577.7,
+      "n_evaluated": 575,
+      "n_tokens": 90,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -1509.8 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -10480.5 ppm at alpha 0.0071)"
+      ],
+      "row_status": {
+       "resolved": 659
+      },
+      "rows": 659,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -1509.8,
+        "diff_mean_ppm": 577.7
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -10480.5,
+        "diff_mean_ppm": -2880.7
+       }
+      }
+     },
+     "c3": {
+      "entered": 11,
+      "evidence_rule": {
+       "mean_ppm": 176.7,
+       "n_tokens": 120,
+       "n_valid": 764,
+       "reasons": [
+        "not_demonstrably_worse_than_every_baseline (ucb {'always_hold': 2101.6, 'fixed_rule': 5821.9} at alpha 0.00153)"
+       ],
+       "status": "RANKABLE"
+      },
+      "halves": {
+       "agree_positive": true,
+       "first_ppm": 193.2,
+       "second_ppm": 160.2
+      },
+      "lcb_ppm": -1595.4,
+      "mean_value_ppm": 176.7,
+      "n_evaluated": 764,
+      "n_tokens": 120,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -1430.5 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -8963.0 ppm at alpha 0.0071)"
+      ],
+      "row_status": {
+       "resolved": 876
+      },
+      "rows": 876,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -1430.5,
+        "diff_mean_ppm": 176.7
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -8963.0,
+        "diff_mean_ppm": -2483.3
+       }
+      }
+     },
+     "c4": {
+      "entered": 11,
+      "evidence_rule": {
+       "mean_ppm": 984.8,
+       "n_tokens": 87,
+       "n_valid": 524,
+       "reasons": [
+        "below_cull_floor: distinct_tokens 87 < 120"
+       ],
+       "status": "RANKABLE"
+      },
+      "halves": {
+       "agree_positive": true,
+       "first_ppm": 1680.3,
+       "second_ppm": 289.4
+      },
+      "lcb_ppm": -1187.4,
+      "mean_value_ppm": 984.8,
+      "n_evaluated": 524,
+      "n_tokens": 87,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -1612.0 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -8134.8 ppm at alpha 0.0071)"
+      ],
+      "row_status": {
+       "pending": 4,
+       "resolved": 602
+      },
+      "rows": 606,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -1612.0,
+        "diff_mean_ppm": 984.8
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -8134.8,
+        "diff_mean_ppm": -1439.4
+       }
+      }
+     },
+     "c5": {
+      "entered": 9,
+      "evidence_rule": {
+       "mean_ppm": 402.7,
+       "n_tokens": 59,
+       "n_valid": 337,
+       "reasons": [
+        "below_cull_floor: distinct_tokens 59 < 120"
+       ],
+       "status": "RANKABLE"
+      },
+      "halves": {
+       "agree_positive": true,
+       "first_ppm": 330.8,
+       "second_ppm": 474.2
+      },
+      "lcb_ppm": -2185.6,
+      "mean_value_ppm": 402.7,
+      "n_evaluated": 337,
+      "n_tokens": 59,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -2429.0 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -9950.5 ppm at alpha 0.0071)"
+      ],
+      "row_status": {
+       "pending": 4,
+       "resolved": 388
+      },
+      "rows": 392,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -2429.0,
+        "diff_mean_ppm": 402.7
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -9950.5,
+        "diff_mean_ppm": -1481.4
+       }
+      }
+     },
+     "c6": {
+      "entered": 7,
+      "evidence_rule": {
+       "mean_ppm": 2547.7,
+       "n_tokens": 29,
+       "n_valid": 131,
+       "reasons": [
+        "below_rank_floor: distinct_tokens 29 < 30"
+       ],
+       "status": "EVALUATING"
+      },
+      "halves": {
+       "agree_positive": true,
+       "first_ppm": 2852.2,
+       "second_ppm": 2247.7
+      },
+      "lcb_ppm": -1815.1,
+      "mean_value_ppm": 2547.7,
+      "n_evaluated": 131,
+      "n_tokens": 29,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -4592.7 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -7605.0 ppm at alpha 0.0071)"
+      ],
+      "row_status": {
+       "pending": 4,
+       "resolved": 150
+      },
+      "rows": 154,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -4592.7,
+        "diff_mean_ppm": 2547.7
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -7605.0,
+        "diff_mean_ppm": 2767.1
+       }
+      }
+     }
+    },
+    "funded_empty_reason": "no_model_beats_every_frozen_baseline_with_confidence",
+    "m_eff": 7,
+    "oracle_control": {
+     "definition": "enter iff the hidden token type is 'hot'",
+     "entered": 373,
+     "lcb_ppm": 5135.5,
+     "mean_value_ppm": 9020.3,
+     "n_evaluated": 1063,
+     "promotable": true,
+     "reasons": [],
+     "vs_baseline": {
+      "always_hold": {
+       "diff_lcb_ppm": 4604.9,
+       "diff_mean_ppm": 9020.3
+      },
+      "fixed_rule": {
+       "diff_lcb_ppm": 3136.8,
+       "diff_mean_ppm": 6046.3
+      }
+     }
+    },
+    "promotable": [],
+    "regime_cuts": [
+     13,
+     23
+    ],
+    "rule": "promotable iff lcb(model - every frozen baseline) > 0 (Bonferroni over m_eff) and mean>0 after costs and both walk-forward halves > 0"
+   },
+   "token_types": {
+    "cold": 70,
+    "hot": 54,
+    "rug": 36
+   },
+   "world": "planted"
+  },
+  "planted_fee200": {
+   "decision_path": {
+    "c0_outcome_by_hidden_type": {
+     "cold": {
+      "ACCEPTED": 1,
+      "INHIBITED": 28,
+      "REJECTED": 538
+     },
+     "hot": {
+      "ACCEPTED": 11,
+      "INHIBITED": 198,
+      "REJECTED": 173
+     },
+     "rug": {
+      "INHIBITED": 87,
+      "REJECTED": 197
+     }
+    },
+    "c0_rates_by_hidden_type": {
+     "cold": {
+      "accepted_ppm": 1763,
+      "decisions": 567,
+      "inhibited_ppm": 49382
+     },
+     "hot": {
+      "accepted_ppm": 28795,
+      "decisions": 382,
+      "inhibited_ppm": 518324
+     },
+     "rug": {
+      "accepted_ppm": 0,
+      "decisions": 284,
+      "inhibited_ppm": 306338
+     }
+    },
+    "c0_reason_counts": {
+     "acc_conflict": 22,
+     "no_plan": 62,
+     "nogo": 38,
+     "risk_veto": 36,
+     "sensory_only": 12,
+     "sensory_only:no_attention": 10,
+     "sensory_only:no_plan": 836,
+     "sensory_only:nogo": 202,
+     "threat_veto": 15
+    },
+    "chain_head": "2b39009d04eb47fad5a3ab7bcbda290a2ba30bda54ffbdd01c650db8cc34b9b7",
+    "chain_records": 5277,
+    "decisions": 4537,
+    "outcome_by_candidate": {
+     "c0": {
+      "ACCEPTED": 12,
+      "INHIBITED": 313,
+      "REJECTED": 908
+     },
+     "c1": {
+      "ACCEPTED": 5,
+      "INHIBITED": 157,
+      "REJECTED": 441
+     },
+     "c2": {
+      "ACCEPTED": 8,
+      "INHIBITED": 171,
+      "REJECTED": 495
+     },
+     "c3": {
+      "ACCEPTED": 8,
+      "INHIBITED": 239,
+      "REJECTED": 668
+     },
+     "c4": {
+      "ACCEPTED": 9,
+      "INHIBITED": 147,
+      "REJECTED": 455
+     },
+     "c5": {
+      "ACCEPTED": 8,
+      "INHIBITED": 82,
+      "REJECTED": 285
+     },
+     "c6": {
+      "ACCEPTED": 6,
+      "INHIBITED": 16,
+      "REJECTED": 104
+     }
+    },
+    "record_types": {
+     "baseline_close": 53,
+     "counterfactual": 610,
+     "decision": 4537,
+     "evolution": 6,
+     "generation": 15,
+     "learning": 56
+    },
+    "traces_verified": 4537
+   },
+   "evolution": {
+    "benchmark_view": {
+     "candidates": [
+      {
+       "abstain_rate": 0.9903,
+       "born_gen": 0,
+       "closed": 12,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 58478,
+        "band95_ppm": [
+         -59908,
+         -54805
+        ],
+        "closed": 158,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -57357,
+        "missed_opportunity_ppm": 1121,
+        "n": 158,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "frozen_baseline",
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower",
+         "abstention_pathology"
+        ],
+        "passes": false
+       },
+       "decisions": 1233,
+       "evaluated_opps": 170,
+       "fitness": {
+        "base_mean_ppm": -33576,
+        "ci_lower_ppm": -62621,
+        "closed": 12,
+        "ens_mean_ppm": -35298,
+        "mean_ret_ppm": -33577,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": 179
+       },
+       "frozen": true,
+       "id": "c0",
+       "inference": {
+        "missing": 898,
+        "not_requested": 177,
+        "present": 158
+       },
+       "kind": "root",
+       "mean_ret_ppm": -33577,
+       "missed_opportunity_ppm": 1121,
+       "off_regime": 0,
+       "parent_id": null,
+       "regime": "any",
+       "retired_reason": null,
+       "status": "shadow",
+       "welch_t_vs_ensemble": 0.179,
+       "win_rate": 0.0833
+      },
+      {
+       "abstain_rate": 0.9917,
+       "born_gen": 1,
+       "closed": 5,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 58152,
+        "band95_ppm": [
+         -60863,
+         -52233
+        ],
+        "closed": 79,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -56549,
+        "missed_opportunity_ppm": 1604,
+        "n": 79,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower",
+         "abstention_pathology"
+        ],
+        "passes": false
+       },
+       "decisions": 603,
+       "evaluated_opps": 84,
+       "fitness": {
+        "base_mean_ppm": -42423,
+        "ci_lower_ppm": -42599,
+        "closed": 5,
+        "ens_mean_ppm": -37013,
+        "mean_ret_ppm": -42438,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -1770
+       },
+       "frozen": false,
+       "id": "c1",
+       "inference": {
+        "missing": 453,
+        "not_requested": 75,
+        "present": 75
+       },
+       "kind": "performance",
+       "mean_ret_ppm": -42438,
+       "missed_opportunity_ppm": 1604,
+       "off_regime": 0,
+       "parent_id": "c0",
+       "regime": "any",
+       "retired_reason": "retired:cap:oldest_with>=60_opps:no_improvement_evidence",
+       "status": "retired",
+       "welch_t_vs_ensemble": -1.77,
+       "win_rate": 0.0
+      },
+      {
+       "abstain_rate": 0.9881,
+       "born_gen": 1,
+       "closed": 8,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 58184,
+        "band95_ppm": [
+         -60561,
+         -52992
+        ],
+        "closed": 90,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -56777,
+        "missed_opportunity_ppm": 1408,
+        "n": 90,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower",
+         "abstention_pathology"
+        ],
+        "passes": false
+       },
+       "decisions": 674,
+       "evaluated_opps": 98,
+       "fitness": {
+        "base_mean_ppm": -42422,
+        "ci_lower_ppm": -42625,
+        "closed": 8,
+        "ens_mean_ppm": -36478,
+        "mean_ret_ppm": -42469,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -1802
+       },
+       "frozen": false,
+       "id": "c2",
+       "inference": {
+        "missing": 498,
+        "not_requested": 92,
+        "present": 84
+       },
+       "kind": "research",
+       "mean_ret_ppm": -42469,
+       "missed_opportunity_ppm": 1408,
+       "off_regime": 0,
+       "parent_id": "c0",
+       "regime": "any",
+       "retired_reason": "retired:cap:oldest_with>=60_opps:no_improvement_evidence",
+       "status": "retired",
+       "welch_t_vs_ensemble": -1.802,
+       "win_rate": 0.0
+      },
+      {
+       "abstain_rate": 0.9913,
+       "born_gen": 2,
+       "closed": 8,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 58088,
+        "band95_ppm": [
+         -59946,
+         -53301
+        ],
+        "closed": 121,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -56624,
+        "missed_opportunity_ppm": 1464,
+        "n": 121,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower",
+         "abstention_pathology"
+        ],
+        "passes": false
+       },
+       "decisions": 915,
+       "evaluated_opps": 129,
+       "fitness": {
+        "base_mean_ppm": -42422,
+        "ci_lower_ppm": -42590,
+        "closed": 8,
+        "ens_mean_ppm": -36478,
+        "mean_ret_ppm": -42464,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -1800
+       },
+       "frozen": false,
+       "id": "c3",
+       "inference": {
+        "missing": 672,
+        "not_requested": 128,
+        "present": 115
+       },
+       "kind": "performance",
+       "mean_ret_ppm": -42464,
+       "missed_opportunity_ppm": 1464,
+       "off_regime": 0,
+       "parent_id": "c0",
+       "regime": "any",
+       "retired_reason": "retired:cap:oldest_with>=60_opps:no_improvement_evidence",
+       "status": "retired",
+       "welch_t_vs_ensemble": -1.8,
+       "win_rate": 0.0
+      },
+      {
+       "abstain_rate": 0.9853,
+       "born_gen": 5,
+       "closed": 9,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 58823,
+        "band95_ppm": [
+         -60776,
+         -55682
+        ],
+        "closed": 85,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -58230,
+        "missed_opportunity_ppm": 594,
+        "n": 85,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower",
+         "abstention_pathology"
+        ],
+        "passes": false
+       },
+       "decisions": 611,
+       "evaluated_opps": 94,
+       "fitness": {
+        "base_mean_ppm": -42356,
+        "ci_lower_ppm": -42532,
+        "closed": 9,
+        "ens_mean_ppm": -36880,
+        "mean_ret_ppm": -42375,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -1244
+       },
+       "frozen": false,
+       "id": "c4",
+       "inference": {
+        "missing": 435,
+        "not_requested": 98,
+        "present": 78
+       },
+       "kind": "research",
+       "mean_ret_ppm": -42375,
+       "missed_opportunity_ppm": 594,
+       "off_regime": 0,
+       "parent_id": "c0",
+       "regime": "any",
+       "retired_reason": null,
+       "status": "shadow",
+       "welch_t_vs_ensemble": -1.244,
+       "win_rate": 0.0
+      },
+      {
+       "abstain_rate": 0.9787,
+       "born_gen": 7,
+       "closed": 8,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 58505,
+        "band95_ppm": [
+         -61526,
+         -53648
+        ],
+        "closed": 55,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -57588,
+        "missed_opportunity_ppm": 918,
+        "n": 55,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower",
+         "abstention_pathology"
+        ],
+        "passes": false
+       },
+       "decisions": 375,
+       "evaluated_opps": 63,
+       "fitness": {
+        "base_mean_ppm": -42342,
+        "ci_lower_ppm": -46754,
+        "closed": 8,
+        "ens_mean_ppm": -34804,
+        "mean_ret_ppm": -43498,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -1323
+       },
+       "frozen": false,
+       "id": "c5",
+       "inference": {
+        "missing": 261,
+        "not_requested": 65,
+        "present": 49
+       },
+       "kind": "research",
+       "mean_ret_ppm": -43498,
+       "missed_opportunity_ppm": 918,
+       "off_regime": 0,
+       "parent_id": "c0",
+       "regime": "any",
+       "retired_reason": null,
+       "status": "shadow",
+       "welch_t_vs_ensemble": -1.323,
+       "win_rate": 0.0
+      },
+      {
+       "abstain_rate": 0.9524,
+       "born_gen": 8,
+       "closed": 6,
+       "cost_micro_per_decision": 30,
+       "counterfactual": {
+        "avoided_loss_ppm": 59406,
+        "band95_ppm": [
+         -59406,
+         -59406
+        ],
+        "closed": 22,
+        "label": "COUNTERFACTUAL",
+        "mean_ret_ppm": -59406,
+        "missed_opportunity_ppm": 0,
+        "n": 22,
+        "selection_bias": "abstentions are self-selected and fixed-notional; not a trade record"
+       },
+       "criteria": {
+        "failed": [
+         "min_closed",
+         "net_return",
+         "welch_t",
+         "welch_t_frozen",
+         "ci_lower"
+        ],
+        "passes": false
+       },
+       "decisions": 126,
+       "evaluated_opps": 28,
+       "fitness": {
+        "base_mean_ppm": -42342,
+        "ci_lower_ppm": -43201,
+        "closed": 6,
+        "ens_mean_ppm": -41240,
+        "mean_ret_ppm": -42435,
+        "n_tested": 6,
+        "t_eff_milli": 3250,
+        "t_ens_milli": -5002
+       },
+       "frozen": false,
+       "id": "c6",
+       "inference": {
+        "missing": 84,
+        "not_requested": 26,
+        "present": 16
+       },
+       "kind": "research",
+       "mean_ret_ppm": -42435,
+       "missed_opportunity_ppm": 0,
+       "off_regime": 0,
+       "parent_id": "c0",
+       "regime": "any",
+       "retired_reason": null,
+       "status": "shadow",
+       "welch_t_vs_ensemble": -5.002,
+       "win_rate": 0.0
+      }
+     ],
+     "criteria": {
+      "ci_required": true,
+      "cost_budget_micro": 150,
+      "evolve_every": 1,
+      "max_abstain_ppm": 950000,
+      "max_alive": 4,
+      "min_closed": 20,
+      "min_decisions": 20,
+      "min_mean_ret_ppm": 1,
+      "multiple_testing": true,
+      "reject_closed": 40,
+      "t_crit": null
+     },
+     "ensemble": {
+      "closed": 53,
+      "cost_micro_per_decision": 30,
+      "mean_ret_ppm": -35299,
+      "win_rate": 0.0566
+     },
+     "label": "SHADOW_PAPER_NET_OF_FEES",
+     "t_crit": 2.7
+    },
+    "candidates": [
+     {
+      "born_gen": 0,
+      "born_obs": 0,
+      "cf_closed": 158,
+      "closed": 12,
+      "decisions": 1233,
+      "entered": 12,
+      "fails": [
+       "frozen_baseline",
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower",
+       "abstention_pathology"
+      ],
+      "ghash": "7416a56ddc575182",
+      "id": "c0",
+      "kind": "root",
+      "mean_ret_ppm": -33577,
+      "mutation": {
+       "kind": "root"
+      },
+      "parent": null,
+      "parent_hash": null,
+      "reason": null,
+      "status": "shadow"
+     },
+     {
+      "born_gen": 1,
+      "born_obs": 139,
+      "cf_closed": 79,
+      "closed": 5,
+      "decisions": 603,
+      "entered": 5,
+      "fails": [
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower",
+       "abstention_pathology"
+      ],
+      "ghash": "5b4e7ba78aa049ab",
+      "id": "c1",
+      "kind": "performance",
+      "mean_ret_ppm": -42438,
+      "mutation": {
+       "changes": {
+        "mem_k": [
+         5,
+         4
+        ]
+       },
+       "kind": "memory"
+      },
+      "parent": "c0",
+      "parent_hash": "7416a56ddc575182",
+      "reason": "retired:cap:oldest_with>=60_opps:no_improvement_evidence",
+      "status": "retired"
+     },
+     {
+      "born_gen": 1,
+      "born_obs": 840,
+      "cf_closed": 90,
+      "closed": 8,
+      "decisions": 674,
+      "entered": 8,
+      "fails": [
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower",
+       "abstention_pathology"
+      ],
+      "ghash": "4d1cde7133763807",
+      "id": "c2",
+      "kind": "research",
+      "mean_ret_ppm": -42469,
+      "mutation": {
+       "attempt": 0,
+       "changes": {
+        "enter_ppm": [
+         550000,
+         590000
+        ]
+       },
+       "family": "entry_threshold",
+       "kind": "research:entry_threshold",
+       "param": "enter_ppm",
+       "rgen": 1
+      },
+      "parent": "c0",
+      "parent_hash": "7416a56ddc575182",
+      "reason": "retired:cap:oldest_with>=60_opps:no_improvement_evidence",
+      "status": "retired"
+     },
+     {
+      "born_gen": 2,
+      "born_obs": 841,
+      "cf_closed": 121,
+      "closed": 8,
+      "decisions": 915,
+      "entered": 8,
+      "fails": [
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower",
+       "abstention_pathology"
+      ],
+      "ghash": "dfb7731fa6669352",
+      "id": "c3",
+      "kind": "performance",
+      "mean_ret_ppm": -42464,
+      "mutation": {
+       "changes": {
+        "top_k": [
+         4,
+         3
+        ]
+       },
+       "kind": "topk"
+      },
+      "parent": "c0",
+      "parent_hash": "7416a56ddc575182",
+      "reason": "retired:cap:oldest_with>=60_opps:no_improvement_evidence",
+      "status": "retired"
+     },
+     {
+      "born_gen": 5,
+      "born_obs": 2908,
+      "cf_closed": 85,
+      "closed": 9,
+      "decisions": 611,
+      "entered": 9,
+      "fails": [
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower",
+       "abstention_pathology"
+      ],
+      "ghash": "50111afaffed5381",
+      "id": "c4",
+      "kind": "research",
+      "mean_ret_ppm": -42375,
+      "mutation": {
+       "attempt": 0,
+       "changes": {
+        "mem_k": [
+         5,
+         7
+        ]
+       },
+       "family": "memory",
+       "kind": "research:memory",
+       "param": "mem_k",
+       "rgen": 3
+      },
+      "parent": "c0",
+      "parent_hash": "7416a56ddc575182",
+      "reason": null,
+      "status": "shadow"
+     },
+     {
+      "born_gen": 7,
+      "born_obs": 3974,
+      "cf_closed": 55,
+      "closed": 8,
+      "decisions": 375,
+      "entered": 8,
+      "fails": [
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower",
+       "abstention_pathology"
+      ],
+      "ghash": "4d35a2d0b4ceb7fb",
+      "id": "c5",
+      "kind": "research",
+      "mean_ret_ppm": -43498,
+      "mutation": {
+       "attempt": 0,
+       "changes": {
+        "basal_ganglia_nogo>basal_ganglia_go": [
+         300000,
+         232732
+        ]
+       },
+       "family": "inhibitory",
+       "kind": "research:inhibitory",
+       "param": "edge:basal_ganglia_nogo>basal_ganglia_go",
+       "rgen": 4
+      },
+      "parent": "c0",
+      "parent_hash": "7416a56ddc575182",
+      "reason": null,
+      "status": "shadow"
+     },
+     {
+      "born_gen": 8,
+      "born_obs": 5025,
+      "cf_closed": 22,
+      "closed": 6,
+      "decisions": 126,
+      "entered": 6,
+      "fails": [
+       "min_closed",
+       "net_return",
+       "welch_t",
+       "welch_t_frozen",
+       "ci_lower"
+      ],
+      "ghash": "630ed17ac497db96",
+      "id": "c6",
+      "kind": "research",
+      "mean_ret_ppm": -42435,
+      "mutation": {
+       "attempt": 0,
+       "changes": {
+        "nogo_bias_ppm": [
+         100000,
+         0
+        ]
+       },
+       "family": "nogo_bias",
+       "kind": "research:nogo_bias",
+       "param": "nogo_bias_ppm",
+       "rgen": 5
+      },
+      "parent": "c0",
+      "parent_hash": "7416a56ddc575182",
+      "reason": null,
+      "status": "shadow"
+     }
+    ],
+    "leading": null,
+    "lineage_problems": [],
+    "performance_generations": 10,
+    "promotion_records": [],
+    "research_generations": 5,
+    "research_skips": {
+     "population_full_none_retirable": 1
+    }
+   },
+   "obs_sha256": "76575a21a6d85090f879937ace8cd7d63e616f6774132c3ec2c481f36c6398ca",
+   "observations": 5773,
+   "seed": 1,
+   "selection": {
+    "alpha_each": 0.00714,
+    "baselines": {
+     "always_hold": {
+      "available": true,
+      "mean_ppm": 0.0,
+      "n": 1092,
+      "n_tokens": 160
+     },
+     "fixed_rule": {
+      "available": true,
+      "mean_ppm": -6637.8,
+      "n": 1092,
+      "n_tokens": 160
+     },
+     "paper_champion": {
+      "available": false
+     }
+    },
+    "candidates": {
+     "c0": {
+      "entered": 12,
+      "evidence_rule": {
+       "mean_ppm": 153.1,
+       "n_tokens": 160,
+       "n_valid": 1074,
+       "reasons": [
+        "not_demonstrably_worse_than_every_baseline (ucb {'always_hold': 1580.5, 'fixed_rule': 12455.6} at alpha 0.00450)"
+       ],
+       "status": "RANKABLE"
+      },
+      "halves": {
+       "agree_positive": false,
+       "first_ppm": 371.6,
+       "second_ppm": -65.4
+      },
+      "lcb_ppm": -1181.1,
+      "mean_value_ppm": 153.1,
+      "n_evaluated": 1074,
+      "n_tokens": 160,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -1201.4 ppm at alpha 0.0071)",
+       "walk_forward_halves_disagree_or_not_positive"
+      ],
+      "row_status": {
+       "pending": 1,
+       "resolved": 1232
+      },
+      "rows": 1233,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -1201.4,
+        "diff_mean_ppm": 153.1
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": 853.6,
+        "diff_mean_ppm": 6869.0
+       }
+      }
+     },
+     "c1": {
+      "entered": 5,
+      "evidence_rule": {
+       "mean_ppm": -188.3,
+       "n_tokens": 80,
+       "n_valid": 528,
+       "reasons": [
+        "below_cull_floor: distinct_tokens 80 < 120"
+       ],
+       "status": "RANKABLE"
+      },
+      "halves": {
+       "agree_positive": false,
+       "first_ppm": -129.0,
+       "second_ppm": -247.6
+      },
+      "lcb_ppm": -2067.1,
+      "mean_value_ppm": -188.3,
+      "n_evaluated": 528,
+      "n_tokens": 80,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -1700.1 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -3011.4 ppm at alpha 0.0071)",
+       "mean_value_after_costs_not_positive",
+       "walk_forward_halves_disagree_or_not_positive"
+      ],
+      "row_status": {
+       "resolved": 603
+      },
+      "rows": 603,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -1700.1,
+        "diff_mean_ppm": -188.3
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -3011.4,
+        "diff_mean_ppm": 6275.7
+       }
+      }
+     },
+     "c2": {
+      "entered": 8,
+      "evidence_rule": {
+       "mean_ppm": -93.0,
+       "n_tokens": 92,
+       "n_valid": 590,
+       "reasons": [
+        "below_cull_floor: distinct_tokens 92 < 120"
+       ],
+       "status": "RANKABLE"
+      },
+      "halves": {
+       "agree_positive": false,
+       "first_ppm": -250.1,
+       "second_ppm": 64.0
+      },
+      "lcb_ppm": -1849.3,
+      "mean_value_ppm": -93.0,
+      "n_evaluated": 590,
+      "n_tokens": 92,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -1887.6 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -750.7 ppm at alpha 0.0071)",
+       "mean_value_after_costs_not_positive",
+       "walk_forward_halves_disagree_or_not_positive"
+      ],
+      "row_status": {
+       "resolved": 674
+      },
+      "rows": 674,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -1887.6,
+        "diff_mean_ppm": -93.0
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -750.7,
+        "diff_mean_ppm": 7515.2
+       }
+      }
+     },
+     "c3": {
+      "entered": 8,
+      "evidence_rule": {
+       "mean_ppm": -155.9,
+       "n_tokens": 122,
+       "n_valid": 800,
+       "reasons": [
+        "not_demonstrably_worse_than_every_baseline (ucb {'always_hold': 1259.8, 'fixed_rule': 14545.5} at alpha 0.00153)"
+       ],
+       "status": "RANKABLE"
+      },
+      "halves": {
+       "agree_positive": false,
+       "first_ppm": -311.9,
+       "second_ppm": 0.0
+      },
+      "lcb_ppm": -1668.4,
+      "mean_value_ppm": -155.9,
+      "n_evaluated": 800,
+      "n_tokens": 122,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -1298.4 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -165.0 ppm at alpha 0.0071)",
+       "mean_value_after_costs_not_positive",
+       "walk_forward_halves_disagree_or_not_positive"
+      ],
+      "row_status": {
+       "resolved": 915
+      },
+      "rows": 915,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -1298.4,
+        "diff_mean_ppm": -155.9
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -165.0,
+        "diff_mean_ppm": 7003.0
+       }
+      }
+     },
+     "c4": {
+      "entered": 9,
+      "evidence_rule": {
+       "mean_ppm": -524.8,
+       "n_tokens": 87,
+       "n_valid": 532,
+       "reasons": [
+        "below_cull_floor: distinct_tokens 87 < 120"
+       ],
+       "status": "RANKABLE"
+      },
+      "halves": {
+       "agree_positive": false,
+       "first_ppm": -656.4,
+       "second_ppm": -393.1
+      },
+      "lcb_ppm": -2288.5,
+      "mean_value_ppm": -524.8,
+      "n_evaluated": 532,
+      "n_tokens": 87,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -2242.5 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -1781.7 ppm at alpha 0.0071)",
+       "mean_value_after_costs_not_positive",
+       "walk_forward_halves_disagree_or_not_positive"
+      ],
+      "row_status": {
+       "pending": 1,
+       "resolved": 610
+      },
+      "rows": 611,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -2242.5,
+        "diff_mean_ppm": -524.8
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -1781.7,
+        "diff_mean_ppm": 5927.4
+       }
+      }
+     },
+     "c5": {
+      "entered": 8,
+      "evidence_rule": {
+       "mean_ppm": -504.6,
+       "n_tokens": 55,
+       "n_valid": 325,
+       "reasons": [
+        "below_cull_floor: distinct_tokens 55 < 120"
+       ],
+       "status": "RANKABLE"
+      },
+      "halves": {
+       "agree_positive": false,
+       "first_ppm": -1449.5,
+       "second_ppm": 434.5
+      },
+      "lcb_ppm": -2745.3,
+      "mean_value_ppm": -504.6,
+      "n_evaluated": 325,
+      "n_tokens": 55,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -3264.1 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -4691.8 ppm at alpha 0.0071)",
+       "mean_value_after_costs_not_positive",
+       "walk_forward_halves_disagree_or_not_positive"
+      ],
+      "row_status": {
+       "pending": 1,
+       "resolved": 374
+      },
+      "rows": 375,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -3264.1,
+        "diff_mean_ppm": -504.6
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -4691.8,
+        "diff_mean_ppm": 5504.0
+       }
+      }
+     },
+     "c6": {
+      "entered": 6,
+      "evidence_rule": {
+       "mean_ppm": -641.7,
+       "n_tokens": 25,
+       "n_valid": 109,
+       "reasons": [
+        "below_rank_floor: distinct_tokens 25 < 30"
+       ],
+       "status": "EVALUATING"
+      },
+      "halves": {
+       "agree_positive": false,
+       "first_ppm": -1295.2,
+       "second_ppm": 0.0
+      },
+      "lcb_ppm": -4053.6,
+      "mean_value_ppm": -641.7,
+      "n_evaluated": 109,
+      "n_tokens": 25,
+      "promotable": false,
+      "reasons": [
+       "does_not_beat_always_hold (diff lcb -7115.9 ppm at alpha 0.0071)",
+       "does_not_beat_fixed_rule (diff lcb -5994.4 ppm at alpha 0.0071)",
+       "mean_value_after_costs_not_positive",
+       "walk_forward_halves_disagree_or_not_positive"
+      ],
+      "row_status": {
+       "pending": 1,
+       "resolved": 125
+      },
+      "rows": 126,
+      "vs_baseline": {
+       "always_hold": {
+        "diff_lcb_ppm": -7115.9,
+        "diff_mean_ppm": -641.7
+       },
+       "fixed_rule": {
+        "diff_lcb_ppm": -5994.4,
+        "diff_mean_ppm": 4549.7
+       }
+      }
+     }
+    },
+    "funded_empty_reason": "no_model_beats_every_frozen_baseline_with_confidence",
+    "m_eff": 7,
+    "oracle_control": {
+     "definition": "enter iff the hidden token type is 'hot'",
+     "entered": 382,
+     "lcb_ppm": -7619.5,
+     "mean_value_ppm": -3580.5,
+     "n_evaluated": 1074,
+     "promotable": false,
+     "reasons": [
+      "does_not_beat_always_hold (diff lcb -7408.9 ppm at alpha 0.0500)",
+      "mean_value_after_costs_not_positive",
+      "walk_forward_halves_disagree_or_not_positive"
+     ],
+     "vs_baseline": {
+      "always_hold": {
+       "diff_lcb_ppm": -7408.9,
+       "diff_mean_ppm": -3580.5
+      },
+      "fixed_rule": {
+       "diff_lcb_ppm": 82.5,
+       "diff_mean_ppm": 3135.4
+      }
+     }
+    },
+    "promotable": [],
+    "regime_cuts": [
+     13,
+     23
+    ],
+    "rule": "promotable iff lcb(model - every frozen baseline) > 0 (Bonferroni over m_eff) and mean>0 after costs and both walk-forward halves > 0"
+   },
+   "token_types": {
+    "cold": 70,
+    "hot": 54,
+    "rug": 36
+   },
+   "world": "planted"
+  }
+ },
+ "config": {
+  "arms": [
+   {
+    "arm": "planted",
+    "fee_bps": 25,
+    "seed": 1,
+    "tax_bps": 0,
+    "world": "planted"
+   },
+   {
+    "arm": "null",
+    "fee_bps": 25,
+    "seed": 1,
+    "tax_bps": 0,
+    "world": "null"
+   },
+   {
+    "arm": "planted_fee200",
+    "fee_bps": 100,
+    "seed": 1,
+    "tax_bps": 100,
+    "world": "planted"
+   }
+  ],
+  "gen_trades": 5,
+  "n_tokens": 160,
+  "paper_fee_bps_shadow_books": 200,
+  "seed": 1337,
+  "selection_cfg": {
+   "corr_threshold_pct": 80,
+   "cost_penalty_ppm_per_micro": 0,
+   "promote_alpha_milli": 50,
+   "promote_min_tokens": 8,
+   "research_min_decisions": 30,
+   "shrink_k": 10
+  },
+  "t2_crit": 2.7
+ },
+ "experiment": "E6_brain_core",
+ "label": "SYNTHETIC_TEST",
+ "sample_traces": [
+  {
+   "candidate": "c0",
+   "outcome": "ACCEPTED",
+   "reason": "sensory_only",
+   "seq": 3,
+   "stage": "enter",
+   "token": "0xa11ce00000000000000000000000000007100000",
+   "why": "ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 0 < 850000); plan 455972 >= threshold 450000; Go 226654 beat No-Go 142121 by 84533 >= required 40000 (Go floor 80000); paper risk gate passed, size 6181 micro (binding cap depth)."
+  },
+  {
+   "candidate": "c0",
+   "outcome": "INHIBITED",
+   "reason": "threat_veto",
+   "seq": 831,
+   "stage": "veto",
+   "token": "0xa11ce00000000000000000000000000007100026",
+   "why": "INHIBITED: amygdala threat 827525 >= veto threshold 800000 (absolute veto). Threat components: full 635000, sniper 401800, self_buy 159650."
+  },
+  {
+   "candidate": "c0",
+   "outcome": "INHIBITED",
+   "reason": "risk_veto",
+   "seq": 74,
+   "stage": "veto",
+   "token": "0xa11ce0000000000000000000000000000710000a",
+   "why": "INHIBITED: the risk specialist vetoed the entry; an absolute veto that no Go/No-Go margin can override."
+  },
+  {
+   "candidate": "c0",
+   "outcome": "INHIBITED",
+   "reason": "acc_conflict",
+   "seq": 52,
+   "stage": "veto",
+   "token": "0xa11ce00000000000000000000000000007100007",
+   "why": "INHIBITED: ACC conflict activation 1000000 >= abstain threshold 850000 (vote spread 1000000, memory polarity +)."
+  },
+  {
+   "candidate": "c0",
+   "outcome": "INHIBITED",
+   "reason": "sensory_only:nogo",
+   "seq": 72,
+   "stage": "threshold",
+   "token": "0xa11ce0000000000000000000000000000710000a",
+   "why": "INHIBITED: Go/No-Go competition lost: margin -317803 (Go 191406 - No-Go 509209) < required 40000. Strongest inhibitory inputs to Go: amygdala>basal_ganglia_go -233031, basal_ganglia_nogo>basal_ganglia_go -152762, cerebellum>basal_ganglia_go -91699; threat 723605, ACC 65872."
+  },
+  {
+   "candidate": "c0",
+   "outcome": "REJECTED",
+   "reason": "sensory_only:no_plan",
+   "seq": 0,
+   "stage": "threshold",
+   "token": "0xa11ce00000000000000000000000000007100000",
+   "why": "REJECTED: plan 197766 below entry threshold 450000: not enough positive evidence (no inhibition was needed)."
+  },
+  {
+   "candidate": "c0",
+   "outcome": "REJECTED",
+   "reason": "sensory_only:no_attention",
+   "seq": 819,
+   "stage": "threshold",
+   "token": "0xa11ce00000000000000000000000000007100025",
+   "why": "REJECTED: thalamic attention 60000 below floor 120000: the evidence was not salient enough to act on."
+  }
+ ],
+ "scope": "Mechanism interaction on synthetic data only. Not evidence of profitability; not evidence that evolution improves out-of-sample performance."
+}

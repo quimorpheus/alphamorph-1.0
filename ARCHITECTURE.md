@@ -17,4 +17,4 @@ results/bench_run_N.json.gz + .meta.json -> experiments/E3
 | `degenbrain/seeds.py` | The seed strategies used as baselines |
 | `degenbrain/config.py`, `risk.json` | Hash-pinned paper risk limits (reduced from the project's full configuration) |
 
-Not in this release: the trading engine, tournament and circuits, the HTTP service, and every live-execution, signing, wallet and treasury component. Nothing here opens a network connection or handles a key (`tools/check_stdlib_only.py`). No module uses the wall clock or unseeded randomness for results.
+From R2 the brain core is included: `degenbrain/circuits/`, `ensemble.py`, `evolution.py`, `selection.py`, `evidence_rule.py`, `research_eval.py`, `epoch.py`, `bench_stats.py`, the lineage read model, and the synthetic harness `degenbrain/braincore/` (docs/BRAIN-CORE.md). Not in this release: the trading engine (`brain.py`), the tournament and hosted-model arm, the HTTP service, and every live-execution, signing, wallet and treasury component. Nothing here opens a network connection or handles a key (`tools/check_stdlib_only.py`). No module uses the wall clock or unseeded randomness for results.
