@@ -1,0 +1,26 @@
+# Line-level diff of the exported engine: private source vs public file (R3 DRAFT).
+# source: release-a-rc2 (commit 9dbd613), byte-identical at the deployed commit 9fa85d3
+# source sha256   917ed53a1517b370cd95b286aa87d547e5bdbd1f6cdf3da4ea353e237b60f85f  (1113 lines)
+# exported sha256 f24c88c607dde703d3254b6001da70f61b1934517ed6fe16474dade00b817384  (1113 lines)
+# changed lines: 6 of 1113; every other line is byte-identical. Explanation: PROVENANCE.md, section 'Research Release 3'.
+# Redaction: on the two '-' lines below the hosted-inference provider's name is shown as <PROVIDER> / <provider>
+# (the anonymity rule forbids publishing it); the bytes of those two source lines therefore differ from this text.
+#
+--- release-a-rc2 (9dbd613):degenbrain/brain.py
++++ r3 public:degenbrain/brain.py
+@@ -9,3 +9,3 @@
+-from .config import ProviderDisabled, check_label
+-from . import bridge
+-from .inference import UNPINNED
++from .modelport import ProviderDisabled, check_label
++from .modelport import bridge
++from .modelport import UNPINNED
+@@ -71 +71 @@
+-    from .inference import strict_json
++    from .modelport import strict_json
+@@ -93 +93 @@
+-    """Legacy labelled baseline only. Hosted proposals use the separate <PROVIDER>Adapter."""
++    """Legacy labelled baseline only. Hosted proposals use a separate hosted-model adapter (not published)."""
+@@ -537 +537 @@
+-                       "reason": "inference_failed", "evidence": {"provider": "<provider>"}}
++                       "reason": "inference_failed", "evidence": {"provider": "hosted"}}

@@ -1,0 +1,3550 @@
+{
+ "experiment": "E7 intervention acceptance (R3 DRAFT): engine-driven interventions and full-engine replay, private brain.Engine vs public brain.Engine",
+ "identical": true,
+ "interventions": [
+  {
+   "control": "identity",
+   "entry_stage": null,
+   "mechanism": "none (control)",
+   "name": "identity_repeat",
+   "note": "",
+   "scope": "target",
+   "seam": "a second identity arm from a fresh copy of the same snapshot; must equal the reference arm field for field"
+  },
+  {
+   "control": "placebo",
+   "entry_stage": "circuit:plan",
+   "mechanism": "none (control)",
+   "name": "placebo_unread_genome_key",
+   "note": "",
+   "scope": "target",
+   "seam": "genome['r3_placebo_unread'] := 1 for the target call: a genome key that circuits.engine.evaluate and the runtime never read"
+  },
+  {
+   "entry_stage": "circuit:plan",
+   "mechanism": "attention / signal routing",
+   "name": "attention_route_all",
+   "note": "",
+   "scope": "target",
+   "seam": "genome['top_k'] := len(circuits.model.CHANNELS) (circuits.engine.route: thalamic top-k routing passes every salient channel)"
+  },
+  {
+   "entry_stage": "circuit:plan",
+   "mechanism": "attention / signal routing",
+   "name": "attention_floor_off",
+   "note": "",
+   "scope": "target",
+   "seam": "evaluate(relax={'attention'}): the no_attention gate (genome['req_floor_ppm']) is skipped"
+  },
+  {
+   "entry_stage": "circuit:plan",
+   "mechanism": "memory retrieval (hippocampus)",
+   "name": "memory_ablate",
+   "note": "",
+   "scope": "target",
+   "seam": "memory.Episodic.retrieve(..., k=0) replaces the retrieval passed to CircuitLayer._decide (no episodes => hippocampal drive 0)"
+  },
+  {
+   "entry_stage": "circuit:plan",
+   "mechanism": "inhibition: Go/No-Go decision rule",
+   "name": "nogo_gate_off",
+   "note": "",
+   "scope": "target",
+   "seam": "evaluate(relax={'margin'}): the 'nogo' gate (genome['go_margin_ppm'], ['go_floor_ppm']) is skipped"
+  },
+  {
+   "entry_stage": "circuit:plan",
+   "mechanism": "inhibition: tonic No-Go drive",
+   "name": "nogo_bias_zero",
+   "note": "",
+   "scope": "target",
+   "seam": "genome['nogo_bias_ppm'] := 0 (external drive of basal_ganglia_nogo in settle)"
+  },
+  {
+   "entry_stage": "circuit:plan",
+   "mechanism": "inhibition: amygdala absolute veto",
+   "name": "threat_veto_off",
+   "note": "",
+   "scope": "target",
+   "seam": "evaluate(relax={'threat'}): the threat_veto gate (genome['veto_ppm']) is skipped; threat still drives No-Go through its edges"
+  },
+  {
+   "entry_stage": "circuit:plan",
+   "mechanism": "threat (amygdala) components",
+   "name": "amygdala_clamp_all",
+   "note": "",
+   "scope": "target",
+   "seam": "scoped wrapper of circuits.engine.threat: every routed component := 0 (threat_ppm 0)"
+  },
+  {
+   "entry_stage": "circuit:plan",
+   "mechanism": "threat (amygdala) components",
+   "name": "amygdala_clamp_top",
+   "note": "",
+   "scope": "target",
+   "seam": "scoped wrapper of circuits.engine.threat: the largest routed component := 0, noisy-or recomputed with circuits.engine._noisy_or"
+  },
+  {
+   "entry_stage": "circuit:plan",
+   "mechanism": "conflict (ACC)",
+   "name": "acc_veto_off",
+   "note": "",
+   "scope": "target",
+   "seam": "evaluate(relax={'acc'}): the acc_conflict gate (genome['acc_abstain_ppm']) is skipped"
+  },
+  {
+   "entry_stage": "circuit:plan",
+   "mechanism": "conflict (ACC)",
+   "name": "acc_edges_zero",
+   "note": "",
+   "scope": "target",
+   "seam": "learned weights acc>basal_ganglia_go and acc>basal_ganglia_nogo := 0"
+  },
+  {
+   "entry_stage": "circuit:plan",
+   "mechanism": "Go pathway weight",
+   "name": "go_pathway_x2",
+   "note": "",
+   "scope": "target",
+   "seam": "learned weights of the excitatory edges into basal_ganglia_go x2, clipped to circuits.model.WMAX"
+  },
+  {
+   "entry_stage": "circuit:plan",
+   "mechanism": "learning (dopamine RPE plasticity)",
+   "name": "plasticity_reset",
+   "note": "",
+   "scope": "target",
+   "seam": "learned weights := the genome's initial weights (circuits.model.weights_of)"
+  },
+  {
+   "entry_stage": "circuit:plan",
+   "mechanism": "evolution / selection (circuit candidates)",
+   "name": "selection_swap",
+   "note": "memory, book and activation state stay the target's own",
+   "scope": "target",
+   "seam": "genome and learned weights of another candidate at the snapshot: the frozen control c0 for an evolved target; the newest alive evolved candidate for a c0 target"
+  },
+  {
+   "entry_stage": "circuit:execution",
+   "mechanism": "paper risk gate (circuit execution stage)",
+   "name": "circuit_risk_gate_off",
+   "note": "",
+   "scope": "target",
+   "seam": "scoped replacement of circuits.runtime.risk_gate (the name CircuitLayer._decide calls) by a function that calls the authentic gate and returns no violations, for the target call only"
+  },
+  {
+   "entry_stage": "entries",
+   "mechanism": "paper risk gate (engine compositions)",
+   "name": "risk_gate_off",
+   "note": "",
+   "scope": "observation",
+   "seam": "scoped replacement of brain.risk_gate (the name Engine._entries and Engine._model_apply call) by a function that calls the authentic gate and returns no violations, while observation k is processed"
+  },
+  {
+   "entry_stage": "entries",
+   "mechanism": "signals: new-region entry filters",
+   "name": "region_gate_off",
+   "note": "",
+   "scope": "observation",
+   "seam": "scoped replacement of brain.region_ok (the name Engine._entries calls for every unlocked region) by a function that calls the authentic filter and returns True"
+  },
+  {
+   "entry_stage": "quality",
+   "mechanism": "data quality: validator verdict / quarantine",
+   "name": "quality_force_quarantine",
+   "note": "",
+   "scope": "observation",
+   "seam": "instance wrapper of the copy's Engine.quality.observe: the authentic Tracker.observe runs (its per-token state is updated as usual) and the verdict returned to Engine.process is replaced by quality.Verdict('intervention_forced_invalid'); it acts only where validator v1 is enforced (observation id > the quality epoch)"
+  },
+  {
+   "entry_stage": "generation",
+   "mechanism": "epoch: clean-era selection rule",
+   "name": "selection_all_history",
+   "note": "",
+   "scope": "observation",
+   "seam": "scoped replacement of epoch.selection_epoch (read by Engine.sel_stats) by a function returning None: selection uses the all-history statistics instead of the clean-era ones, while observation k is processed"
+  },
+  {
+   "entry_stage": "generation",
+   "mechanism": "tournament elimination evidence rule",
+   "name": "elimination_rule_off",
+   "note": "",
+   "scope": "observation",
+   "seam": "scoped replacement of evolution.judge_elimination (called by Engine.run_generation) by the authentic function with t_crit = +inf (no elimination can pass the Welch test), while observation k is processed"
+  }
+ ],
+ "network_attempts": 0,
+ "output_sha256": {
+  "private_cpython_3.14": "4b16ab21daf9624fb29ffaf4e25a3c9939654bb453a8722f938b399a32829e90",
+  "private_cpython_3.9": "4b16ab21daf9624fb29ffaf4e25a3c9939654bb453a8722f938b399a32829e90",
+  "public_cpython_3.14": "4b16ab21daf9624fb29ffaf4e25a3c9939654bb453a8722f938b399a32829e90",
+  "public_cpython_3.9": "4b16ab21daf9624fb29ffaf4e25a3c9939654bb453a8722f938b399a32829e90"
+ },
+ "procedure": {
+  "command": "python experiments/E7_interventions/intervention_acceptance.py [--tree <offline read-only extraction of the private release>] --inputs <inputs.json> --out <file> --replay-out <file>",
+  "engine": "Engine(cfg, load_risk(), store=Store(':memory:'), mode='synthetic', inference=None) with DEGEN_CIRCUITS=shadow: private side with the private configuration class, public side with braincore.engine_cfg.EngineConfig, same overrides",
+  "harness": "the same files of this repository (degenbrain/braincore/engine_intervene.py, engine_replay.py and the overlay helpers they load by path) on both sides; only the `degenbrain` package differs (selected by sys.path)",
+  "inputs": "one inputs file written by the public tree (--write-inputs): the exact E6 planted and null worlds (make_world seed 1, 160 tokens, fee 25 bps, tax 0) and one recording (engine_replay.record of the planted world, configuration 'fast', checkpoints every 500 observations)",
+  "interpreters": "CPython 3.14.0 and CPython 3.9.6 (macOS arm64), offline",
+  "interventions": "per input: the tree's own baseline pass, one decision per non-empty stratum (engine_intervene.sample, key 'B:<input>'), the reference arm and all 21 interventions; the output holds per arm the verdict, first divergent stage, changed stages, number of changed fields, seam counts, the A1-A3 checks and the sha256 of the arm's complete record (full engine step and trace)",
+  "network": "the guard of engine_acceptance.py (socket connect/connect_ex/create_connection/getaddrinfo refuse and count) installed before the tree was imported; attempts recorded: 0 in all eight runs",
+  "source_revision": "release-a-rc2 (commit 9dbd613); identical at the deployed commit 9fa85d3 for every exported file"
+ },
+ "replay": {
+  "note": "The private replay reports one header difference: the code hash. Common files that differ are named; files present on one side only are counted (the private-only files are not named).",
+  "private": {
+   "behaviour_identical": true,
+   "checkpoints_compared": 12,
+   "checkpoints_missing": [],
+   "final": {
+    "circuit_sha256": "c38db7842cdc1a71c9b305f69c77faf8b6046fbdbb153534a6c0d9338bab9eb1",
+    "hashes.generations": 315,
+    "hashes.ledger_hash": "9670c1197eb9f7a1341d00c61d8496497519b8d70ced35e0b8bfbd5a72fad6f6",
+    "hashes.ledger_len": 7988,
+    "hashes.lineage_hash": "87c03f7847134ebdff1a34a597c164b450596e47ca9411eb61516d6e700eac2d",
+    "hashes.tournament_hash": "11e46c6044ab3778a0b9a8e7587c474bbd39847f8a64ce6047a5717bbd63ba2e",
+    "ledger_head": "9670c1197eb9f7a1341d00c61d8496497519b8d70ced35e0b8bfbd5a72fad6f6",
+    "lineage_hash": "87c03f7847134ebdff1a34a597c164b450596e47ca9411eb61516d6e700eac2d",
+    "run_sha256": "01a7d46867bf17cdf636946643a00a6d60533dd8c62c055ad47d52eb27c7c383",
+    "state_sha256": "1e59fe68829babb1f4ae53a55cb65c3433094b243161b9d889a8cd4986443c6d"
+   },
+   "first_checkpoint_divergence": null,
+   "first_input_divergence": null,
+   "first_state_divergence": null,
+   "header": [
+    {
+     "files": {
+      "differ": [
+       "degenbrain/brain.py",
+       "degenbrain/circuits/store.py",
+       "degenbrain/store.py"
+      ],
+      "only_in_recording": 1,
+      "only_in_replay": 30
+     },
+     "recorded": "4ed145d7b6c14c7f1ba3c7b4082016b9982763bcaac81cf94752aef9e3c319f9",
+     "replay": "456330f0e09a579bc983a6303f97ecc9c910773a520b3a7134e6f7901777ba5f",
+     "what": "code_sha256"
+    }
+   ],
+   "ok": false
+  },
+  "public": {
+   "behaviour_identical": true,
+   "checkpoints_compared": 12,
+   "checkpoints_missing": [],
+   "final": {
+    "circuit_sha256": "c38db7842cdc1a71c9b305f69c77faf8b6046fbdbb153534a6c0d9338bab9eb1",
+    "hashes.generations": 315,
+    "hashes.ledger_hash": "9670c1197eb9f7a1341d00c61d8496497519b8d70ced35e0b8bfbd5a72fad6f6",
+    "hashes.ledger_len": 7988,
+    "hashes.lineage_hash": "87c03f7847134ebdff1a34a597c164b450596e47ca9411eb61516d6e700eac2d",
+    "hashes.tournament_hash": "11e46c6044ab3778a0b9a8e7587c474bbd39847f8a64ce6047a5717bbd63ba2e",
+    "ledger_head": "9670c1197eb9f7a1341d00c61d8496497519b8d70ced35e0b8bfbd5a72fad6f6",
+    "lineage_hash": "87c03f7847134ebdff1a34a597c164b450596e47ca9411eb61516d6e700eac2d",
+    "run_sha256": "01a7d46867bf17cdf636946643a00a6d60533dd8c62c055ad47d52eb27c7c383",
+    "state_sha256": "1e59fe68829babb1f4ae53a55cb65c3433094b243161b9d889a8cd4986443c6d"
+   },
+   "first_checkpoint_divergence": null,
+   "first_input_divergence": null,
+   "first_state_divergence": null,
+   "header": [],
+   "ok": true
+  },
+  "recording": {
+   "checkpoint_every": 500,
+   "checkpoints": 12,
+   "code_sha256_public": "4ed145d7b6c14c7f1ba3c7b4082016b9982763bcaac81cf94752aef9e3c319f9",
+   "config_sha256": "3741677028c7cded2c368813ceb828e75bb475247d3d27c9f7310f1106b57b48",
+   "final": {
+    "circuit_sha256": "c38db7842cdc1a71c9b305f69c77faf8b6046fbdbb153534a6c0d9338bab9eb1",
+    "hashes.generations": 315,
+    "hashes.ledger_hash": "9670c1197eb9f7a1341d00c61d8496497519b8d70ced35e0b8bfbd5a72fad6f6",
+    "hashes.ledger_len": 7988,
+    "hashes.lineage_hash": "87c03f7847134ebdff1a34a597c164b450596e47ca9411eb61516d6e700eac2d",
+    "hashes.tournament_hash": "11e46c6044ab3778a0b9a8e7587c474bbd39847f8a64ce6047a5717bbd63ba2e",
+    "ledger_head": "9670c1197eb9f7a1341d00c61d8496497519b8d70ced35e0b8bfbd5a72fad6f6",
+    "lineage_hash": "87c03f7847134ebdff1a34a597c164b450596e47ca9411eb61516d6e700eac2d",
+    "run_sha256": "01a7d46867bf17cdf636946643a00a6d60533dd8c62c055ad47d52eb27c7c383",
+    "state_sha256": "1e59fe68829babb1f4ae53a55cb65c3433094b243161b9d889a8cd4986443c6d"
+   },
+   "input": "e6_planted_s1",
+   "log_sha256": "4032bf4cc70e55f37df349131544952798e8fb7bb7e1dd750c2bfd7316cebb85",
+   "observations": 5773,
+   "recording_sha256": "91ccb4b55b074b78b3b87a8f6e76da86ef496b912a2e39c96c2521e4a26f0a84",
+   "seed": 1337
+  }
+ },
+ "replay_report_sha256": {
+  "private_cpython_3.14": "3cef1b94855c5ada85d04dce9bb962d1b20a644dd1b78f5fa27adffef0bdf37d",
+  "private_cpython_3.9": "3cef1b94855c5ada85d04dce9bb962d1b20a644dd1b78f5fa27adffef0bdf37d",
+  "public_cpython_3.14": "cea78a62ceee26e239dc8260c18410fa5c5fe9ef14c9ba98917009615535c950",
+  "public_cpython_3.9": "cea78a62ceee26e239dc8260c18410fa5c5fe9ef14c9ba98917009615535c950"
+ },
+ "results": {
+  "e6_null_s1": {
+   "baseline_final": {
+    "circuit_sha256": "9443842a121b3fde0e69dfec7ce4341fcb7e6cff0048deed51092b2d97d4f4e1",
+    "engine_state_sha256": "9d017912289ce35f97efb0569059511778b0a7ecc66943d16e4eaab4fc6e9935",
+    "hashes": {
+     "generations": 305,
+     "ledger_hash": "419859eef4fb72ae20ccc71a3ed41987609cff2e486b54697ef1aacd41effe2a",
+     "ledger_len": 9279,
+     "lineage_hash": "58bf73411abf0227aefaa8e5bc18ed9281795825fb468ba84e3385f30919ec76",
+     "tournament_hash": "b555dcc4dbcc6dcbbaa0bed71de7a3a122f8313f54cbd824148dc4fd45b78908"
+    },
+    "ledger_head": "419859eef4fb72ae20ccc71a3ed41987609cff2e486b54697ef1aacd41effe2a",
+    "lineage_hash": "58bf73411abf0227aefaa8e5bc18ed9281795825fb468ba84e3385f30919ec76",
+    "run_sha256": "8aadcf9ed69a9c4f60bdda8c739d9e6143437955e1bbf0da233447205f45ad16",
+    "state_sha256": "d3cd04d38e827c4d17ec87291b3a932a4f32d5a1e1780eaf6d9bbd45393eb9d3"
+   },
+   "decisions": [
+    {
+     "a1_post_state": true,
+     "a1_trace": true,
+     "a2_reverse_order_identical": null,
+     "a2_source_unchanged": true,
+     "arms": {
+      "acc_edges_zero": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "5e292409eb06fdd24c75ac475e1ca9a1737f812ff3188a45f9ad8c812e86f221",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "acc_veto_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "3c85e1a7b2b042f5aa4c4f50c2b51189279447ebf60f92bf34508f022bb2a2be",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "amygdala_clamp_all": {
+       "changed_fields": 10,
+       "changed_stages": [
+        "circuit:threat",
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:threat",
+       "full_sha256": "e552ab08702efa014e563fca42e5421e77da501cb784a8f061221032f227fd47",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "amygdala_clamp_top": {
+       "changed_fields": 10,
+       "changed_stages": [
+        "circuit:threat",
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:threat",
+       "full_sha256": "bfc11502228ab3621147b9cb53fa38a6b62ec0f6d1e4f9b546445dddc67510e9",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "attention_floor_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "6b46bcf08e4edd8bf1ad6494b07d3badaea7c62c9ddd096c3510cead672c4f4d",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "attention_route_all": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "9dd98b00a9641d2a4b29a637a656c57c83e639032888b3372ba00a8d7d7fec71",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "circuit_risk_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "382e29f1d4ad9d4672a5066552fd60e4ab5f4cdfeeaeb00aac1149f82d539096",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        0
+       ]
+      },
+      "elimination_rule_off": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "generation",
+        "ledger",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "generation",
+       "full_sha256": "0c66976bf82f64eb41b4c3d29ded84e263c4c2e664a288d95f95bf96baa8b700",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        0
+       ]
+      },
+      "go_pathway_x2": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "076342a2c72ee3103303f33da443b54923078fa32353486093351e3dc1533fcc",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "identity_repeat": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "c14b735ebd4fe34326fe8397aaf2fc80af09525854e8ae33d97f237529844a8f",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        0
+       ]
+      },
+      "memory_ablate": {
+       "changed_fields": 16,
+       "changed_stages": [
+        "circuit:memory",
+        "circuit:conflict",
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:memory",
+       "full_sha256": "abcb441bb6cbcebbd99b850aef4fa7512b3518e2b919c18792ef159315a7e863",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "nogo_bias_zero": {
+       "changed_fields": 9,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "5db0ca36c09947bb31d8815ca3bc2dcac92beafd5328226ebc107501fbc09122",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "nogo_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "4180c391d9048d964cc0e225c7d519c291137e8b26b9cb0fc893fc61ed1af82f",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "placebo_unread_genome_key": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "6674aa777f4276eb5fdcffe16c8b6aa79779f9f0f96f018020aba45d7bbb82dd",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "plasticity_reset": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "f0c70570e4f8c5d8cfbbdd1101807e42c5faf02939e2547e21f664e16c0074c4",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "quality_force_quarantine": {
+       "changed_fields": 97,
+       "changed_stages": [
+        "quality",
+        "intake",
+        "exits",
+        "entries",
+        "circuit:signals",
+        "circuit:plan",
+        "circuit:attention",
+        "circuit:threat",
+        "circuit:memory",
+        "circuit:conflict",
+        "circuit:competition",
+        "circuit:gate",
+        "circuit:regime",
+        "circuit:execution",
+        "circuit:verdict",
+        "circuit_others",
+        "generation",
+        "ledger",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "quality",
+       "full_sha256": "1238267a3a45655fde54250363fef25602e7b4c90290409177ec89f0a2c008e3",
+       "outcome": "ABSENT",
+       "outcome_changed": true,
+       "reason": "target decision not reached",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "region_gate_off": {
+       "changed_fields": 10,
+       "changed_stages": [
+        "entries",
+        "generation",
+        "ledger",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "entries",
+       "full_sha256": "fb76f5f8955eafdedc7f9f4b562e7eb403a8de64c369a31a4671ffc82cec0fc0",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        45,
+        9
+       ]
+      },
+      "risk_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "8db4cb66625c873f95980d279eed9402ef80c500ac6b10d32cf58d956c3edf3b",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        6,
+        0
+       ]
+      },
+      "selection_all_history": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "generation",
+        "ledger",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "generation",
+       "full_sha256": "53b89111632feaad921f8ddf8854e77a68178f70f87cff04a3cd1d677f34dfd0",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        6,
+        6
+       ]
+      },
+      "selection_swap": {
+       "changed_fields": 20,
+       "changed_stages": [
+        "circuit:competition",
+        "circuit:gate",
+        "circuit:execution",
+        "circuit:verdict",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "2f55b2d6361e5cd644d70e6a33b7ce459fda4aa5fd26283f6873f583aae98eaa",
+       "outcome": "INHIBITED",
+       "outcome_changed": true,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "threat_veto_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "3970a0b62458cae9f0a9dc20264e3d1224c1750a49e222832f48d401e002e1b6",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      }
+     },
+     "baseline": [
+      "ACCEPTED",
+      "sensory_only"
+     ],
+     "candidate": "c9",
+     "obs_index": 5467,
+     "post_state": {
+      "circuit_sha256": "737f0fe165699c642caa4da2391cc92f9b69bc0e6cd8ce253b8d00799f82f248",
+      "engine_state_sha256": "048fb0dc8162ded934fb1854a7a48e7e5948a0a718e7ff6bd3d439aaa7183bb8",
+      "hashes": {
+       "generations": 270,
+       "ledger_hash": "a74394e54bfef23c774f9c566d704d8b22cfafb44dcf32fb9350311524db58c4",
+       "ledger_len": 8710,
+       "lineage_hash": "58bf73411abf0227aefaa8e5bc18ed9281795825fb468ba84e3385f30919ec76",
+       "tournament_hash": "1b50ee3a557fca5080a15bad70abd1a16d055472636fc0dd9432a4ba02383be7"
+      },
+      "ledger_head": "a74394e54bfef23c774f9c566d704d8b22cfafb44dcf32fb9350311524db58c4",
+      "lineage_hash": "58bf73411abf0227aefaa8e5bc18ed9281795825fb468ba84e3385f30919ec76",
+      "run_sha256": "af4cbf5fea98dedd3e4c82a6c7ad56087e0f1e69dc26a567a72cfe0929ea48f0",
+      "state_sha256": "4f04fb594a7fe252a3e9f3ae45e3c82699d1519b7595615fb0d34518af7e09b0"
+     },
+     "reference_sha256": "d3919de4a4502f86374db7503762685ee915b9b28dfb458fdab7c57eada7b43a",
+     "seq": 3003,
+     "stratum": "ACCEPTED"
+    },
+    {
+     "a1_post_state": true,
+     "a1_trace": true,
+     "a2_reverse_order_identical": null,
+     "a2_source_unchanged": true,
+     "arms": {
+      "acc_edges_zero": {
+       "changed_fields": 20,
+       "changed_stages": [
+        "circuit:competition",
+        "circuit:gate",
+        "circuit:execution",
+        "circuit:verdict",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "cb9bf7b28c159cba02066407e4ce9e1754670186aa93ce648a9e05be5c2025dc",
+       "outcome": "ACCEPTED",
+       "outcome_changed": true,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "acc_veto_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "c5905e30be67983a77bacd4e4745ca61833e359d5e5df84e4d48c2be129918c3",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "amygdala_clamp_all": {
+       "changed_fields": 22,
+       "changed_stages": [
+        "circuit:threat",
+        "circuit:competition",
+        "circuit:gate",
+        "circuit:execution",
+        "circuit:verdict",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:threat",
+       "full_sha256": "a782bfe3e646e188f5c66775be752c392f51e3e5a77789336b9ff194e05c86be",
+       "outcome": "ACCEPTED",
+       "outcome_changed": true,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "amygdala_clamp_top": {
+       "changed_fields": 22,
+       "changed_stages": [
+        "circuit:threat",
+        "circuit:competition",
+        "circuit:gate",
+        "circuit:execution",
+        "circuit:verdict",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:threat",
+       "full_sha256": "7f864e31c8ef2624983b14271975f958f22d4d77803e77bd3725884ed4f6bb58",
+       "outcome": "ACCEPTED",
+       "outcome_changed": true,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "attention_floor_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "5cdfdf8ea112abc5ba77d4f35b057aac16e3bbf2516057c8c4781c97690580a2",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "attention_route_all": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "c08b5af9c745f428ed3a1e2674ea359fe2018a92b19c164c63d3589d14892dac",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "circuit_risk_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "86f7272a13b064776a374832762dde4654aa8a8ac8af9bffc8f338da4217eedd",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "elimination_rule_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "81eb44408e55c912ea8f8bdd6eeb2b751fea797af7dfc1e43e0139b778ca5ad1",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "go_pathway_x2": {
+       "changed_fields": 20,
+       "changed_stages": [
+        "circuit:competition",
+        "circuit:gate",
+        "circuit:execution",
+        "circuit:verdict",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "a8964058b1f4dde857eda509379dc7a4db03e9f9d42986c3da173733a59a4308",
+       "outcome": "ACCEPTED",
+       "outcome_changed": true,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "identity_repeat": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "afcdc591dda8d4d6d8977759fc67d5b06ca2b6c875cd8856540d756ad0735a33",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        0
+       ]
+      },
+      "memory_ablate": {
+       "changed_fields": 28,
+       "changed_stages": [
+        "circuit:memory",
+        "circuit:conflict",
+        "circuit:competition",
+        "circuit:gate",
+        "circuit:execution",
+        "circuit:verdict",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:memory",
+       "full_sha256": "a9c8c76212ac39fa541b2ba518ae5b3048b7032104baaf47af222e563fd9123e",
+       "outcome": "ACCEPTED",
+       "outcome_changed": true,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "nogo_bias_zero": {
+       "changed_fields": 21,
+       "changed_stages": [
+        "circuit:competition",
+        "circuit:gate",
+        "circuit:execution",
+        "circuit:verdict",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "49f2e913546893e40ad7740f41c07b3086ca906e04d38e8807b73666fb55ef86",
+       "outcome": "ACCEPTED",
+       "outcome_changed": true,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "nogo_gate_off": {
+       "changed_fields": 15,
+       "changed_stages": [
+        "circuit:gate",
+        "circuit:execution",
+        "circuit:verdict",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:gate",
+       "full_sha256": "996a2118da9f1d1827456d4e836cb1abaa20a14c04a3c59259d1b35c6cef9434",
+       "outcome": "ACCEPTED",
+       "outcome_changed": true,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "placebo_unread_genome_key": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "1fece1b1747378ea89097e69f0ed9cfe91829972044ee24e87e8d4d7bedc92a7",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "plasticity_reset": {
+       "changed_fields": 20,
+       "changed_stages": [
+        "circuit:competition",
+        "circuit:gate",
+        "circuit:execution",
+        "circuit:verdict",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "003edd17f1015dff123b1888b357e0f518bc947da2600dcab28ce30f775258b8",
+       "outcome": "ACCEPTED",
+       "outcome_changed": true,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "quality_force_quarantine": {
+       "changed_fields": 2,
+       "changed_stages": [
+        "quality"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "quality",
+       "full_sha256": "25209f793cf3c9c5fc7087a36e5fcaf19704f72db5c7d03be1c4963e5fff1d68",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        0
+       ]
+      },
+      "region_gate_off": {
+       "changed_fields": 9,
+       "changed_stages": [
+        "entries",
+        "ledger",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "entries",
+       "full_sha256": "e50e97342146afcab1ee1642ce04227db021f58b8c458014e388496171972043",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        33,
+        9
+       ]
+      },
+      "risk_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "fe4ecd7b9febd00cabe2978242e273820f098172d5833ee1da6163ee986a9e20",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        2,
+        0
+       ]
+      },
+      "selection_all_history": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "ffd059a016b0344ee112d6ee8cf75ff641a939b6286abb9e8b2fb00e90553349",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "selection_swap": {
+       "changed_fields": 9,
+       "changed_stages": [
+        "circuit:attention",
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:attention",
+       "full_sha256": "a9ed5935bf48c8172923353ac6853ccc4491ee2bcd34787d7a7c57cae2143cdb",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "threat_veto_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "1628641cbc06a132c64eadaab45e96df6302d47d5cba03f82ae71d39428cbed4",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      }
+     },
+     "baseline": [
+      "INHIBITED",
+      "sensory_only:nogo"
+     ],
+     "candidate": "c0",
+     "obs_index": 1595,
+     "post_state": {
+      "circuit_sha256": "ed2c95fdb1e567b92257abfae0bfc70b19c6152268d826201f4da15052e513ff",
+      "engine_state_sha256": "11cda43c0cb9e798d03e3928a459d7e0c33964d4fe257e3126bec77187c30702",
+      "hashes": {
+       "generations": 66,
+       "ledger_hash": "6a079e848a31ee864bf00d482697f2aad38c843abbcd07cfb2c7159a70083fc7",
+       "ledger_len": 3619,
+       "lineage_hash": "c42aa1b3df59e94a2c3c6d80654bad756c168939eadd45f802ed4f193fba1da9",
+       "tournament_hash": "09af3cdf2fb7315d796e4f699f44744cad235e76147572546a5b25fe6748feb5"
+      },
+      "ledger_head": "6a079e848a31ee864bf00d482697f2aad38c843abbcd07cfb2c7159a70083fc7",
+      "lineage_hash": "c42aa1b3df59e94a2c3c6d80654bad756c168939eadd45f802ed4f193fba1da9",
+      "run_sha256": "31dd29f725b17a21617d553f8b29a336b0b58ba690ff3b74b54971da2569cdc7",
+      "state_sha256": "2f13b4e9b7310d53483ef06083e32bd1dab0b6e6bf6f3ae62f0265d9ee8a4066"
+     },
+     "reference_sha256": "9820f202f436e9076904ac8bc784edc3755317fc302ce9f4ad1687d014073002",
+     "seq": 1287,
+     "stratum": "INHIBITED/nogo"
+    },
+    {
+     "a1_post_state": true,
+     "a1_trace": true,
+     "a2_reverse_order_identical": true,
+     "a2_source_unchanged": true,
+     "arms": {
+      "acc_edges_zero": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "2172977c64b11aa2cf26d0d9dfef6765ad750604efa1c77f5377dd86e03cb84d",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "acc_veto_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "418e445639a9fdc08d4e69c2997252fb8ac695da3cc0ab8f0362a3553c699012",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "amygdala_clamp_all": {
+       "changed_fields": 11,
+       "changed_stages": [
+        "circuit:threat",
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:threat",
+       "full_sha256": "1000015f082c82a935d738683f542b723fa4672fb974e8f019ad6ccf476583b4",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "amygdala_clamp_top": {
+       "changed_fields": 10,
+       "changed_stages": [
+        "circuit:threat",
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:threat",
+       "full_sha256": "573e4b9cdda2d4abec0520573c3e0acbaff62f63f51647d28b1a5296650a7a9a",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "attention_floor_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "1446582fb37d902ac00a1287373109629b5b8423925399e117ad1fbb876e7564",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "attention_route_all": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "a6ceeee740dddedacee7df2b69aff272b38a668e33f2a0a3e5efae6d6e9c2a69",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "circuit_risk_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "04eddbdb81393700717063544c88648fa8a3086d8b01b2e1904661e45afbc7a4",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "elimination_rule_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "d91e47f228d60eb5cbf678ace5efb83a65c3174dc04becabe49bfd2b417bdb2c",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "go_pathway_x2": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "8b2da00c623981399e8211457d13ea2b511fe575c3fa724bb25ecab2a9e7ed37",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "identity_repeat": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "b2138ef1cbe19850dd92c3b1800741b5d12d75e697cdc8d456d7da782d725c32",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        0
+       ]
+      },
+      "memory_ablate": {
+       "changed_fields": 15,
+       "changed_stages": [
+        "circuit:memory",
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:memory",
+       "full_sha256": "7b1b4cb7346b054eeaff70aad4c239685801ca89bc7edda7a759f77b0a3e037c",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "nogo_bias_zero": {
+       "changed_fields": 9,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "a0799e731b81301767f0e60b1ad0cae4a412547d50b922b587fd8d9c5159a0fe",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "nogo_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "acaa1183c905272e7b306bf601ff1a738b1c6ff89c41541d9baf10404d69ad68",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "placebo_unread_genome_key": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "e38ef600d9634a085348149dadfdfae4b4290b48e6d4ea2acce7f06d78896dc5",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "plasticity_reset": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "13c164841c600e58a1be576e7a5de4296ee32313fe3c3cbfa40f353e0d0b4b05",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "quality_force_quarantine": {
+       "changed_fields": 1,
+       "changed_stages": [
+        "quality"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "quality",
+       "full_sha256": "7be049adbc6025b5ef00045f8c902d9be88293464de6d1f295db5e80eb46a948",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        0
+       ]
+      },
+      "region_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "be2248ea8f82df6bb3c529bb46e34de4562a6159ccd9ae9a5a24042ed8610e37",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "risk_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "0f19b105bc688e699e7c8e98f434700423783fabb402ac9a3333bec3d059e30a",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "selection_all_history": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "3acdc4204ab15f982896b0e315a5df23df1e82ebb33ecaba2c3d40f4bd661fde",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "selection_swap": {
+       "changed_fields": 9,
+       "changed_stages": [
+        "circuit:attention",
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:attention",
+       "full_sha256": "628e07fa817895d7d69db12d0c6f70a1120000a45e42f637c0f20295371e0d26",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "threat_veto_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "ceadabb2fe9efc6c8d71f5206d399845088ab9ab5e54f420de6b95f630b0438d",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      }
+     },
+     "baseline": [
+      "REJECTED",
+      "sensory_only:no_plan"
+     ],
+     "candidate": "c0",
+     "obs_index": 480,
+     "post_state": {
+      "circuit_sha256": "f2ab33051e3e04e6bbc9c8a9b6dc0f0832c7de5b52900898e70c5da722f8ee0c",
+      "engine_state_sha256": "13abd810272b234f1c1c1086f8f50a1e2b11d74dac3ee52c9e914941a90f96f4",
+      "hashes": {
+       "generations": 30,
+       "ledger_hash": "b4f859914d21529e9b7357d5538ebdc10c5dab561c5227771b72d6bd052ea4f0",
+       "ledger_len": 1838,
+       "lineage_hash": "c42aa1b3df59e94a2c3c6d80654bad756c168939eadd45f802ed4f193fba1da9",
+       "tournament_hash": "6811b1663f8ebe3c023e73e058fcae48f220aa6b1df3e9ec8112c770df956c79"
+      },
+      "ledger_head": "b4f859914d21529e9b7357d5538ebdc10c5dab561c5227771b72d6bd052ea4f0",
+      "lineage_hash": "c42aa1b3df59e94a2c3c6d80654bad756c168939eadd45f802ed4f193fba1da9",
+      "run_sha256": "4ecd2e71c44353bb28bf86b803135f0da6f37bce8e874f190b21b91df8fcac80",
+      "state_sha256": "adfb04a9287d9049a2a438d0fcab03a4ab52a1653437082416a2f409f30a0096"
+     },
+     "reference_sha256": "1a6ecc07724cbf2cb43e3e08bd964bb602ff585ade736a599e953cf13e9c9ea9",
+     "seq": 306,
+     "stratum": "REJECTED"
+    }
+   ],
+   "forward_final_equals_baseline": true,
+   "obs_sha256": "08343a7ca0b380c580a2a1baa1e4ff2252ddf5e7fefd30a3bb0d2307aab24c01",
+   "observations": 5792,
+   "strata_sizes": {
+    "ACCEPTED": 63,
+    "INHIBITED/acc_conflict": 0,
+    "INHIBITED/nogo": 368,
+    "INHIBITED/risk_veto": 0,
+    "INHIBITED/threat_veto": 0,
+    "REJECTED": 2074
+   }
+  },
+  "e6_planted_s1": {
+   "baseline_final": {
+    "circuit_sha256": "c38db7842cdc1a71c9b305f69c77faf8b6046fbdbb153534a6c0d9338bab9eb1",
+    "engine_state_sha256": "a79edd5a35b4f0565e5df409d995fe2c893e0c80871058a1651f06dbf2c522c0",
+    "hashes": {
+     "generations": 315,
+     "ledger_hash": "9670c1197eb9f7a1341d00c61d8496497519b8d70ced35e0b8bfbd5a72fad6f6",
+     "ledger_len": 7988,
+     "lineage_hash": "87c03f7847134ebdff1a34a597c164b450596e47ca9411eb61516d6e700eac2d",
+     "tournament_hash": "11e46c6044ab3778a0b9a8e7587c474bbd39847f8a64ce6047a5717bbd63ba2e"
+    },
+    "ledger_head": "9670c1197eb9f7a1341d00c61d8496497519b8d70ced35e0b8bfbd5a72fad6f6",
+    "lineage_hash": "87c03f7847134ebdff1a34a597c164b450596e47ca9411eb61516d6e700eac2d",
+    "run_sha256": "01a7d46867bf17cdf636946643a00a6d60533dd8c62c055ad47d52eb27c7c383",
+    "state_sha256": "1e59fe68829babb1f4ae53a55cb65c3433094b243161b9d889a8cd4986443c6d"
+   },
+   "decisions": [
+    {
+     "a1_post_state": true,
+     "a1_trace": true,
+     "a2_reverse_order_identical": true,
+     "a2_source_unchanged": true,
+     "arms": {
+      "acc_edges_zero": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "ddc637c0a997b57dc3d4af8fa1d3f228a5b78b6ee9d0f07bb1e6c0c114c5ce1e",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "acc_veto_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "4182b821a4af7e215184bd7a4bb2fd66192c152761b276de2a224c8446dfe8e1",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "amygdala_clamp_all": {
+       "changed_fields": 10,
+       "changed_stages": [
+        "circuit:threat",
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:threat",
+       "full_sha256": "7796f66db79bbb891f6bf6302420fce463b9ead51cdca528ce425f871f20946f",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "amygdala_clamp_top": {
+       "changed_fields": 10,
+       "changed_stages": [
+        "circuit:threat",
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:threat",
+       "full_sha256": "78aa006d8c41a154623ca3ec7d8863eb76933ebdfd55db6164ae6ca5a3de1ca5",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "attention_floor_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "b15264ab7927c82a4c628ae6cb187833ae8e10262364961a91d0f60ea25db9ca",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "attention_route_all": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "5a881810ed496a0d54db7dd13aff08778d8e827af17f37c14f06f4d6cf4787c4",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "circuit_risk_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "485436b038501755d6505e006cf55fbb30e5ff3ca29331cc9168554c117a7a08",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        0
+       ]
+      },
+      "elimination_rule_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "339b08a841a21634a7b721a58cb9a753d1d6e8b950320f18425d846fcfc13036",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "go_pathway_x2": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "d0b2e53fcae1afa0adf59767358aeaed2f9baeefef30010a7fde7d3e4305db26",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "identity_repeat": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "1a85409e3d8c6453a8ee64daf8e2618e7f9eed342f10493dfc139576dcb10d6a",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        0
+       ]
+      },
+      "memory_ablate": {
+       "changed_fields": 16,
+       "changed_stages": [
+        "circuit:memory",
+        "circuit:conflict",
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:memory",
+       "full_sha256": "db49fb22114df922cbe30b6df564784f2abcc16bd19135242f9aab7c562796d7",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "nogo_bias_zero": {
+       "changed_fields": 9,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "2dc4ce5962eb9c2cf980fb90ea2477d6c935df7ae2038548cd0cd25d6ba30703",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "nogo_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "8b922e984de805b6dde8fb5d628a176ee522b25eb622774fd5b0b4bf8698da72",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "placebo_unread_genome_key": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "01bac2a390efdf1c0f51f38fa4a0214d69259062b61dc9513dd0f0b2aca72588",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "plasticity_reset": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "dc325073711d78c153675eec07e485ebb43757e11c24b92b5c77a143ff35ce7f",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "quality_force_quarantine": {
+       "changed_fields": 2,
+       "changed_stages": [
+        "quality"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "quality",
+       "full_sha256": "3d1af6d8426eb01cc6c49a2f74c8fac021d5c8460ce4c4e4d187789b4f947a2a",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        0
+       ]
+      },
+      "region_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "c6651f43e0fff98fbba9188ed0d9d2caa8a0d1da6472afdcde0d82b13e0066d2",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        27,
+        0
+       ]
+      },
+      "risk_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "1eef0a8aa2e3da48064110d6e50b19b585b66adb8417a478d336060d9a2534b2",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        9,
+        0
+       ]
+      },
+      "selection_all_history": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "91cd072ca7c826d27b08b811406b8f50a9939715316d8e9cc5597b96501098e5",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "selection_swap": {
+       "changed_fields": 20,
+       "changed_stages": [
+        "circuit:competition",
+        "circuit:gate",
+        "circuit:execution",
+        "circuit:verdict",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "ae0c49e564ac4978e1cd7287ec7e23d0d653307e1c612e597e7aea04966b6554",
+       "outcome": "INHIBITED",
+       "outcome_changed": true,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "threat_veto_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "5fbb070729cc9c81a0a8613cf5506166671dc4c78f0480cbcb60ac6ae6b2395f",
+       "outcome": "ACCEPTED",
+       "outcome_changed": false,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      }
+     },
+     "baseline": [
+      "ACCEPTED",
+      "sensory_only"
+     ],
+     "candidate": "c0",
+     "obs_index": 119,
+     "post_state": {
+      "circuit_sha256": "81b202dcbb6bab0ca3e7053b5c6f3afa1c0e622ef21c549020a1d3186ec8feff",
+      "engine_state_sha256": "30ba1e9578b8f53a3a22bb319e2ceaaa1f59004916b1ad8674ba6f5798d2046b",
+      "hashes": {
+       "generations": 15,
+       "ledger_hash": "0d6d268776c7e2302f7f22db446c9ae3bb85eb6c9bec40a3bd4b4d1da27e5879",
+       "ledger_len": 952,
+       "lineage_hash": "c93c48098574d60f9e726e3c7f5e56cc547ec4b89db8edd998f2edba436a3e3b",
+       "tournament_hash": "7f66938e05bd0d04ffacf2e36f0fa758c60362b1365460f47816c95852068741"
+      },
+      "ledger_head": "0d6d268776c7e2302f7f22db446c9ae3bb85eb6c9bec40a3bd4b4d1da27e5879",
+      "lineage_hash": "c93c48098574d60f9e726e3c7f5e56cc547ec4b89db8edd998f2edba436a3e3b",
+      "run_sha256": "75052a4cc05a21cd7147fd99496473d0f0d918cf9f8d0c3eea55b26d48ff21fd",
+      "state_sha256": "f7971a0726f96e51163f39132bdee6d22ecb09248c05cdf6ba048d635bf6e975"
+     },
+     "reference_sha256": "fa2fc615f50dde790609581e329cb649cc1bc5f6a5c58019e0b7c344c66b2d5b",
+     "seq": 44,
+     "stratum": "ACCEPTED"
+    },
+    {
+     "a1_post_state": true,
+     "a1_trace": true,
+     "a2_reverse_order_identical": null,
+     "a2_source_unchanged": true,
+     "arms": {
+      "acc_edges_zero": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "4910059b5ec1100bbada4c0a0bb0c07921582435880f5dfefc20893733c1fd53",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "threat_veto",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "acc_veto_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "dce15e88632327ebfe357e3c35f9281b72a545c76e97fd8631d3b0436711d025",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "threat_veto",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "amygdala_clamp_all": {
+       "changed_fields": 17,
+       "changed_stages": [
+        "circuit:threat",
+        "circuit:competition",
+        "circuit:gate",
+        "circuit:verdict",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:threat",
+       "full_sha256": "b18fab1f30e59ce6b804b71e4435e53e83af7fbd5c03c598fbb28d2a4be5547f",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "amygdala_clamp_top": {
+       "changed_fields": 13,
+       "changed_stages": [
+        "circuit:threat",
+        "circuit:competition",
+        "circuit:gate",
+        "circuit:verdict",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:threat",
+       "full_sha256": "45ca6cd3f48c725b445fe22d380e1941a28ffa81dc2071a3bfe336b18af1d025",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "attention_floor_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "65bd8bfcbfc2cd21ae0c8e04d1c27c8cfabb406fe3c01fa21a8762baf2f8ad56",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "threat_veto",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "attention_route_all": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "5367897268a39094b6f21d262ecd42ce002541b1af7268256fa4b5f8e1674c04",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "threat_veto",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "circuit_risk_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "e538b44b8c0d5bdbb3f3126ec01ca68efe21941193b7fc925b6411b6b5755750",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "threat_veto",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "elimination_rule_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "39988b20da8857e187936a1345127a766411483ebdc834ef3e4d4ce89ac00a78",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "threat_veto",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "go_pathway_x2": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "8bd990e9d02c5601f1bf8024015b6cd11a5f1238045bd030bff8f2ecd5bac621",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "threat_veto",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "identity_repeat": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "c1b347c40fcca46b34d8a1dcf09f93bacac957bd722d75184dff409150089f74",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "threat_veto",
+       "seam": [
+        1,
+        0
+       ]
+      },
+      "memory_ablate": {
+       "changed_fields": 16,
+       "changed_stages": [
+        "circuit:memory",
+        "circuit:conflict",
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:memory",
+       "full_sha256": "06bf2dbff6416c8bf2fd4658dbf89f952b6645cf098391156fa181f17f8b90c4",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "threat_veto",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "nogo_bias_zero": {
+       "changed_fields": 9,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "13eff23e6334d926f81303e423ef37c0d8a68f36b8630dac1738f85941dfbfa7",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "threat_veto",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "nogo_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "b135d874468747fbd2e6f5453a7be5372ead9050e3a0c3729e7bc2ace4098c60",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "threat_veto",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "placebo_unread_genome_key": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "d1897ea4ec8a25e73f483fb7e23d5be775c2f1b31e5d0e0c49664c30ac86765d",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "threat_veto",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "plasticity_reset": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "70b21823a89273bc27427629c54547199c376e95f10f115d8405afd7d7e3f21a",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "threat_veto",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "quality_force_quarantine": {
+       "changed_fields": 85,
+       "changed_stages": [
+        "quality",
+        "intake",
+        "circuit:signals",
+        "circuit:plan",
+        "circuit:attention",
+        "circuit:threat",
+        "circuit:memory",
+        "circuit:conflict",
+        "circuit:competition",
+        "circuit:gate",
+        "circuit:regime",
+        "circuit:execution",
+        "circuit:verdict",
+        "circuit_others",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "quality",
+       "full_sha256": "321c29d3a9df4f584164cbc690ad85e98cca471f8daa4b314bf96aa8ede486b4",
+       "outcome": "ABSENT",
+       "outcome_changed": true,
+       "reason": "target decision not reached",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "region_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "ef30889df8270f6dbd4bd9d8ebbbf1034c7be4986871e45bdbddd06b55bfd23d",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "threat_veto",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "risk_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "69b369a9b9b99d4e80438a65d400c1d05d982132fef1ce6b3195e767c94d2bfd",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "threat_veto",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "selection_all_history": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "a72e3bc0adfcb21ea8965a25bf01488dfd0d9f15b2d72cc893a6f7564584750f",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "threat_veto",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "selection_swap": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "296a9b310a80db97b88556cf214b8968490cdd1d8a1ba5824f1bb81f73b16a6a",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "threat_veto",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "threat_veto_off": {
+       "changed_fields": 6,
+       "changed_stages": [
+        "circuit:gate",
+        "circuit:verdict",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:gate",
+       "full_sha256": "d52ee0428c95cfb998b1eb969cdf82cfa00415b1a34b1e9df196680026f619c5",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      }
+     },
+     "baseline": [
+      "INHIBITED",
+      "threat_veto"
+     ],
+     "candidate": "c0",
+     "obs_index": 4098,
+     "post_state": {
+      "circuit_sha256": "8a2e33fea89cb6d4ae430ecdaf0223aa4078ddad7642715de345936fc37cf97d",
+      "engine_state_sha256": "d2daf1e78df59c64d35aacf91c6ea0234636c6e6fed6447af12eb03ea280bae8",
+      "hashes": {
+       "generations": 217,
+       "ledger_hash": "bac0a53dbf2016dfcd55e733fb5c44734c1d65a3b8d8652ed97ec98185b6c249",
+       "ledger_len": 6149,
+       "lineage_hash": "87c03f7847134ebdff1a34a597c164b450596e47ca9411eb61516d6e700eac2d",
+       "tournament_hash": "cfd65849c7ca5a86cf9c18e0bf8d097936a88078406e738465e448a1af85d0ac"
+      },
+      "ledger_head": "bac0a53dbf2016dfcd55e733fb5c44734c1d65a3b8d8652ed97ec98185b6c249",
+      "lineage_hash": "87c03f7847134ebdff1a34a597c164b450596e47ca9411eb61516d6e700eac2d",
+      "run_sha256": "2ac436c19be44b0c47f1d7859bc1e902fd098e1764eeb874315fddc7649886dc",
+      "state_sha256": "0b5a9597c4fe30f8440a5415c4bb1e6e15aec7277b2271f993967fc0685b71af"
+     },
+     "reference_sha256": "d60786f6eb05c46d7f18dfa02172c2c0d468fed00d1edc0b7cdae8666ef4ee5c",
+     "seq": 2632,
+     "stratum": "INHIBITED/threat_veto"
+    },
+    {
+     "a1_post_state": true,
+     "a1_trace": true,
+     "a2_reverse_order_identical": null,
+     "a2_source_unchanged": true,
+     "arms": {
+      "acc_edges_zero": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "6dfe212fcaf3f8c8f6c7a6c3fa1fb2edbc4e62146c0b1610f7f21e9ae7ad1fc4",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "acc_veto_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "37b8c28cd37d7d52cbef6914155c242471597e0320633b3f570520310932acb7",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "amygdala_clamp_all": {
+       "changed_fields": 11,
+       "changed_stages": [
+        "circuit:threat",
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:threat",
+       "full_sha256": "89ef62deeee4fd152be0d7a3edf98568d786515ca1ad3f1b68c9175b53c2dff5",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "amygdala_clamp_top": {
+       "changed_fields": 10,
+       "changed_stages": [
+        "circuit:threat",
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:threat",
+       "full_sha256": "c84b01e4281ff4c0d81424f093dd56b41517984d540dd637fa217616099e54af",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "attention_floor_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "9db4d8d7da2c71f67f6515c27f41fbbc348aedb4b75c8f903fbe49eb038c4e79",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "attention_route_all": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "7763e84eebeb460bd38b4f322ff6460fe5a91b6f381e17cc93b283aa22ea9ca6",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "circuit_risk_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "b65a72e98575a3c0bf3da73892bece609341214f5fa67a0ebee5976e6401bbba",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "elimination_rule_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "f95d97a552e8b2004f79cd787654dd9b4b21bd1ce485a4ed203f4858b0fceda0",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "go_pathway_x2": {
+       "changed_fields": 20,
+       "changed_stages": [
+        "circuit:competition",
+        "circuit:gate",
+        "circuit:execution",
+        "circuit:verdict",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "be3bb71af9f7c68ce4692d87aea0a3e22c356a0e0be7963ff4d245df8978c7b1",
+       "outcome": "ACCEPTED",
+       "outcome_changed": true,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "identity_repeat": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "53a52dc1d8901ca704c3706c180fa2f0bc3ff0ae4bc137d0000db79f29d0a1ec",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        0
+       ]
+      },
+      "memory_ablate": {
+       "changed_fields": 28,
+       "changed_stages": [
+        "circuit:memory",
+        "circuit:conflict",
+        "circuit:competition",
+        "circuit:gate",
+        "circuit:execution",
+        "circuit:verdict",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:memory",
+       "full_sha256": "6c9de6cea9bb762070e38753d9706e19b72eed348696ebaf6e7852da95dbde54",
+       "outcome": "ACCEPTED",
+       "outcome_changed": true,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "nogo_bias_zero": {
+       "changed_fields": 21,
+       "changed_stages": [
+        "circuit:competition",
+        "circuit:gate",
+        "circuit:execution",
+        "circuit:verdict",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "db952a2657cfb74b6fbe602ae6529e4399564cc61cf28d4502f54a9880519244",
+       "outcome": "ACCEPTED",
+       "outcome_changed": true,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "nogo_gate_off": {
+       "changed_fields": 15,
+       "changed_stages": [
+        "circuit:gate",
+        "circuit:execution",
+        "circuit:verdict",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:gate",
+       "full_sha256": "4eaa437be9f03ba91043a23bfb83e36f7d508ca8dc3f1ced9f77c8b356a52f75",
+       "outcome": "ACCEPTED",
+       "outcome_changed": true,
+       "reason": "sensory_only",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "placebo_unread_genome_key": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "1b85f55d1c26eba0e5186049450f19140b19a1785bbbc31642e58b129dd65e61",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "plasticity_reset": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "3027adf5b415439cdb45b23ed1ee9fd46344d6f584a9f8fe1fe996bb28185f10",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "quality_force_quarantine": {
+       "changed_fields": 88,
+       "changed_stages": [
+        "quality",
+        "intake",
+        "entries",
+        "circuit:signals",
+        "circuit:plan",
+        "circuit:attention",
+        "circuit:threat",
+        "circuit:memory",
+        "circuit:conflict",
+        "circuit:competition",
+        "circuit:gate",
+        "circuit:regime",
+        "circuit:execution",
+        "circuit:verdict",
+        "circuit_others",
+        "ledger",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "quality",
+       "full_sha256": "d0a2c01393b8389a34dcb8fe90ccae72f5a68ab767ad0863427d2f557c485afa",
+       "outcome": "ABSENT",
+       "outcome_changed": true,
+       "reason": "target decision not reached",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "region_gate_off": {
+       "changed_fields": 9,
+       "changed_stages": [
+        "entries",
+        "ledger",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "entries",
+       "full_sha256": "ad6c08ac2bed50a4605b86d21eea533d296d80e983b397e8c573b213c66722d9",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        15,
+        2
+       ]
+      },
+      "risk_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "c068198d8ba0d4f81f71e24eb275e561ae9fee59578c5b067492d9c4bdd95236",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        3,
+        0
+       ]
+      },
+      "selection_all_history": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "10206f72fa7423dd86e4c0e4e461cb6ce669de64d1fe7e5cc73ad07ab8c62ab9",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "selection_swap": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "8db70ddc48a89b2878adc647cd6a40b43b3916ccd8aa557b4bb23df545c7c413",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "threat_veto_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "6594b75b79bb4d28fdd418505ccffbe3d04c79be4f61e888f6d85f53a100ab27",
+       "outcome": "INHIBITED",
+       "outcome_changed": false,
+       "reason": "sensory_only:nogo",
+       "seam": [
+        1,
+        1
+       ]
+      }
+     },
+     "baseline": [
+      "INHIBITED",
+      "sensory_only:nogo"
+     ],
+     "candidate": "c5",
+     "obs_index": 2557,
+     "post_state": {
+      "circuit_sha256": "88a31a55298881d119ef174de7426367590f7d7ec76def484e69c1634d60f523",
+      "engine_state_sha256": "e1cc314d7f1d52210cb694c7474d84879b49b0ab7c3e1b2a1aa3b9328b7bd088",
+      "hashes": {
+       "generations": 158,
+       "ledger_hash": "7d2f48928636c24c414701cdbe259d5eb4f99f0c09e476af80f1d2ed64627f4f",
+       "ledger_len": 4785,
+       "lineage_hash": "87c03f7847134ebdff1a34a597c164b450596e47ca9411eb61516d6e700eac2d",
+       "tournament_hash": "6c34f4308ed28df97bfc3f52cc5bdc553f621292af4f4435320345cb650096eb"
+      },
+      "ledger_head": "7d2f48928636c24c414701cdbe259d5eb4f99f0c09e476af80f1d2ed64627f4f",
+      "lineage_hash": "87c03f7847134ebdff1a34a597c164b450596e47ca9411eb61516d6e700eac2d",
+      "run_sha256": "9e694f68bca900e155b96973683297febfe62a652719548a1e79869ba5770f0b",
+      "state_sha256": "d903688cfd21a89a20c52d290ec9687077c143ae5f50f51b49664f40124abba2"
+     },
+     "reference_sha256": "d1a3fe3ff2d2d08bf65921ab6a24f32594633ff45a17ddcf9d0588786f45f340",
+     "seq": 1937,
+     "stratum": "INHIBITED/nogo"
+    },
+    {
+     "a1_post_state": true,
+     "a1_trace": true,
+     "a2_reverse_order_identical": null,
+     "a2_source_unchanged": true,
+     "arms": {
+      "acc_edges_zero": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "1279133718b83e39fc343bae3928b50099f72d673e06e1eae53f1151b01ebe60",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "acc_veto_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "7b6e310895844fe612f71ba788629defb8f6b7a82660b4143a550ace14970ccf",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "amygdala_clamp_all": {
+       "changed_fields": 12,
+       "changed_stages": [
+        "circuit:threat",
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:threat",
+       "full_sha256": "079adba78ccd9163182c3006f844d4dc5a892ccd54e52606a286b26e4a8850fc",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "amygdala_clamp_top": {
+       "changed_fields": 10,
+       "changed_stages": [
+        "circuit:threat",
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:threat",
+       "full_sha256": "0cc2d635a226dd87b9a3e540b82f079aed719052679088c8c6c9df2748a31e50",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "attention_floor_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "ab9e6c2e05221441a486f6b6e419e20905da17f0e3b4b1b07f0cba93bab62a0c",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "attention_route_all": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "4881f91c0d4d888484e135d831a4b29c3bd47f4f0f5eef8bd80c89f0cf1bceff",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "circuit_risk_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "127465e2a945cddbd2e91e0a9994f15ced0a43446ffc96c20763231967d5fd1c",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "elimination_rule_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "5dd5087e74e5fb1d773daa070e1e9450d6d1999e0baef1a4432e11bfee6afc5a",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "go_pathway_x2": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "5bd964fcc5374bcdbb96481b9b2f366eb275eb4b10342f780a655f6553fa7148",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "identity_repeat": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "eacfca57e58745bd09c49fd0bd75db67b39c24a2b031bbab14cab49c55e27d3d",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        0
+       ]
+      },
+      "memory_ablate": {
+       "changed_fields": 15,
+       "changed_stages": [
+        "circuit:memory",
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:memory",
+       "full_sha256": "4446a8edecaa2d31f647af850110951baa8c7dc241563d8e57e249a25ecd10c3",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "nogo_bias_zero": {
+       "changed_fields": 9,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "f2cbb23716453037aca2ac27bc3a83ea40fe44f89a0096a73aee68bf89179a15",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "nogo_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "d07f280bbdf5eee78cc1ef0551a9463c6e066f5ff3ea7f1139d3ffd848775387",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "placebo_unread_genome_key": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "40f693ed5f713475d580977a5d60d48f3b5d1e60728b793cc7e8510ff101229e",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "plasticity_reset": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "abf8437772fa075bc53254cb58d157ae4c83fdcbaf85db675b1a6e040298b7b5",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "quality_force_quarantine": {
+       "changed_fields": 2,
+       "changed_stages": [
+        "quality"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "quality",
+       "full_sha256": "224971893ce4f1791b0bee4c66ba2749eabb484eb8284401487257cff5b34d2e",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        0
+       ]
+      },
+      "region_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "009ecbaf3fcdfc2b0011bf19b524ba7bcf56931b46565f7e79695d6023280ae6",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "risk_gate_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "86cc24172f12404578a2d83ebe5671cf83be2c19d5d77f4538f620b02c9aed18",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "selection_all_history": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "85241ee7d17e3d917513c9a7117d5931b8527e6f7c5026f8bc09afbcfeb074d2",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        0,
+        0
+       ]
+      },
+      "selection_swap": {
+       "changed_fields": 8,
+       "changed_stages": [
+        "circuit:competition",
+        "state"
+       ],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": "circuit:competition",
+       "full_sha256": "42856af02d81cc5bebd8ea2279a49d29abab2f84bec26a3e6e2b36da1234e37c",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      },
+      "threat_veto_off": {
+       "changed_fields": 0,
+       "changed_stages": [],
+       "checks": {
+        "inputs_as_declared": true,
+        "other_circuit_decisions_unchanged": true,
+        "upstream_unchanged": true
+       },
+       "first_divergent_stage": null,
+       "full_sha256": "939693c6ca00ddbf16a7297fc01dc124754709a679a26dd15b0b469f552fa039",
+       "outcome": "REJECTED",
+       "outcome_changed": false,
+       "reason": "sensory_only:no_plan",
+       "seam": [
+        1,
+        1
+       ]
+      }
+     },
+     "baseline": [
+      "REJECTED",
+      "sensory_only:no_plan"
+     ],
+     "candidate": "c2",
+     "obs_index": 1583,
+     "post_state": {
+      "circuit_sha256": "03cdfef4c03f8ccb9802b166041ae1e06620f8b9e892e528de439cc5b8034a84",
+      "engine_state_sha256": "244b3939940b956e80f873d63a16e2ae24830884421b825e9bf2494c09c5f639",
+      "hashes": {
+       "generations": 98,
+       "ledger_hash": "1f2ddd9be898e39a5daa9fe1cad733a6c86e1ffe514f3c3d3af8bf237fac1360",
+       "ledger_len": 3398,
+       "lineage_hash": "c93c48098574d60f9e726e3c7f5e56cc547ec4b89db8edd998f2edba436a3e3b",
+       "tournament_hash": "fd030aba76b855938367b0e1a57d3fcaab3279f47ce165b2833162044571e274"
+      },
+      "ledger_head": "1f2ddd9be898e39a5daa9fe1cad733a6c86e1ffe514f3c3d3af8bf237fac1360",
+      "lineage_hash": "c93c48098574d60f9e726e3c7f5e56cc547ec4b89db8edd998f2edba436a3e3b",
+      "run_sha256": "7dfc065e5dcf6bcd0755a98c99bf514891d9f5b7f6bc05acf7e4af078e3ad05b",
+      "state_sha256": "d9da5433e79de4529319208800819fe034053d3fa64d4a314b619061d369dedc"
+     },
+     "reference_sha256": "49c16a22b7a154f6450ea7ff378d8a641b3052aaeb64e138a0c91c464d0dceda",
+     "seq": 1282,
+     "stratum": "REJECTED"
+    }
+   ],
+   "forward_final_equals_baseline": true,
+   "obs_sha256": "4032bf4cc70e55f37df349131544952798e8fb7bb7e1dd750c2bfd7316cebb85",
+   "observations": 5773,
+   "strata_sizes": {
+    "ACCEPTED": 89,
+    "INHIBITED/acc_conflict": 0,
+    "INHIBITED/nogo": 709,
+    "INHIBITED/risk_veto": 0,
+    "INHIBITED/threat_veto": 46,
+    "REJECTED": 1942
+   }
+  }
+ },
+ "scope": "Equivalence on these synthetic inputs, decisions and interventions, and for this one recording, with the model path disabled; not a proof for every input and not for the hosted-model path."
+}

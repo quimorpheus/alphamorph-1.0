@@ -1,0 +1,676 @@
+### planted seed 1, stratum ACCEPTED (first sampled decision)
+ENGINE COUNTERFACTUAL seq=45 candidate=c1 token=0xa11ce00000000000000000000000000007100006 obs=120 (observation index 119)
+  baseline: ACCEPTED / sensory_only (stage enter); A1 trace True, A1 post-state True, A2 source unchanged True, reverse order True
+  reference engine step:
+  [quality] enforced False, verdict valid, quarantined 0
+  [intake] obs_n 120, token 0xa11ce00000000000000000000000000007100006 kind trade, token trades 3
+  [exits] 0 paper exit fill(s); [halts] 0; [entries] 18 composition decision/fill record(s)
+  [circuit] target decision ACCEPTED/sensory_only; 2 other circuit decision(s) in the step
+  [generation] 0 tournament record(s); circuit gen 1, research gen 1
+  [ledger] head 0d6d268776c7e230 len 952; [state] engine state 30ba1e9578b8f53a
+  reference decision trace:
+    DECISION seq=45 candidate=c1 token=0xa11ce00000000000000000000000000007100006 obs=120 -> ACCEPTED (stage enter, reason sensory_only, action enter)
+      why: ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 85684 < 850000); plan 481400 >= threshold 450000; Go 209354 beat No-Go 163289 by 46065 >= required 40000 (Go floor 80000); paper risk gate passed, size 6167 micro (binding cap depth).
+      signals: trades=3, age_blocks=20, buy_flow_short_bps=10000, trades_per_100b=3, grad_progress_bps=1120, impact_small_bps=4, sniper_bps=0, whale_bps=4553, creator_self_buy_bps=0, first_buyers_conc_bps=4553, creator_tier=new, creator_prior_launches=0
+      sensory channels fired (ppm): curve 592000, flow 990000, provenance 300000, velocity 180000; sensory proposal 481400
+      attention: routed flow/provenance/curve (salience curve 112000, flow 242120, momentum 0, provenance 227650, votes 0), attention 193923 vs floor 120000
+      votes: absent (sensory-only decision)
+      memory: 2 episodes (own 2, baseline 0, neff 2000000 ppm), mean return -42579 ppm -> hippocampus drive 136252 (-)
+        episode 6 token 0xa11ce00000000000000000000000000007100005 dist 6081 ret -42742 ppm (own, weight 1000000)
+        episode 4 token 0xa11ce00000000000000000000000000007100002 dist 20213 ret -42417 ppm (own, weight 1000000)
+      threat (amygdala): 60000 vs veto 800000; components: history 60000
+      conflict (ACC): 85684 vs abstain 850000; cerebellum cost 328256; No-Go bias 100000
+      inputs to Go: prefrontal>basal_ganglia_go +280743, cerebellum>basal_ganglia_go -87807, basal_ganglia_nogo>basal_ganglia_go -48986, hippocampus>basal_ganglia_go -47688, basal_ganglia_go>basal_ganglia_go +41870, thalamus>basal_ganglia_go +25955, acc>basal_ganglia_go -25728, amygdala>basal_ganglia_go -22172
+      inputs to No-Go: basal_ganglia_go>basal_ganglia_nogo -62806, amygdala>basal_ganglia_nogo +51363, acc>basal_ganglia_nogo +34297
+      go/no-go: Go 209354, No-Go 163289, margin 46065 (required 40000, Go floor 80000); plan 481400 vs threshold 450000; 4 iterations (not converged)
+      execution: {'binding_cap': 'depth', 'min_order_micro': 100, 'ok': True, 'size_micro': 6167, 'vq': 41120000000000000000, 'vt': 972762645914396887159533076}
+  - identity_repeat            same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 1 (effective 0); checks ok
+  - placebo_unread_genome_key  same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - attention_route_all        same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - attention_floor_off        same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - memory_ablate              same    -> ACCEPTED / sensory_only; first divergent stage: circuit:memory; seam calls 1 (effective 1); checks ok
+      [circuit:memory] circuit.memory.episodes: [{'id': 6, 'token': '0xa11ce00000000000000000000000000007100005', '... -> []
+      [circuit:memory] circuit.memory.hippocampus_drive_ppm: 136252 -> 0
+      [circuit:memory] circuit.memory.mean_ret_ppm: -42579 -> 0
+      [circuit:memory] circuit.memory.n: 2 -> 0
+      ... 12 more changed fields
+  - nogo_gate_off              same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - nogo_bias_zero             same    -> ACCEPTED / sensory_only; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 209354 -> 214674
+      [circuit:competition] circuit.go_nogo.margin_ppm: 46065 -> 152858
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 163289 -> 61816
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 5 more changed fields
+  - threat_veto_off            same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - amygdala_clamp_all         same    -> ACCEPTED / sensory_only; first divergent stage: circuit:threat; seam calls 1 (effective 1); checks ok
+      [circuit:threat] circuit.inhibition.threat_components_ppm.history: 60000 -> None
+      [circuit:threat] circuit.inhibition.threat_ppm: 60000 -> 0
+      [circuit:competition] circuit.go_nogo.go_ppm: 209354 -> 213493
+      [circuit:competition] circuit.go_nogo.margin_ppm: 46065 -> 81409
+      ... 6 more changed fields
+  - amygdala_clamp_top         same    -> ACCEPTED / sensory_only; first divergent stage: circuit:threat; seam calls 1 (effective 1); checks ok
+      [circuit:threat] circuit.inhibition.threat_components_ppm.history: 60000 -> None
+      [circuit:threat] circuit.inhibition.threat_ppm: 60000 -> 0
+      [circuit:competition] circuit.go_nogo.go_ppm: 209354 -> 213493
+      [circuit:competition] circuit.go_nogo.margin_ppm: 46065 -> 81409
+      ... 6 more changed fields
+  - acc_veto_off               same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - acc_edges_zero             same    -> ACCEPTED / sensory_only; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 209354 -> 214466
+      [circuit:competition] circuit.go_nogo.margin_ppm: 46065 -> 76930
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 163289 -> 137536
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 4 more changed fields
+  - go_pathway_x2              same    -> ACCEPTED / sensory_only; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 209354 -> 361019
+      [circuit:competition] circuit.go_nogo.margin_ppm: 46065 -> 201846
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 163289 -> 159173
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 4 more changed fields
+  - plasticity_reset           same    -> ACCEPTED / sensory_only; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 209354 -> 222473
+      [circuit:competition] circuit.go_nogo.margin_ppm: 46065 -> 59789
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 163289 -> 162684
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 4 more changed fields
+  - selection_swap             same    -> ACCEPTED / sensory_only; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 209354 -> 212419
+      [circuit:competition] circuit.go_nogo.margin_ppm: 46065 -> 49182
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 163289 -> 163237
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 4 more changed fields
+  - circuit_risk_gate_off      same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 1 (effective 0); checks ok
+  - risk_gate_off              same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 9 (effective 0); checks ok
+  - region_gate_off            same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 27 (effective 0); checks ok
+  - quality_force_quarantine   same    -> ACCEPTED / sensory_only; first divergent stage: quality; seam calls 1 (effective 0); checks ok
+      [quality] quality.verdict.reason: None -> 'intervention_forced_invalid'
+      [quality] quality.verdict.valid: True -> False
+  - selection_all_history      same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 0 (effective 0); checks ok
+  - elimination_rule_off       same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 0 (effective 0); checks ok
+
+### planted seed 1, stratum INHIBITED/threat_veto (first sampled decision)
+ENGINE COUNTERFACTUAL seq=2333 candidate=c0 token=0xa11ce00000000000000000000000000007100061 obs=3481 (observation index 3480)
+  baseline: INHIBITED / threat_veto (stage veto); A1 trace True, A1 post-state True, A2 source unchanged True, reverse order None
+  reference engine step:
+  [quality] enforced True, verdict valid, quarantined 0
+  [intake] obs_n 2785, token 0xa11ce00000000000000000000000000007100061 kind trade, token trades 13
+  [exits] 0 paper exit fill(s); [halts] 0; [entries] 0 composition decision/fill record(s)
+  [circuit] target decision INHIBITED/threat_veto; 3 other circuit decision(s) in the step
+  [generation] 0 tournament record(s); circuit gen 10, research gen 18
+  [ledger] head 8e78bdd647e15ce5 len 5569; [state] engine state e4169e05f382c809
+  reference decision trace:
+    DECISION seq=2333 candidate=c0 token=0xa11ce00000000000000000000000000007100061 obs=3481 -> INHIBITED (stage veto, reason threat_veto, action abstain)
+      why: INHIBITED: amygdala threat 816187 >= veto threshold 800000 (absolute veto). Threat components: full 500000, sniper 388650, history 300000.
+      signals: trades=13, age_blocks=58, buy_flow_short_bps=7340, trades_per_100b=13, grad_progress_bps=9000, impact_small_bps=4, sniper_bps=7773, whale_bps=2870, creator_self_buy_bps=2819, first_buyers_conc_bps=3313, creator_tier=serial, creator_prior_launches=4, creator_prior_win_bps=0
+      sensory channels fired (ppm): curve 192000, flow 511200, velocity 600000; sensory proposal 311760
+      attention: routed curve/flow/provenance (salience curve 900000, flow 685720, momentum 0, provenance 84570, votes 0), attention 556763 vs floor 120000
+      votes: absent (sensory-only decision)
+      memory: 5 episodes (own 5, baseline 0, neff 5000000 ppm), mean return -42459 ppm -> hippocampus drive 339672 (-)
+        episode 3 token 0xa11ce00000000000000000000000000007100002 dist 24248 ret -42537 ppm (own, weight 1000000)
+        episode 29 token 0xa11ce00000000000000000000000000007100034 dist 24662 ret -42402 ppm (own, weight 1000000)
+        episode 52 token 0xa11ce0000000000000000000000000000710005d dist 24763 ret -42402 ppm (own, weight 1000000)
+        episode 22 token 0xa11ce0000000000000000000000000000710001c dist 24910 ret -42389 ppm (own, weight 1000000)
+        episode 25 token 0xa11ce00000000000000000000000000007100020 dist 25295 ret -42566 ppm (own, weight 1000000)
+      threat (amygdala): 816187 vs veto 800000; components: full 500000, sniper 388650, history 300000, self_buy 140950
+      conflict (ACC): 34042 vs abstain 850000; cerebellum cost 338320; No-Go bias 100000
+      inputs to Go: amygdala>basal_ganglia_go -270881, basal_ganglia_nogo>basal_ganglia_go -170121, prefrontal>basal_ganglia_go +148835, hippocampus>basal_ganglia_go -135039, cerebellum>basal_ganglia_go -109147, thalamus>basal_ganglia_go +39280, basal_ganglia_go>basal_ganglia_go +19749, acc>basal_ganglia_go -11242
+      inputs to No-Go: amygdala>basal_ganglia_nogo +615212, basal_ganglia_go>basal_ganglia_nogo -29624, acc>basal_ganglia_nogo +14647
+      go/no-go: Go 98747, No-Go 567073, margin -468326 (required 40000, Go floor 80000); plan 311760 vs threshold 450000; 4 iterations (not converged)
+  - identity_repeat            same    -> INHIBITED / threat_veto; first divergent stage: none; seam calls 1 (effective 0); checks ok
+  - placebo_unread_genome_key  same    -> INHIBITED / threat_veto; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - attention_route_all        same    -> INHIBITED / threat_veto; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - attention_floor_off        same    -> INHIBITED / threat_veto; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - memory_ablate              same    -> INHIBITED / threat_veto; first divergent stage: circuit:memory; seam calls 1 (effective 1); checks ok
+      [circuit:memory] circuit.memory.episodes: [{'id': 3, 'token': '0xa11ce00000000000000000000000000007100002', '... -> []
+      [circuit:memory] circuit.memory.hippocampus_drive_ppm: 339672 -> 0
+      [circuit:memory] circuit.memory.mean_ret_ppm: -42459 -> 0
+      [circuit:memory] circuit.memory.n: 5 -> 0
+      ... 11 more changed fields
+  - nogo_gate_off              same    -> INHIBITED / threat_veto; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - nogo_bias_zero             same    -> INHIBITED / threat_veto; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 98747 -> 100616
+      [circuit:competition] circuit.go_nogo.margin_ppm: -468326 -> -362824
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 567073 -> 463440
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3... -> [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3...
+      ... 5 more changed fields
+  - threat_veto_off            CHANGED -> REJECTED / sensory_only:no_plan; first divergent stage: circuit:gate; seam calls 1 (effective 1); checks ok
+      why: REJECTED: plan 311760 below entry threshold 450000: not enough positive evidence (no inhibition was needed). [intervention: evaluate() gate(s) threat skipped, so a threshold comparison quoted above may not have been applied]
+      [circuit:gate] circuit.circuit_reason: 'threat_veto' -> 'sensory_only:no_plan'
+      [circuit:verdict] circuit.outcome: 'INHIBITED' -> 'REJECTED'
+      [circuit:verdict] circuit.reason: 'threat_veto' -> 'sensory_only:no_plan'
+      [circuit:verdict] circuit.stage: 'veto' -> 'threshold'
+      ... 3 more changed fields
+  - amygdala_clamp_all         CHANGED -> REJECTED / sensory_only:no_plan; first divergent stage: circuit:threat; seam calls 1 (effective 1); checks ok
+      why: REJECTED: plan 311760 below entry threshold 450000: not enough positive evidence (no inhibition was needed).
+      [circuit:threat] circuit.inhibition.threat_components_ppm.full: 500000 -> None
+      [circuit:threat] circuit.inhibition.threat_components_ppm.history: 300000 -> None
+      [circuit:threat] circuit.inhibition.threat_components_ppm.self_buy: 140950 -> None
+      [circuit:threat] circuit.inhibition.threat_components_ppm.sniper: 388650 -> None
+      ... 13 more changed fields
+  - amygdala_clamp_top         CHANGED -> REJECTED / sensory_only:no_plan; first divergent stage: circuit:threat; seam calls 1 (effective 1); checks ok
+      why: REJECTED: plan 311760 below entry threshold 450000: not enough positive evidence (no inhibition was needed).
+      [circuit:threat] circuit.inhibition.threat_components_ppm.full: 500000 -> None
+      [circuit:threat] circuit.inhibition.threat_ppm: 816187 -> 632374
+      [circuit:competition] circuit.go_nogo.go_ppm: 98747 -> 103466
+      [circuit:competition] circuit.go_nogo.margin_ppm: -468326 -> -364427
+      ... 10 more changed fields
+  - acc_veto_off               same    -> INHIBITED / threat_veto; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - acc_edges_zero             same    -> INHIBITED / threat_veto; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 98747 -> 99521
+      [circuit:competition] circuit.go_nogo.margin_ppm: -468326 -> -455676
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 567073 -> 555197
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3... -> [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3...
+      ... 4 more changed fields
+  - go_pathway_x2              same    -> INHIBITED / threat_veto; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 98747 -> 182993
+      [circuit:competition] circuit.go_nogo.margin_ppm: -468326 -> -375619
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 567073 -> 558612
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 4 more changed fields
+  - plasticity_reset           same    -> INHIBITED / threat_veto; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 98747 -> 147633
+      [circuit:competition] circuit.go_nogo.margin_ppm: -468326 -> -404131
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 567073 -> 551764
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3... -> [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3...
+      ... 4 more changed fields
+  - selection_swap             same    -> INHIBITED / threat_veto; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 98747 -> 126901
+      [circuit:competition] circuit.go_nogo.margin_ppm: -468326 -> -432809
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 567073 -> 559710
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3... -> [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3...
+      ... 4 more changed fields
+  - circuit_risk_gate_off      same    -> INHIBITED / threat_veto; first divergent stage: none; seam calls 0 (effective 0); checks ok
+  - risk_gate_off              same    -> INHIBITED / threat_veto; first divergent stage: none; seam calls 0 (effective 0); checks ok
+  - region_gate_off            same    -> INHIBITED / threat_veto; first divergent stage: entries; seam calls 45 (effective 18); checks ok
+      [entries] entries: [] -> [{'seq': 5569, 'type': 'decision', 'label': 'DETERMINISTIC_POLICY',...
+      [ledger] ledger.head: '8e78bdd647e15ce5a3f2a7caa28d7aa2966ebd5ba7f1730bfdc399feee5f7120' -> '242dc8ef47173fd35511b35a039e5cbe20df57bfd3fb3aaa2d54fd57db4d3b33'
+      [ledger] ledger.len: 5569 -> 5599
+      [state] state.engine_state_sha256: 'e4169e05f382c8094dd74cf368858313275f789e01707de4678267f41e1b7e4c' -> '5f0b3be2356b4570cf69f7910fa68aa0fe27c3c45f1a86ae2b6f37c09ee695a5'
+      ... 5 more changed fields
+  - quality_force_quarantine   CHANGED -> ABSENT / target decision not reached; first divergent stage: quality; seam calls 1 (effective 1); checks ok
+      [quality] quality.quarantined: 0 -> 1
+      [quality] quality.verdict.reason: None -> 'intervention_forced_invalid'
+      [quality] quality.verdict.valid: True -> False
+      [intake] intake.obs_n: 2785 -> 2784
+      ... 80 more changed fields
+  - selection_all_history      same    -> INHIBITED / threat_veto; first divergent stage: none; seam calls 0 (effective 0); checks ok
+  - elimination_rule_off       same    -> INHIBITED / threat_veto; first divergent stage: none; seam calls 0 (effective 0); checks ok
+
+### planted seed 1, stratum INHIBITED/nogo (first sampled decision)
+ENGINE COUNTERFACTUAL seq=1046 candidate=c3 token=0xa11ce00000000000000000000000000007100024 obs=1308 (observation index 1307)
+  baseline: INHIBITED / sensory_only:nogo (stage threshold); A1 trace True, A1 post-state True, A2 source unchanged True, reverse order None
+  reference engine step:
+  [quality] enforced False, verdict valid, quarantined 0
+  [intake] obs_n 1308, token 0xa11ce00000000000000000000000000007100024 kind trade, token trades 23
+  [exits] 0 paper exit fill(s); [halts] 0; [entries] 0 composition decision/fill record(s)
+  [circuit] target decision INHIBITED/sensory_only:nogo; 3 other circuit decision(s) in the step
+  [generation] 0 tournament record(s); circuit gen 5, research gen 9
+  [ledger] head ef39d26224ca92fd len 3008; [state] engine state 92ab877d8135e45d
+  reference decision trace:
+    DECISION seq=1046 candidate=c3 token=0xa11ce00000000000000000000000000007100024 obs=1308 -> INHIBITED (stage threshold, reason sensory_only:nogo, action abstain)
+      why: INHIBITED: Go/No-Go competition lost: margin 10501 (Go 188141 - No-Go 177640) < required 40000. Strongest inhibitory inputs to Go: hippocampus>basal_ganglia_go -129593, cerebellum>basal_ganglia_go -109799, acc>basal_ganglia_go -64596; threat 0, ACC 201211.
+      signals: trades=23, age_blocks=92, buy_flow_short_bps=8792, trades_per_100b=23, price_chg_20_bps=1417, grad_progress_bps=3650, impact_small_bps=4, sniper_bps=0, whale_bps=1808, creator_self_buy_bps=0, first_buyers_conc_bps=5316, creator_tier=new, creator_prior_launches=1, creator_prior_win_bps=0
+      sensory channels fired (ppm): curve 592000, flow 772560, momentum 425100, provenance 300000, velocity 600000; sensory proposal 585188
+      attention: routed flow/curve/momentum (salience curve 365000, flow 532320, momentum 283400, provenance 265800, votes 0), attention 393573 vs floor 120000
+      votes: absent (sensory-only decision)
+      memory: 5 episodes (own 5, baseline 0, neff 5000000 ppm), mean return -42400 ppm -> hippocampus drive 339200 (-)
+        episode 17 token 0xa11ce00000000000000000000000000007100010 dist 2655 ret -42440 ppm (own, weight 1000000)
+        episode 13 token 0xa11ce00000000000000000000000000007100005 dist 3267 ret -42321 ppm (own, weight 1000000)
+        episode 21 token 0xa11ce00000000000000000000000000007100017 dist 3335 ret -42287 ppm (own, weight 1000000)
+        episode 24 token 0xa11ce0000000000000000000000000000710001c dist 4654 ret -42389 ppm (own, weight 1000000)
+        episode 28 token 0xa11ce00000000000000000000000000007100020 dist 6509 ret -42566 ppm (own, weight 1000000)
+      threat (amygdala): 0 vs veto 800000; components: none
+      conflict (ACC): 201211 vs abstain 850000; cerebellum cost 334504; No-Go bias 100000
+      inputs to Go: prefrontal>basal_ganglia_go +276349, hippocampus>basal_ganglia_go -129593, cerebellum>basal_ganglia_go -109799, acc>basal_ganglia_go -64596, basal_ganglia_nogo>basal_ganglia_go -53292, basal_ganglia_go>basal_ganglia_go +37628, thalamus>basal_ganglia_go +25065, amygdala>basal_ganglia_go -4503
+      inputs to No-Go: acc>basal_ganglia_nogo +84717, basal_ganglia_go>basal_ganglia_nogo -56442, amygdala>basal_ganglia_nogo +10318
+      go/no-go: Go 188141, No-Go 177640, margin 10501 (required 40000, Go floor 80000); plan 585188 vs threshold 450000; 4 iterations (not converged)
+  - identity_repeat            same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 1 (effective 0); checks ok
+  - placebo_unread_genome_key  same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - attention_route_all        same    -> INHIBITED / sensory_only:nogo; first divergent stage: circuit:attention; seam calls 1 (effective 1); checks ok
+      [circuit:attention] circuit.signals.attention_ppm: 393573 -> 361630
+      [circuit:attention] circuit.signals.routed: ['flow', 'curve', 'momentum'] -> ['flow', 'curve', 'momentum', 'provenance']
+      [circuit:threat] circuit.inhibition.threat_components_ppm.history: None -> 60000
+      [circuit:threat] circuit.inhibition.threat_ppm: 0 -> 60000
+      ... 8 more changed fields
+  - attention_floor_off        same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - memory_ablate              CHANGED -> ACCEPTED / sensory_only; first divergent stage: circuit:memory; seam calls 1 (effective 1); checks ok
+      why: ACCEPTED: no absolute veto (threat 0 < veto 800000; ACC 31611 < 850000); plan 585188 >= threshold 450000; Go 216689 beat No-Go 124203 by 92486 >= required 40000 (Go floor 80000); paper risk gate passed, size 6547 micro (binding cap depth).
+      [circuit:memory] circuit.memory.episodes: [{'id': 17, 'token': '0xa11ce00000000000000000000000000007100010', ... -> []
+      [circuit:memory] circuit.memory.hippocampus_drive_ppm: 339200 -> 0
+      [circuit:memory] circuit.memory.mean_ret_ppm: -42400 -> 0
+      [circuit:memory] circuit.memory.n: 5 -> 0
+      ... 24 more changed fields
+  - nogo_gate_off              CHANGED -> ACCEPTED / sensory_only; first divergent stage: circuit:gate; seam calls 1 (effective 1); checks ok
+      why: ACCEPTED: no absolute veto (threat 0 < veto 800000; ACC 201211 < 850000); plan 585188 >= threshold 450000; Go 188141 beat No-Go 177640 by 10501 >= required 40000 (Go floor 80000); paper risk gate passed, size 6547 micro (binding cap depth). [intervention: evaluate() gate(s) margin skipped, so a threshold comparison quoted above may not have been applied]
+      [circuit:gate] circuit.circuit_reason: 'sensory_only:nogo' -> 'sensory_only'
+      [circuit:execution] circuit.execution.quote.binding_cap: None -> 'depth'
+      [circuit:execution] circuit.execution.quote.min_order_micro: None -> 100
+      [circuit:execution] circuit.execution.quote.ok: None -> True
+      ... 11 more changed fields
+  - nogo_bias_zero             CHANGED -> ACCEPTED / sensory_only; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      why: ACCEPTED: no absolute veto (threat 0 < veto 800000; ACC 201211 < 850000); plan 585188 >= threshold 450000; Go 192454 beat No-Go 75762 by 116692 >= required 40000 (Go floor 80000); paper risk gate passed, size 6547 micro (binding cap depth).
+      [circuit:competition] circuit.go_nogo.go_ppm: 188141 -> 192454
+      [circuit:competition] circuit.go_nogo.margin_ppm: 10501 -> 116692
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 177640 -> 75762
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 17 more changed fields
+  - threat_veto_off            same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - amygdala_clamp_all         same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - amygdala_clamp_top         same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - acc_veto_off               same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - acc_edges_zero             CHANGED -> ACCEPTED / sensory_only; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      why: ACCEPTED: no absolute veto (threat 0 < veto 800000; ACC 201211 < 850000); plan 585188 >= threshold 450000; Go 198873 beat No-Go 114078 by 84795 >= required 40000 (Go floor 80000); paper risk gate passed, size 6547 micro (binding cap depth).
+      [circuit:competition] circuit.go_nogo.go_ppm: 188141 -> 198873
+      [circuit:competition] circuit.go_nogo.margin_ppm: 10501 -> 84795
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 177640 -> 114078
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 16 more changed fields
+  - go_pathway_x2              CHANGED -> ACCEPTED / sensory_only; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      why: ACCEPTED: no absolute veto (threat 0 < veto 800000; ACC 201211 < 850000); plan 585188 >= threshold 450000; Go 347299 beat No-Go 173088 by 174211 >= required 40000 (Go floor 80000); paper risk gate passed, size 6547 micro (binding cap depth).
+      [circuit:competition] circuit.go_nogo.go_ppm: 188141 -> 347299
+      [circuit:competition] circuit.go_nogo.margin_ppm: 10501 -> 174211
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 177640 -> 173088
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 16 more changed fields
+  - plasticity_reset           CHANGED -> ACCEPTED / sensory_only; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      why: ACCEPTED: no absolute veto (threat 0 < veto 800000; ACC 201211 < 850000); plan 585188 >= threshold 450000; Go 248701 beat No-Go 173064 by 75637 >= required 40000 (Go floor 80000); paper risk gate passed, size 6547 micro (binding cap depth).
+      [circuit:competition] circuit.go_nogo.go_ppm: 188141 -> 248701
+      [circuit:competition] circuit.go_nogo.margin_ppm: 10501 -> 75637
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 177640 -> 173064
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 16 more changed fields
+  - selection_swap             same    -> INHIBITED / sensory_only:nogo; first divergent stage: circuit:attention; seam calls 1 (effective 1); checks ok
+      [circuit:attention] circuit.signals.attention_ppm: 393573 -> 361630
+      [circuit:attention] circuit.signals.routed: ['flow', 'curve', 'momentum'] -> ['flow', 'curve', 'momentum', 'provenance']
+      [circuit:threat] circuit.inhibition.threat_components_ppm.history: None -> 60000
+      [circuit:threat] circuit.inhibition.threat_ppm: 0 -> 60000
+      ... 8 more changed fields
+  - circuit_risk_gate_off      same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 0 (effective 0); checks ok
+  - risk_gate_off              same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 0 (effective 0); checks ok
+  - region_gate_off            same    -> INHIBITED / sensory_only:nogo; first divergent stage: entries; seam calls 27 (effective 9); checks ok
+      [entries] entries: [] -> [{'seq': 3008, 'type': 'decision', 'label': 'DETERMINISTIC_POLICY',...
+      [ledger] ledger.head: 'ef39d26224ca92fd43d96873f033898390bc817a5c6fe40748f5b407b2711c9f' -> '44aa2bc266036edd5867982c4bc70e2c40522982ddd2ff6446ca732d036a1955'
+      [ledger] ledger.len: 3008 -> 3026
+      [state] state.engine_state_sha256: '92ab877d8135e45d2240541cf243e213610d7b13c33d17f15f0422e37945b39a' -> '324d9be368b3daf8317652e9513b88c756f2e50bcba5b5a95be9bc963cc6a4ef'
+      ... 5 more changed fields
+  - quality_force_quarantine   same    -> INHIBITED / sensory_only:nogo; first divergent stage: quality; seam calls 1 (effective 0); checks ok
+      [quality] quality.verdict.reason: None -> 'intervention_forced_invalid'
+      [quality] quality.verdict.valid: True -> False
+  - selection_all_history      same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 0 (effective 0); checks ok
+  - elimination_rule_off       same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 0 (effective 0); checks ok
+
+### planted seed 1, stratum REJECTED (first sampled decision)
+ENGINE COUNTERFACTUAL seq=447 candidate=c1 token=0xa11ce0000000000000000000000000000710000d obs=619 (observation index 618)
+  baseline: REJECTED / sensory_only:no_plan (stage threshold); A1 trace True, A1 post-state True, A2 source unchanged True, reverse order None
+  reference engine step:
+  [quality] enforced False, verdict valid, quarantined 0
+  [intake] obs_n 619, token 0xa11ce0000000000000000000000000000710000d kind trade, token trades 38
+  [exits] 1 paper exit fill(s); [halts] 0; [entries] 0 composition decision/fill record(s)
+  [circuit] target decision REJECTED/sensory_only:no_plan; 3 other circuit decision(s) in the step
+  [generation] 0 tournament record(s); circuit gen 3, research gen 4
+  [ledger] head 477d122fe67f9b4d len 1899; [state] engine state c71e52560004d723
+  reference decision trace:
+    DECISION seq=447 candidate=c1 token=0xa11ce0000000000000000000000000000710000d obs=619 -> REJECTED (stage threshold, reason sensory_only:no_plan, action abstain)
+      why: REJECTED: plan 238400 below entry threshold 450000: not enough positive evidence (no inhibition was needed).
+      signals: trades=38, age_blocks=186, buy_flow_short_bps=1290, trades_per_100b=21, price_chg_20_bps=-2275, grad_progress_bps=1160, impact_small_bps=4, sniper_bps=7198, whale_bps=2560, creator_self_buy_bps=2560, first_buyers_conc_bps=3099, creator_tier=new, creator_prior_launches=0
+      sensory channels fired (ppm): curve 592000, velocity 600000; sensory proposal 238400
+      attention: routed flow/momentum/provenance/curve (salience curve 116000, flow 810320, momentum 455000, provenance 276800, votes 0), attention 414530 vs floor 120000
+      votes: absent (sensory-only decision)
+      memory: 0 episodes (own 0, baseline 0, neff 0 ppm), mean return 0 ppm -> hippocampus drive 0 (+)
+      threat (amygdala): 475323 vs veto 800000; components: sniper 359900, self_buy 128000, history 60000
+      conflict (ACC): 25057 vs abstain 850000; cerebellum cost 331688; No-Go bias 100000
+      inputs to Go: amygdala>basal_ganglia_go -154930, prefrontal>basal_ganglia_go +133866, basal_ganglia_nogo>basal_ganglia_go -111462, cerebellum>basal_ganglia_go -93534, thalamus>basal_ganglia_go +51422, basal_ganglia_go>basal_ganglia_go +23509, acc>basal_ganglia_go -7645, hippocampus>basal_ganglia_go +0
+      inputs to No-Go: amygdala>basal_ganglia_nogo +356765, basal_ganglia_go>basal_ganglia_nogo -35264, acc>basal_ganglia_nogo +10150
+      go/no-go: Go 117547, No-Go 371541, margin -253994 (required 40000, Go floor 80000); plan 238400 vs threshold 450000; 4 iterations (not converged)
+  - identity_repeat            same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 1 (effective 0); checks ok
+  - placebo_unread_genome_key  same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - attention_route_all        same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - attention_floor_off        same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - memory_ablate              same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - nogo_gate_off              same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - nogo_bias_zero             same    -> REJECTED / sensory_only:no_plan; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 117547 -> 120276
+      [circuit:competition] circuit.go_nogo.margin_ppm: -253994 -> -148067
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 371541 -> 268343
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3... -> [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3...
+      ... 5 more changed fields
+  - threat_veto_off            same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - amygdala_clamp_all         same    -> REJECTED / sensory_only:no_plan; first divergent stage: circuit:threat; seam calls 1 (effective 1); checks ok
+      [circuit:threat] circuit.inhibition.threat_components_ppm.history: 60000 -> None
+      [circuit:threat] circuit.inhibition.threat_components_ppm.self_buy: 128000 -> None
+      [circuit:threat] circuit.inhibition.threat_components_ppm.sniper: 359900 -> None
+      [circuit:threat] circuit.inhibition.threat_ppm: 475323 -> 0
+      ... 8 more changed fields
+  - amygdala_clamp_top         same    -> REJECTED / sensory_only:no_plan; first divergent stage: circuit:threat; seam calls 1 (effective 1); checks ok
+      [circuit:threat] circuit.inhibition.threat_components_ppm.sniper: 359900 -> None
+      [circuit:threat] circuit.inhibition.threat_ppm: 475323 -> 180320
+      [circuit:competition] circuit.go_nogo.go_ppm: 117547 -> 128841
+      [circuit:competition] circuit.go_nogo.margin_ppm: -253994 -> -86024
+      ... 6 more changed fields
+  - acc_veto_off               same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - acc_edges_zero             same    -> REJECTED / sensory_only:no_plan; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 117547 -> 118310
+      [circuit:competition] circuit.go_nogo.margin_ppm: -253994 -> -245036
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 371541 -> 363346
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3... -> [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3...
+      ... 4 more changed fields
+  - go_pathway_x2              same    -> REJECTED / sensory_only:no_plan; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 117547 -> 220541
+      [circuit:competition] circuit.go_nogo.margin_ppm: -253994 -> -144221
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 371541 -> 364762
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 4 more changed fields
+  - plasticity_reset           same    -> REJECTED / sensory_only:no_plan; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 117547 -> 133739
+      [circuit:competition] circuit.go_nogo.margin_ppm: -253994 -> -233935
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 371541 -> 367674
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3... -> [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3...
+      ... 4 more changed fields
+  - selection_swap             same    -> REJECTED / sensory_only:no_plan; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 117547 -> 119765
+      [circuit:competition] circuit.go_nogo.margin_ppm: -253994 -> -251519
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 371541 -> 371284
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3... -> [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3...
+      ... 4 more changed fields
+  - circuit_risk_gate_off      same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 0 (effective 0); checks ok
+  - risk_gate_off              same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 0 (effective 0); checks ok
+  - region_gate_off            same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 0 (effective 0); checks ok
+  - quality_force_quarantine   same    -> REJECTED / sensory_only:no_plan; first divergent stage: quality; seam calls 1 (effective 0); checks ok
+      [quality] quality.verdict.reason: None -> 'intervention_forced_invalid'
+      [quality] quality.verdict.valid: True -> False
+  - selection_all_history      same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 0 (effective 0); checks ok
+  - elimination_rule_off       same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 0 (effective 0); checks ok
+
+### null seed 1, stratum ACCEPTED (first sampled decision)
+ENGINE COUNTERFACTUAL seq=480 candidate=c2 token=0xa11ce0000000000000000000000000000710000e obs=687 (observation index 686)
+  baseline: ACCEPTED / sensory_only (stage enter); A1 trace True, A1 post-state True, A2 source unchanged True, reverse order True
+  reference engine step:
+  [quality] enforced False, verdict INVALID (vtoken_above_supply), quarantined 0
+  [intake] obs_n 687, token 0xa11ce0000000000000000000000000000710000e kind trade, token trades 33
+  [exits] 0 paper exit fill(s); [halts] 0; [entries] 0 composition decision/fill record(s)
+  [circuit] target decision ACCEPTED/sensory_only; 3 other circuit decision(s) in the step
+  [generation] 0 tournament record(s); circuit gen 1, research gen 4
+  [ledger] head dbe51edfbc19ebea len 2171; [state] engine state 6b3eabb90db79f98
+  reference decision trace:
+    DECISION seq=480 candidate=c2 token=0xa11ce0000000000000000000000000000710000e obs=687 -> ACCEPTED (stage enter, reason sensory_only, action enter)
+      why: ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 84934 < 850000); plan 455864 >= threshold 450000; Go 204945 beat No-Go 161247 by 43698 >= required 40000 (Go floor 80000); paper risk gate passed, size 5989 micro (binding cap depth).
+      signals: trades=33, age_blocks=219, buy_flow_short_bps=8626, trades_per_100b=14, price_chg_20_bps=751, grad_progress_bps=0, impact_small_bps=5, sniper_bps=0, whale_bps=1542, creator_self_buy_bps=0, first_buyers_conc_bps=3132, creator_tier=new, creator_prior_launches=0
+      sensory channels fired (ppm): curve 190000, flow 742680, momentum 225300, provenance 300000, velocity 600000; sensory proposal 455864
+      attention: routed flow/provenance/momentum (salience curve 0, flow 341680, momentum 150200, provenance 200000, votes 0), attention 230626 vs floor 120000
+      votes: absent (sensory-only decision)
+      memory: 2 episodes (own 2, baseline 0, neff 2000000 ppm), mean return -42620 ppm -> hippocampus drive 136384 (-)
+        episode 4 token 0xa11ce00000000000000000000000000007100003 dist 7820 ret -42434 ppm (own, weight 1000000)
+        episode 7 token 0xa11ce0000000000000000000000000000710000c dist 18011 ret -42806 ppm (own, weight 1000000)
+      threat (amygdala): 60000 vs veto 800000; components: history 60000
+      conflict (ACC): 84934 vs abstain 850000; cerebellum cost 329144; No-Go bias 100000
+      inputs to Go: prefrontal>basal_ganglia_go +267445, cerebellum>basal_ganglia_go -87768, basal_ganglia_nogo>basal_ganglia_go -48374, hippocampus>basal_ganglia_go -47734, basal_ganglia_go>basal_ganglia_go +40989, thalamus>basal_ganglia_go +31459, acc>basal_ganglia_go -25501, amygdala>basal_ganglia_go -22149
+      inputs to No-Go: basal_ganglia_go>basal_ganglia_nogo -61483, amygdala>basal_ganglia_nogo +51226, acc>basal_ganglia_nogo +33994
+      go/no-go: Go 204945, No-Go 161247, margin 43698 (required 40000, Go floor 80000); plan 455864 vs threshold 450000; 4 iterations (not converged)
+      execution: {'binding_cap': 'depth', 'min_order_micro': 100, 'ok': True, 'size_micro': 5989, 'vq': 39930000000000000000, 'vt': 1001753067868770348109191098}
+  - identity_repeat            same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 1 (effective 0); checks ok
+  - placebo_unread_genome_key  same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - attention_route_all        same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - attention_floor_off        same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - memory_ablate              same    -> ACCEPTED / sensory_only; first divergent stage: circuit:memory; seam calls 1 (effective 1); checks ok
+      [circuit:memory] circuit.memory.episodes: [{'id': 4, 'token': '0xa11ce00000000000000000000000000007100003', '... -> []
+      [circuit:memory] circuit.memory.hippocampus_drive_ppm: 136384 -> 0
+      [circuit:memory] circuit.memory.mean_ret_ppm: -42620 -> 0
+      [circuit:memory] circuit.memory.n: 2 -> 0
+      ... 12 more changed fields
+  - nogo_gate_off              same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - nogo_bias_zero             same    -> ACCEPTED / sensory_only; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 204945 -> 210161
+      [circuit:competition] circuit.go_nogo.margin_ppm: 43698 -> 150439
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 161247 -> 59722
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 5 more changed fields
+  - threat_veto_off            same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - amygdala_clamp_all         same    -> ACCEPTED / sensory_only; first divergent stage: circuit:threat; seam calls 1 (effective 1); checks ok
+      [circuit:threat] circuit.inhibition.threat_components_ppm.history: 60000 -> None
+      [circuit:threat] circuit.inhibition.threat_ppm: 60000 -> 0
+      [circuit:competition] circuit.go_nogo.go_ppm: 204945 -> 209012
+      [circuit:competition] circuit.go_nogo.margin_ppm: 43698 -> 79023
+      ... 6 more changed fields
+  - amygdala_clamp_top         same    -> ACCEPTED / sensory_only; first divergent stage: circuit:threat; seam calls 1 (effective 1); checks ok
+      [circuit:threat] circuit.inhibition.threat_components_ppm.history: 60000 -> None
+      [circuit:threat] circuit.inhibition.threat_ppm: 60000 -> 0
+      [circuit:competition] circuit.go_nogo.go_ppm: 204945 -> 209012
+      [circuit:competition] circuit.go_nogo.margin_ppm: 43698 -> 79023
+      ... 6 more changed fields
+  - acc_veto_off               same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - acc_edges_zero             same    -> ACCEPTED / sensory_only; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 204945 -> 209910
+      [circuit:competition] circuit.go_nogo.margin_ppm: 43698 -> 74186
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 161247 -> 135724
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 4 more changed fields
+  - go_pathway_x2              same    -> ACCEPTED / sensory_only; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 204945 -> 352463
+      [circuit:competition] circuit.go_nogo.margin_ppm: 43698 -> 195212
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 161247 -> 157251
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 4 more changed fields
+  - plasticity_reset           same    -> ACCEPTED / sensory_only; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 204945 -> 216566
+      [circuit:competition] circuit.go_nogo.margin_ppm: 43698 -> 55925
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 161247 -> 160641
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 4 more changed fields
+  - selection_swap             CHANGED -> INHIBITED / sensory_only:nogo; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      why: INHIBITED: Go/No-Go competition lost: margin 36826 (Go 198484 - No-Go 161658) < required 40000. Strongest inhibitory inputs to Go: cerebellum>basal_ganglia_go -91017, basal_ganglia_nogo>basal_ganglia_go -48497, hippocampus>basal_ganglia_go -48296; threat 60000, ACC 84934.
+      [circuit:competition] circuit.go_nogo.go_ppm: 204945 -> 198484
+      [circuit:competition] circuit.go_nogo.margin_ppm: 43698 -> 36826
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 161247 -> 161658
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 16 more changed fields
+  - circuit_risk_gate_off      same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 1 (effective 0); checks ok
+  - risk_gate_off              same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 0 (effective 0); checks ok
+  - region_gate_off            same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 0 (effective 0); checks ok
+  - quality_force_quarantine   same    -> ACCEPTED / sensory_only; first divergent stage: quality; seam calls 1 (effective 0); checks ok
+      [quality] quality.verdict.reason: 'vtoken_above_supply' -> 'intervention_forced_invalid'
+  - selection_all_history      same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 0 (effective 0); checks ok
+  - elimination_rule_off       same    -> ACCEPTED / sensory_only; first divergent stage: none; seam calls 0 (effective 0); checks ok
+
+### null seed 1, stratum INHIBITED/nogo (first sampled decision)
+ENGINE COUNTERFACTUAL seq=1331 candidate=c1 token=0xa11ce00000000000000000000000000007100028 obs=1652 (observation index 1651)
+  baseline: INHIBITED / sensory_only:nogo (stage threshold); A1 trace True, A1 post-state True, A2 source unchanged True, reverse order None
+  reference engine step:
+  [quality] enforced False, verdict valid, quarantined 0
+  [intake] obs_n 1652, token 0xa11ce00000000000000000000000000007100028 kind trade, token trades 33
+  [exits] 0 paper exit fill(s); [halts] 0; [entries] 4 composition decision/fill record(s)
+  [circuit] target decision INHIBITED/sensory_only:nogo; 2 other circuit decision(s) in the step
+  [generation] 0 tournament record(s); circuit gen 2, research gen 9
+  [ledger] head 48800d54bfbc05d5 len 3712; [state] engine state 7b4cb7e6bddc856e
+  reference decision trace:
+    DECISION seq=1331 candidate=c1 token=0xa11ce00000000000000000000000000007100028 obs=1652 -> INHIBITED (stage threshold, reason sensory_only:nogo, action abstain)
+      why: INHIBITED: Go/No-Go competition lost: margin 12131 (Go 200697 - No-Go 188566) < required 40000. Strongest inhibitory inputs to Go: hippocampus>basal_ganglia_go -105351, cerebellum>basal_ganglia_go -94106, basal_ganglia_nogo>basal_ganglia_go -56569; threat 60000, ACC 172909.
+      signals: trades=33, age_blocks=241, buy_flow_short_bps=8371, trades_per_100b=12, price_chg_20_bps=492, grad_progress_bps=4610, impact_small_bps=4, sniper_bps=0, whale_bps=1081, creator_self_buy_bps=0, first_buyers_conc_bps=4065, creator_tier=new, creator_prior_launches=1, creator_prior_win_bps=0
+      sensory channels fired (ppm): curve 592000, flow 696780, momentum 147600, provenance 300000, velocity 600000; sensory proposal 506954
+      attention: routed curve/flow/provenance/momentum (salience curve 461000, flow 283240, momentum 98400, provenance 203250, votes 0), attention 261472 vs floor 120000
+      votes: absent (sensory-only decision)
+      memory: 4 episodes (own 4, baseline 0, neff 4000000 ppm), mean return -45882 ppm -> hippocampus drive 293644 (-)
+        episode 11 token 0xa11ce0000000000000000000000000000710000e dist 6547 ret -42688 ppm (own, weight 1000000)
+        episode 9 token 0xa11ce00000000000000000000000000007100012 dist 7921 ret -42734 ppm (own, weight 1000000)
+        episode 6 token 0xa11ce00000000000000000000000000007100003 dist 9574 ret -55436 ppm (own, weight 1000000)
+        episode 3 token 0xa11ce00000000000000000000000000007100005 dist 12939 ret -42670 ppm (own, weight 1000000)
+      threat (amygdala): 60000 vs veto 800000; components: history 60000
+      conflict (ACC): 172909 vs abstain 850000; cerebellum cost 331992; No-Go bias 100000
+      inputs to Go: prefrontal>basal_ganglia_go +282595, hippocampus>basal_ganglia_go -105351, cerebellum>basal_ganglia_go -94106, basal_ganglia_nogo>basal_ganglia_go -56569, acc>basal_ganglia_go -52855, basal_ganglia_go>basal_ganglia_go +40139, thalamus>basal_ganglia_go +32042, amygdala>basal_ganglia_go -22997
+      inputs to No-Go: acc>basal_ganglia_nogo +70146, basal_ganglia_go>basal_ganglia_nogo -60209, amygdala>basal_ganglia_nogo +52922
+      go/no-go: Go 200697, No-Go 188566, margin 12131 (required 40000, Go floor 80000); plan 506954 vs threshold 450000; 4 iterations (not converged)
+  - identity_repeat            same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 1 (effective 0); checks ok
+  - placebo_unread_genome_key  same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - attention_route_all        same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - attention_floor_off        same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - memory_ablate              CHANGED -> ACCEPTED / sensory_only; first divergent stage: circuit:memory; seam calls 1 (effective 1); checks ok
+      why: ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 26087 < 850000); plan 506954 >= threshold 450000; Go 225859 beat No-Go 143927 by 81932 >= required 40000 (Go floor 80000); paper risk gate passed, size 6691 micro (binding cap depth).
+      [circuit:memory] circuit.memory.episodes: [{'id': 11, 'token': '0xa11ce0000000000000000000000000000710000e', ... -> []
+      [circuit:memory] circuit.memory.hippocampus_drive_ppm: 293644 -> 0
+      [circuit:memory] circuit.memory.mean_ret_ppm: -45882 -> 0
+      [circuit:memory] circuit.memory.n: 4 -> 0
+      ... 24 more changed fields
+  - nogo_gate_off              CHANGED -> ACCEPTED / sensory_only; first divergent stage: circuit:gate; seam calls 1 (effective 1); checks ok
+      why: ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 172909 < 850000); plan 506954 >= threshold 450000; Go 200697 beat No-Go 188566 by 12131 >= required 40000 (Go floor 80000); paper risk gate passed, size 6691 micro (binding cap depth). [intervention: evaluate() gate(s) margin skipped, so a threshold comparison quoted above may not have been applied]
+      [circuit:gate] circuit.circuit_reason: 'sensory_only:nogo' -> 'sensory_only'
+      [circuit:execution] circuit.execution.quote.binding_cap: None -> 'depth'
+      [circuit:execution] circuit.execution.quote.min_order_micro: None -> 100
+      [circuit:execution] circuit.execution.quote.ok: None -> True
+      ... 11 more changed fields
+  - nogo_bias_zero             CHANGED -> ACCEPTED / sensory_only; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      why: ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 172909 < 850000); plan 506954 >= threshold 450000; Go 205456 beat No-Go 86884 by 118572 >= required 40000 (Go floor 80000); paper risk gate passed, size 6691 micro (binding cap depth).
+      [circuit:competition] circuit.go_nogo.go_ppm: 200697 -> 205456
+      [circuit:competition] circuit.go_nogo.margin_ppm: 12131 -> 118572
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 188566 -> 86884
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 17 more changed fields
+  - threat_veto_off            same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - amygdala_clamp_all         CHANGED -> ACCEPTED / sensory_only; first divergent stage: circuit:threat; seam calls 1 (effective 1); checks ok
+      why: ACCEPTED: no absolute veto (threat 0 < veto 800000; ACC 172909 < 850000); plan 506954 >= threshold 450000; Go 204437 beat No-Go 157135 by 47302 >= required 40000 (Go floor 80000); paper risk gate passed, size 6691 micro (binding cap depth).
+      [circuit:threat] circuit.inhibition.threat_components_ppm.history: 60000 -> None
+      [circuit:threat] circuit.inhibition.threat_ppm: 60000 -> 0
+      [circuit:competition] circuit.go_nogo.go_ppm: 200697 -> 204437
+      [circuit:competition] circuit.go_nogo.margin_ppm: 12131 -> 47302
+      ... 18 more changed fields
+  - amygdala_clamp_top         CHANGED -> ACCEPTED / sensory_only; first divergent stage: circuit:threat; seam calls 1 (effective 1); checks ok
+      why: ACCEPTED: no absolute veto (threat 0 < veto 800000; ACC 172909 < 850000); plan 506954 >= threshold 450000; Go 204437 beat No-Go 157135 by 47302 >= required 40000 (Go floor 80000); paper risk gate passed, size 6691 micro (binding cap depth).
+      [circuit:threat] circuit.inhibition.threat_components_ppm.history: 60000 -> None
+      [circuit:threat] circuit.inhibition.threat_ppm: 60000 -> 0
+      [circuit:competition] circuit.go_nogo.go_ppm: 200697 -> 204437
+      [circuit:competition] circuit.go_nogo.margin_ppm: 12131 -> 47302
+      ... 18 more changed fields
+  - acc_veto_off               same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - acc_edges_zero             CHANGED -> ACCEPTED / sensory_only; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      why: ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 172909 < 850000); plan 506954 >= threshold 450000; Go 210306 beat No-Go 136012 by 74294 >= required 40000 (Go floor 80000); paper risk gate passed, size 6691 micro (binding cap depth).
+      [circuit:competition] circuit.go_nogo.go_ppm: 200697 -> 210306
+      [circuit:competition] circuit.go_nogo.margin_ppm: 12131 -> 74294
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 188566 -> 136012
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 16 more changed fields
+  - go_pathway_x2              CHANGED -> ACCEPTED / sensory_only; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      why: ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 172909 < 850000); plan 506954 >= threshold 450000; Go 347737 beat No-Go 183902 by 163835 >= required 40000 (Go floor 80000); paper risk gate passed, size 6691 micro (binding cap depth).
+      [circuit:competition] circuit.go_nogo.go_ppm: 200697 -> 347737
+      [circuit:competition] circuit.go_nogo.margin_ppm: 12131 -> 163835
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 188566 -> 183902
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 16 more changed fields
+  - plasticity_reset           same    -> INHIBITED / sensory_only:nogo; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 200697 -> 225484
+      [circuit:competition] circuit.go_nogo.margin_ppm: 12131 -> 38892
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 188566 -> 186592
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 4 more changed fields
+  - selection_swap             same    -> INHIBITED / sensory_only:nogo; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 200697 -> 200848
+      [circuit:competition] circuit.go_nogo.margin_ppm: 12131 -> 12249
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 188566 -> 188599
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 4 more changed fields
+  - circuit_risk_gate_off      same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 0 (effective 0); checks ok
+  - risk_gate_off              same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 2 (effective 0); checks ok
+  - region_gate_off            same    -> INHIBITED / sensory_only:nogo; first divergent stage: entries; seam calls 33 (effective 9); checks ok
+      [entries] entries: [{'seq': 3708, 'type': 'decision', 'label': 'DETERMINISTIC_POLICY',... -> [{'seq': 3708, 'type': 'decision', 'label': 'DETERMINISTIC_POLICY',...
+      [ledger] ledger.head: '48800d54bfbc05d589846883e2fc8ddf7607613de51158503224cca5da2cc1fb' -> '2c2ef5936c5d4c572c6320c86c13df1e5f256dc517684ef673c93dea3f3d8c6a'
+      [ledger] ledger.len: 3712 -> 3730
+      [state] state.engine_state_sha256: '7b4cb7e6bddc856e3a31280cb9614a9fda72f2657d3309587f1cf92bc770a82e' -> '4b88ffb6eb7b2232e49cd218f58ae19d5669f77c563b00fc2fdef32b9d068952'
+      ... 5 more changed fields
+  - quality_force_quarantine   same    -> INHIBITED / sensory_only:nogo; first divergent stage: quality; seam calls 1 (effective 0); checks ok
+      [quality] quality.verdict.reason: None -> 'intervention_forced_invalid'
+      [quality] quality.verdict.valid: True -> False
+  - selection_all_history      same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 0 (effective 0); checks ok
+  - elimination_rule_off       same    -> INHIBITED / sensory_only:nogo; first divergent stage: none; seam calls 0 (effective 0); checks ok
+
+### null seed 1, stratum REJECTED (first sampled decision)
+ENGINE COUNTERFACTUAL seq=555 candidate=c0 token=0xa11ce00000000000000000000000000007100013 obs=772 (observation index 771)
+  baseline: REJECTED / sensory_only:no_plan (stage threshold); A1 trace True, A1 post-state True, A2 source unchanged True, reverse order None
+  reference engine step:
+  [quality] enforced False, verdict INVALID (vtoken_above_supply), quarantined 0
+  [intake] obs_n 772, token 0xa11ce00000000000000000000000000007100013 kind trade, token trades 23
+  [exits] 4 paper exit fill(s); [halts] 0; [entries] 0 composition decision/fill record(s)
+  [circuit] target decision REJECTED/sensory_only:no_plan; 3 other circuit decision(s) in the step
+  [generation] 1 tournament record(s); circuit gen 2, research gen 5
+  [ledger] head 96d208d5d14d64be len 2265; [state] engine state de7b56024d812df9
+  reference decision trace:
+    DECISION seq=555 candidate=c0 token=0xa11ce00000000000000000000000000007100013 obs=772 -> REJECTED (stage threshold, reason sensory_only:no_plan, action abstain)
+      why: REJECTED: plan 198560 below entry threshold 450000: not enough positive evidence (no inhibition was needed).
+      signals: trades=23, age_blocks=166, buy_flow_short_bps=4690, trades_per_100b=14, price_chg_20_bps=5, grad_progress_bps=0, impact_small_bps=5, sniper_bps=0, whale_bps=1621, creator_self_buy_bps=0, first_buyers_conc_bps=3353, creator_tier=new, creator_prior_launches=0
+      sensory channels fired (ppm): curve 190000, flow 34200, momentum 1500, provenance 300000, velocity 600000; sensory proposal 198560
+      attention: routed flow/provenance/momentum (salience curve 0, flow 344840, momentum 1000, provenance 200000, votes 0), attention 181946 vs floor 120000
+      votes: absent (sensory-only decision)
+      memory: 4 episodes (own 4, baseline 0, neff 4000000 ppm), mean return -45837 ppm -> hippocampus drive 293356 (-)
+        episode 10 token 0xa11ce0000000000000000000000000000710000e dist 9317 ret -42688 ppm (own, weight 1000000)
+        episode 5 token 0xa11ce00000000000000000000000000007100003 dist 14247 ret -55436 ppm (own, weight 1000000)
+        episode 2 token 0xa11ce00000000000000000000000000007100005 dist 16056 ret -42670 ppm (own, weight 1000000)
+        episode 1 token 0xa11ce00000000000000000000000000007100002 dist 20280 ret -42557 ppm (own, weight 1000000)
+      threat (amygdala): 60000 vs veto 800000; components: history 60000
+      conflict (ACC): 26755 vs abstain 850000; cerebellum cost 332600; No-Go bias 100000
+      inputs to Go: prefrontal>basal_ganglia_go +111009, hippocampus>basal_ganglia_go -105395, cerebellum>basal_ganglia_go -94350, basal_ganglia_nogo>basal_ganglia_go -44083, thalamus>basal_ganglia_go +22602, amygdala>basal_ganglia_go -21981, basal_ganglia_go>basal_ganglia_go +18118, acc>basal_ganglia_go -8185
+      inputs to No-Go: amygdala>basal_ganglia_nogo +50580, basal_ganglia_go>basal_ganglia_nogo -27177, acc>basal_ganglia_nogo +10861
+      go/no-go: Go 90593, No-Go 146944, margin -56351 (required 40000, Go floor 80000); plan 198560 vs threshold 450000; 4 iterations (not converged)
+  - identity_repeat            same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 1 (effective 0); checks ok
+  - placebo_unread_genome_key  same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - attention_route_all        same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - attention_floor_off        same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - memory_ablate              same    -> REJECTED / sensory_only:no_plan; first divergent stage: circuit:memory; seam calls 1 (effective 1); checks ok
+      [circuit:memory] circuit.memory.episodes: [{'id': 10, 'token': '0xa11ce0000000000000000000000000000710000e', ... -> []
+      [circuit:memory] circuit.memory.hippocampus_drive_ppm: 293356 -> 0
+      [circuit:memory] circuit.memory.mean_ret_ppm: -45837 -> 0
+      [circuit:memory] circuit.memory.n: 4 -> 0
+      ... 11 more changed fields
+  - nogo_gate_off              same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - nogo_bias_zero             same    -> REJECTED / sensory_only:no_plan; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 90593 -> 92824
+      [circuit:competition] circuit.go_nogo.margin_ppm: -56351 -> 49481
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 146944 -> 43343
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 5 more changed fields
+  - threat_veto_off            same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - amygdala_clamp_all         same    -> REJECTED / sensory_only:no_plan; first divergent stage: circuit:threat; seam calls 1 (effective 1); checks ok
+      [circuit:threat] circuit.inhibition.threat_components_ppm.history: 60000 -> None
+      [circuit:threat] circuit.inhibition.threat_ppm: 60000 -> 0
+      [circuit:competition] circuit.go_nogo.go_ppm: 90593 -> 92335
+      [circuit:competition] circuit.go_nogo.margin_ppm: -56351 -> -22607
+      ... 6 more changed fields
+  - amygdala_clamp_top         same    -> REJECTED / sensory_only:no_plan; first divergent stage: circuit:threat; seam calls 1 (effective 1); checks ok
+      [circuit:threat] circuit.inhibition.threat_components_ppm.history: 60000 -> None
+      [circuit:threat] circuit.inhibition.threat_ppm: 60000 -> 0
+      [circuit:competition] circuit.go_nogo.go_ppm: 90593 -> 92335
+      [circuit:competition] circuit.go_nogo.margin_ppm: -56351 -> -22607
+      ... 6 more changed fields
+  - acc_veto_off               same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 1 (effective 1); checks ok
+  - acc_edges_zero             same    -> REJECTED / sensory_only:no_plan; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 90593 -> 91262
+      [circuit:competition] circuit.go_nogo.margin_ppm: -56351 -> -46894
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 146944 -> 138156
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 4 more changed fields
+  - go_pathway_x2              same    -> REJECTED / sensory_only:no_plan; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 90593 -> 156204
+      [circuit:competition] circuit.go_nogo.margin_ppm: -56351 -> 10937
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 146944 -> 145267
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'hippocampus>basal_ganglia_go', 'sign': '+', 'weight_ppm'...
+      ... 4 more changed fields
+  - plasticity_reset           same    -> REJECTED / sensory_only:no_plan; first divergent stage: circuit:competition; seam calls 1 (effective 1); checks ok
+      [circuit:competition] circuit.go_nogo.go_ppm: 90593 -> 102111
+      [circuit:competition] circuit.go_nogo.margin_ppm: -56351 -> -43985
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 146944 -> 146096
+      [circuit:competition] circuit.inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      ... 4 more changed fields
+  - selection_swap             CHANGED -> REJECTED / sensory_only:no_attention; first divergent stage: circuit:attention; seam calls 1 (effective 1); checks ok
+      why: REJECTED: thalamic attention 181946 below floor 280000: the evidence was not salient enough to act on.
+      [circuit:attention] circuit.signals.attention_floor_ppm: 120000 -> 280000
+      [circuit:competition] circuit.go_nogo.go_ppm: 90593 -> 98802
+      [circuit:competition] circuit.go_nogo.margin_ppm: -56351 -> -47490
+      [circuit:competition] circuit.go_nogo.nogo_ppm: 146944 -> 146292
+      ... 7 more changed fields
+  - circuit_risk_gate_off      same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 0 (effective 0); checks ok
+  - risk_gate_off              same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 0 (effective 0); checks ok
+  - region_gate_off            same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 0 (effective 0); checks ok
+  - quality_force_quarantine   same    -> REJECTED / sensory_only:no_plan; first divergent stage: quality; seam calls 1 (effective 0); checks ok
+      [quality] quality.verdict.reason: 'vtoken_above_supply' -> 'intervention_forced_invalid'
+  - selection_all_history      same    -> REJECTED / sensory_only:no_plan; first divergent stage: none; seam calls 6 (effective 0); checks ok
+  - elimination_rule_off       same    -> REJECTED / sensory_only:no_plan; first divergent stage: generation; seam calls 1 (effective 0); checks ok
+      [generation] generation.ledger: [{'seq': 2264, 'type': 'generation', 'label': 'SYNTHETIC_TEST', 'ts... -> [{'seq': 2264, 'type': 'generation', 'label': 'SYNTHETIC_TEST', 'ts...
+      [ledger] ledger.head: '96d208d5d14d64bec7f656f16bcd8473656c7f368cdc47de0ad508b9f729b0a4' -> 'a16c8e04d1f88a00846730b28c37a16efe4a0c87b7cc8ef87c98200a31081d51'
+      [state] state.engine_state_sha256: 'de7b56024d812df987253f9873aad2d39d2eac7b6ae25ef56a0afc133a9a856e' -> '055e06eebfc410516183ee6eec8cd26348687ccd8e32e4c8cea2a79420654d8e'
+      [state] state.hashes.ledger_hash: '96d208d5d14d64bec7f656f16bcd8473656c7f368cdc47de0ad508b9f729b0a4' -> 'a16c8e04d1f88a00846730b28c37a16efe4a0c87b7cc8ef87c98200a31081d51'
+      ... 4 more changed fields

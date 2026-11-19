@@ -65,7 +65,7 @@ Everything is standard-library Python ≥ 3.9 with no network access. The unit t
 1. Synthetic worlds and synthetic cost parameters (E1, E2, E4). One search budget, and one holdout window per seed.
 2. The benchmark (E3, E5) covers about five days of a falling market on one launchpad. Its artefacts are redacted, and its input data is private.
 3. 50 seeds give limited power. The evolution-vs-random difference could be real but small; it is not established.
-4. The private engine and the model-following policies are not included, and none of their behaviour is reproduced here. (From R2 the circuit components are included and run on synthetic data, see docs/BRAIN-CORE.md and E6. The benchmark's circuit policies in E3/E5 were not re-run.)
+4. The private engine and the model-following policies are not included, and none of their behaviour is reproduced here. (From R2 the circuit components are included and run on synthetic data, see docs/BRAIN-CORE.md and E6. The benchmark's circuit policies in E3/E5 were not re-run. From R3 the engine itself, `degenbrain/brain.py`, is included behind a null model port and runs on synthetic data only, see docs/INTERVENTIONS.md and E7; the model-following policies remain private.)
 5. The model identifiers in the artefacts are strings recorded at run time. They do not fix the snapshot, variant or host.
 
 ## 5. What would change these conclusions

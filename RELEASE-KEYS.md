@@ -1,8 +1,8 @@
 # Release integrity and verification
 
-AlphaMorph Research releases (r0, r1, r2) are published **without a cryptographic signature**. Their integrity rests on published hashes:
+AlphaMorph Research releases (r0, r1, r2, r3) are published **without a cryptographic signature**. Their integrity rests on published hashes:
 
-- `releases/<tag>/EXPORT-MANIFEST.json` lists the SHA-256 of every file of that release and its tree hash (`releases/r0/` is kept as the historical record of r0; `tools/verify_release.py` checks the newest manifest by default, and an older release verifies only on its own tag, e.g. `git checkout r0`).
+- `releases/<tag>/EXPORT-MANIFEST.json` lists the SHA-256 of every file of that release and its tree hash (`releases/r0/` is kept as the historical record of r0; `tools/verify_release.py` checks the newest manifest by default, and an older release verifies only on its own tag, e.g. `git checkout r0`). A manifest lists every file of its release **except itself**, because a file cannot contain its own hash. A release tree therefore has one more file than its manifest lists (for example, r3: 181 files in the tree, 180 in `releases/r3/EXPORT-MANIFEST.json`; r2: 152 and 151), and the tree hash is computed over the listed files only (`tree_hash_definition` in the manifest).
 - The git commit id, the tree hash and the SHA-256 of the release tarball are published on both distribution channels: the Twigpine git repository and the Hugging Face release archive.
 
 1. **Verify a copy.** Run `python3 tools/verify_release.py`. Expected output: `problems: 0` and the announced tree hash. For a git copy, also check that `git rev-parse HEAD` equals the announced commit id.

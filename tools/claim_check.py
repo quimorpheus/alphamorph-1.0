@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Checks that CLAIMS.md is consistent with the repository: (1) every claim row has a known status; (2) every backticked path or test name in its evidence
-column exists; (3) 'Supported' and 'Negative' rows cite an experiment (E0-E6) or a test; (4) 'Attributed' rows say they are not reproducible;
+column exists; (3) 'Supported' and 'Negative' rows cite an experiment (E0-E7) or a test; (4) 'Attributed' rows say they are not reproducible;
 (5) numbers quoted in EXPERIMENTS.md / README.md equal the stored experiment outputs. Exit 0 when everything holds. usage: python tools/claim_check.py"""
+import hashlib
 import json
 import os
 import re
@@ -38,7 +39,7 @@ def problems():
                 path = tok.split(" ")[0]
                 if not os.path.exists(os.path.join(ROOT, path)) and "private" not in ev:
                     bad.append("%s: evidence path missing: %s" % (cid, path))
-        if st in ("Supported", "Negative") and not re.search(r"\bE[0-6]\b|tests/|tools/", ev):
+        if st in ("Supported", "Negative") and not re.search(r"\bE[0-7]\b|tests/|tools/", ev):
             bad.append("%s: %s claim without an experiment, test or tool reference" % (cid, st))
         if st == "Attributed" and "not reproducible" not in status.lower() + claim.lower() + ev.lower():
             bad.append("%s: attributed claim must say it is not reproducible here" % cid)
@@ -120,6 +121,100 @@ def problems():
         bad.append("E6 oracle-control promotability differs from EXPERIMENTS.md")
     if any(a["selection"]["promotable"] or a["evolution"]["leading"] for a in (p6, n6, f6)):
         bad.append("E6: a circuit candidate is promotable, contradicting C24")
+    # E7 (r3): engine acceptance and intervention numbers in EXPERIMENTS.md, docs/INTERVENTIONS.md, CLAIMS.md
+    acc = js("experiments/E7_interventions/acceptance_private_vs_public_engine.json")
+    e7 = js("experiments/E7_interventions/expected_e7.json")
+    iv, cl = read("docs/INTERVENTIONS.md"), read("CLAIMS.md")
+    shas = set(acc["output_sha256"].values())
+    if not acc["identical"] or len(shas) != 1 or acc["network_attempts"] != 0:
+        bad.append("E7 acceptance record is not identical / has network attempts")
+    gens = [r[c]["counts"]["generations"] for r in acc["results"].values() for c in ("default", "fast")]
+    cc = e7["changed_counts"]
+    per = ", ".join("%s %d" % (k, cc[k]) for k in ("rug_threat_veto", "rug_risk_veto", "hot_accepted", "borderline_nogo",
+                                                    "acc_conflict", "evolved_accepted"))
+    want += [(ex, "`%s...`" % sorted(shas)[0][:16]), (ex, "%d-%d tournament generations" % (min(gens), max(gens))),
+             (ex, per), (iv, per), (ex, "%d single changes" % cc["borderline_nogo"]),
+             (iv, "{:,} observations, {:,} decisions".format(e7["world"]["observations"], e7["world"]["baseline_decisions"])),
+             (iv, "all %d interventions" % len(e7["interventions"])),
+             (cl, "of %d single-mechanism interventions, %d flip the borderline No-Go decision to ACCEPTED, %d change the "
+                  "rug threat-veto decision" % (len(e7["interventions"]), cc["borderline_nogo"], cc["rug_threat_veto"])),
+             (cl, "%d changes the ACC-conflict decision" % cc["acc_conflict"])]
+    if cc["rug_risk_veto"] or cc["hot_accepted"] or cc["evolved_accepted"]:
+        bad.append("E7: C29 says no intervention changes the risk-veto or accepted decisions")
+    for name, row in e7["table"].items():
+        if name == "rug_threat_veto" and any(v not in ("=", "REJECTED/no_plan") for v in row.values()):
+            bad.append("E7: a rug threat-veto arm differs from C29")
+        if name == "borderline_nogo" and any(v not in ("=", "ACCEPTED/sensory_only") for v in row.values()):
+            bad.append("E7: a borderline arm differs from docs/INTERVENTIONS.md")
+    # E7 engine-driven, pre-registered (r3): every quoted block is regenerated from expected_e7_engine.json
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("_e7_tables", os.path.join(ROOT, "experiments", "E7_interventions",
+                                                                            "e7_engine_tables.py"))
+    tb = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(tb)
+    e7e = js("experiments/E7_interventions/expected_e7_engine.json")
+    blk = tb.blocks(e7e)
+    pv = read("PROVENANCE.md")
+    for k in ("design", "controls", "primary", "zero", "hypotheses", "engine_arms"):
+        want.append((iv, blk[k]))
+    want += [(ex, blk["design"]), (ex, blk["controls"]), (ex, blk["claim"]), (cl, blk["claim"])]
+    r7 = e7e["results"]
+    v7 = r7["validity_failures"]
+    if any(v7[k] for k in ("a1_trace", "a1_post_state", "a2_source_unchanged", "a2_reverse_order_identical",
+                           "a3_arm_failures", "forward_final_differs_from_baseline")):
+        bad.append("E7 engine: a validity check failed but the docs say none did")
+    if any(r7["controls"][c]["flips"] or r7["controls"][c]["arms_with_any_changed_field"] for c in r7["controls"]):
+        bad.append("E7 engine: a control arm changed something")
+    pr = e7e["preregistration"]
+    if not pr["registered_text_unchanged"]:
+        bad.append("E7 engine: the registered text of PREREGISTRATION.md changed")
+    want += [(iv, "commit `%s`" % pr["commit"][:7]), (iv, "`%s...`" % pr["registered_blob_sha1"][:8]),
+             (ex, "(`%s`)" % pr["commit"][:7]),
+             (cl, "all %d E7 decisions and %s arms" % (v7["decisions"], "{:,}".format(v7["arms"]))),
+             (iv, "No deviation from the protocol"),
+             (iv, "`expected_e7_engine.json` (sha256 `%s...`)" % hashlib.sha256(
+                 read("experiments/E7_interventions/expected_e7_engine.json").encode()).hexdigest()[:16]),
+             (ex, "results sha256 `%s...`" % hashlib.sha256(
+                 read("experiments/E7_interventions/expected_e7_engine.json").encode()).hexdigest()[:16]),
+             (iv, "`sample_e7_engine.txt` (sha256 `%s...`)" % hashlib.sha256(
+                 read("experiments/E7_interventions/sample_e7_engine.txt").encode()).hexdigest()[:16])]
+    if "(none at registration)" not in read("experiments/E7_interventions/PREREGISTRATION.md").split("## 12.")[1]:
+        want.append((iv, "Deviations from the protocol: see PREREGISTRATION.md section 12"))
+    if any(d["bootstrap95"] and (d["bootstrap95"][0] > 0 or d["bootstrap95"][1] < 0) for d in r7["planted_minus_null"]):
+        bad.append("E7 engine: a planted-minus-null interval excludes 0, contradicting docs/INTERVENTIONS.md")
+    cell = {(c["world"], c["intervention"], c["stratum"]): c for c in r7["cells"]}
+
+    def step(w, name):
+        return sum(c["engine_step_changed"] for k, c in cell.items() if k[0] == w and k[1] == name and c["n"])
+
+    def n_of(w, name):
+        return sum(c["n"] for k, c in cell.items() if k[0] == w and k[1] == name)
+    sw = [cell[(w, "selection_swap", "ACCEPTED")]["directions"].get("to_INHIBITED", 0) for w in ("planted", "null")]
+    tv = cell[("planted", "threat_veto_off", "INHIBITED/threat_veto")]
+    ca = cell[("planted", "amygdala_clamp_all", "INHIBITED/threat_veto")]
+    want += [(iv, "entries in %d of %d (planted) and %d of %d (null) steps" % (
+                 step("planted", "region_gate_off"), n_of("planted", "region_gate_off"), step("null", "region_gate_off"),
+                 n_of("null", "region_gate_off"))),
+             (iv, "(%d and %d of 50 become\n  INHIBITED)" % tuple(sw)),
+             (iv, "changes the outcome of %d of %d vetoed\n  decisions" % (tv["flips"], tv["n"])),
+             (iv, "the other %d stay INHIBITED" % tv["reason_changes_within_class"]),
+             (iv, "(%d of %d; %d to ACCEPTED)" % (ca["flips"], ca["n"], ca["direction_summary"]["to_ACCEPTED"]))]
+    if sum(c["seam_effective"] for k, c in cell.items() if k[1] == "elimination_rule_off") != 0:
+        bad.append("E7 engine: elimination_rule_off was effective, contradicting docs/INTERVENTIONS.md")
+    # E7 intervention acceptance and replay (r3)
+    ia = js("experiments/E7_interventions/acceptance_interventions_private_vs_public.json")
+    ish = set(ia["output_sha256"].values())
+    if not ia["identical"] or len(ish) != 1 or ia["network_attempts"] != 0:
+        bad.append("E7 intervention acceptance record is not identical / has network attempts")
+    rp = ia["replay"]
+    if not (rp["public"]["ok"] and rp["private"]["behaviour_identical"]
+            and [h["what"] for h in rp["private"]["header"]] == ["code_sha256"]):
+        bad.append("E7 replay acceptance differs from docs/INTERVENTIONS.md section 8")
+    nd = sum(len(r["decisions"]) for r in ia["results"].values())
+    want += [(iv, "`%s`" % sorted(ish)[0]), (pv, "`%s`" % sorted(ish)[0]), (iv, "`%s`" % rp["recording"]["recording_sha256"]),
+             (iv, "`%s`" % rp["public"]["final"]["state_sha256"]),
+             (iv, "({:,} observations, {:d} checkpoints".format(rp["recording"]["observations"], rp["recording"]["checkpoints"])),
+             (pv, "(%d decisions)" % nd), (cl, "(%d decisions x %d interventions" % (nd, len(ia["interventions"])))]
     for doc, s in want:
         if s not in doc:
             bad.append("number %r not found where expected" % s)

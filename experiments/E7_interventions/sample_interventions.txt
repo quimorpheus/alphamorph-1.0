@@ -1,0 +1,575 @@
+### rug_threat_veto: first c0 decision INHIBITED by threat_veto on a 'rug' token (hidden token type: rug)
+COUNTERFACTUAL seq=831 candidate=c0 token=0xa11ce00000000000000000000000000007100026 obs=1301 (observation index 1300, snapshot e92812d2c372f124)
+  baseline: INHIBITED / threat_veto (stage veto)
+  baseline why: INHIBITED: amygdala threat 827525 >= veto threshold 800000 (absolute veto). Threat components: full 635000, sniper 401800, self_buy 159650.
+  - attention_route_all  same     -> INHIBITED / threat_veto, action abstain; first changed stage: none
+      seam: genome['top_k'] := 5 (circuits.engine.route: thalamic top-k routing of evidence channels)
+      applied: {'genome': {'top_k': [4, 5]}}
+  - attention_floor_off  same     -> INHIBITED / threat_veto, action abstain; first changed stage: none
+      seam: evaluate(relax={'attention'}): the no_attention gate (genome['req_floor_ppm']) is skipped
+      applied: {'relax': ['attention']}
+  - memory_ablate        same     -> INHIBITED / threat_veto, action abstain; first changed stage: memory
+      seam: memory.Episodic.retrieve(..., k=0) replaces the retrieval passed to CircuitLayer._decide (no episodes => hippo_drive 0)
+      applied: {'mem_k': 0}
+      [memory] memory.episodes: [{'id': 14, 'token': '0xa11ce00000000000000000000000000007100011', ... -> []
+      [memory] memory.hippocampus_drive_ppm: 169496 -> 0
+      [memory] memory.mean_ret_ppm: -21187 -> 0
+      [memory] memory.n: 5 -> 0
+      [memory] memory.n_own: 5 -> 0
+      [memory] memory.neff_ppm: 5000000 -> 0
+      [memory] memory.polarity: '-' -> '+'
+      [competition] go_nogo.go_ppm: 154151 -> 160041
+      ... 4 more changed fields
+  - nogo_gate_off        same     -> INHIBITED / threat_veto, action abstain; first changed stage: none
+      seam: evaluate(relax={'margin'}): the 'nogo' gate (genome['go_margin_ppm'], ['go_floor_ppm']) is skipped
+      applied: {'relax': ['margin']}
+  - nogo_bias_zero       same     -> INHIBITED / threat_veto, action abstain; first changed stage: competition
+      seam: genome['nogo_bias_ppm'] := 0 (external drive of basal_ganglia_nogo in settle)
+      applied: {'genome': {'nogo_bias_ppm': [100000, 0]}}
+      [competition] go_nogo.go_ppm: 154151 -> 157228
+      [competition] go_nogo.margin_ppm: -406733 -> -300967
+      [competition] go_nogo.nogo_ppm: 560884 -> 458195
+      [competition] inhibition.inputs_to_go: [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3... -> [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':... -> [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.nogo_bias_ppm: 100000 -> 0
+  - threat_veto_off      CHANGED  -> REJECTED / sensory_only:no_plan, action abstain; first changed stage: gate
+      seam: evaluate(relax={'threat'}): the threat_veto gate (genome['veto_ppm']) is skipped; threat still drives No-Go through its edges
+      applied: {'relax': ['threat']}
+      why: REJECTED: plan 420600 below entry threshold 450000: not enough positive evidence (no inhibition was needed). [intervention: evaluate() gate(s) threat skipped, so a threshold comparison quoted above may not have been applied]
+      [gate] circuit_reason: 'threat_veto' -> 'sensory_only:no_plan'
+      [verdict] outcome: 'INHIBITED' -> 'REJECTED'
+      [verdict] reason: 'threat_veto' -> 'sensory_only:no_plan'
+      [verdict] stage: 'veto' -> 'threshold'
+  - amygdala_clamp_all   CHANGED  -> REJECTED / sensory_only:no_plan, action abstain; first changed stage: threat
+      seam: wrapper of circuits.engine.threat: every routed component := 0 (threat_ppm 0)
+      applied: {'threat_wrapper': 'amygdala_clamp_all'}
+      why: REJECTED: plan 420600 below entry threshold 450000: not enough positive evidence (no inhibition was needed).
+      [threat] inhibition.threat_components_ppm.full: 635000 -> None
+      [threat] inhibition.threat_components_ppm.history: 60000 -> None
+      [threat] inhibition.threat_components_ppm.self_buy: 159650 -> None
+      [threat] inhibition.threat_components_ppm.sniper: 401800 -> None
+      [threat] inhibition.threat_ppm: 827525 -> 0
+      [competition] go_nogo.go_ppm: 154151 -> 196404
+      [competition] go_nogo.margin_ppm: -406733 -> 74542
+      [competition] go_nogo.nogo_ppm: 560884 -> 121862
+      ... 6 more changed fields
+  - amygdala_clamp_top   CHANGED  -> REJECTED / sensory_only:no_plan, action abstain; first changed stage: threat
+      seam: wrapper of circuits.engine.threat: the largest routed component := 0, noisy-or recomputed with circuits.engine._noisy_or
+      applied: {'threat_wrapper': 'amygdala_clamp_top'}
+      why: REJECTED: plan 420600 below entry threshold 450000: not enough positive evidence (no inhibition was needed).
+      [threat] inhibition.threat_components_ppm.full: 635000 -> None
+      [threat] inhibition.threat_ppm: 827525 -> 527465
+      [competition] go_nogo.go_ppm: 154151 -> 167184
+      [competition] go_nogo.margin_ppm: -406733 -> -233911
+      [competition] go_nogo.nogo_ppm: 560884 -> 401095
+      [competition] inhibition.inputs_to_go: [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':... -> [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':...
+      [gate] circuit_reason: 'threat_veto' -> 'sensory_only:no_plan'
+      ... 3 more changed fields
+  - acc_veto_off         same     -> INHIBITED / threat_veto, action abstain; first changed stage: none
+      seam: evaluate(relax={'acc'}): the acc_conflict gate (genome['acc_abstain_ppm']) is skipped
+      applied: {'relax': ['acc']}
+  - acc_edges_zero       same     -> INHIBITED / threat_veto, action abstain; first changed stage: competition
+      seam: learned weights acc>basal_ganglia_go and acc>basal_ganglia_nogo := 0 (the conflict term no longer enters the competition)
+      applied: {'weights': {'acc>basal_ganglia_go': [316745, 0], 'acc>basal_gangli...
+      [competition] go_nogo.go_ppm: 154151 -> 155327
+      [competition] go_nogo.margin_ppm: -406733 -> -394575
+      [competition] go_nogo.nogo_ppm: 560884 -> 549902
+      [competition] inhibition.inputs_to_go: [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3... -> [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':... -> [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':...
+  - go_pathway_x2        same     -> INHIBITED / threat_veto, action abstain; first changed stage: competition
+      seam: learned weights of the excitatory edges into basal_ganglia_go (prefrontal, hippocampus, thalamus) x2, clipped to WMAX
+      applied: {'weights': {'hippocampus>basal_ganglia_go': [374363, 748726], 'pre...
+      [competition] go_nogo.go_ppm: 154151 -> 291945
+      [competition] go_nogo.margin_ppm: -406733 -> -255388
+      [competition] go_nogo.nogo_ppm: 560884 -> 547333
+      [competition] inhibition.inputs_to_go: [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':... -> [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':...
+  - plasticity_reset     same     -> INHIBITED / threat_veto, action abstain; first changed stage: competition
+      seam: learned weights := the genome's initial weights (circuits.model.weights_of)
+      applied: weights
+      [competition] go_nogo.go_ppm: 154151 -> 193359
+      [competition] go_nogo.margin_ppm: -406733 -> -355668
+      [competition] go_nogo.nogo_ppm: 560884 -> 549027
+      [competition] inhibition.inputs_to_go: [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3... -> [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':... -> [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':...
+  - selection_swap       same     -> INHIBITED / threat_veto, action abstain; first changed stage: competition
+      seam: genome and learned weights of another candidate at the snapshot: the frozen control c0 for an evolved target; the newest alive evolved candidate for a c0 target
+      applied: genome, swapped_from, weights
+      [competition] go_nogo.go_ppm: 154151 -> 163268
+      [competition] go_nogo.margin_ppm: -406733 -> -394615
+      [competition] go_nogo.nogo_ppm: 560884 -> 557883
+      [competition] inhibition.inputs_to_go: [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3... -> [{'edge': 'amygdala>basal_ganglia_go', 'sign': '-', 'weight_ppm': 3...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':... -> [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':...
+
+### rug_risk_veto: first c0 decision INHIBITED by risk_veto on a 'rug' token (vote path) (hidden token type: rug)
+COUNTERFACTUAL seq=74 candidate=c0 token=0xa11ce0000000000000000000000000000710000a obs=234 (observation index 233, snapshot c8c5cc7033fd801d)
+  baseline: INHIBITED / risk_veto (stage veto)
+  baseline why: INHIBITED: the risk specialist vetoed the entry; an absolute veto that no Go/No-Go margin can override.
+  - attention_route_all  same     -> INHIBITED / risk_veto, action abstain; first changed stage: none
+      seam: genome['top_k'] := 5 (circuits.engine.route: thalamic top-k routing of evidence channels)
+      applied: {'genome': {'top_k': [4, 5]}}
+  - attention_floor_off  same     -> INHIBITED / risk_veto, action abstain; first changed stage: none
+      seam: evaluate(relax={'attention'}): the no_attention gate (genome['req_floor_ppm']) is skipped
+      applied: {'relax': ['attention']}
+  - memory_ablate        same     -> INHIBITED / risk_veto, action abstain; first changed stage: memory
+      seam: memory.Episodic.retrieve(..., k=0) replaces the retrieval passed to CircuitLayer._decide (no episodes => hippo_drive 0)
+      applied: {'mem_k': 0}
+      [memory] memory.episodes: [{'id': 4, 'token': '0xa11ce00000000000000000000000000007100001', '... -> []
+      [memory] memory.hippocampus_drive_ppm: 74868 -> 0
+      [memory] memory.mean_ret_ppm: -11010 -> 0
+      [memory] memory.n: 5 -> 0
+      [memory] memory.n_base: 1 -> 0
+      [memory] memory.n_own: 4 -> 0
+      [memory] memory.neff_ppm: 4250000 -> 0
+      [memory] memory.polarity: '-' -> '+'
+      ... 5 more changed fields
+  - nogo_gate_off        same     -> INHIBITED / risk_veto, action abstain; first changed stage: none
+      seam: evaluate(relax={'margin'}): the 'nogo' gate (genome['go_margin_ppm'], ['go_floor_ppm']) is skipped
+      applied: {'relax': ['margin']}
+  - nogo_bias_zero       same     -> INHIBITED / risk_veto, action abstain; first changed stage: competition
+      seam: genome['nogo_bias_ppm'] := 0 (external drive of basal_ganglia_nogo in settle)
+      applied: {'genome': {'nogo_bias_ppm': [100000, 0]}}
+      [competition] go_nogo.go_ppm: 156949 -> 159546
+      [competition] go_nogo.margin_ppm: -633421 -> -529246
+      [competition] go_nogo.nogo_ppm: 790370 -> 688792
+      [competition] inhibition.inputs_to_go: [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302528... -> [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302528...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':... -> [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.nogo_bias_ppm: 100000 -> 0
+  - threat_veto_off      same     -> INHIBITED / risk_veto, action abstain; first changed stage: none
+      seam: evaluate(relax={'threat'}): the threat_veto gate (genome['veto_ppm']) is skipped; threat still drives No-Go through its edges
+      applied: {'relax': ['threat']}
+  - amygdala_clamp_all   same     -> INHIBITED / risk_veto, action abstain; first changed stage: threat
+      seam: wrapper of circuits.engine.threat: every routed component := 0 (threat_ppm 0)
+      applied: {'threat_wrapper': 'amygdala_clamp_all'}
+      [threat] inhibition.threat_components_ppm.history: 60000 -> None
+      [threat] inhibition.threat_components_ppm.self_buy: 215900 -> None
+      [threat] inhibition.threat_components_ppm.snipe: 250000 -> None
+      [threat] inhibition.threat_components_ppm.sniper: 500000 -> None
+      [threat] inhibition.threat_ppm: 723605 -> 0
+      [competition] go_nogo.go_ppm: 156949 -> 186489
+      [competition] go_nogo.margin_ppm: -633421 -> -223908
+      [competition] go_nogo.nogo_ppm: 790370 -> 410397
+      ... 2 more changed fields
+  - amygdala_clamp_top   same     -> INHIBITED / risk_veto, action abstain; first changed stage: threat
+      seam: wrapper of circuits.engine.threat: the largest routed component := 0, noisy-or recomputed with circuits.engine._noisy_or
+      applied: {'threat_wrapper': 'amygdala_clamp_top'}
+      [threat] inhibition.threat_components_ppm.sniper: 500000 -> None
+      [threat] inhibition.threat_ppm: 723605 -> 447210
+      [competition] go_nogo.go_ppm: 156949 -> 166993
+      [competition] go_nogo.margin_ppm: -633421 -> -478503
+      [competition] go_nogo.nogo_ppm: 790370 -> 645496
+      [competition] inhibition.inputs_to_go: [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302528... -> [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302528...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':... -> [{'edge': 'acc>basal_ganglia_nogo', 'sign': '+', 'weight_ppm': 4025...
+  - acc_veto_off         same     -> INHIBITED / risk_veto, action abstain; first changed stage: none
+      seam: evaluate(relax={'acc'}): the acc_conflict gate (genome['acc_abstain_ppm']) is skipped
+      applied: {'relax': ['acc']}
+  - acc_edges_zero       same     -> INHIBITED / risk_veto, action abstain; first changed stage: competition
+      seam: learned weights acc>basal_ganglia_go and acc>basal_ganglia_nogo := 0 (the conflict term no longer enters the competition)
+      applied: {'weights': {'acc>basal_ganglia_go': [302528, 0], 'acc>basal_gangli...
+      [competition] go_nogo.go_ppm: 156949 -> 193531
+      [competition] go_nogo.margin_ppm: -633421 -> -295668
+      [competition] go_nogo.nogo_ppm: 790370 -> 489199
+      [competition] inhibition.inputs_to_go: [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302528... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':... -> [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':...
+  - go_pathway_x2        same     -> INHIBITED / risk_veto, action abstain; first changed stage: competition
+      seam: learned weights of the excitatory edges into basal_ganglia_go (prefrontal, hippocampus, thalamus) x2, clipped to WMAX
+      applied: {'weights': {'hippocampus>basal_ganglia_go': [351187, 702374], 'pre...
+      [competition] go_nogo.go_ppm: 156949 -> 279337
+      [competition] go_nogo.margin_ppm: -633421 -> -493907
+      [competition] go_nogo.nogo_ppm: 790370 -> 773244
+      [competition] inhibition.inputs_to_go: [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302528... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':... -> [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':...
+  - plasticity_reset     same     -> INHIBITED / risk_veto, action abstain; first changed stage: competition
+      seam: learned weights := the genome's initial weights (circuits.model.weights_of)
+      applied: weights
+      [competition] go_nogo.go_ppm: 156949 -> 169049
+      [competition] go_nogo.margin_ppm: -633421 -> -615192
+      [competition] go_nogo.nogo_ppm: 790370 -> 784241
+      [competition] inhibition.inputs_to_go: [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302528... -> [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 300000...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':... -> [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':...
+  - selection_swap       same     -> INHIBITED / risk_veto, action abstain; first changed stage: competition
+      seam: genome and learned weights of another candidate at the snapshot: the frozen control c0 for an evolved target; the newest alive evolved candidate for a c0 target
+      applied: genome, genome_edges_changed, swapped_from, weights
+      [competition] go_nogo.go_ppm: 156949 -> 145131
+      [competition] go_nogo.margin_ppm: -633421 -> -649216
+      [competition] go_nogo.nogo_ppm: 790370 -> 794347
+      [competition] inhibition.inputs_to_go: [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302528... -> [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302817...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':... -> [{'edge': 'amygdala>basal_ganglia_nogo', 'sign': '+', 'weight_ppm':...
+
+### hot_accepted: first c0 decision ACCEPTED on a 'hot' token (hidden token type: hot)
+COUNTERFACTUAL seq=5 candidate=c0 token=0xa11ce00000000000000000000000000007100001 obs=14 (observation index 13, snapshot 15e851db7a5c38ba)
+  baseline: ACCEPTED / sensory_only (stage enter)
+  baseline why: ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 9341 < 850000); plan 481400 >= threshold 450000; Go 233661 beat No-Go 137625 by 96036 >= required 40000 (Go floor 80000); paper risk gate passed, size 6185 micro (binding cap depth).
+  - attention_route_all  same     -> ACCEPTED / sensory_only, action enter; first changed stage: none
+      seam: genome['top_k'] := 5 (circuits.engine.route: thalamic top-k routing of evidence channels)
+      applied: {'genome': {'top_k': [4, 5]}}
+  - attention_floor_off  same     -> ACCEPTED / sensory_only, action enter; first changed stage: none
+      seam: evaluate(relax={'attention'}): the no_attention gate (genome['req_floor_ppm']) is skipped
+      applied: {'relax': ['attention']}
+  - memory_ablate        same     -> ACCEPTED / sensory_only, action enter; first changed stage: none
+      seam: memory.Episodic.retrieve(..., k=0) replaces the retrieval passed to CircuitLayer._decide (no episodes => hippo_drive 0)
+      applied: {'mem_k': 0}
+  - nogo_gate_off        same     -> ACCEPTED / sensory_only, action enter; first changed stage: none
+      seam: evaluate(relax={'margin'}): the 'nogo' gate (genome['go_margin_ppm'], ['go_floor_ppm']) is skipped
+      applied: {'relax': ['margin']}
+  - nogo_bias_zero       same     -> ACCEPTED / sensory_only, action enter; first changed stage: competition
+      seam: genome['nogo_bias_ppm'] := 0 (external drive of basal_ganglia_nogo in settle)
+      applied: {'genome': {'nogo_bias_ppm': [100000, 0]}}
+      [competition] go_nogo.go_ppm: 233661 -> 239926
+      [competition] go_nogo.margin_ppm: 96036 -> 203081
+      [competition] go_nogo.nogo_ppm: 137625 -> 36845
+      [competition] inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig... -> [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig...
+      [competition] inhibition.nogo_bias_ppm: 100000 -> 0
+  - threat_veto_off      same     -> ACCEPTED / sensory_only, action enter; first changed stage: none
+      seam: evaluate(relax={'threat'}): the threat_veto gate (genome['veto_ppm']) is skipped; threat still drives No-Go through its edges
+      applied: {'relax': ['threat']}
+  - amygdala_clamp_all   same     -> ACCEPTED / sensory_only, action enter; first changed stage: threat
+      seam: wrapper of circuits.engine.threat: every routed component := 0 (threat_ppm 0)
+      applied: {'threat_wrapper': 'amygdala_clamp_all'}
+      [threat] inhibition.threat_components_ppm.history: 60000 -> None
+      [threat] inhibition.threat_ppm: 60000 -> 0
+      [competition] go_nogo.go_ppm: 233661 -> 238515
+      [competition] go_nogo.margin_ppm: 96036 -> 131780
+      [competition] go_nogo.nogo_ppm: 137625 -> 106735
+      [competition] inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig... -> [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig...
+  - amygdala_clamp_top   same     -> ACCEPTED / sensory_only, action enter; first changed stage: threat
+      seam: wrapper of circuits.engine.threat: the largest routed component := 0, noisy-or recomputed with circuits.engine._noisy_or
+      applied: {'threat_wrapper': 'amygdala_clamp_top'}
+      [threat] inhibition.threat_components_ppm.history: 60000 -> None
+      [threat] inhibition.threat_ppm: 60000 -> 0
+      [competition] go_nogo.go_ppm: 233661 -> 238515
+      [competition] go_nogo.margin_ppm: 96036 -> 131780
+      [competition] go_nogo.nogo_ppm: 137625 -> 106735
+      [competition] inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig... -> [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig...
+  - acc_veto_off         same     -> ACCEPTED / sensory_only, action enter; first changed stage: none
+      seam: evaluate(relax={'acc'}): the acc_conflict gate (genome['acc_abstain_ppm']) is skipped
+      applied: {'relax': ['acc']}
+  - acc_edges_zero       same     -> ACCEPTED / sensory_only, action enter; first changed stage: competition
+      seam: learned weights acc>basal_ganglia_go and acc>basal_ganglia_nogo := 0 (the conflict term no longer enters the competition)
+      applied: {'weights': {'acc>basal_ganglia_go': [300000, 0], 'acc>basal_gangli...
+      [competition] go_nogo.go_ppm: 233661 -> 234305
+      [competition] go_nogo.margin_ppm: 96036 -> 99621
+      [competition] go_nogo.nogo_ppm: 137625 -> 134684
+      [competition] inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig... -> [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig...
+  - go_pathway_x2        same     -> ACCEPTED / sensory_only, action enter; first changed stage: competition
+      seam: learned weights of the excitatory edges into basal_ganglia_go (prefrontal, hippocampus, thalamus) x2, clipped to WMAX
+      applied: {'weights': {'hippocampus>basal_ganglia_go': [350000, 700000], 'pre...
+      [competition] go_nogo.go_ppm: 233661 -> 403679
+      [competition] go_nogo.margin_ppm: 96036 -> 269937
+      [competition] go_nogo.nogo_ppm: 137625 -> 133742
+      [competition] inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig... -> [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig...
+  - plasticity_reset     same     -> ACCEPTED / sensory_only, action enter; first changed stage: competition
+      seam: learned weights := the genome's initial weights (circuits.model.weights_of)
+      applied: weights
+      [competition] go_nogo.go_ppm: 233661 -> 239103
+      [competition] go_nogo.margin_ppm: 96036 -> 101706
+      [competition] go_nogo.nogo_ppm: 137625 -> 137397
+      [competition] inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig... -> [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig...
+  - selection_swap       n/a      -> ACCEPTED / sensory_only, action enter; first changed stage: none
+      seam: genome and learned weights of another candidate at the snapshot: the frozen control c0 for an evolved target; the newest alive evolved candidate for a c0 target
+      applied: {'skipped': 'no evolved candidate alive at the snapshot'}
+
+### borderline_nogo: c0 decision on a 'hot' token INHIBITED by the Go/No-Go rule with the smallest shortfall of the margin below the required margin (ties: lowest seq) (hidden token type: hot)
+COUNTERFACTUAL seq=257 candidate=c0 token=0xa11ce00000000000000000000000000007100010 obs=623 (observation index 622, snapshot f7e4110b10daffbd)
+  baseline: INHIBITED / sensory_only:nogo (stage threshold)
+  baseline why: INHIBITED: Go/No-Go competition lost: margin 37353 (Go 213123 - No-Go 175770) < required 40000. Strongest inhibitory inputs to Go: cerebellum>basal_ganglia_go -94434, hippocampus>basal_ganglia_go -60119, basal_ganglia_nogo>basal_ganglia_go -52731; threat 60000, ACC 114847.
+  - attention_route_all  same     -> INHIBITED / sensory_only:nogo, action abstain; first changed stage: none
+      seam: genome['top_k'] := 5 (circuits.engine.route: thalamic top-k routing of evidence channels)
+      applied: {'genome': {'top_k': [4, 5]}}
+  - attention_floor_off  same     -> INHIBITED / sensory_only:nogo, action abstain; first changed stage: none
+      seam: evaluate(relax={'attention'}): the no_attention gate (genome['req_floor_ppm']) is skipped
+      applied: {'relax': ['attention']}
+  - memory_ablate        CHANGED  -> ACCEPTED / sensory_only, action enter; first changed stage: memory
+      seam: memory.Episodic.retrieve(..., k=0) replaces the retrieval passed to CircuitLayer._decide (no episodes => hippo_drive 0)
+      applied: {'mem_k': 0}
+      why: ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 30223 < 850000); plan 491030 >= threshold 450000; Go 228282 beat No-Go 150120 by 78162 >= required 40000 (Go floor 80000); paper risk gate passed, size 6517 micro (binding cap depth).
+      [memory] memory.episodes: [{'id': 5, 'token': '0xa11ce00000000000000000000000000007100002', '... -> []
+      [memory] memory.hippocampus_drive_ppm: 169248 -> 0
+      [memory] memory.mean_ret_ppm: -21156 -> 0
+      [memory] memory.n: 5 -> 0
+      [memory] memory.n_own: 5 -> 0
+      [memory] memory.neff_ppm: 5000000 -> 0
+      [memory] memory.polarity: '-' -> '+'
+      [conflict] inhibition.acc_conflict_ppm: 114847 -> 30223
+      ... 17 more changed fields
+  - nogo_gate_off        CHANGED  -> ACCEPTED / sensory_only, action enter; first changed stage: gate
+      seam: evaluate(relax={'margin'}): the 'nogo' gate (genome['go_margin_ppm'], ['go_floor_ppm']) is skipped
+      applied: {'relax': ['margin']}
+      why: ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 114847 < 850000); plan 491030 >= threshold 450000; Go 213123 beat No-Go 175770 by 37353 >= required 40000 (Go floor 80000); paper risk gate passed, size 6517 micro (binding cap depth). [intervention: evaluate() gate(s) margin skipped, so a threshold comparison quoted above may not have been applied]
+      [gate] circuit_reason: 'sensory_only:nogo' -> 'sensory_only'
+      [execution] execution.quote.binding_cap: None -> 'depth'
+      [execution] execution.quote.min_order_micro: None -> 100
+      [execution] execution.quote.ok: None -> True
+      [execution] execution.quote.size_micro: None -> 6517
+      [execution] execution.quote.vq: None -> 43450000000000000000
+      [execution] execution.quote.vt: None -> 920598388952819332566168020
+      [execution] size_micro: 0 -> 6517
+      ... 4 more changed fields
+  - nogo_bias_zero       CHANGED  -> ACCEPTED / sensory_only, action enter; first changed stage: competition
+      seam: genome['nogo_bias_ppm'] := 0 (external drive of basal_ganglia_nogo in settle)
+      applied: {'genome': {'nogo_bias_ppm': [100000, 0]}}
+      why: ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 114847 < 850000); plan 491030 >= threshold 450000; Go 218386 beat No-Go 74362 by 144024 >= required 40000 (Go floor 80000); paper risk gate passed, size 6517 micro (binding cap depth).
+      [competition] go_nogo.go_ppm: 213123 -> 218386
+      [competition] go_nogo.margin_ppm: 37353 -> 144024
+      [competition] go_nogo.nogo_ppm: 175770 -> 74362
+      [competition] inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig... -> [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig...
+      [competition] inhibition.nogo_bias_ppm: 100000 -> 0
+      [gate] circuit_reason: 'sensory_only:nogo' -> 'sensory_only'
+      [execution] execution.quote.binding_cap: None -> 'depth'
+      ... 10 more changed fields
+  - threat_veto_off      same     -> INHIBITED / sensory_only:nogo, action abstain; first changed stage: none
+      seam: evaluate(relax={'threat'}): the threat_veto gate (genome['veto_ppm']) is skipped; threat still drives No-Go through its edges
+      applied: {'relax': ['threat']}
+  - amygdala_clamp_all   CHANGED  -> ACCEPTED / sensory_only, action enter; first changed stage: threat
+      seam: wrapper of circuits.engine.threat: every routed component := 0 (threat_ppm 0)
+      applied: {'threat_wrapper': 'amygdala_clamp_all'}
+      why: ACCEPTED: no absolute veto (threat 0 < veto 800000; ACC 114847 < 850000); plan 491030 >= threshold 450000; Go 217254 beat No-Go 144454 by 72800 >= required 40000 (Go floor 80000); paper risk gate passed, size 6517 micro (binding cap depth).
+      [threat] inhibition.threat_components_ppm.history: 60000 -> None
+      [threat] inhibition.threat_ppm: 60000 -> 0
+      [competition] go_nogo.go_ppm: 213123 -> 217254
+      [competition] go_nogo.margin_ppm: 37353 -> 72800
+      [competition] go_nogo.nogo_ppm: 175770 -> 144454
+      [competition] inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig... -> [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig...
+      [gate] circuit_reason: 'sensory_only:nogo' -> 'sensory_only'
+      ... 11 more changed fields
+  - amygdala_clamp_top   CHANGED  -> ACCEPTED / sensory_only, action enter; first changed stage: threat
+      seam: wrapper of circuits.engine.threat: the largest routed component := 0, noisy-or recomputed with circuits.engine._noisy_or
+      applied: {'threat_wrapper': 'amygdala_clamp_top'}
+      why: ACCEPTED: no absolute veto (threat 0 < veto 800000; ACC 114847 < 850000); plan 491030 >= threshold 450000; Go 217254 beat No-Go 144454 by 72800 >= required 40000 (Go floor 80000); paper risk gate passed, size 6517 micro (binding cap depth).
+      [threat] inhibition.threat_components_ppm.history: 60000 -> None
+      [threat] inhibition.threat_ppm: 60000 -> 0
+      [competition] go_nogo.go_ppm: 213123 -> 217254
+      [competition] go_nogo.margin_ppm: 37353 -> 72800
+      [competition] go_nogo.nogo_ppm: 175770 -> 144454
+      [competition] inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig... -> [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig...
+      [gate] circuit_reason: 'sensory_only:nogo' -> 'sensory_only'
+      ... 11 more changed fields
+  - acc_veto_off         same     -> INHIBITED / sensory_only:nogo, action abstain; first changed stage: none
+      seam: evaluate(relax={'acc'}): the acc_conflict gate (genome['acc_abstain_ppm']) is skipped
+      applied: {'relax': ['acc']}
+  - acc_edges_zero       CHANGED  -> ACCEPTED / sensory_only, action enter; first changed stage: competition
+      seam: learned weights acc>basal_ganglia_go and acc>basal_ganglia_nogo := 0 (the conflict term no longer enters the competition)
+      applied: {'weights': {'acc>basal_ganglia_go': [305184, 0], 'acc>basal_gangli...
+      why: ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 114847 < 850000); plan 491030 >= threshold 450000; Go 220075 beat No-Go 140719 by 79356 >= required 40000 (Go floor 80000); paper risk gate passed, size 6517 micro (binding cap depth).
+      [competition] go_nogo.go_ppm: 213123 -> 220075
+      [competition] go_nogo.margin_ppm: 37353 -> 79356
+      [competition] go_nogo.nogo_ppm: 175770 -> 140719
+      [competition] inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig... -> [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig...
+      [gate] circuit_reason: 'sensory_only:nogo' -> 'sensory_only'
+      [execution] execution.quote.binding_cap: None -> 'depth'
+      [execution] execution.quote.min_order_micro: None -> 100
+      ... 9 more changed fields
+  - go_pathway_x2        CHANGED  -> ACCEPTED / sensory_only, action enter; first changed stage: competition
+      seam: learned weights of the excitatory edges into basal_ganglia_go (prefrontal, hippocampus, thalamus) x2, clipped to WMAX
+      applied: {'weights': {'hippocampus>basal_ganglia_go': [355216, 710432], 'pre...
+      why: ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 114847 < 850000); plan 491030 >= threshold 450000; Go 376347 beat No-Go 171066 by 205281 >= required 40000 (Go floor 80000); paper risk gate passed, size 6517 micro (binding cap depth).
+      [competition] go_nogo.go_ppm: 213123 -> 376347
+      [competition] go_nogo.margin_ppm: 37353 -> 205281
+      [competition] go_nogo.nogo_ppm: 175770 -> 171066
+      [competition] inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig... -> [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig...
+      [gate] circuit_reason: 'sensory_only:nogo' -> 'sensory_only'
+      [execution] execution.quote.binding_cap: None -> 'depth'
+      [execution] execution.quote.min_order_micro: None -> 100
+      ... 9 more changed fields
+  - plasticity_reset     CHANGED  -> ACCEPTED / sensory_only, action enter; first changed stage: competition
+      seam: learned weights := the genome's initial weights (circuits.model.weights_of)
+      applied: weights
+      why: ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 114847 < 850000); plan 491030 >= threshold 450000; Go 235566 beat No-Go 174253 by 61313 >= required 40000 (Go floor 80000); paper risk gate passed, size 6517 micro (binding cap depth).
+      [competition] go_nogo.go_ppm: 213123 -> 235566
+      [competition] go_nogo.margin_ppm: 37353 -> 61313
+      [competition] go_nogo.nogo_ppm: 175770 -> 174253
+      [competition] inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig... -> [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig...
+      [gate] circuit_reason: 'sensory_only:nogo' -> 'sensory_only'
+      [execution] execution.quote.binding_cap: None -> 'depth'
+      [execution] execution.quote.min_order_micro: None -> 100
+      ... 9 more changed fields
+  - selection_swap       same     -> INHIBITED / sensory_only:nogo, action abstain; first changed stage: competition
+      seam: genome and learned weights of another candidate at the snapshot: the frozen control c0 for an evolved target; the newest alive evolved candidate for a c0 target
+      applied: genome, genome_edges_changed, swapped_from, weights
+      [competition] go_nogo.go_ppm: 213123 -> 197356
+      [competition] go_nogo.margin_ppm: 37353 -> 20842
+      [competition] go_nogo.nogo_ppm: 175770 -> 176514
+      [competition] inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig... -> [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig...
+
+### acc_conflict: first c0 decision INHIBITED by acc_conflict (hidden token type: cold)
+COUNTERFACTUAL seq=52 candidate=c0 token=0xa11ce00000000000000000000000000007100007 obs=184 (observation index 183, snapshot d24f5f46a561a388)
+  baseline: INHIBITED / acc_conflict (stage veto)
+  baseline why: INHIBITED: ACC conflict activation 1000000 >= abstain threshold 850000 (vote spread 1000000, memory polarity +).
+  - attention_route_all  same     -> INHIBITED / acc_conflict, action abstain; first changed stage: none
+      seam: genome['top_k'] := 5 (circuits.engine.route: thalamic top-k routing of evidence channels)
+      applied: {'genome': {'top_k': [4, 5]}}
+  - attention_floor_off  same     -> INHIBITED / acc_conflict, action abstain; first changed stage: none
+      seam: evaluate(relax={'attention'}): the no_attention gate (genome['req_floor_ppm']) is skipped
+      applied: {'relax': ['attention']}
+  - memory_ablate        same     -> INHIBITED / acc_conflict, action abstain; first changed stage: memory
+      seam: memory.Episodic.retrieve(..., k=0) replaces the retrieval passed to CircuitLayer._decide (no episodes => hippo_drive 0)
+      applied: {'mem_k': 0}
+      [memory] memory.episodes: [{'id': 2, 'token': '0xa11ce00000000000000000000000000007100002', '... -> []
+      [memory] memory.mean_ret_ppm: -41254 -> 0
+      [memory] memory.n: 1 -> 0
+      [memory] memory.n_base: 1 -> 0
+      [memory] memory.neff_ppm: 250000 -> 0
+  - nogo_gate_off        same     -> INHIBITED / acc_conflict, action abstain; first changed stage: none
+      seam: evaluate(relax={'margin'}): the 'nogo' gate (genome['go_margin_ppm'], ['go_floor_ppm']) is skipped
+      applied: {'relax': ['margin']}
+  - nogo_bias_zero       same     -> INHIBITED / acc_conflict, action abstain; first changed stage: competition
+      seam: genome['nogo_bias_ppm'] := 0 (external drive of basal_ganglia_nogo in settle)
+      applied: {'genome': {'nogo_bias_ppm': [100000, 0]}}
+      [competition] go_nogo.go_ppm: 128547 -> 131223
+      [competition] go_nogo.margin_ppm: -310653 -> -204862
+      [competition] go_nogo.nogo_ppm: 439200 -> 336085
+      [competition] inhibition.inputs_to_go: [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302528... -> [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302528...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'acc>basal_ganglia_nogo', 'sign': '+', 'weight_ppm': 4025... -> [{'edge': 'acc>basal_ganglia_nogo', 'sign': '+', 'weight_ppm': 4025...
+      [competition] inhibition.nogo_bias_ppm: 100000 -> 0
+  - threat_veto_off      same     -> INHIBITED / acc_conflict, action abstain; first changed stage: none
+      seam: evaluate(relax={'threat'}): the threat_veto gate (genome['veto_ppm']) is skipped; threat still drives No-Go through its edges
+      applied: {'relax': ['threat']}
+  - amygdala_clamp_all   same     -> INHIBITED / acc_conflict, action abstain; first changed stage: threat
+      seam: wrapper of circuits.engine.threat: every routed component := 0 (threat_ppm 0)
+      applied: {'threat_wrapper': 'amygdala_clamp_all'}
+      [threat] inhibition.threat_components_ppm.history: 60000 -> None
+      [threat] inhibition.threat_ppm: 60000 -> 0
+      [competition] go_nogo.go_ppm: 128547 -> 130633
+      [competition] go_nogo.margin_ppm: -310653 -> -276755
+      [competition] go_nogo.nogo_ppm: 439200 -> 407388
+      [competition] inhibition.inputs_to_go: [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302528... -> [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302528...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'acc>basal_ganglia_nogo', 'sign': '+', 'weight_ppm': 4025... -> [{'edge': 'acc>basal_ganglia_nogo', 'sign': '+', 'weight_ppm': 4025...
+  - amygdala_clamp_top   same     -> INHIBITED / acc_conflict, action abstain; first changed stage: threat
+      seam: wrapper of circuits.engine.threat: the largest routed component := 0, noisy-or recomputed with circuits.engine._noisy_or
+      applied: {'threat_wrapper': 'amygdala_clamp_top'}
+      [threat] inhibition.threat_components_ppm.history: 60000 -> None
+      [threat] inhibition.threat_ppm: 60000 -> 0
+      [competition] go_nogo.go_ppm: 128547 -> 130633
+      [competition] go_nogo.margin_ppm: -310653 -> -276755
+      [competition] go_nogo.nogo_ppm: 439200 -> 407388
+      [competition] inhibition.inputs_to_go: [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302528... -> [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302528...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'acc>basal_ganglia_nogo', 'sign': '+', 'weight_ppm': 4025... -> [{'edge': 'acc>basal_ganglia_nogo', 'sign': '+', 'weight_ppm': 4025...
+  - acc_veto_off         CHANGED  -> REJECTED / no_plan, action abstain; first changed stage: gate
+      seam: evaluate(relax={'acc'}): the acc_conflict gate (genome['acc_abstain_ppm']) is skipped
+      applied: {'relax': ['acc']}
+      why: REJECTED: plan 378866 below entry threshold 550000: not enough positive evidence (no inhibition was needed). [intervention: evaluate() gate(s) acc skipped, so a threshold comparison quoted above may not have been applied]
+      [gate] circuit_reason: 'acc_conflict' -> 'no_plan'
+      [verdict] outcome: 'INHIBITED' -> 'REJECTED'
+      [verdict] reason: 'acc_conflict' -> 'no_plan'
+      [verdict] stage: 'veto' -> 'threshold'
+  - acc_edges_zero       same     -> INHIBITED / acc_conflict, action abstain; first changed stage: competition
+      seam: learned weights acc>basal_ganglia_go and acc>basal_ganglia_nogo := 0 (the conflict term no longer enters the competition)
+      applied: {'weights': {'acc>basal_ganglia_go': [302528, 0], 'acc>basal_gangli...
+      [competition] go_nogo.go_ppm: 128547 -> 166831
+      [competition] go_nogo.margin_ppm: -310653 -> 29820
+      [competition] go_nogo.nogo_ppm: 439200 -> 137011
+      [competition] inhibition.inputs_to_go: [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302528... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'acc>basal_ganglia_nogo', 'sign': '+', 'weight_ppm': 4025... -> [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig...
+  - go_pathway_x2        same     -> INHIBITED / acc_conflict, action abstain; first changed stage: competition
+      seam: learned weights of the excitatory edges into basal_ganglia_go (prefrontal, hippocampus, thalamus) x2, clipped to WMAX
+      applied: {'weights': {'hippocampus>basal_ganglia_go': [351187, 702374], 'pre...
+      [competition] go_nogo.go_ppm: 128547 -> 230047
+      [competition] go_nogo.margin_ppm: -310653 -> -201194
+      [competition] go_nogo.nogo_ppm: 439200 -> 431241
+      [competition] inhibition.inputs_to_go: [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302528... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'acc>basal_ganglia_nogo', 'sign': '+', 'weight_ppm': 4025... -> [{'edge': 'acc>basal_ganglia_nogo', 'sign': '+', 'weight_ppm': 4025...
+  - plasticity_reset     same     -> INHIBITED / acc_conflict, action abstain; first changed stage: competition
+      seam: learned weights := the genome's initial weights (circuits.model.weights_of)
+      applied: weights
+      [competition] go_nogo.go_ppm: 128547 -> 137652
+      [competition] go_nogo.margin_ppm: -310653 -> -298567
+      [competition] go_nogo.nogo_ppm: 439200 -> 436219
+      [competition] inhibition.inputs_to_go: [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302528... -> [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 300000...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'acc>basal_ganglia_nogo', 'sign': '+', 'weight_ppm': 4025... -> [{'edge': 'acc>basal_ganglia_nogo', 'sign': '+', 'weight_ppm': 4000...
+  - selection_swap       same     -> INHIBITED / acc_conflict, action abstain; first changed stage: competition
+      seam: genome and learned weights of another candidate at the snapshot: the frozen control c0 for an evolved target; the newest alive evolved candidate for a c0 target
+      applied: genome, genome_edges_changed, swapped_from, weights
+      [competition] go_nogo.go_ppm: 128547 -> 119816
+      [competition] go_nogo.margin_ppm: -310653 -> -320582
+      [competition] go_nogo.nogo_ppm: 439200 -> 440398
+      [competition] inhibition.inputs_to_go: [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302528... -> [{'edge': 'acc>basal_ganglia_go', 'sign': '-', 'weight_ppm': 302817...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'acc>basal_ganglia_nogo', 'sign': '+', 'weight_ppm': 4025... -> [{'edge': 'acc>basal_ganglia_nogo', 'sign': '+', 'weight_ppm': 4028...
+
+### evolved_accepted: first ACCEPTED decision of an evolved candidate (not c0) (hidden token type: hot)
+COUNTERFACTUAL seq=37 candidate=c1 token=0xa11ce00000000000000000000000000007100006 obs=138 (observation index 137, snapshot 16b7f5fdf0939eed)
+  baseline: ACCEPTED / sensory_only (stage enter)
+  baseline why: ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 0 < 850000); plan 541400 >= threshold 450000; Go 254069 beat No-Go 134244 by 119825 >= required 40000 (Go floor 80000); paper risk gate passed, size 6398 micro (binding cap depth).
+  - attention_route_all  same     -> ACCEPTED / sensory_only, action enter; first changed stage: none
+      seam: genome['top_k'] := 5 (circuits.engine.route: thalamic top-k routing of evidence channels)
+      applied: {'genome': {'top_k': [4, 5]}}
+  - attention_floor_off  same     -> ACCEPTED / sensory_only, action enter; first changed stage: none
+      seam: evaluate(relax={'attention'}): the no_attention gate (genome['req_floor_ppm']) is skipped
+      applied: {'relax': ['attention']}
+  - memory_ablate        same     -> ACCEPTED / sensory_only, action enter; first changed stage: memory
+      seam: memory.Episodic.retrieve(..., k=0) replaces the retrieval passed to CircuitLayer._decide (no episodes => hippo_drive 0)
+      applied: {'mem_k': 0}
+      [memory] memory.episodes: [{'id': 6, 'token': '0xa11ce00000000000000000000000000007100005', '... -> []
+      [memory] memory.mean_ret_ppm: -14287 -> 0
+      [memory] memory.n: 4 -> 0
+      [memory] memory.n_base: 4 -> 0
+      [memory] memory.neff_ppm: 1000000 -> 0
+  - nogo_gate_off        same     -> ACCEPTED / sensory_only, action enter; first changed stage: none
+      seam: evaluate(relax={'margin'}): the 'nogo' gate (genome['go_margin_ppm'], ['go_floor_ppm']) is skipped
+      applied: {'relax': ['margin']}
+  - nogo_bias_zero       same     -> ACCEPTED / sensory_only, action enter; first changed stage: competition
+      seam: genome['nogo_bias_ppm'] := 0 (external drive of basal_ganglia_nogo in settle)
+      applied: {'genome': {'nogo_bias_ppm': [100000, 0]}}
+      [competition] go_nogo.go_ppm: 254069 -> 260878
+      [competition] go_nogo.margin_ppm: 119825 -> 227081
+      [competition] go_nogo.nogo_ppm: 134244 -> 33797
+      [competition] inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig... -> [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig...
+      [competition] inhibition.nogo_bias_ppm: 100000 -> 0
+  - threat_veto_off      same     -> ACCEPTED / sensory_only, action enter; first changed stage: none
+      seam: evaluate(relax={'threat'}): the threat_veto gate (genome['veto_ppm']) is skipped; threat still drives No-Go through its edges
+      applied: {'relax': ['threat']}
+  - amygdala_clamp_all   same     -> ACCEPTED / sensory_only, action enter; first changed stage: threat
+      seam: wrapper of circuits.engine.threat: every routed component := 0 (threat_ppm 0)
+      applied: {'threat_wrapper': 'amygdala_clamp_all'}
+      [threat] inhibition.threat_components_ppm.history: 60000 -> None
+      [threat] inhibition.threat_ppm: 60000 -> 0
+      [competition] go_nogo.go_ppm: 254069 -> 259395
+      [competition] go_nogo.margin_ppm: 119825 -> 156083
+      [competition] go_nogo.nogo_ppm: 134244 -> 103312
+      [competition] inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig... -> [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig...
+  - amygdala_clamp_top   same     -> ACCEPTED / sensory_only, action enter; first changed stage: threat
+      seam: wrapper of circuits.engine.threat: the largest routed component := 0, noisy-or recomputed with circuits.engine._noisy_or
+      applied: {'threat_wrapper': 'amygdala_clamp_top'}
+      [threat] inhibition.threat_components_ppm.history: 60000 -> None
+      [threat] inhibition.threat_ppm: 60000 -> 0
+      [competition] go_nogo.go_ppm: 254069 -> 259395
+      [competition] go_nogo.margin_ppm: 119825 -> 156083
+      [competition] go_nogo.nogo_ppm: 134244 -> 103312
+      [competition] inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig... -> [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig...
+  - acc_veto_off         same     -> ACCEPTED / sensory_only, action enter; first changed stage: none
+      seam: evaluate(relax={'acc'}): the acc_conflict gate (genome['acc_abstain_ppm']) is skipped
+      applied: {'relax': ['acc']}
+  - acc_edges_zero       same     -> ACCEPTED / sensory_only, action enter; first changed stage: competition
+      seam: learned weights acc>basal_ganglia_go and acc>basal_ganglia_nogo := 0 (the conflict term no longer enters the competition)
+      applied: {'weights': {'acc>basal_ganglia_go': [302528, 0], 'acc>basal_gangli...
+      [competition] inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig... -> [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig...
+  - go_pathway_x2        same     -> ACCEPTED / sensory_only, action enter; first changed stage: competition
+      seam: learned weights of the excitatory edges into basal_ganglia_go (prefrontal, hippocampus, thalamus) x2, clipped to WMAX
+      applied: {'weights': {'hippocampus>basal_ganglia_go': [351187, 702374], 'pre...
+      [competition] go_nogo.go_ppm: 254069 -> 455518
+      [competition] go_nogo.margin_ppm: 119825 -> 325704
+      [competition] go_nogo.nogo_ppm: 134244 -> 129814
+      [competition] inhibition.inputs_to_go: [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':... -> [{'edge': 'prefrontal>basal_ganglia_go', 'sign': '+', 'weight_ppm':...
+      [competition] inhibition.inputs_to_nogo: [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig... -> [{'edge': 'basal_ganglia_go>basal_ganglia_nogo', 'sign': '-', 'weig...
+  - plasticity_reset     same     -> ACCEPTED / sensory_only, action enter; first changed stage: none
+      seam: learned weights := the genome's initial weights (circuits.model.weights_of)
+  - selection_swap       same     -> ACCEPTED / sensory_only, action enter; first changed stage: none
+      seam: genome and learned weights of another candidate at the snapshot: the frozen control c0 for an evolved target; the newest alive evolved candidate for a c0 target
+      applied: {'swapped_from': 'c0', 'genome': {'mem_k': [4, 5]}, 'genome_edges_c...

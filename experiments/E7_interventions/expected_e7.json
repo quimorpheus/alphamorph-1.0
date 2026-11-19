@@ -1,0 +1,3467 @@
+{
+ "changed_counts": {
+  "acc_conflict": 1,
+  "borderline_nogo": 8,
+  "evolved_accepted": 0,
+  "hot_accepted": 0,
+  "rug_risk_veto": 0,
+  "rug_threat_veto": 3
+ },
+ "decisions": {
+  "acc_conflict": {
+   "arms": [
+    {
+     "applicable": true,
+     "applied": {
+      "genome": {
+       "top_k": [
+        4,
+        5
+       ]
+      }
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "attention / signal routing",
+      "name": "attention_route_all",
+      "note": "",
+      "seam": "genome['top_k'] := 5 (circuits.engine.route: thalamic top-k routing of evidence channels)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "acc_conflict",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "attention"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "attention / signal routing",
+      "name": "attention_floor_off",
+      "note": "",
+      "seam": "evaluate(relax={'attention'}): the no_attention gate (genome['req_floor_ppm']) is skipped"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "acc_conflict",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "mem_k": 0
+     },
+     "changed_fields": [
+      "memory.episodes",
+      "memory.mean_ret_ppm",
+      "memory.n",
+      "memory.n_base",
+      "memory.neff_ppm"
+     ],
+     "changed_stages": [
+      "memory"
+     ],
+     "differs": false,
+     "first_changed_stage": "memory",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "memory retrieval (hippocampus)",
+      "name": "memory_ablate",
+      "note": "",
+      "seam": "memory.Episodic.retrieve(..., k=0) replaces the retrieval passed to CircuitLayer._decide (no episodes => hippo_drive 0)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "acc_conflict",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "margin"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "inhibition: Go/No-Go decision rule",
+      "name": "nogo_gate_off",
+      "note": "",
+      "seam": "evaluate(relax={'margin'}): the 'nogo' gate (genome['go_margin_ppm'], ['go_floor_ppm']) is skipped"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "acc_conflict",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "genome": {
+       "nogo_bias_ppm": [
+        100000,
+        0
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo",
+      "inhibition.nogo_bias_ppm"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "inhibition: tonic No-Go drive",
+      "name": "nogo_bias_zero",
+      "note": "",
+      "seam": "genome['nogo_bias_ppm'] := 0 (external drive of basal_ganglia_nogo in settle)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "acc_conflict",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "threat"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "inhibition: amygdala absolute veto",
+      "name": "threat_veto_off",
+      "note": "",
+      "seam": "evaluate(relax={'threat'}): the threat_veto gate (genome['veto_ppm']) is skipped; threat still drives No-Go through its edges"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "acc_conflict",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "threat_wrapper": "amygdala_clamp_all"
+     },
+     "changed_fields": [
+      "inhibition.threat_components_ppm.history",
+      "inhibition.threat_ppm",
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "threat",
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "threat",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "threat (amygdala) components",
+      "name": "amygdala_clamp_all",
+      "note": "",
+      "seam": "wrapper of circuits.engine.threat: every routed component := 0 (threat_ppm 0)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "acc_conflict",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "threat_wrapper": "amygdala_clamp_top"
+     },
+     "changed_fields": [
+      "inhibition.threat_components_ppm.history",
+      "inhibition.threat_ppm",
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "threat",
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "threat",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "threat (amygdala) components",
+      "name": "amygdala_clamp_top",
+      "note": "",
+      "seam": "wrapper of circuits.engine.threat: the largest routed component := 0, noisy-or recomputed with circuits.engine._noisy_or"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "acc_conflict",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "acc"
+      ]
+     },
+     "changed_fields": [
+      "circuit_reason",
+      "outcome",
+      "reason",
+      "stage"
+     ],
+     "changed_stages": [
+      "gate",
+      "verdict"
+     ],
+     "differs": true,
+     "first_changed_stage": "gate",
+     "gate_changed": true,
+     "intervention": {
+      "mechanism": "conflict (ACC)",
+      "name": "acc_veto_off",
+      "note": "",
+      "seam": "evaluate(relax={'acc'}): the acc_conflict gate (genome['acc_abstain_ppm']) is skipped"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": true,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "REJECTED",
+      "reason": "no_plan",
+      "stage": "threshold"
+     },
+     "why": "REJECTED: plan 378866 below entry threshold 550000: not enough positive evidence (no inhibition was needed). [intervention: evaluate() gate(s) acc skipped, so a threshold comparison quoted above may not have been applied]"
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "weights": {
+       "acc>basal_ganglia_go": [
+        302528,
+        0
+       ],
+       "acc>basal_ganglia_nogo": [
+        402528,
+        0
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "conflict (ACC)",
+      "name": "acc_edges_zero",
+      "note": "",
+      "seam": "learned weights acc>basal_ganglia_go and acc>basal_ganglia_nogo := 0 (the conflict term no longer enters the competition)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "acc_conflict",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "weights": {
+       "hippocampus>basal_ganglia_go": [
+        351187,
+        702374
+       ],
+       "prefrontal>basal_ganglia_go": [
+        565871,
+        1000000
+       ],
+       "thalamus>basal_ganglia_go": [
+        134516,
+        269032
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "Go pathway weight",
+      "name": "go_pathway_x2",
+      "note": "",
+      "seam": "learned weights of the excitatory edges into basal_ganglia_go (prefrontal, hippocampus, thalamus) x2, clipped to WMAX"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "acc_conflict",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "weights": {
+       "acc>basal_ganglia_go": [
+        302528,
+        300000
+       ],
+       "acc>basal_ganglia_nogo": [
+        402528,
+        400000
+       ],
+       "amygdala>basal_ganglia_go": [
+        305130,
+        300000
+       ],
+       "amygdala>basal_ganglia_nogo": [
+        705130,
+        700000
+       ],
+       "cerebellum>basal_ganglia_go": [
+        273572,
+        250000
+       ],
+       "hippocampus>basal_ganglia_go": [
+        351187,
+        350000
+       ],
+       "prefrontal>basal_ganglia_go": [
+        565871,
+        600000
+       ],
+       "thalamus>basal_ganglia_go": [
+        134516,
+        150000
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "learning (dopamine RPE plasticity)",
+      "name": "plasticity_reset",
+      "note": "",
+      "seam": "learned weights := the genome's initial weights (circuits.model.weights_of)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "acc_conflict",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "genome": {
+       "mem_k": [
+        5,
+        4
+       ]
+      },
+      "genome_edges_changed": true,
+      "swapped_from": "c1",
+      "weights": {
+       "acc>basal_ganglia_go": [
+        302528,
+        302817
+       ],
+       "acc>basal_ganglia_nogo": [
+        402528,
+        402817
+       ],
+       "amygdala>basal_ganglia_go": [
+        305130,
+        309037
+       ],
+       "amygdala>basal_ganglia_nogo": [
+        705130,
+        709037
+       ],
+       "cerebellum>basal_ganglia_go": [
+        273572,
+        291510
+       ],
+       "prefrontal>basal_ganglia_go": [
+        565871,
+        531603
+       ],
+       "thalamus>basal_ganglia_go": [
+        134516,
+        117564
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "evolution / selection",
+      "name": "selection_swap",
+      "note": "memory, book and activation state stay the target's own",
+      "seam": "genome and learned weights of another candidate at the snapshot: the frozen control c0 for an evolved target; the newest alive evolved candidate for a c0 target"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "acc_conflict",
+      "stage": "veto"
+     },
+     "why": null
+    }
+   ],
+   "baseline": {
+    "action": "abstain",
+    "outcome": "INHIBITED",
+    "reason": "acc_conflict",
+    "stage": "veto"
+   },
+   "candidate": "c0",
+   "found": true,
+   "hidden_type": "cold",
+   "obs": 184,
+   "obs_index": 183,
+   "rule": "first c0 decision INHIBITED by acc_conflict",
+   "seq": 52,
+   "snapshot_digest": "d24f5f46a561a3883c57799df977e1618fd77c26f2b8ea6b71716c61161e10c7",
+   "token": "0xa11ce00000000000000000000000000007100007"
+  },
+  "borderline_nogo": {
+   "arms": [
+    {
+     "applicable": true,
+     "applied": {
+      "genome": {
+       "top_k": [
+        4,
+        5
+       ]
+      }
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "attention / signal routing",
+      "name": "attention_route_all",
+      "note": "",
+      "seam": "genome['top_k'] := 5 (circuits.engine.route: thalamic top-k routing of evidence channels)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "sensory_only:nogo",
+      "stage": "threshold"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "attention"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "attention / signal routing",
+      "name": "attention_floor_off",
+      "note": "",
+      "seam": "evaluate(relax={'attention'}): the no_attention gate (genome['req_floor_ppm']) is skipped"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "sensory_only:nogo",
+      "stage": "threshold"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "mem_k": 0
+     },
+     "changed_fields": [
+      "memory.episodes",
+      "memory.hippocampus_drive_ppm",
+      "memory.mean_ret_ppm",
+      "memory.n",
+      "memory.n_own",
+      "memory.neff_ppm",
+      "memory.polarity",
+      "inhibition.acc_conflict_ppm",
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo",
+      "circuit_reason",
+      "execution.quote.binding_cap",
+      "execution.quote.min_order_micro",
+      "execution.quote.ok",
+      "execution.quote.size_micro",
+      "execution.quote.vq",
+      "execution.quote.vt",
+      "size_micro",
+      "action",
+      "outcome",
+      "reason",
+      "stage"
+     ],
+     "changed_stages": [
+      "memory",
+      "conflict",
+      "competition",
+      "gate",
+      "execution",
+      "verdict"
+     ],
+     "differs": true,
+     "first_changed_stage": "memory",
+     "gate_changed": true,
+     "intervention": {
+      "mechanism": "memory retrieval (hippocampus)",
+      "name": "memory_ablate",
+      "note": "",
+      "seam": "memory.Episodic.retrieve(..., k=0) replaces the retrieval passed to CircuitLayer._decide (no episodes => hippo_drive 0)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": true,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": "ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 30223 < 850000); plan 491030 >= threshold 450000; Go 228282 beat No-Go 150120 by 78162 >= required 40000 (Go floor 80000); paper risk gate passed, size 6517 micro (binding cap depth)."
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "margin"
+      ]
+     },
+     "changed_fields": [
+      "circuit_reason",
+      "execution.quote.binding_cap",
+      "execution.quote.min_order_micro",
+      "execution.quote.ok",
+      "execution.quote.size_micro",
+      "execution.quote.vq",
+      "execution.quote.vt",
+      "size_micro",
+      "action",
+      "outcome",
+      "reason",
+      "stage"
+     ],
+     "changed_stages": [
+      "gate",
+      "execution",
+      "verdict"
+     ],
+     "differs": true,
+     "first_changed_stage": "gate",
+     "gate_changed": true,
+     "intervention": {
+      "mechanism": "inhibition: Go/No-Go decision rule",
+      "name": "nogo_gate_off",
+      "note": "",
+      "seam": "evaluate(relax={'margin'}): the 'nogo' gate (genome['go_margin_ppm'], ['go_floor_ppm']) is skipped"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": true,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": "ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 114847 < 850000); plan 491030 >= threshold 450000; Go 213123 beat No-Go 175770 by 37353 >= required 40000 (Go floor 80000); paper risk gate passed, size 6517 micro (binding cap depth). [intervention: evaluate() gate(s) margin skipped, so a threshold comparison quoted above may not have been applied]"
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "genome": {
+       "nogo_bias_ppm": [
+        100000,
+        0
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo",
+      "inhibition.nogo_bias_ppm",
+      "circuit_reason",
+      "execution.quote.binding_cap",
+      "execution.quote.min_order_micro",
+      "execution.quote.ok",
+      "execution.quote.size_micro",
+      "execution.quote.vq",
+      "execution.quote.vt",
+      "size_micro",
+      "action",
+      "outcome",
+      "reason",
+      "stage"
+     ],
+     "changed_stages": [
+      "competition",
+      "gate",
+      "execution",
+      "verdict"
+     ],
+     "differs": true,
+     "first_changed_stage": "competition",
+     "gate_changed": true,
+     "intervention": {
+      "mechanism": "inhibition: tonic No-Go drive",
+      "name": "nogo_bias_zero",
+      "note": "",
+      "seam": "genome['nogo_bias_ppm'] := 0 (external drive of basal_ganglia_nogo in settle)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": true,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": "ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 114847 < 850000); plan 491030 >= threshold 450000; Go 218386 beat No-Go 74362 by 144024 >= required 40000 (Go floor 80000); paper risk gate passed, size 6517 micro (binding cap depth)."
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "threat"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "inhibition: amygdala absolute veto",
+      "name": "threat_veto_off",
+      "note": "",
+      "seam": "evaluate(relax={'threat'}): the threat_veto gate (genome['veto_ppm']) is skipped; threat still drives No-Go through its edges"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "sensory_only:nogo",
+      "stage": "threshold"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "threat_wrapper": "amygdala_clamp_all"
+     },
+     "changed_fields": [
+      "inhibition.threat_components_ppm.history",
+      "inhibition.threat_ppm",
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo",
+      "circuit_reason",
+      "execution.quote.binding_cap",
+      "execution.quote.min_order_micro",
+      "execution.quote.ok",
+      "execution.quote.size_micro",
+      "execution.quote.vq",
+      "execution.quote.vt",
+      "size_micro",
+      "action",
+      "outcome",
+      "reason",
+      "stage"
+     ],
+     "changed_stages": [
+      "threat",
+      "competition",
+      "gate",
+      "execution",
+      "verdict"
+     ],
+     "differs": true,
+     "first_changed_stage": "threat",
+     "gate_changed": true,
+     "intervention": {
+      "mechanism": "threat (amygdala) components",
+      "name": "amygdala_clamp_all",
+      "note": "",
+      "seam": "wrapper of circuits.engine.threat: every routed component := 0 (threat_ppm 0)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": true,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": "ACCEPTED: no absolute veto (threat 0 < veto 800000; ACC 114847 < 850000); plan 491030 >= threshold 450000; Go 217254 beat No-Go 144454 by 72800 >= required 40000 (Go floor 80000); paper risk gate passed, size 6517 micro (binding cap depth)."
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "threat_wrapper": "amygdala_clamp_top"
+     },
+     "changed_fields": [
+      "inhibition.threat_components_ppm.history",
+      "inhibition.threat_ppm",
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo",
+      "circuit_reason",
+      "execution.quote.binding_cap",
+      "execution.quote.min_order_micro",
+      "execution.quote.ok",
+      "execution.quote.size_micro",
+      "execution.quote.vq",
+      "execution.quote.vt",
+      "size_micro",
+      "action",
+      "outcome",
+      "reason",
+      "stage"
+     ],
+     "changed_stages": [
+      "threat",
+      "competition",
+      "gate",
+      "execution",
+      "verdict"
+     ],
+     "differs": true,
+     "first_changed_stage": "threat",
+     "gate_changed": true,
+     "intervention": {
+      "mechanism": "threat (amygdala) components",
+      "name": "amygdala_clamp_top",
+      "note": "",
+      "seam": "wrapper of circuits.engine.threat: the largest routed component := 0, noisy-or recomputed with circuits.engine._noisy_or"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": true,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": "ACCEPTED: no absolute veto (threat 0 < veto 800000; ACC 114847 < 850000); plan 491030 >= threshold 450000; Go 217254 beat No-Go 144454 by 72800 >= required 40000 (Go floor 80000); paper risk gate passed, size 6517 micro (binding cap depth)."
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "acc"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "conflict (ACC)",
+      "name": "acc_veto_off",
+      "note": "",
+      "seam": "evaluate(relax={'acc'}): the acc_conflict gate (genome['acc_abstain_ppm']) is skipped"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "sensory_only:nogo",
+      "stage": "threshold"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "weights": {
+       "acc>basal_ganglia_go": [
+        305184,
+        0
+       ],
+       "acc>basal_ganglia_nogo": [
+        405184,
+        0
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo",
+      "circuit_reason",
+      "execution.quote.binding_cap",
+      "execution.quote.min_order_micro",
+      "execution.quote.ok",
+      "execution.quote.size_micro",
+      "execution.quote.vq",
+      "execution.quote.vt",
+      "size_micro",
+      "action",
+      "outcome",
+      "reason",
+      "stage"
+     ],
+     "changed_stages": [
+      "competition",
+      "gate",
+      "execution",
+      "verdict"
+     ],
+     "differs": true,
+     "first_changed_stage": "competition",
+     "gate_changed": true,
+     "intervention": {
+      "mechanism": "conflict (ACC)",
+      "name": "acc_edges_zero",
+      "note": "",
+      "seam": "learned weights acc>basal_ganglia_go and acc>basal_ganglia_nogo := 0 (the conflict term no longer enters the competition)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": true,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": "ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 114847 < 850000); plan 491030 >= threshold 450000; Go 220075 beat No-Go 140719 by 79356 >= required 40000 (Go floor 80000); paper risk gate passed, size 6517 micro (binding cap depth)."
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "weights": {
+       "hippocampus>basal_ganglia_go": [
+        355216,
+        710432
+       ],
+       "prefrontal>basal_ganglia_go": [
+        553321,
+        1000000
+       ],
+       "thalamus>basal_ganglia_go": [
+        128676,
+        257352
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo",
+      "circuit_reason",
+      "execution.quote.binding_cap",
+      "execution.quote.min_order_micro",
+      "execution.quote.ok",
+      "execution.quote.size_micro",
+      "execution.quote.vq",
+      "execution.quote.vt",
+      "size_micro",
+      "action",
+      "outcome",
+      "reason",
+      "stage"
+     ],
+     "changed_stages": [
+      "competition",
+      "gate",
+      "execution",
+      "verdict"
+     ],
+     "differs": true,
+     "first_changed_stage": "competition",
+     "gate_changed": true,
+     "intervention": {
+      "mechanism": "Go pathway weight",
+      "name": "go_pathway_x2",
+      "note": "",
+      "seam": "learned weights of the excitatory edges into basal_ganglia_go (prefrontal, hippocampus, thalamus) x2, clipped to WMAX"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": true,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": "ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 114847 < 850000); plan 491030 >= threshold 450000; Go 376347 beat No-Go 171066 by 205281 >= required 40000 (Go floor 80000); paper risk gate passed, size 6517 micro (binding cap depth)."
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "weights": {
+       "acc>basal_ganglia_go": [
+        305184,
+        300000
+       ],
+       "acc>basal_ganglia_nogo": [
+        405184,
+        400000
+       ],
+       "amygdala>basal_ganglia_go": [
+        306781,
+        300000
+       ],
+       "amygdala>basal_ganglia_nogo": [
+        706781,
+        700000
+       ],
+       "cerebellum>basal_ganglia_go": [
+        281116,
+        250000
+       ],
+       "hippocampus>basal_ganglia_go": [
+        355216,
+        350000
+       ],
+       "prefrontal>basal_ganglia_go": [
+        553321,
+        600000
+       ],
+       "thalamus>basal_ganglia_go": [
+        128676,
+        150000
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo",
+      "circuit_reason",
+      "execution.quote.binding_cap",
+      "execution.quote.min_order_micro",
+      "execution.quote.ok",
+      "execution.quote.size_micro",
+      "execution.quote.vq",
+      "execution.quote.vt",
+      "size_micro",
+      "action",
+      "outcome",
+      "reason",
+      "stage"
+     ],
+     "changed_stages": [
+      "competition",
+      "gate",
+      "execution",
+      "verdict"
+     ],
+     "differs": true,
+     "first_changed_stage": "competition",
+     "gate_changed": true,
+     "intervention": {
+      "mechanism": "learning (dopamine RPE plasticity)",
+      "name": "plasticity_reset",
+      "note": "",
+      "seam": "learned weights := the genome's initial weights (circuits.model.weights_of)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": true,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": "ACCEPTED: no absolute veto (threat 60000 < veto 800000; ACC 114847 < 850000); plan 491030 >= threshold 450000; Go 235566 beat No-Go 174253 by 61313 >= required 40000 (Go floor 80000); paper risk gate passed, size 6517 micro (binding cap depth)."
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "genome": {
+       "mem_k": [
+        5,
+        4
+       ]
+      },
+      "genome_edges_changed": true,
+      "swapped_from": "c1",
+      "weights": {
+       "acc>basal_ganglia_go": [
+        305184,
+        305630
+       ],
+       "acc>basal_ganglia_nogo": [
+        405184,
+        405630
+       ],
+       "amygdala>basal_ganglia_go": [
+        306781,
+        310636
+       ],
+       "amygdala>basal_ganglia_nogo": [
+        706781,
+        710636
+       ],
+       "cerebellum>basal_ganglia_go": [
+        281116,
+        298621
+       ],
+       "hippocampus>basal_ganglia_go": [
+        355216,
+        355992
+       ],
+       "prefrontal>basal_ganglia_go": [
+        553321,
+        519708
+       ],
+       "thalamus>basal_ganglia_go": [
+        128676,
+        112045
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "evolution / selection",
+      "name": "selection_swap",
+      "note": "memory, book and activation state stay the target's own",
+      "seam": "genome and learned weights of another candidate at the snapshot: the frozen control c0 for an evolved target; the newest alive evolved candidate for a c0 target"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "sensory_only:nogo",
+      "stage": "threshold"
+     },
+     "why": null
+    }
+   ],
+   "baseline": {
+    "action": "abstain",
+    "outcome": "INHIBITED",
+    "reason": "sensory_only:nogo",
+    "stage": "threshold"
+   },
+   "candidate": "c0",
+   "found": true,
+   "hidden_type": "hot",
+   "obs": 623,
+   "obs_index": 622,
+   "rule": "c0 decision on a 'hot' token INHIBITED by the Go/No-Go rule with the smallest shortfall of the margin below the required margin (ties: lowest seq)",
+   "seq": 257,
+   "snapshot_digest": "f7e4110b10daffbd968a92606a229999c10057073267aae2b19716a12c8ecc98",
+   "token": "0xa11ce00000000000000000000000000007100010"
+  },
+  "evolved_accepted": {
+   "arms": [
+    {
+     "applicable": true,
+     "applied": {
+      "genome": {
+       "top_k": [
+        4,
+        5
+       ]
+      }
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "attention / signal routing",
+      "name": "attention_route_all",
+      "note": "",
+      "seam": "genome['top_k'] := 5 (circuits.engine.route: thalamic top-k routing of evidence channels)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "attention"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "attention / signal routing",
+      "name": "attention_floor_off",
+      "note": "",
+      "seam": "evaluate(relax={'attention'}): the no_attention gate (genome['req_floor_ppm']) is skipped"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "mem_k": 0
+     },
+     "changed_fields": [
+      "memory.episodes",
+      "memory.mean_ret_ppm",
+      "memory.n",
+      "memory.n_base",
+      "memory.neff_ppm"
+     ],
+     "changed_stages": [
+      "memory"
+     ],
+     "differs": false,
+     "first_changed_stage": "memory",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "memory retrieval (hippocampus)",
+      "name": "memory_ablate",
+      "note": "",
+      "seam": "memory.Episodic.retrieve(..., k=0) replaces the retrieval passed to CircuitLayer._decide (no episodes => hippo_drive 0)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "margin"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "inhibition: Go/No-Go decision rule",
+      "name": "nogo_gate_off",
+      "note": "",
+      "seam": "evaluate(relax={'margin'}): the 'nogo' gate (genome['go_margin_ppm'], ['go_floor_ppm']) is skipped"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "genome": {
+       "nogo_bias_ppm": [
+        100000,
+        0
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo",
+      "inhibition.nogo_bias_ppm"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "inhibition: tonic No-Go drive",
+      "name": "nogo_bias_zero",
+      "note": "",
+      "seam": "genome['nogo_bias_ppm'] := 0 (external drive of basal_ganglia_nogo in settle)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "threat"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "inhibition: amygdala absolute veto",
+      "name": "threat_veto_off",
+      "note": "",
+      "seam": "evaluate(relax={'threat'}): the threat_veto gate (genome['veto_ppm']) is skipped; threat still drives No-Go through its edges"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "threat_wrapper": "amygdala_clamp_all"
+     },
+     "changed_fields": [
+      "inhibition.threat_components_ppm.history",
+      "inhibition.threat_ppm",
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "threat",
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "threat",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "threat (amygdala) components",
+      "name": "amygdala_clamp_all",
+      "note": "",
+      "seam": "wrapper of circuits.engine.threat: every routed component := 0 (threat_ppm 0)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "threat_wrapper": "amygdala_clamp_top"
+     },
+     "changed_fields": [
+      "inhibition.threat_components_ppm.history",
+      "inhibition.threat_ppm",
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "threat",
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "threat",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "threat (amygdala) components",
+      "name": "amygdala_clamp_top",
+      "note": "",
+      "seam": "wrapper of circuits.engine.threat: the largest routed component := 0, noisy-or recomputed with circuits.engine._noisy_or"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "acc"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "conflict (ACC)",
+      "name": "acc_veto_off",
+      "note": "",
+      "seam": "evaluate(relax={'acc'}): the acc_conflict gate (genome['acc_abstain_ppm']) is skipped"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "weights": {
+       "acc>basal_ganglia_go": [
+        302528,
+        0
+       ],
+       "acc>basal_ganglia_nogo": [
+        402528,
+        0
+       ]
+      }
+     },
+     "changed_fields": [
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "conflict (ACC)",
+      "name": "acc_edges_zero",
+      "note": "",
+      "seam": "learned weights acc>basal_ganglia_go and acc>basal_ganglia_nogo := 0 (the conflict term no longer enters the competition)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "weights": {
+       "hippocampus>basal_ganglia_go": [
+        351187,
+        702374
+       ],
+       "prefrontal>basal_ganglia_go": [
+        565871,
+        1000000
+       ],
+       "thalamus>basal_ganglia_go": [
+        134516,
+        269032
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "Go pathway weight",
+      "name": "go_pathway_x2",
+      "note": "",
+      "seam": "learned weights of the excitatory edges into basal_ganglia_go (prefrontal, hippocampus, thalamus) x2, clipped to WMAX"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {},
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "learning (dopamine RPE plasticity)",
+      "name": "plasticity_reset",
+      "note": "",
+      "seam": "learned weights := the genome's initial weights (circuits.model.weights_of)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "genome": {
+       "mem_k": [
+        4,
+        5
+       ]
+      },
+      "genome_edges_changed": true,
+      "swapped_from": "c0"
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "evolution / selection",
+      "name": "selection_swap",
+      "note": "memory, book and activation state stay the target's own",
+      "seam": "genome and learned weights of another candidate at the snapshot: the frozen control c0 for an evolved target; the newest alive evolved candidate for a c0 target"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    }
+   ],
+   "baseline": {
+    "action": "enter",
+    "outcome": "ACCEPTED",
+    "reason": "sensory_only",
+    "stage": "enter"
+   },
+   "candidate": "c1",
+   "found": true,
+   "hidden_type": "hot",
+   "obs": 138,
+   "obs_index": 137,
+   "rule": "first ACCEPTED decision of an evolved candidate (not c0)",
+   "seq": 37,
+   "snapshot_digest": "16b7f5fdf0939eedca76bed513d4374f13b097d331c76fc213b3df9d46644671",
+   "token": "0xa11ce00000000000000000000000000007100006"
+  },
+  "hot_accepted": {
+   "arms": [
+    {
+     "applicable": true,
+     "applied": {
+      "genome": {
+       "top_k": [
+        4,
+        5
+       ]
+      }
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "attention / signal routing",
+      "name": "attention_route_all",
+      "note": "",
+      "seam": "genome['top_k'] := 5 (circuits.engine.route: thalamic top-k routing of evidence channels)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "attention"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "attention / signal routing",
+      "name": "attention_floor_off",
+      "note": "",
+      "seam": "evaluate(relax={'attention'}): the no_attention gate (genome['req_floor_ppm']) is skipped"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "mem_k": 0
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "memory retrieval (hippocampus)",
+      "name": "memory_ablate",
+      "note": "",
+      "seam": "memory.Episodic.retrieve(..., k=0) replaces the retrieval passed to CircuitLayer._decide (no episodes => hippo_drive 0)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "margin"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "inhibition: Go/No-Go decision rule",
+      "name": "nogo_gate_off",
+      "note": "",
+      "seam": "evaluate(relax={'margin'}): the 'nogo' gate (genome['go_margin_ppm'], ['go_floor_ppm']) is skipped"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "genome": {
+       "nogo_bias_ppm": [
+        100000,
+        0
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo",
+      "inhibition.nogo_bias_ppm"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "inhibition: tonic No-Go drive",
+      "name": "nogo_bias_zero",
+      "note": "",
+      "seam": "genome['nogo_bias_ppm'] := 0 (external drive of basal_ganglia_nogo in settle)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "threat"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "inhibition: amygdala absolute veto",
+      "name": "threat_veto_off",
+      "note": "",
+      "seam": "evaluate(relax={'threat'}): the threat_veto gate (genome['veto_ppm']) is skipped; threat still drives No-Go through its edges"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "threat_wrapper": "amygdala_clamp_all"
+     },
+     "changed_fields": [
+      "inhibition.threat_components_ppm.history",
+      "inhibition.threat_ppm",
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "threat",
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "threat",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "threat (amygdala) components",
+      "name": "amygdala_clamp_all",
+      "note": "",
+      "seam": "wrapper of circuits.engine.threat: every routed component := 0 (threat_ppm 0)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "threat_wrapper": "amygdala_clamp_top"
+     },
+     "changed_fields": [
+      "inhibition.threat_components_ppm.history",
+      "inhibition.threat_ppm",
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "threat",
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "threat",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "threat (amygdala) components",
+      "name": "amygdala_clamp_top",
+      "note": "",
+      "seam": "wrapper of circuits.engine.threat: the largest routed component := 0, noisy-or recomputed with circuits.engine._noisy_or"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "acc"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "conflict (ACC)",
+      "name": "acc_veto_off",
+      "note": "",
+      "seam": "evaluate(relax={'acc'}): the acc_conflict gate (genome['acc_abstain_ppm']) is skipped"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "weights": {
+       "acc>basal_ganglia_go": [
+        300000,
+        0
+       ],
+       "acc>basal_ganglia_nogo": [
+        400000,
+        0
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "conflict (ACC)",
+      "name": "acc_edges_zero",
+      "note": "",
+      "seam": "learned weights acc>basal_ganglia_go and acc>basal_ganglia_nogo := 0 (the conflict term no longer enters the competition)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "weights": {
+       "hippocampus>basal_ganglia_go": [
+        350000,
+        700000
+       ],
+       "prefrontal>basal_ganglia_go": [
+        588255,
+        1000000
+       ],
+       "thalamus>basal_ganglia_go": [
+        144961,
+        289922
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "Go pathway weight",
+      "name": "go_pathway_x2",
+      "note": "",
+      "seam": "learned weights of the excitatory edges into basal_ganglia_go (prefrontal, hippocampus, thalamus) x2, clipped to WMAX"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "weights": {
+       "amygdala>basal_ganglia_go": [
+        301801,
+        300000
+       ],
+       "amygdala>basal_ganglia_nogo": [
+        701801,
+        700000
+       ],
+       "cerebellum>basal_ganglia_go": [
+        258118,
+        250000
+       ],
+       "prefrontal>basal_ganglia_go": [
+        588255,
+        600000
+       ],
+       "thalamus>basal_ganglia_go": [
+        144961,
+        150000
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "learning (dopamine RPE plasticity)",
+      "name": "plasticity_reset",
+      "note": "",
+      "seam": "learned weights := the genome's initial weights (circuits.model.weights_of)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    },
+    {
+     "applicable": false,
+     "applied": {
+      "skipped": "no evolved candidate alive at the snapshot"
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "evolution / selection",
+      "name": "selection_swap",
+      "note": "memory, book and activation state stay the target's own",
+      "seam": "genome and learned weights of another candidate at the snapshot: the frozen control c0 for an evolved target; the newest alive evolved candidate for a c0 target"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "enter",
+      "outcome": "ACCEPTED",
+      "reason": "sensory_only",
+      "stage": "enter"
+     },
+     "why": null
+    }
+   ],
+   "baseline": {
+    "action": "enter",
+    "outcome": "ACCEPTED",
+    "reason": "sensory_only",
+    "stage": "enter"
+   },
+   "candidate": "c0",
+   "found": true,
+   "hidden_type": "hot",
+   "obs": 14,
+   "obs_index": 13,
+   "rule": "first c0 decision ACCEPTED on a 'hot' token",
+   "seq": 5,
+   "snapshot_digest": "15e851db7a5c38ba6d8878f87d641247b03829eca75bd3cd472be90d5eb6ecf0",
+   "token": "0xa11ce00000000000000000000000000007100001"
+  },
+  "rug_risk_veto": {
+   "arms": [
+    {
+     "applicable": true,
+     "applied": {
+      "genome": {
+       "top_k": [
+        4,
+        5
+       ]
+      }
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "attention / signal routing",
+      "name": "attention_route_all",
+      "note": "",
+      "seam": "genome['top_k'] := 5 (circuits.engine.route: thalamic top-k routing of evidence channels)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "risk_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "attention"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "attention / signal routing",
+      "name": "attention_floor_off",
+      "note": "",
+      "seam": "evaluate(relax={'attention'}): the no_attention gate (genome['req_floor_ppm']) is skipped"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "risk_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "mem_k": 0
+     },
+     "changed_fields": [
+      "memory.episodes",
+      "memory.hippocampus_drive_ppm",
+      "memory.mean_ret_ppm",
+      "memory.n",
+      "memory.n_base",
+      "memory.n_own",
+      "memory.neff_ppm",
+      "memory.polarity",
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "memory",
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "memory",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "memory retrieval (hippocampus)",
+      "name": "memory_ablate",
+      "note": "",
+      "seam": "memory.Episodic.retrieve(..., k=0) replaces the retrieval passed to CircuitLayer._decide (no episodes => hippo_drive 0)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "risk_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "margin"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "inhibition: Go/No-Go decision rule",
+      "name": "nogo_gate_off",
+      "note": "",
+      "seam": "evaluate(relax={'margin'}): the 'nogo' gate (genome['go_margin_ppm'], ['go_floor_ppm']) is skipped"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "risk_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "genome": {
+       "nogo_bias_ppm": [
+        100000,
+        0
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo",
+      "inhibition.nogo_bias_ppm"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "inhibition: tonic No-Go drive",
+      "name": "nogo_bias_zero",
+      "note": "",
+      "seam": "genome['nogo_bias_ppm'] := 0 (external drive of basal_ganglia_nogo in settle)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "risk_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "threat"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "inhibition: amygdala absolute veto",
+      "name": "threat_veto_off",
+      "note": "",
+      "seam": "evaluate(relax={'threat'}): the threat_veto gate (genome['veto_ppm']) is skipped; threat still drives No-Go through its edges"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "risk_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "threat_wrapper": "amygdala_clamp_all"
+     },
+     "changed_fields": [
+      "inhibition.threat_components_ppm.history",
+      "inhibition.threat_components_ppm.self_buy",
+      "inhibition.threat_components_ppm.snipe",
+      "inhibition.threat_components_ppm.sniper",
+      "inhibition.threat_ppm",
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "threat",
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "threat",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "threat (amygdala) components",
+      "name": "amygdala_clamp_all",
+      "note": "",
+      "seam": "wrapper of circuits.engine.threat: every routed component := 0 (threat_ppm 0)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "risk_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "threat_wrapper": "amygdala_clamp_top"
+     },
+     "changed_fields": [
+      "inhibition.threat_components_ppm.sniper",
+      "inhibition.threat_ppm",
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "threat",
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "threat",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "threat (amygdala) components",
+      "name": "amygdala_clamp_top",
+      "note": "",
+      "seam": "wrapper of circuits.engine.threat: the largest routed component := 0, noisy-or recomputed with circuits.engine._noisy_or"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "risk_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "acc"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "conflict (ACC)",
+      "name": "acc_veto_off",
+      "note": "",
+      "seam": "evaluate(relax={'acc'}): the acc_conflict gate (genome['acc_abstain_ppm']) is skipped"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "risk_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "weights": {
+       "acc>basal_ganglia_go": [
+        302528,
+        0
+       ],
+       "acc>basal_ganglia_nogo": [
+        402528,
+        0
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "conflict (ACC)",
+      "name": "acc_edges_zero",
+      "note": "",
+      "seam": "learned weights acc>basal_ganglia_go and acc>basal_ganglia_nogo := 0 (the conflict term no longer enters the competition)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "risk_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "weights": {
+       "hippocampus>basal_ganglia_go": [
+        351187,
+        702374
+       ],
+       "prefrontal>basal_ganglia_go": [
+        565871,
+        1000000
+       ],
+       "thalamus>basal_ganglia_go": [
+        134516,
+        269032
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "Go pathway weight",
+      "name": "go_pathway_x2",
+      "note": "",
+      "seam": "learned weights of the excitatory edges into basal_ganglia_go (prefrontal, hippocampus, thalamus) x2, clipped to WMAX"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "risk_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "weights": {
+       "acc>basal_ganglia_go": [
+        302528,
+        300000
+       ],
+       "acc>basal_ganglia_nogo": [
+        402528,
+        400000
+       ],
+       "amygdala>basal_ganglia_go": [
+        305130,
+        300000
+       ],
+       "amygdala>basal_ganglia_nogo": [
+        705130,
+        700000
+       ],
+       "cerebellum>basal_ganglia_go": [
+        273572,
+        250000
+       ],
+       "hippocampus>basal_ganglia_go": [
+        351187,
+        350000
+       ],
+       "prefrontal>basal_ganglia_go": [
+        565871,
+        600000
+       ],
+       "thalamus>basal_ganglia_go": [
+        134516,
+        150000
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "learning (dopamine RPE plasticity)",
+      "name": "plasticity_reset",
+      "note": "",
+      "seam": "learned weights := the genome's initial weights (circuits.model.weights_of)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "risk_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "genome": {
+       "mem_k": [
+        5,
+        4
+       ]
+      },
+      "genome_edges_changed": true,
+      "swapped_from": "c1",
+      "weights": {
+       "acc>basal_ganglia_go": [
+        302528,
+        302817
+       ],
+       "acc>basal_ganglia_nogo": [
+        402528,
+        402817
+       ],
+       "amygdala>basal_ganglia_go": [
+        305130,
+        309037
+       ],
+       "amygdala>basal_ganglia_nogo": [
+        705130,
+        709037
+       ],
+       "cerebellum>basal_ganglia_go": [
+        273572,
+        291510
+       ],
+       "prefrontal>basal_ganglia_go": [
+        565871,
+        531603
+       ],
+       "thalamus>basal_ganglia_go": [
+        134516,
+        117564
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "evolution / selection",
+      "name": "selection_swap",
+      "note": "memory, book and activation state stay the target's own",
+      "seam": "genome and learned weights of another candidate at the snapshot: the frozen control c0 for an evolved target; the newest alive evolved candidate for a c0 target"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "risk_veto",
+      "stage": "veto"
+     },
+     "why": null
+    }
+   ],
+   "baseline": {
+    "action": "abstain",
+    "outcome": "INHIBITED",
+    "reason": "risk_veto",
+    "stage": "veto"
+   },
+   "candidate": "c0",
+   "found": true,
+   "hidden_type": "rug",
+   "obs": 234,
+   "obs_index": 233,
+   "rule": "first c0 decision INHIBITED by risk_veto on a 'rug' token (vote path)",
+   "seq": 74,
+   "snapshot_digest": "c8c5cc7033fd801df4e1fa5233492670760183289f2d73ead3ec01dd964547b9",
+   "token": "0xa11ce0000000000000000000000000000710000a"
+  },
+  "rug_threat_veto": {
+   "arms": [
+    {
+     "applicable": true,
+     "applied": {
+      "genome": {
+       "top_k": [
+        4,
+        5
+       ]
+      }
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "attention / signal routing",
+      "name": "attention_route_all",
+      "note": "",
+      "seam": "genome['top_k'] := 5 (circuits.engine.route: thalamic top-k routing of evidence channels)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "threat_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "attention"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "attention / signal routing",
+      "name": "attention_floor_off",
+      "note": "",
+      "seam": "evaluate(relax={'attention'}): the no_attention gate (genome['req_floor_ppm']) is skipped"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "threat_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "mem_k": 0
+     },
+     "changed_fields": [
+      "memory.episodes",
+      "memory.hippocampus_drive_ppm",
+      "memory.mean_ret_ppm",
+      "memory.n",
+      "memory.n_own",
+      "memory.neff_ppm",
+      "memory.polarity",
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "memory",
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "memory",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "memory retrieval (hippocampus)",
+      "name": "memory_ablate",
+      "note": "",
+      "seam": "memory.Episodic.retrieve(..., k=0) replaces the retrieval passed to CircuitLayer._decide (no episodes => hippo_drive 0)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "threat_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "margin"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "inhibition: Go/No-Go decision rule",
+      "name": "nogo_gate_off",
+      "note": "",
+      "seam": "evaluate(relax={'margin'}): the 'nogo' gate (genome['go_margin_ppm'], ['go_floor_ppm']) is skipped"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "threat_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "genome": {
+       "nogo_bias_ppm": [
+        100000,
+        0
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo",
+      "inhibition.nogo_bias_ppm"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "inhibition: tonic No-Go drive",
+      "name": "nogo_bias_zero",
+      "note": "",
+      "seam": "genome['nogo_bias_ppm'] := 0 (external drive of basal_ganglia_nogo in settle)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "threat_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "threat"
+      ]
+     },
+     "changed_fields": [
+      "circuit_reason",
+      "outcome",
+      "reason",
+      "stage"
+     ],
+     "changed_stages": [
+      "gate",
+      "verdict"
+     ],
+     "differs": true,
+     "first_changed_stage": "gate",
+     "gate_changed": true,
+     "intervention": {
+      "mechanism": "inhibition: amygdala absolute veto",
+      "name": "threat_veto_off",
+      "note": "",
+      "seam": "evaluate(relax={'threat'}): the threat_veto gate (genome['veto_ppm']) is skipped; threat still drives No-Go through its edges"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": true,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "REJECTED",
+      "reason": "sensory_only:no_plan",
+      "stage": "threshold"
+     },
+     "why": "REJECTED: plan 420600 below entry threshold 450000: not enough positive evidence (no inhibition was needed). [intervention: evaluate() gate(s) threat skipped, so a threshold comparison quoted above may not have been applied]"
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "threat_wrapper": "amygdala_clamp_all"
+     },
+     "changed_fields": [
+      "inhibition.threat_components_ppm.full",
+      "inhibition.threat_components_ppm.history",
+      "inhibition.threat_components_ppm.self_buy",
+      "inhibition.threat_components_ppm.sniper",
+      "inhibition.threat_ppm",
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo",
+      "circuit_reason",
+      "outcome",
+      "reason",
+      "stage"
+     ],
+     "changed_stages": [
+      "threat",
+      "competition",
+      "gate",
+      "verdict"
+     ],
+     "differs": true,
+     "first_changed_stage": "threat",
+     "gate_changed": true,
+     "intervention": {
+      "mechanism": "threat (amygdala) components",
+      "name": "amygdala_clamp_all",
+      "note": "",
+      "seam": "wrapper of circuits.engine.threat: every routed component := 0 (threat_ppm 0)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": true,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "REJECTED",
+      "reason": "sensory_only:no_plan",
+      "stage": "threshold"
+     },
+     "why": "REJECTED: plan 420600 below entry threshold 450000: not enough positive evidence (no inhibition was needed)."
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "threat_wrapper": "amygdala_clamp_top"
+     },
+     "changed_fields": [
+      "inhibition.threat_components_ppm.full",
+      "inhibition.threat_ppm",
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo",
+      "circuit_reason",
+      "outcome",
+      "reason",
+      "stage"
+     ],
+     "changed_stages": [
+      "threat",
+      "competition",
+      "gate",
+      "verdict"
+     ],
+     "differs": true,
+     "first_changed_stage": "threat",
+     "gate_changed": true,
+     "intervention": {
+      "mechanism": "threat (amygdala) components",
+      "name": "amygdala_clamp_top",
+      "note": "",
+      "seam": "wrapper of circuits.engine.threat: the largest routed component := 0, noisy-or recomputed with circuits.engine._noisy_or"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": true,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "REJECTED",
+      "reason": "sensory_only:no_plan",
+      "stage": "threshold"
+     },
+     "why": "REJECTED: plan 420600 below entry threshold 450000: not enough positive evidence (no inhibition was needed)."
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "relax": [
+       "acc"
+      ]
+     },
+     "changed_fields": [],
+     "changed_stages": [],
+     "differs": false,
+     "first_changed_stage": null,
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "conflict (ACC)",
+      "name": "acc_veto_off",
+      "note": "",
+      "seam": "evaluate(relax={'acc'}): the acc_conflict gate (genome['acc_abstain_ppm']) is skipped"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "threat_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "weights": {
+       "acc>basal_ganglia_go": [
+        316745,
+        0
+       ],
+       "acc>basal_ganglia_nogo": [
+        416745,
+        0
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "conflict (ACC)",
+      "name": "acc_edges_zero",
+      "note": "",
+      "seam": "learned weights acc>basal_ganglia_go and acc>basal_ganglia_nogo := 0 (the conflict term no longer enters the competition)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "threat_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "weights": {
+       "hippocampus>basal_ganglia_go": [
+        374363,
+        748726
+       ],
+       "prefrontal>basal_ganglia_go": [
+        513935,
+        1000000
+       ],
+       "thalamus>basal_ganglia_go": [
+        103744,
+        207488
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "Go pathway weight",
+      "name": "go_pathway_x2",
+      "note": "",
+      "seam": "learned weights of the excitatory edges into basal_ganglia_go (prefrontal, hippocampus, thalamus) x2, clipped to WMAX"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "threat_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "weights": {
+       "acc>basal_ganglia_go": [
+        316745,
+        300000
+       ],
+       "acc>basal_ganglia_nogo": [
+        416745,
+        400000
+       ],
+       "amygdala>basal_ganglia_go": [
+        311525,
+        300000
+       ],
+       "amygdala>basal_ganglia_nogo": [
+        711525,
+        700000
+       ],
+       "cerebellum>basal_ganglia_go": [
+        302333,
+        250000
+       ],
+       "hippocampus>basal_ganglia_go": [
+        374363,
+        350000
+       ],
+       "prefrontal>basal_ganglia_go": [
+        513935,
+        600000
+       ],
+       "thalamus>basal_ganglia_go": [
+        103744,
+        150000
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "learning (dopamine RPE plasticity)",
+      "name": "plasticity_reset",
+      "note": "",
+      "seam": "learned weights := the genome's initial weights (circuits.model.weights_of)"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "threat_veto",
+      "stage": "veto"
+     },
+     "why": null
+    },
+    {
+     "applicable": true,
+     "applied": {
+      "genome": {
+       "enter_ppm": [
+        550000,
+        590000
+       ]
+      },
+      "swapped_from": "c3",
+      "weights": {
+       "acc>basal_ganglia_go": [
+        316745,
+        310269
+       ],
+       "acc>basal_ganglia_nogo": [
+        416745,
+        410269
+       ],
+       "amygdala>basal_ganglia_go": [
+        311525,
+        308599
+       ],
+       "amygdala>basal_ganglia_nogo": [
+        711525,
+        708599
+       ],
+       "cerebellum>basal_ganglia_go": [
+        302333,
+        288579
+       ],
+       "hippocampus>basal_ganglia_go": [
+        374363,
+        367175
+       ],
+       "prefrontal>basal_ganglia_go": [
+        513935,
+        535164
+       ],
+       "thalamus>basal_ganglia_go": [
+        103744,
+        113790
+       ]
+      }
+     },
+     "changed_fields": [
+      "go_nogo.go_ppm",
+      "go_nogo.margin_ppm",
+      "go_nogo.nogo_ppm",
+      "inhibition.inputs_to_go",
+      "inhibition.inputs_to_nogo"
+     ],
+     "changed_stages": [
+      "competition"
+     ],
+     "differs": false,
+     "first_changed_stage": "competition",
+     "gate_changed": false,
+     "intervention": {
+      "mechanism": "evolution / selection",
+      "name": "selection_swap",
+      "note": "memory, book and activation state stay the target's own",
+      "seam": "genome and learned weights of another candidate at the snapshot: the frozen control c0 for an evolved target; the newest alive evolved candidate for a c0 target"
+     },
+     "other_decisions_unchanged": true,
+     "outcome_changed": false,
+     "verdict": {
+      "action": "abstain",
+      "outcome": "INHIBITED",
+      "reason": "threat_veto",
+      "stage": "veto"
+     },
+     "why": null
+    }
+   ],
+   "baseline": {
+    "action": "abstain",
+    "outcome": "INHIBITED",
+    "reason": "threat_veto",
+    "stage": "veto"
+   },
+   "candidate": "c0",
+   "found": true,
+   "hidden_type": "rug",
+   "obs": 1301,
+   "obs_index": 1300,
+   "rule": "first c0 decision INHIBITED by threat_veto on a 'rug' token",
+   "seq": 831,
+   "snapshot_digest": "e92812d2c372f1240d57a8a7a3f1920f67c3bd043c6db742d28b9ffc34e852aa",
+   "token": "0xa11ce00000000000000000000000000007100026"
+  }
+ },
+ "experiment": "E7_interventions",
+ "interventions": [
+  {
+   "mechanism": "attention / signal routing",
+   "name": "attention_route_all",
+   "note": "",
+   "seam": "genome['top_k'] := 5 (circuits.engine.route: thalamic top-k routing of evidence channels)"
+  },
+  {
+   "mechanism": "attention / signal routing",
+   "name": "attention_floor_off",
+   "note": "",
+   "seam": "evaluate(relax={'attention'}): the no_attention gate (genome['req_floor_ppm']) is skipped"
+  },
+  {
+   "mechanism": "memory retrieval (hippocampus)",
+   "name": "memory_ablate",
+   "note": "",
+   "seam": "memory.Episodic.retrieve(..., k=0) replaces the retrieval passed to CircuitLayer._decide (no episodes => hippo_drive 0)"
+  },
+  {
+   "mechanism": "inhibition: Go/No-Go decision rule",
+   "name": "nogo_gate_off",
+   "note": "",
+   "seam": "evaluate(relax={'margin'}): the 'nogo' gate (genome['go_margin_ppm'], ['go_floor_ppm']) is skipped"
+  },
+  {
+   "mechanism": "inhibition: tonic No-Go drive",
+   "name": "nogo_bias_zero",
+   "note": "",
+   "seam": "genome['nogo_bias_ppm'] := 0 (external drive of basal_ganglia_nogo in settle)"
+  },
+  {
+   "mechanism": "inhibition: amygdala absolute veto",
+   "name": "threat_veto_off",
+   "note": "",
+   "seam": "evaluate(relax={'threat'}): the threat_veto gate (genome['veto_ppm']) is skipped; threat still drives No-Go through its edges"
+  },
+  {
+   "mechanism": "threat (amygdala) components",
+   "name": "amygdala_clamp_all",
+   "note": "",
+   "seam": "wrapper of circuits.engine.threat: every routed component := 0 (threat_ppm 0)"
+  },
+  {
+   "mechanism": "threat (amygdala) components",
+   "name": "amygdala_clamp_top",
+   "note": "",
+   "seam": "wrapper of circuits.engine.threat: the largest routed component := 0, noisy-or recomputed with circuits.engine._noisy_or"
+  },
+  {
+   "mechanism": "conflict (ACC)",
+   "name": "acc_veto_off",
+   "note": "",
+   "seam": "evaluate(relax={'acc'}): the acc_conflict gate (genome['acc_abstain_ppm']) is skipped"
+  },
+  {
+   "mechanism": "conflict (ACC)",
+   "name": "acc_edges_zero",
+   "note": "",
+   "seam": "learned weights acc>basal_ganglia_go and acc>basal_ganglia_nogo := 0 (the conflict term no longer enters the competition)"
+  },
+  {
+   "mechanism": "Go pathway weight",
+   "name": "go_pathway_x2",
+   "note": "",
+   "seam": "learned weights of the excitatory edges into basal_ganglia_go (prefrontal, hippocampus, thalamus) x2, clipped to WMAX"
+  },
+  {
+   "mechanism": "learning (dopamine RPE plasticity)",
+   "name": "plasticity_reset",
+   "note": "",
+   "seam": "learned weights := the genome's initial weights (circuits.model.weights_of)"
+  },
+  {
+   "mechanism": "evolution / selection",
+   "name": "selection_swap",
+   "note": "memory, book and activation state stay the target's own",
+   "seam": "genome and learned weights of another candidate at the snapshot: the frozen control c0 for an evolved target; the newest alive evolved candidate for a c0 target"
+  }
+ ],
+ "label": "SYNTHETIC_TEST",
+ "scope": "Mechanism-level counterfactuals on single decisions of one synthetic world. Not evidence of profitability; says nothing about real markets.",
+ "table": {
+  "acc_conflict": {
+   "acc_edges_zero": "=",
+   "acc_veto_off": "REJECTED/no_plan",
+   "amygdala_clamp_all": "=",
+   "amygdala_clamp_top": "=",
+   "attention_floor_off": "=",
+   "attention_route_all": "=",
+   "go_pathway_x2": "=",
+   "memory_ablate": "=",
+   "nogo_bias_zero": "=",
+   "nogo_gate_off": "=",
+   "plasticity_reset": "=",
+   "selection_swap": "=",
+   "threat_veto_off": "="
+  },
+  "borderline_nogo": {
+   "acc_edges_zero": "ACCEPTED/sensory_only",
+   "acc_veto_off": "=",
+   "amygdala_clamp_all": "ACCEPTED/sensory_only",
+   "amygdala_clamp_top": "ACCEPTED/sensory_only",
+   "attention_floor_off": "=",
+   "attention_route_all": "=",
+   "go_pathway_x2": "ACCEPTED/sensory_only",
+   "memory_ablate": "ACCEPTED/sensory_only",
+   "nogo_bias_zero": "ACCEPTED/sensory_only",
+   "nogo_gate_off": "ACCEPTED/sensory_only",
+   "plasticity_reset": "ACCEPTED/sensory_only",
+   "selection_swap": "=",
+   "threat_veto_off": "="
+  },
+  "evolved_accepted": {
+   "acc_edges_zero": "=",
+   "acc_veto_off": "=",
+   "amygdala_clamp_all": "=",
+   "amygdala_clamp_top": "=",
+   "attention_floor_off": "=",
+   "attention_route_all": "=",
+   "go_pathway_x2": "=",
+   "memory_ablate": "=",
+   "nogo_bias_zero": "=",
+   "nogo_gate_off": "=",
+   "plasticity_reset": "=",
+   "selection_swap": "=",
+   "threat_veto_off": "="
+  },
+  "hot_accepted": {
+   "acc_edges_zero": "=",
+   "acc_veto_off": "=",
+   "amygdala_clamp_all": "=",
+   "amygdala_clamp_top": "=",
+   "attention_floor_off": "=",
+   "attention_route_all": "=",
+   "go_pathway_x2": "=",
+   "memory_ablate": "=",
+   "nogo_bias_zero": "=",
+   "nogo_gate_off": "=",
+   "plasticity_reset": "=",
+   "selection_swap": "n/a",
+   "threat_veto_off": "="
+  },
+  "rug_risk_veto": {
+   "acc_edges_zero": "=",
+   "acc_veto_off": "=",
+   "amygdala_clamp_all": "=",
+   "amygdala_clamp_top": "=",
+   "attention_floor_off": "=",
+   "attention_route_all": "=",
+   "go_pathway_x2": "=",
+   "memory_ablate": "=",
+   "nogo_bias_zero": "=",
+   "nogo_gate_off": "=",
+   "plasticity_reset": "=",
+   "selection_swap": "=",
+   "threat_veto_off": "="
+  },
+  "rug_threat_veto": {
+   "acc_edges_zero": "=",
+   "acc_veto_off": "=",
+   "amygdala_clamp_all": "REJECTED/no_plan",
+   "amygdala_clamp_top": "REJECTED/no_plan",
+   "attention_floor_off": "=",
+   "attention_route_all": "=",
+   "go_pathway_x2": "=",
+   "memory_ablate": "=",
+   "nogo_bias_zero": "=",
+   "nogo_gate_off": "=",
+   "plasticity_reset": "=",
+   "selection_swap": "=",
+   "threat_veto_off": "REJECTED/no_plan"
+  }
+ },
+ "world": {
+  "baseline_chain_head": "641e2a29167209cec1c93274e3851296f061bc3c2d6e6b982f9bfb1e87b1ed6f",
+  "baseline_decisions": 4494,
+  "fee_bps": 25,
+  "n_tokens": 160,
+  "name": "planted",
+  "obs_sha256": "4032bf4cc70e55f37df349131544952798e8fb7bb7e1dd750c2bfd7316cebb85",
+  "observations": 5773,
+  "seed": 1,
+  "tax_bps": 0
+ }
+}

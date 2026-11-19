@@ -26,6 +26,12 @@ def _is_std(name):
 
 
 LOCAL = {"degenbrain", "tests", "tools", "experiments"}
+# Explicit exceptions (path -> modules). The engine acceptance script imports socket only to DISABLE networking
+# (connect/connect_ex/create_connection/getaddrinfo raise) and pre-imports ssl and http.client so that the guard can
+# be installed after them; it opens no connection. tests/test_engine_export.py imports socket for the same purpose
+# (to prove that the engine with the null model port makes no connection attempt).
+GUARD_ONLY = {"experiments/E7_interventions/engine_acceptance.py": {"socket", "ssl", "http.client"},
+              "tests/test_engine_export.py": {"socket"}}
 
 
 def scan():
@@ -41,6 +47,8 @@ def scan():
                 for n in ast.walk(tree):
                     names = [a.name for a in n.names] if isinstance(n, ast.Import) else [n.module or ""] if isinstance(n, ast.ImportFrom) and not n.level else []
                     for x in names:
+                        if x in GUARD_ONLY.get(os.path.relpath(p, ROOT).replace(os.sep, "/"), ()):
+                            continue
                         t = x.split(".")[0]
                         banned = FORBIDDEN | (LIBRARY_ONLY if top == "degenbrain" else set())
                         if any(x == f or x.startswith(f + ".") for f in banned) or (t and t not in LOCAL and not _is_std(t)):

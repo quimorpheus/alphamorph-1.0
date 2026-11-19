@@ -25,6 +25,44 @@ class ClaimsConsistent(unittest.TestCase):
         finally:
             cc.read = orig
 
+    def test_negative_control_a_changed_e7_number_is_detected(self):
+        orig = cc.read
+
+        def tampered(p):
+            t = orig(p)
+            return t.replace("borderline_nogo 8", "borderline_nogo 9") if p == "EXPERIMENTS.md" else t
+        cc.read = tampered
+        try:
+            self.assertTrue(any("borderline_nogo 8" in x for x in cc.problems()))
+        finally:
+            cc.read = orig
+
+    def test_negative_control_a_changed_e7_engine_number_is_detected(self):
+        orig = cc.read
+
+        def tampered(p):
+            t = orig(p)
+            return t.replace("| 27 / 50 | 0.54 |", "| 28 / 50 | 0.56 |") if p == "docs/INTERVENTIONS.md" else t
+        cc.read = tampered
+        try:
+            self.assertTrue(any("27 / 50" in x for x in cc.problems()))
+        finally:
+            cc.read = orig
+
+    def test_negative_control_a_changed_e7_engine_result_is_detected(self):
+        orig = cc.js
+
+        def tampered(p):
+            d = orig(p)
+            if p.endswith("expected_e7_engine.json"):
+                d["results"]["controls"]["placebo_unread_genome_key"]["flips"] = 1
+            return d
+        cc.js = tampered
+        try:
+            self.assertTrue(any("control arm" in x for x in cc.problems()))
+        finally:
+            cc.js = orig
+
 
 if __name__ == "__main__":
     unittest.main()

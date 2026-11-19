@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "degenbrain"
 version = "0.0.0.dev0"
-description = "Deterministic evaluation apparatus for rule-based paper trading (Research Release 2)"
+description = "Deterministic evaluation apparatus for rule-based paper trading (Research Release 3)"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = []

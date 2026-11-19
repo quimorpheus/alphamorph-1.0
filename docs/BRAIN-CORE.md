@@ -101,6 +101,8 @@ the re-run reproduces the Go, No-Go, threat, attention, plan, routing and decisi
 
 ## 4. Acceptance check (why `brain.py` is not included)
 
+> **r3 update.** `degenbrain/brain.py` is now exported behind a null model port (`degenbrain/modelport.py`), and the private and public Engines were compared directly: see PROVENANCE.md, section 'Research Release 3', and `experiments/E7_interventions/`. Single-mechanism interventions now also run on the exported Engine itself, with a deterministic full-engine replay and a pre-registered E7: see `docs/INTERVENTIONS.md` sections 6-10. The text below describes r2.
+
 The source's `degenbrain/brain.py` (the trading engine) imports the hosted-inference client, the live-execution bridge,
 the hosted-model arm and private configuration names. It also mixes the circuit glue with paper strategy books, model
 books and a live hook. Its hash-equality decoupling is planned for a later release. The circuit layer reads only the
