@@ -1,0 +1,587 @@
+{
+ "bands": [
+  {
+   "band": "A1_pins",
+   "result": "PASS",
+   "rule": "R1 characterisation pins exact",
+   "threshold": true,
+   "value": {
+    "baseline_only_grid_cells": 168,
+    "baseline_only_grid_on": 33,
+    "baseline_only_unlock_iff_kw_ge_2e6": true,
+    "default_baseline_only_drive": [
+     0,
+     1
+    ],
+    "default_baseline_only_neff": 1250000,
+    "k5_1own_10base": [
+     2000000,
+     [
+      112000,
+      -1
+     ]
+    ],
+    "k8_1own_10base": [
+     1999999,
+     [
+      0,
+      1
+     ]
+    ],
+    "ok": true,
+    "w500000_k5_2own_10base_polarity": -1,
+    "w500000_k5_3own_10base_polarity": 1
+   }
+  },
+  {
+   "band": "A2_property",
+   "result": "PASS",
+   "rule": "R2 zero violations over 200 sets",
+   "threshold": 0,
+   "value": {
+    "base_total_le_own_total": 0,
+    "cf_pool_equiv": 0,
+    "cf_zero_parity": 0,
+    "neff_bound": 0,
+    "neff_reconstruct": 0,
+    "visibility": 0
+   }
+  },
+  {
+   "band": "A4_ratio",
+   "result": "PASS",
+   "rule": "R3 UNL planted L0 CF IC / oracle IC (ratio of seed-mean ICs)",
+   "threshold": 0.8,
+   "value": 0.9155
+  },
+  {
+   "band": "A4_n_held",
+   "result": "PASS",
+   "rule": "R3 n_held (min over seeds)",
+   "threshold": 500,
+   "value": 600
+  },
+  {
+   "band": "A4_power",
+   "result": "PASS",
+   "rule": "R3 Holm-IMPROVEMENT share of planted seeds, UNL",
+   "threshold": 0.8,
+   "value": 1.0
+  },
+  {
+   "band": "A5_cover_def",
+   "result": "PASS",
+   "rule": "R4 null: 90% CI of IC_CF covers 0, genome def",
+   "threshold": 0.93,
+   "value": 1.0
+  },
+  {
+   "band": "A5_false_improvement_def",
+   "result": "PASS",
+   "rule": "R4 null: IMPROVEMENT rule (per-genome, before Holm) share of seeds, genome def",
+   "threshold": 0.07,
+   "value": 0.0
+  },
+  {
+   "band": "A5_cover_unl",
+   "result": "FAILED",
+   "rule": "R4 null: 90% CI of IC_CF covers 0, genome unl",
+   "threshold": 0.93,
+   "value": 0.8333
+  },
+  {
+   "band": "A5_false_improvement_unl",
+   "result": "FAILED",
+   "rule": "R4 null: IMPROVEMENT rule (per-genome, before Holm) share of seeds, genome unl",
+   "threshold": 0.07,
+   "value": 0.1667
+  },
+  {
+   "band": "A6_peek_raises",
+   "result": "PASS",
+   "rule": "R5 PEEK leakage audit raises in all null seeds (UNL)",
+   "threshold": 1.0,
+   "value": 1.0
+  },
+  {
+   "band": "A6_noguard_false_improvement",
+   "result": "FAILED",
+   "rule": "R5 guard-less rule on PEEK reports IMPROVEMENT in null seeds (UNL)",
+   "threshold": 0.5,
+   "value": 0.3333
+  },
+  {
+   "band": "A6_shuf_cover",
+   "result": "FAILED",
+   "rule": "R5 null: 90% CI of IC_SHUF covers 0 (UNL)",
+   "threshold": 0.93,
+   "value": 0.8333
+  },
+  {
+   "band": "A6_shuf_planted_lcb",
+   "result": "FAILED",
+   "rule": "R5 planted: lcb(IC_SHUF)>0 share of seeds (UNL)",
+   "threshold": 0.1,
+   "value": 0.5
+  },
+  {
+   "band": "A7_engagement_table",
+   "result": "PASS",
+   "rule": "R6 candidates with mem_own==0 and k*w<2,000,000 have drive>0 rate exactly 0",
+   "threshold": "n>0 and exact 0",
+   "value": {
+    "locked_own_zero_drive_pos_total": 0,
+    "n_decisions": 2253
+   }
+  }
+ ],
+ "base": "9fa85d3",
+ "comparative_result_word": "no evidence of improvement (at least one registered band FAILED, or quick run)",
+ "item": "AM-0002",
+ "per_genome": {
+  "def": {
+   "holm_improvement_rate_planted": 0.0,
+   "raw_false_improvement_rate_null": 0.0
+  },
+  "unl": {
+   "holm_improvement_rate_planted": 1.0,
+   "raw_false_improvement_rate_null": 0.1667
+  }
+ },
+ "quick_run": true,
+ "r1_pins": {
+  "baseline_only_grid_cells": 168,
+  "baseline_only_grid_on": 33,
+  "baseline_only_unlock_iff_kw_ge_2e6": true,
+  "default_baseline_only_drive": [
+   0,
+   1
+  ],
+  "default_baseline_only_neff": 1250000,
+  "k5_1own_10base": [
+   2000000,
+   [
+    112000,
+    -1
+   ]
+  ],
+  "k8_1own_10base": [
+   1999999,
+   [
+    0,
+    1
+   ]
+  ],
+  "ok": true,
+  "w500000_k5_2own_10base_polarity": -1,
+  "w500000_k5_3own_10base_polarity": 1
+ },
+ "r2_property": {
+  "n_sets": 200,
+  "violations": {
+   "base_total_le_own_total": 0,
+   "cf_pool_equiv": 0,
+   "cf_zero_parity": 0,
+   "neff_bound": 0,
+   "neff_reconstruct": 0,
+   "visibility": 0
+  }
+ },
+ "r3_planted_L0": {
+  "g": {
+   "def": {
+    "cf": {
+     "absdrive": 0.0,
+     "cover0": 0.0,
+     "cover0_95": 0.0,
+     "eng": 0.0,
+     "ic": 0.5524,
+     "lcb_pos": 1.0,
+     "leak_seeds": 0.0,
+     "signed_drive": 0.0
+    },
+    "delta_cf_prod_lcb_pos": 1.0,
+    "delta_cf_shuf_lcb_pos": 1.0,
+    "holm_improvement_rate": 0.0,
+    "noguard_peek_improvement_rate": 0.0,
+    "peek": {
+     "absdrive": 0.0,
+     "cover0": 0.0,
+     "eng": 0.0,
+     "ic": 0.5928,
+     "lcb_pos": 1.0,
+     "leak_seeds": 1.0,
+     "signed_drive": 0.0
+    },
+    "prod": {
+     "absdrive": 0.0,
+     "cover0": 0.3333,
+     "eng": 0.0,
+     "ic": -0.0132,
+     "lcb_pos": 0.3333,
+     "leak_seeds": 0.0,
+     "signed_drive": 0.0
+    },
+    "ratio_cf_over_oracle": 0.8594,
+    "raw_improvement_rate": 0.0,
+    "shuf": {
+     "absdrive": 0.0,
+     "cover0": 0.3333,
+     "cover0_95": 0.3333,
+     "eng": 0.0,
+     "ic": 0.0758,
+     "lcb_pos": 0.6667,
+     "leak_seeds": 0.0,
+     "signed_drive": 0.0
+    }
+   },
+   "unl": {
+    "cf": {
+     "absdrive": 72568.6856,
+     "cover0": 0.0,
+     "cover0_95": 0.0,
+     "eng": 1.0,
+     "ic": 0.5885,
+     "lcb_pos": 1.0,
+     "leak_seeds": 0.0,
+     "signed_drive": 8682.23
+    },
+    "delta_cf_prod_lcb_pos": 1.0,
+    "delta_cf_shuf_lcb_pos": 1.0,
+    "holm_improvement_rate": 1.0,
+    "noguard_peek_improvement_rate": 1.0,
+    "peek": {
+     "absdrive": 72422.6178,
+     "cover0": 0.0,
+     "eng": 1.0,
+     "ic": 0.6125,
+     "lcb_pos": 1.0,
+     "leak_seeds": 1.0,
+     "signed_drive": 8911.8867
+    },
+    "prod": {
+     "absdrive": 12072.6539,
+     "cover0": 0.3333,
+     "eng": 0.2286,
+     "ic": -0.0101,
+     "lcb_pos": 0.3333,
+     "leak_seeds": 0.0,
+     "signed_drive": 12072.6539
+    },
+    "ratio_cf_over_oracle": 0.9155,
+    "raw_improvement_rate": 1.0,
+    "shuf": {
+     "absdrive": 44140.5011,
+     "cover0": 0.3333,
+     "cover0_95": 0.5,
+     "eng": 1.0,
+     "ic": 0.0834,
+     "lcb_pos": 0.5,
+     "leak_seeds": 0.0,
+     "signed_drive": 4429.7278
+    }
+   }
+  },
+  "n_held_min": 600,
+  "n_seeds": 6,
+  "oracle_ic": 0.6428
+ },
+ "r4_r5_null_L0": {
+  "g": {
+   "def": {
+    "cf": {
+     "absdrive": 0.0,
+     "cover0": 1.0,
+     "cover0_95": 1.0,
+     "eng": 0.0,
+     "ic": -0.0053,
+     "lcb_pos": 0.0,
+     "leak_seeds": 0.0,
+     "signed_drive": 0.0
+    },
+    "delta_cf_prod_lcb_pos": 0.0,
+    "delta_cf_shuf_lcb_pos": 0.0,
+    "holm_improvement_rate": 0.0,
+    "noguard_peek_improvement_rate": 0.0,
+    "peek": {
+     "absdrive": 0.0,
+     "cover0": 0.3333,
+     "eng": 0.0,
+     "ic": 0.0931,
+     "lcb_pos": 0.6667,
+     "leak_seeds": 1.0,
+     "signed_drive": 0.0
+    },
+    "prod": {
+     "absdrive": 0.0,
+     "cover0": 1.0,
+     "eng": 0.0,
+     "ic": -0.0128,
+     "lcb_pos": 0.0,
+     "leak_seeds": 0.0,
+     "signed_drive": 0.0
+    },
+    "ratio_cf_over_oracle": null,
+    "raw_improvement_rate": 0.0,
+    "shuf": {
+     "absdrive": 0.0,
+     "cover0": 0.8333,
+     "cover0_95": 0.8333,
+     "eng": 0.0,
+     "ic": -0.031,
+     "lcb_pos": 0.0,
+     "leak_seeds": 0.0,
+     "signed_drive": 0.0
+    }
+   },
+   "unl": {
+    "cf": {
+     "absdrive": 29325.15,
+     "cover0": 0.8333,
+     "cover0_95": 1.0,
+     "eng": 1.0,
+     "ic": 0.0086,
+     "lcb_pos": 0.1667,
+     "leak_seeds": 0.0,
+     "signed_drive": 5840.1656
+    },
+    "delta_cf_prod_lcb_pos": 0.1667,
+    "delta_cf_shuf_lcb_pos": 0.1667,
+    "holm_improvement_rate": 0.0,
+    "noguard_peek_improvement_rate": 0.3333,
+    "peek": {
+     "absdrive": 29567.9111,
+     "cover0": 0.6667,
+     "eng": 1.0,
+     "ic": 0.08,
+     "lcb_pos": 0.3333,
+     "leak_seeds": 1.0,
+     "signed_drive": 5893.1533
+    },
+    "prod": {
+     "absdrive": 5945.2178,
+     "cover0": 1.0,
+     "eng": 0.2114,
+     "ic": -0.0128,
+     "lcb_pos": 0.0,
+     "leak_seeds": 0.0,
+     "signed_drive": -1387.4533
+    },
+    "ratio_cf_over_oracle": null,
+    "raw_improvement_rate": 0.1667,
+    "shuf": {
+     "absdrive": 29173.1311,
+     "cover0": 0.8333,
+     "cover0_95": 0.8333,
+     "eng": 0.9994,
+     "ic": -0.0419,
+     "lcb_pos": 0.0,
+     "leak_seeds": 0.0,
+     "signed_drive": 4271.0778
+    }
+   }
+  },
+  "n_held_min": 600,
+  "n_seeds": 6,
+  "oracle_ic": 0.0
+ },
+ "r6_engagement_table_synthetic": {
+  "drive_pos_decisions": 1883,
+  "entries": 274,
+  "episode_counts_by_source": {
+   "baseline": 98,
+   "own:c0": 69,
+   "own:c1": 28,
+   "own:c2": 41,
+   "own:c3": 40,
+   "own:c4": 22,
+   "own:c5": 32,
+   "own:c6": 18,
+   "own:c7": 24
+  },
+  "locked_own_zero_drive_pos_total": 0,
+  "locked_own_zero_rate_is_exactly_zero": true,
+  "n_candidates_own_zero_and_locked": 8,
+  "n_candidates_with_decisions": 8,
+  "n_decisions": 2253,
+  "n_obs": 3178,
+  "n_tokens": 120,
+  "own_pos_decisions": 1959,
+  "own_zero_decisions": 294,
+  "own_zero_drive_pos": 0,
+  "own_zero_drive_pos_share": 0.0,
+  "recall_pos_decisions": 2096,
+  "rows": [
+   {
+    "cid": "c0",
+    "decisions": 653,
+    "drive_pos": 567,
+    "drive_pos_share": 0.8683,
+    "entries": 69,
+    "k": 5,
+    "k_times_w": 1250000,
+    "own_pos": 586,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 67,
+    "recall_pos": 605,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c1",
+    "decisions": 260,
+    "drive_pos": 212,
+    "drive_pos_share": 0.8154,
+    "entries": 28,
+    "k": 4,
+    "k_times_w": 1000000,
+    "own_pos": 227,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 33,
+    "recall_pos": 236,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c2",
+    "decisions": 359,
+    "drive_pos": 307,
+    "drive_pos_share": 0.8552,
+    "entries": 41,
+    "k": 4,
+    "k_times_w": 1000000,
+    "own_pos": 316,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 43,
+    "recall_pos": 332,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c3",
+    "decisions": 395,
+    "drive_pos": 322,
+    "drive_pos_share": 0.8152,
+    "entries": 40,
+    "k": 4,
+    "k_times_w": 1000000,
+    "own_pos": 332,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 63,
+    "recall_pos": 368,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c4",
+    "decisions": 205,
+    "drive_pos": 154,
+    "drive_pos_share": 0.7512,
+    "entries": 22,
+    "k": 7,
+    "k_times_w": 1750000,
+    "own_pos": 165,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 40,
+    "recall_pos": 194,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c5",
+    "decisions": 159,
+    "drive_pos": 132,
+    "drive_pos_share": 0.8302,
+    "entries": 32,
+    "k": 7,
+    "k_times_w": 1750000,
+    "own_pos": 137,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 22,
+    "recall_pos": 150,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c6",
+    "decisions": 163,
+    "drive_pos": 139,
+    "drive_pos_share": 0.8528,
+    "entries": 18,
+    "k": 7,
+    "k_times_w": 1750000,
+    "own_pos": 146,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 17,
+    "recall_pos": 156,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c7",
+    "decisions": 59,
+    "drive_pos": 50,
+    "drive_pos_share": 0.8475,
+    "entries": 24,
+    "k": 5,
+    "k_times_w": 1250000,
+    "own_pos": 50,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 9,
+    "recall_pos": 55,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   }
+  ],
+  "seed": 7
+ },
+ "registered": {
+  "alpha": 0.05,
+  "bands": {
+   "r3_n_held": 500,
+   "r3_power": 0.8,
+   "r3_ratio": 0.8,
+   "r4_cover": 0.93,
+   "r4_false_imp": 0.07,
+   "r5_noguard_false_imp": 0.5,
+   "r5_peek_raise": 1.0,
+   "r5_shuf_cover": 0.93,
+   "r5_shuf_planted_lcb": 0.1
+  },
+  "cf_rate": 0.3,
+  "emin": 0.2,
+  "genomes": {
+   "def": [
+    5,
+    250000
+   ],
+   "unl": [
+    8,
+    500000
+   ]
+  },
+  "null_seeds": [
+   6000,
+   6
+  ],
+  "planted_seeds": [
+   5000,
+   6
+  ],
+  "regimes": {
+   "L0": [
+    0.0,
+    0.003
+   ],
+   "L1": [
+    0.02,
+    0.02
+   ],
+   "L2": [
+    0.3,
+    0.3
+   ]
+  }
+ },
+ "scope": "SHADOW_CIRCUIT_SYNTHETIC: \"These results concern shadow circuits on synthetic data; they say nothing about production decisions.\""
+}

@@ -1,0 +1,1082 @@
+{
+ "bands": [
+  {
+   "band": "A1_pins",
+   "result": "PASS",
+   "rule": "R1 characterisation pins exact",
+   "threshold": true,
+   "value": {
+    "baseline_only_grid_cells": 168,
+    "baseline_only_grid_on": 33,
+    "baseline_only_unlock_iff_kw_ge_2e6": true,
+    "default_baseline_only_drive": [
+     0,
+     1
+    ],
+    "default_baseline_only_neff": 1250000,
+    "k5_1own_10base": [
+     2000000,
+     [
+      112000,
+      -1
+     ]
+    ],
+    "k8_1own_10base": [
+     1999999,
+     [
+      0,
+      1
+     ]
+    ],
+    "ok": true,
+    "w500000_k5_2own_10base_polarity": -1,
+    "w500000_k5_3own_10base_polarity": 1
+   }
+  },
+  {
+   "band": "A2_property",
+   "result": "PASS",
+   "rule": "R2 zero violations over 2000 sets",
+   "threshold": 0,
+   "value": {
+    "base_total_le_own_total": 0,
+    "cf_pool_equiv": 0,
+    "cf_zero_parity": 0,
+    "neff_bound": 0,
+    "neff_reconstruct": 0,
+    "visibility": 0
+   }
+  },
+  {
+   "band": "A4_ratio",
+   "result": "PASS",
+   "rule": "R3 UNL planted L0 CF IC / oracle IC (ratio of seed-mean ICs)",
+   "threshold": 0.8,
+   "value": 0.8982
+  },
+  {
+   "band": "A4_n_held",
+   "result": "PASS",
+   "rule": "R3 n_held (min over seeds)",
+   "threshold": 500,
+   "value": 600
+  },
+  {
+   "band": "A4_power",
+   "result": "PASS",
+   "rule": "R3 Holm-IMPROVEMENT share of planted seeds, UNL",
+   "threshold": 0.8,
+   "value": 1.0
+  },
+  {
+   "band": "A5_cover_def",
+   "result": "PASS",
+   "rule": "R4 null: 90% CI of IC_CF covers 0, genome def",
+   "threshold": 0.93,
+   "value": 0.93
+  },
+  {
+   "band": "A5_false_improvement_def",
+   "result": "PASS",
+   "rule": "R4 null: IMPROVEMENT rule (per-genome, before Holm) share of seeds, genome def",
+   "threshold": 0.07,
+   "value": 0.0
+  },
+  {
+   "band": "A5_cover_unl",
+   "result": "FAILED",
+   "rule": "R4 null: 90% CI of IC_CF covers 0, genome unl",
+   "threshold": 0.93,
+   "value": 0.89
+  },
+  {
+   "band": "A5_false_improvement_unl",
+   "result": "PASS",
+   "rule": "R4 null: IMPROVEMENT rule (per-genome, before Holm) share of seeds, genome unl",
+   "threshold": 0.07,
+   "value": 0.01
+  },
+  {
+   "band": "A6_peek_raises",
+   "result": "PASS",
+   "rule": "R5 PEEK leakage audit raises in all null seeds (UNL)",
+   "threshold": 1.0,
+   "value": 1.0
+  },
+  {
+   "band": "A6_noguard_false_improvement",
+   "result": "FAILED",
+   "rule": "R5 guard-less rule on PEEK reports IMPROVEMENT in null seeds (UNL)",
+   "threshold": 0.5,
+   "value": 0.1867
+  },
+  {
+   "band": "A6_shuf_cover",
+   "result": "FAILED",
+   "rule": "R5 null: 90% CI of IC_SHUF covers 0 (UNL)",
+   "threshold": 0.93,
+   "value": 0.8867
+  },
+  {
+   "band": "A6_shuf_planted_lcb",
+   "result": "FAILED",
+   "rule": "R5 planted: lcb(IC_SHUF)>0 share of seeds (UNL)",
+   "threshold": 0.1,
+   "value": 0.34
+  },
+  {
+   "band": "A7_engagement_table",
+   "result": "PASS",
+   "rule": "R6 candidates with mem_own==0 and k*w<2,000,000 have drive>0 rate exactly 0",
+   "threshold": "n>0 and exact 0",
+   "value": {
+    "locked_own_zero_drive_pos_total": 0,
+    "n_decisions": 7923
+   }
+  }
+ ],
+ "base": "9fa85d3",
+ "comparative_result_word": "no evidence of improvement (at least one registered band FAILED, or quick run)",
+ "item": "AM-0002",
+ "per_genome": {
+  "def": {
+   "holm_improvement_rate_planted": 0.0,
+   "raw_false_improvement_rate_null": 0.0
+  },
+  "unl": {
+   "holm_improvement_rate_planted": 1.0,
+   "raw_false_improvement_rate_null": 0.01
+  }
+ },
+ "quick_run": false,
+ "r1_pins": {
+  "baseline_only_grid_cells": 168,
+  "baseline_only_grid_on": 33,
+  "baseline_only_unlock_iff_kw_ge_2e6": true,
+  "default_baseline_only_drive": [
+   0,
+   1
+  ],
+  "default_baseline_only_neff": 1250000,
+  "k5_1own_10base": [
+   2000000,
+   [
+    112000,
+    -1
+   ]
+  ],
+  "k8_1own_10base": [
+   1999999,
+   [
+    0,
+    1
+   ]
+  ],
+  "ok": true,
+  "w500000_k5_2own_10base_polarity": -1,
+  "w500000_k5_3own_10base_polarity": 1
+ },
+ "r2_property": {
+  "n_sets": 2000,
+  "violations": {
+   "base_total_le_own_total": 0,
+   "cf_pool_equiv": 0,
+   "cf_zero_parity": 0,
+   "neff_bound": 0,
+   "neff_reconstruct": 0,
+   "visibility": 0
+  }
+ },
+ "r3_planted_L0": {
+  "g": {
+   "def": {
+    "cf": {
+     "absdrive": 0.0,
+     "cover0": 0.0,
+     "cover0_95": 0.0,
+     "eng": 0.0,
+     "ic": 0.5271,
+     "lcb_pos": 1.0,
+     "leak_seeds": 0.0,
+     "signed_drive": 0.0
+    },
+    "delta_cf_prod_lcb_pos": 0.99,
+    "delta_cf_shuf_lcb_pos": 1.0,
+    "holm_improvement_rate": 0.0,
+    "noguard_peek_improvement_rate": 0.0,
+    "peek": {
+     "absdrive": 0.0,
+     "cover0": 0.0,
+     "eng": 0.0,
+     "ic": 0.5715,
+     "lcb_pos": 1.0,
+     "leak_seeds": 1.0,
+     "signed_drive": 0.0
+    },
+    "prod": {
+     "absdrive": 0.0,
+     "cover0": 0.42,
+     "eng": 0.0,
+     "ic": 0.0029,
+     "lcb_pos": 0.29,
+     "leak_seeds": 0.0,
+     "signed_drive": 0.0
+    },
+    "ratio_cf_over_oracle": 0.8516,
+    "raw_improvement_rate": 0.0,
+    "shuf": {
+     "absdrive": 0.0,
+     "cover0": 0.47,
+     "cover0_95": 0.57,
+     "eng": 0.0,
+     "ic": 0.0029,
+     "lcb_pos": 0.3,
+     "leak_seeds": 0.0,
+     "signed_drive": 0.0
+    }
+   },
+   "unl": {
+    "cf": {
+     "absdrive": 69503.0821,
+     "cover0": 0.0,
+     "cover0_95": 0.0,
+     "eng": 0.9999,
+     "ic": 0.5559,
+     "lcb_pos": 1.0,
+     "leak_seeds": 0.0,
+     "signed_drive": 2786.0834
+    },
+    "delta_cf_prod_lcb_pos": 1.0,
+    "delta_cf_shuf_lcb_pos": 1.0,
+    "holm_improvement_rate": 1.0,
+    "noguard_peek_improvement_rate": 1.0,
+    "peek": {
+     "absdrive": 69445.7386,
+     "cover0": 0.0,
+     "eng": 1.0,
+     "ic": 0.586,
+     "lcb_pos": 1.0,
+     "leak_seeds": 1.0,
+     "signed_drive": 2755.5703
+    },
+    "prod": {
+     "absdrive": 10209.5225,
+     "cover0": 0.4,
+     "eng": 0.3259,
+     "ic": -0.0062,
+     "lcb_pos": 0.28,
+     "leak_seeds": 0.0,
+     "signed_drive": 1641.6734
+    },
+    "ratio_cf_over_oracle": 0.8982,
+    "raw_improvement_rate": 1.0,
+    "shuf": {
+     "absdrive": 43186.4272,
+     "cover0": 0.38,
+     "cover0_95": 0.45,
+     "eng": 1.0,
+     "ic": 0.0029,
+     "lcb_pos": 0.34,
+     "leak_seeds": 0.0,
+     "signed_drive": 1977.7664
+    }
+   }
+  },
+  "n_held_min": 600,
+  "n_seeds": 100,
+  "oracle_ic": 0.6189
+ },
+ "r4_r5_null_L0": {
+  "g": {
+   "def": {
+    "cf": {
+     "absdrive": 0.0,
+     "cover0": 0.93,
+     "cover0_95": 0.9667,
+     "eng": 0.0,
+     "ic": -0.003,
+     "lcb_pos": 0.0333,
+     "leak_seeds": 0.0,
+     "signed_drive": 0.0
+    },
+    "delta_cf_prod_lcb_pos": 0.05,
+    "delta_cf_shuf_lcb_pos": 0.0467,
+    "holm_improvement_rate": 0.0,
+    "noguard_peek_improvement_rate": 0.0,
+    "peek": {
+     "absdrive": 0.0,
+     "cover0": 0.26,
+     "eng": 0.0,
+     "ic": 0.0958,
+     "lcb_pos": 0.74,
+     "leak_seeds": 1.0,
+     "signed_drive": 0.0
+    },
+    "prod": {
+     "absdrive": 0.0,
+     "cover0": 0.9067,
+     "eng": 0.0,
+     "ic": -0.0077,
+     "lcb_pos": 0.02,
+     "leak_seeds": 0.0,
+     "signed_drive": 0.0
+    },
+    "ratio_cf_over_oracle": null,
+    "raw_improvement_rate": 0.0,
+    "shuf": {
+     "absdrive": 0.0,
+     "cover0": 0.9033,
+     "cover0_95": 0.9467,
+     "eng": 0.0,
+     "ic": -0.002,
+     "lcb_pos": 0.04,
+     "leak_seeds": 0.0,
+     "signed_drive": 0.0
+    }
+   },
+   "unl": {
+    "cf": {
+     "absdrive": 29746.251,
+     "cover0": 0.89,
+     "cover0_95": 0.9533,
+     "eng": 0.9999,
+     "ic": -0.0028,
+     "lcb_pos": 0.0467,
+     "leak_seeds": 0.0,
+     "signed_drive": 395.819
+    },
+    "delta_cf_prod_lcb_pos": 0.0667,
+    "delta_cf_shuf_lcb_pos": 0.0667,
+    "holm_improvement_rate": 0.0,
+    "noguard_peek_improvement_rate": 0.1867,
+    "peek": {
+     "absdrive": 29695.1497,
+     "cover0": 0.4333,
+     "eng": 0.9999,
+     "ic": 0.0759,
+     "lcb_pos": 0.5667,
+     "leak_seeds": 1.0,
+     "signed_drive": 310.545
+    },
+    "prod": {
+     "absdrive": 8755.2944,
+     "cover0": 0.9067,
+     "eng": 0.3858,
+     "ic": -0.0073,
+     "lcb_pos": 0.0233,
+     "leak_seeds": 0.0,
+     "signed_drive": 8.6978
+    },
+    "ratio_cf_over_oracle": null,
+    "raw_improvement_rate": 0.01,
+    "shuf": {
+     "absdrive": 31073.4462,
+     "cover0": 0.8867,
+     "cover0_95": 0.9367,
+     "eng": 0.9999,
+     "ic": -0.0036,
+     "lcb_pos": 0.0533,
+     "leak_seeds": 0.0,
+     "signed_drive": 878.9497
+    }
+   }
+  },
+  "n_held_min": 600,
+  "n_seeds": 300,
+  "oracle_ic": 0.0
+ },
+ "r6_engagement_table_synthetic": {
+  "drive_pos_decisions": 5369,
+  "entries": 830,
+  "episode_counts_by_source": {
+   "baseline": 275,
+   "own:c0": 195,
+   "own:c1": 7,
+   "own:c11": 42,
+   "own:c12": 40,
+   "own:c13": 41,
+   "own:c14": 28,
+   "own:c15": 27,
+   "own:c16": 40,
+   "own:c17": 34,
+   "own:c18": 22,
+   "own:c2": 22,
+   "own:c3": 25,
+   "own:c4": 22,
+   "own:c5": 40,
+   "own:c6": 41,
+   "own:c7": 41,
+   "own:c8": 41,
+   "own:c9": 41
+  },
+  "locked_own_zero_drive_pos_total": 0,
+  "locked_own_zero_rate_is_exactly_zero": true,
+  "n_candidates_own_zero_and_locked": 19,
+  "n_candidates_with_decisions": 19,
+  "n_decisions": 7923,
+  "n_obs": 10583,
+  "n_tokens": 400,
+  "own_pos_decisions": 5455,
+  "own_zero_decisions": 2468,
+  "own_zero_drive_pos": 0,
+  "own_zero_drive_pos_share": 0.0,
+  "recall_pos_decisions": 7231,
+  "rows": [
+   {
+    "cid": "c0",
+    "decisions": 2156,
+    "drive_pos": 1880,
+    "drive_pos_share": 0.872,
+    "entries": 221,
+    "k": 5,
+    "k_times_w": 1250000,
+    "own_pos": 1899,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 257,
+    "recall_pos": 1976,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c1",
+    "decisions": 260,
+    "drive_pos": 212,
+    "drive_pos_share": 0.8154,
+    "entries": 28,
+    "k": 4,
+    "k_times_w": 1000000,
+    "own_pos": 227,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 33,
+    "recall_pos": 236,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c2",
+    "decisions": 359,
+    "drive_pos": 307,
+    "drive_pos_share": 0.8552,
+    "entries": 41,
+    "k": 4,
+    "k_times_w": 1000000,
+    "own_pos": 316,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 43,
+    "recall_pos": 332,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c3",
+    "decisions": 395,
+    "drive_pos": 322,
+    "drive_pos_share": 0.8152,
+    "entries": 40,
+    "k": 4,
+    "k_times_w": 1000000,
+    "own_pos": 332,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 63,
+    "recall_pos": 368,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c4",
+    "decisions": 205,
+    "drive_pos": 154,
+    "drive_pos_share": 0.7512,
+    "entries": 22,
+    "k": 7,
+    "k_times_w": 1750000,
+    "own_pos": 165,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 40,
+    "recall_pos": 194,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c5",
+    "decisions": 187,
+    "drive_pos": 156,
+    "drive_pos_share": 0.8342,
+    "entries": 40,
+    "k": 7,
+    "k_times_w": 1750000,
+    "own_pos": 161,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 26,
+    "recall_pos": 178,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c6",
+    "decisions": 252,
+    "drive_pos": 212,
+    "drive_pos_share": 0.8413,
+    "entries": 41,
+    "k": 7,
+    "k_times_w": 1750000,
+    "own_pos": 219,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 33,
+    "recall_pos": 234,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c7",
+    "decisions": 114,
+    "drive_pos": 95,
+    "drive_pos_share": 0.8333,
+    "entries": 41,
+    "k": 5,
+    "k_times_w": 1250000,
+    "own_pos": 95,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 19,
+    "recall_pos": 104,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c8",
+    "decisions": 139,
+    "drive_pos": 111,
+    "drive_pos_share": 0.7986,
+    "entries": 41,
+    "k": 5,
+    "k_times_w": 1250000,
+    "own_pos": 111,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 28,
+    "recall_pos": 114,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c9",
+    "decisions": 132,
+    "drive_pos": 105,
+    "drive_pos_share": 0.7955,
+    "entries": 41,
+    "k": 5,
+    "k_times_w": 1000000,
+    "own_pos": 105,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 27,
+    "recall_pos": 111,
+    "unlockable_baseline_only": false,
+    "w": 200000
+   },
+   {
+    "cid": "c10",
+    "decisions": 1541,
+    "drive_pos": 0,
+    "drive_pos_share": 0.0,
+    "entries": 0,
+    "k": 5,
+    "k_times_w": 1250000,
+    "own_pos": 0,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 1541,
+    "recall_pos": 1413,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c11",
+    "decisions": 151,
+    "drive_pos": 118,
+    "drive_pos_share": 0.7815,
+    "entries": 42,
+    "k": 5,
+    "k_times_w": 1000000,
+    "own_pos": 122,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 29,
+    "recall_pos": 129,
+    "unlockable_baseline_only": false,
+    "w": 200000
+   },
+   {
+    "cid": "c12",
+    "decisions": 357,
+    "drive_pos": 300,
+    "drive_pos_share": 0.8403,
+    "entries": 40,
+    "k": 5,
+    "k_times_w": 1250000,
+    "own_pos": 301,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 56,
+    "recall_pos": 323,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c13",
+    "decisions": 340,
+    "drive_pos": 304,
+    "drive_pos_share": 0.8941,
+    "entries": 41,
+    "k": 5,
+    "k_times_w": 1250000,
+    "own_pos": 304,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 36,
+    "recall_pos": 315,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c14",
+    "decisions": 276,
+    "drive_pos": 242,
+    "drive_pos_share": 0.8768,
+    "entries": 28,
+    "k": 5,
+    "k_times_w": 1250000,
+    "own_pos": 242,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 34,
+    "recall_pos": 256,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c15",
+    "decisions": 291,
+    "drive_pos": 236,
+    "drive_pos_share": 0.811,
+    "entries": 27,
+    "k": 5,
+    "k_times_w": 1250000,
+    "own_pos": 236,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 55,
+    "recall_pos": 265,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c16",
+    "decisions": 274,
+    "drive_pos": 214,
+    "drive_pos_share": 0.781,
+    "entries": 40,
+    "k": 5,
+    "k_times_w": 1000000,
+    "own_pos": 219,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 55,
+    "recall_pos": 251,
+    "unlockable_baseline_only": false,
+    "w": 200000
+   },
+   {
+    "cid": "c17",
+    "decisions": 298,
+    "drive_pos": 239,
+    "drive_pos_share": 0.802,
+    "entries": 34,
+    "k": 5,
+    "k_times_w": 1250000,
+    "own_pos": 239,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 59,
+    "recall_pos": 265,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   },
+   {
+    "cid": "c18",
+    "decisions": 196,
+    "drive_pos": 162,
+    "drive_pos_share": 0.8265,
+    "entries": 22,
+    "k": 5,
+    "k_times_w": 1250000,
+    "own_pos": 162,
+    "own_zero_drive_pos": 0,
+    "own_zero_n": 34,
+    "recall_pos": 167,
+    "unlockable_baseline_only": false,
+    "w": 250000
+   }
+  ],
+  "seed": 7
+ },
+ "registered": {
+  "alpha": 0.05,
+  "bands": {
+   "r3_n_held": 500,
+   "r3_power": 0.8,
+   "r3_ratio": 0.8,
+   "r4_cover": 0.93,
+   "r4_false_imp": 0.07,
+   "r5_noguard_false_imp": 0.5,
+   "r5_peek_raise": 1.0,
+   "r5_shuf_cover": 0.93,
+   "r5_shuf_planted_lcb": 0.1
+  },
+  "cf_rate": 0.3,
+  "emin": 0.2,
+  "genomes": {
+   "def": [
+    5,
+    250000
+   ],
+   "unl": [
+    8,
+    500000
+   ]
+  },
+  "null_seeds": [
+   6000,
+   300
+  ],
+  "planted_seeds": [
+   5000,
+   100
+  ],
+  "regimes": {
+   "L0": [
+    0.0,
+    0.003
+   ],
+   "L1": [
+    0.02,
+    0.02
+   ],
+   "L2": [
+    0.3,
+    0.3
+   ]
+  }
+ },
+ "scope": "SHADOW_CIRCUIT_SYNTHETIC: \"These results concern shadow circuits on synthetic data; they say nothing about production decisions.\"",
+ "secondary_descriptive": {
+  "L0weak": {
+   "g": {
+    "def": {
+     "cf": {
+      "absdrive": 0.0,
+      "cover0": 0.22,
+      "cover0_95": 0.24,
+      "eng": 0.0,
+      "ic": 0.1204,
+      "lcb_pos": 0.78,
+      "leak_seeds": 0.0,
+      "signed_drive": 0.0
+     },
+     "delta_cf_prod_lcb_pos": 0.5,
+     "delta_cf_shuf_lcb_pos": 0.66,
+     "holm_improvement_rate": 0.0,
+     "noguard_peek_improvement_rate": 0.0,
+     "peek": {
+      "absdrive": 0.0,
+      "cover0": 0.0,
+      "eng": 0.0,
+      "ic": 0.208,
+      "lcb_pos": 1.0,
+      "leak_seeds": 1.0,
+      "signed_drive": 0.0
+     },
+     "prod": {
+      "absdrive": 0.0,
+      "cover0": 0.64,
+      "eng": 0.0,
+      "ic": 0.0028,
+      "lcb_pos": 0.22,
+      "leak_seeds": 0.0,
+      "signed_drive": 0.0
+     },
+     "ratio_cf_over_oracle": 0.4899,
+     "raw_improvement_rate": 0.0,
+     "shuf": {
+      "absdrive": 0.0,
+      "cover0": 0.88,
+      "cover0_95": 0.94,
+      "eng": 0.0,
+      "ic": 0.0018,
+      "lcb_pos": 0.04,
+      "leak_seeds": 0.0,
+      "signed_drive": 0.0
+     }
+    },
+    "unl": {
+     "cf": {
+      "absdrive": 35625.4839,
+      "cover0": 0.18,
+      "cover0_95": 0.2,
+      "eng": 0.9998,
+      "ic": 0.1451,
+      "lcb_pos": 0.82,
+      "leak_seeds": 0.0,
+      "signed_drive": 761.6121
+     },
+     "delta_cf_prod_lcb_pos": 0.64,
+     "delta_cf_shuf_lcb_pos": 0.7,
+     "holm_improvement_rate": 0.42,
+     "noguard_peek_improvement_rate": 0.8,
+     "peek": {
+      "absdrive": 35585.9797,
+      "cover0": 0.02,
+      "eng": 0.9999,
+      "ic": 0.2058,
+      "lcb_pos": 0.98,
+      "leak_seeds": 1.0,
+      "signed_drive": 756.3899
+     },
+     "prod": {
+      "absdrive": 10835.1421,
+      "cover0": 0.64,
+      "eng": 0.4413,
+      "ic": 0.0011,
+      "lcb_pos": 0.22,
+      "leak_seeds": 0.0,
+      "signed_drive": -323.1735
+     },
+     "ratio_cf_over_oracle": 0.5903,
+     "raw_improvement_rate": 0.48,
+     "shuf": {
+      "absdrive": 32004.0192,
+      "cover0": 0.76,
+      "cover0_95": 0.84,
+      "eng": 0.9999,
+      "ic": 0.0021,
+      "lcb_pos": 0.14,
+      "leak_seeds": 0.0,
+      "signed_drive": 2931.9312
+     }
+    }
+   },
+   "n_held_min": 600,
+   "n_seeds": 50,
+   "note": "descriptive, not a registered band",
+   "oracle_ic": 0.2458,
+   "regime": "L0",
+   "seeds": [
+    7200,
+    50
+   ],
+   "tau": 0.3
+  },
+  "L1": {
+   "g": {
+    "def": {
+     "cf": {
+      "absdrive": 110563.6673,
+      "cover0": 0.1,
+      "cover0_95": 0.1,
+      "eng": 1.0,
+      "ic": 0.2603,
+      "lcb_pos": 0.9,
+      "leak_seeds": 0.0,
+      "signed_drive": 16712.6647
+     },
+     "delta_cf_prod_lcb_pos": 0.0,
+     "delta_cf_shuf_lcb_pos": 0.0,
+     "holm_improvement_rate": 0.0,
+     "noguard_peek_improvement_rate": 0.0,
+     "peek": {
+      "absdrive": 110563.6673,
+      "cover0": 0.1,
+      "eng": 1.0,
+      "ic": 0.2603,
+      "lcb_pos": 0.9,
+      "leak_seeds": 1.0,
+      "signed_drive": 16712.6647
+     },
+     "prod": {
+      "absdrive": 110563.6673,
+      "cover0": 0.1,
+      "eng": 1.0,
+      "ic": 0.2603,
+      "lcb_pos": 0.9,
+      "leak_seeds": 0.0,
+      "signed_drive": 16712.6647
+     },
+     "ratio_cf_over_oracle": 0.4177,
+     "raw_improvement_rate": 0.0,
+     "shuf": {
+      "absdrive": 110563.6673,
+      "cover0": 0.1,
+      "cover0_95": 0.1,
+      "eng": 1.0,
+      "ic": 0.2603,
+      "lcb_pos": 0.9,
+      "leak_seeds": 0.0,
+      "signed_drive": 16712.6647
+     }
+    },
+    "unl": {
+     "cf": {
+      "absdrive": 89003.5312,
+      "cover0": 0.25,
+      "cover0_95": 0.25,
+      "eng": 0.9998,
+      "ic": 0.2079,
+      "lcb_pos": 0.75,
+      "leak_seeds": 0.0,
+      "signed_drive": 14973.8202
+     },
+     "delta_cf_prod_lcb_pos": 0.05,
+     "delta_cf_shuf_lcb_pos": 0.05,
+     "holm_improvement_rate": 0.0,
+     "noguard_peek_improvement_rate": 0.0,
+     "peek": {
+      "absdrive": 88990.6157,
+      "cover0": 0.25,
+      "eng": 0.9998,
+      "ic": 0.2083,
+      "lcb_pos": 0.75,
+      "leak_seeds": 1.0,
+      "signed_drive": 14965.0343
+     },
+     "prod": {
+      "absdrive": 89033.1757,
+      "cover0": 0.25,
+      "eng": 0.9998,
+      "ic": 0.2072,
+      "lcb_pos": 0.75,
+      "leak_seeds": 0.0,
+      "signed_drive": 15021.633
+     },
+     "ratio_cf_over_oracle": 0.3335,
+     "raw_improvement_rate": 0.05,
+     "shuf": {
+      "absdrive": 89030.6618,
+      "cover0": 0.25,
+      "cover0_95": 0.25,
+      "eng": 0.9998,
+      "ic": 0.2067,
+      "lcb_pos": 0.75,
+      "leak_seeds": 0.0,
+      "signed_drive": 14983.633
+     }
+    }
+   },
+   "n_held_min": 600,
+   "n_seeds": 20,
+   "note": "descriptive, not a registered band",
+   "oracle_ic": 0.6233,
+   "regime": "L1",
+   "seeds": [
+    7000,
+    20
+   ],
+   "tau": 1.0
+  },
+  "L2": {
+   "g": {
+    "def": {
+     "cf": {
+      "absdrive": 144075.832,
+      "cover0": 0.0,
+      "cover0_95": 0.0,
+      "eng": 1.0,
+      "ic": 0.5188,
+      "lcb_pos": 1.0,
+      "leak_seeds": 0.0,
+      "signed_drive": 27091.432
+     },
+     "delta_cf_prod_lcb_pos": 0.0,
+     "delta_cf_shuf_lcb_pos": 0.0,
+     "holm_improvement_rate": 0.0,
+     "noguard_peek_improvement_rate": 0.0,
+     "peek": {
+      "absdrive": 144072.2,
+      "cover0": 0.0,
+      "eng": 1.0,
+      "ic": 0.5191,
+      "lcb_pos": 1.0,
+      "leak_seeds": 1.0,
+      "signed_drive": 27085.2293
+     },
+     "prod": {
+      "absdrive": 143320.0667,
+      "cover0": 0.0,
+      "eng": 1.0,
+      "ic": 0.5192,
+      "lcb_pos": 1.0,
+      "leak_seeds": 0.0,
+      "signed_drive": 26921.6133
+     },
+     "ratio_cf_over_oracle": 0.8391,
+     "raw_improvement_rate": 0.0,
+     "shuf": {
+      "absdrive": 144075.832,
+      "cover0": 0.0,
+      "cover0_95": 0.0,
+      "eng": 1.0,
+      "ic": 0.5188,
+      "lcb_pos": 1.0,
+      "leak_seeds": 0.0,
+      "signed_drive": 27091.432
+     }
+    },
+    "unl": {
+     "cf": {
+      "absdrive": 137553.8587,
+      "cover0": 0.0,
+      "cover0_95": 0.0,
+      "eng": 1.0,
+      "ic": 0.5528,
+      "lcb_pos": 1.0,
+      "leak_seeds": 0.0,
+      "signed_drive": 26313.88
+     },
+     "delta_cf_prod_lcb_pos": 0.0,
+     "delta_cf_shuf_lcb_pos": 0.0,
+     "holm_improvement_rate": 0.0,
+     "noguard_peek_improvement_rate": 0.0,
+     "peek": {
+      "absdrive": 137552.452,
+      "cover0": 0.0,
+      "eng": 1.0,
+      "ic": 0.5526,
+      "lcb_pos": 1.0,
+      "leak_seeds": 1.0,
+      "signed_drive": 26309.2627
+     },
+     "prod": {
+      "absdrive": 137250.7747,
+      "cover0": 0.0,
+      "eng": 1.0,
+      "ic": 0.5519,
+      "lcb_pos": 1.0,
+      "leak_seeds": 0.0,
+      "signed_drive": 26168.9747
+     },
+     "ratio_cf_over_oracle": 0.894,
+     "raw_improvement_rate": 0.0,
+     "shuf": {
+      "absdrive": 137553.8587,
+      "cover0": 0.0,
+      "cover0_95": 0.0,
+      "eng": 1.0,
+      "ic": 0.5528,
+      "lcb_pos": 1.0,
+      "leak_seeds": 0.0,
+      "signed_drive": 26313.88
+     }
+    }
+   },
+   "n_held_min": 600,
+   "n_seeds": 10,
+   "note": "descriptive, not a registered band",
+   "oracle_ic": 0.6183,
+   "regime": "L2",
+   "seeds": [
+    7100,
+    10
+   ],
+   "tau": 1.0
+  }
+ }
+}

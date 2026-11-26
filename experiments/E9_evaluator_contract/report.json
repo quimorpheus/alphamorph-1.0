@@ -1,0 +1,423 @@
+{
+ "card": "AM-0035",
+ "gates": {
+  "anti_conservative_evidence": false,
+  "contract_integrity": true,
+  "digest_integrity_ok": true,
+  "digest_match_fraction": 1.0,
+  "fpr_cr1": {
+   "ci_hi": 0.057317931535619676,
+   "ci_lo": 0.04183559001462435,
+   "denom": 3000,
+   "excluded": 0,
+   "rate": 0.049
+  },
+  "fpr_iid": {
+   "ci_hi": 0.5128859985736924,
+   "ci_lo": 0.47712678991356083,
+   "denom": 3000,
+   "excluded": 0,
+   "rate": 0.495
+  },
+  "mutant_fail_closed": true,
+  "mutant_results": {
+   "mut_cluster_relabel": true,
+   "mut_evaluator_crash": true,
+   "mut_input_modify": true,
+   "mut_missing_replicate": true,
+   "mut_rowsign_substitute": true,
+   "mut_separate_rng": true
+  },
+  "nominal_compatibility": true,
+  "overall_verdict": "CONTRACT_VERIFIED_SIZE_NOT_ESTABLISHED",
+  "paired_diff": {
+   "ci_hi": 0.4637872895747908,
+   "ci_lo": 0.4282127104252092,
+   "excluded_from_pair": 0,
+   "n_complete_pair": 3000,
+   "n_total": 3000,
+   "value": 0.446
+  },
+  "strict_size_gate": false,
+  "strict_size_gate_message": "M0 STRICT SIZE NOT ESTABLISHED",
+  "synthetic_control_discrimination": true
+ },
+ "milestone": "M1_synthetic_contract_only",
+ "mutant_results": {
+  "mut_cluster_relabel": true,
+  "mut_evaluator_crash": true,
+  "mut_input_modify": true,
+  "mut_missing_replicate": true,
+  "mut_rowsign_substitute": true,
+  "mut_separate_rng": true
+ },
+ "scenarios": {
+  "S1": {
+   "cell_counts": {
+    "crashed:crashed": 0,
+    "crashed:no_reject": 0,
+    "crashed:reject": 0,
+    "crashed:undefined": 0,
+    "no_reject:crashed": 0,
+    "no_reject:no_reject": 1515,
+    "no_reject:reject": 1338,
+    "no_reject:undefined": 0,
+    "reject:crashed": 0,
+    "reject:no_reject": 0,
+    "reject:reject": 147,
+    "reject:undefined": 0,
+    "undefined:crashed": 0,
+    "undefined:no_reject": 0,
+    "undefined:reject": 0,
+    "undefined:undefined": 0
+   },
+   "delta": 0.0,
+   "descriptive": {
+    "cluster_size_max": 8,
+    "cluster_size_median": 8.0,
+    "cluster_size_min": 8,
+    "n_clusters": 30,
+    "n_rows": 240
+   },
+   "diagnostics": {
+    "cr1_marginal": {
+     "crashed": 0,
+     "no_reject": 2853,
+     "reject": 147,
+     "undefined": 0
+    },
+    "cr1_rate": {
+     "ci_hi": 0.057317931535619676,
+     "ci_lo": 0.04183559001462435,
+     "denom": 3000,
+     "excluded": 0,
+     "rate": 0.049
+    },
+    "iid_marginal": {
+     "crashed": 0,
+     "no_reject": 1515,
+     "reject": 1485,
+     "undefined": 0
+    },
+    "iid_rate": {
+     "ci_hi": 0.5128859985736924,
+     "ci_lo": 0.47712678991356083,
+     "denom": 3000,
+     "excluded": 0,
+     "rate": 0.495
+    }
+   },
+   "digest_match_fraction": 1.0,
+   "n_reps": 3000,
+   "name": "positive_correlation",
+   "primary": true,
+   "scenario": "S1"
+  },
+  "S2": {
+   "cell_counts": {
+    "crashed:crashed": 0,
+    "crashed:no_reject": 0,
+    "crashed:reject": 0,
+    "crashed:undefined": 0,
+    "no_reject:crashed": 0,
+    "no_reject:no_reject": 1895,
+    "no_reject:reject": 0,
+    "no_reject:undefined": 0,
+    "reject:crashed": 0,
+    "reject:no_reject": 0,
+    "reject:reject": 105,
+    "reject:undefined": 0,
+    "undefined:crashed": 0,
+    "undefined:no_reject": 0,
+    "undefined:reject": 0,
+    "undefined:undefined": 0
+   },
+   "delta": 0.0,
+   "descriptive": {
+    "cluster_size_max": 1,
+    "cluster_size_median": 1.0,
+    "cluster_size_min": 1,
+    "n_clusters": 240,
+    "n_rows": 240
+   },
+   "diagnostics": {
+    "cr1_marginal": {
+     "crashed": 0,
+     "no_reject": 1895,
+     "reject": 105,
+     "undefined": 0
+    },
+    "cr1_rate": {
+     "ci_hi": 0.06316079029161008,
+     "ci_lo": 0.04355496702511129,
+     "denom": 2000,
+     "excluded": 0,
+     "rate": 0.0525
+    },
+    "iid_marginal": {
+     "crashed": 0,
+     "no_reject": 1895,
+     "reject": 105,
+     "undefined": 0
+    },
+    "iid_rate": {
+     "ci_hi": 0.06316079029161008,
+     "ci_lo": 0.04355496702511129,
+     "denom": 2000,
+     "excluded": 0,
+     "rate": 0.0525
+    }
+   },
+   "digest_match_fraction": 1.0,
+   "n_reps": 2000,
+   "name": "singleton_diagnostic",
+   "primary": false,
+   "scenario": "S2"
+  },
+  "S3": {
+   "cell_counts": {
+    "crashed:crashed": 0,
+    "crashed:no_reject": 0,
+    "crashed:reject": 0,
+    "crashed:undefined": 0,
+    "no_reject:crashed": 0,
+    "no_reject:no_reject": 602,
+    "no_reject:reject": 1144,
+    "no_reject:undefined": 0,
+    "reject:crashed": 0,
+    "reject:no_reject": 0,
+    "reject:reject": 254,
+    "reject:undefined": 0,
+    "undefined:crashed": 0,
+    "undefined:no_reject": 0,
+    "undefined:reject": 0,
+    "undefined:undefined": 0
+   },
+   "delta": 0.0,
+   "descriptive": {
+    "cluster_size_max": 40,
+    "cluster_size_median": 4,
+    "cluster_size_min": 1,
+    "n_clusters": 15,
+    "n_rows": 127
+   },
+   "diagnostics": {
+    "cr1_marginal": {
+     "crashed": 0,
+     "no_reject": 1746,
+     "reject": 254,
+     "undefined": 0
+    },
+    "cr1_rate": {
+     "ci_hi": 0.1423115053943681,
+     "ci_lo": 0.11311861187744655,
+     "denom": 2000,
+     "excluded": 0,
+     "rate": 0.127
+    },
+    "iid_marginal": {
+     "crashed": 0,
+     "no_reject": 602,
+     "reject": 1398,
+     "undefined": 0
+    },
+    "iid_rate": {
+     "ci_hi": 0.7187055772475643,
+     "ci_lo": 0.6785314379344969,
+     "denom": 2000,
+     "excluded": 0,
+     "rate": 0.699
+    }
+   },
+   "digest_match_fraction": 1.0,
+   "n_reps": 2000,
+   "name": "unequal_sizes",
+   "primary": false,
+   "scenario": "S3"
+  },
+  "S4": {
+   "cell_counts": {
+    "crashed:crashed": 0,
+    "crashed:no_reject": 0,
+    "crashed:reject": 0,
+    "crashed:undefined": 0,
+    "no_reject:crashed": 0,
+    "no_reject:no_reject": 0,
+    "no_reject:reject": 0,
+    "no_reject:undefined": 0,
+    "reject:crashed": 0,
+    "reject:no_reject": 0,
+    "reject:reject": 0,
+    "reject:undefined": 0,
+    "undefined:crashed": 0,
+    "undefined:no_reject": 722,
+    "undefined:reject": 1278,
+    "undefined:undefined": 0
+   },
+   "delta": 0.0,
+   "descriptive": {
+    "cluster_size_max": 10,
+    "cluster_size_median": 10,
+    "cluster_size_min": 10,
+    "n_clusters": 3,
+    "n_rows": 30
+   },
+   "diagnostics": {
+    "cr1_marginal": {
+     "crashed": 0,
+     "no_reject": 0,
+     "reject": 0,
+     "undefined": 2000
+    },
+    "cr1_rate": {
+     "ci_hi": null,
+     "ci_lo": null,
+     "denom": 0,
+     "excluded": 2000,
+     "rate": null
+    },
+    "iid_marginal": {
+     "crashed": 0,
+     "no_reject": 722,
+     "reject": 1278,
+     "undefined": 0
+    },
+    "iid_rate": {
+     "ci_hi": 0.6597643068240591,
+     "ci_lo": 0.6177027540317526,
+     "denom": 2000,
+     "excluded": 0,
+     "rate": 0.639
+    }
+   },
+   "digest_match_fraction": 1.0,
+   "n_reps": 2000,
+   "name": "low_cluster_undefined",
+   "primary": false,
+   "scenario": "S4"
+  },
+  "S5": {
+   "cell_counts": {
+    "crashed:crashed": 0,
+    "crashed:no_reject": 0,
+    "crashed:reject": 0,
+    "crashed:undefined": 0,
+    "no_reject:crashed": 0,
+    "no_reject:no_reject": 2000,
+    "no_reject:reject": 0,
+    "no_reject:undefined": 0,
+    "reject:crashed": 0,
+    "reject:no_reject": 0,
+    "reject:reject": 0,
+    "reject:undefined": 0,
+    "undefined:crashed": 0,
+    "undefined:no_reject": 0,
+    "undefined:reject": 0,
+    "undefined:undefined": 0
+   },
+   "delta": 0.0,
+   "descriptive": {
+    "cluster_size_max": 8,
+    "cluster_size_median": 8.0,
+    "cluster_size_min": 8,
+    "n_clusters": 30,
+    "n_rows": 240
+   },
+   "diagnostics": {
+    "cr1_marginal": {
+     "crashed": 0,
+     "no_reject": 2000,
+     "reject": 0,
+     "undefined": 0
+    },
+    "cr1_rate": {
+     "ci_hi": 0.0019170472812529342,
+     "ci_lo": 1.0821237056584124e-19,
+     "denom": 2000,
+     "excluded": 0,
+     "rate": 0.0
+    },
+    "iid_marginal": {
+     "crashed": 0,
+     "no_reject": 2000,
+     "reject": 0,
+     "undefined": 0
+    },
+    "iid_rate": {
+     "ci_hi": 0.0019170472812529342,
+     "ci_lo": 1.0821237056584124e-19,
+     "denom": 2000,
+     "excluded": 0,
+     "rate": 0.0
+    }
+   },
+   "digest_match_fraction": 1.0,
+   "n_reps": 2000,
+   "name": "zero_variance",
+   "primary": false,
+   "scenario": "S5"
+  },
+  "S6": {
+   "cell_counts": {
+    "crashed:crashed": 0,
+    "crashed:no_reject": 0,
+    "crashed:reject": 0,
+    "crashed:undefined": 0,
+    "no_reject:crashed": 0,
+    "no_reject:no_reject": 236,
+    "no_reject:reject": 339,
+    "no_reject:undefined": 0,
+    "reject:crashed": 0,
+    "reject:no_reject": 0,
+    "reject:reject": 1425,
+    "reject:undefined": 0,
+    "undefined:crashed": 0,
+    "undefined:no_reject": 0,
+    "undefined:reject": 0,
+    "undefined:undefined": 0
+   },
+   "delta": 0.0,
+   "descriptive": {
+    "cluster_size_max": 150,
+    "cluster_size_median": 1,
+    "cluster_size_min": 1,
+    "n_clusters": 101,
+    "n_rows": 250
+   },
+   "diagnostics": {
+    "cr1_marginal": {
+     "crashed": 0,
+     "no_reject": 575,
+     "reject": 1425,
+     "undefined": 0
+    },
+    "cr1_rate": {
+     "ci_hi": 0.7319133516173908,
+     "ci_lo": 0.6922719032880766,
+     "denom": 2000,
+     "excluded": 0,
+     "rate": 0.7125
+    },
+    "iid_marginal": {
+     "crashed": 0,
+     "no_reject": 236,
+     "reject": 1764,
+     "undefined": 0
+    },
+    "iid_rate": {
+     "ci_hi": 0.8954117642180152,
+     "ci_lo": 0.8671236116591075,
+     "denom": 2000,
+     "excluded": 0,
+     "rate": 0.882
+    }
+   },
+   "digest_match_fraction": 1.0,
+   "n_reps": 2000,
+   "name": "dominant_cluster",
+   "primary": false,
+   "scenario": "S6"
+  }
+ },
+ "scope_note": "This M1 study reads no database and makes no claim about recorded data. A replicate-paired comparison on recorded data is a separate, future study and is not part of this result."
+}

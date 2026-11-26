@@ -5,6 +5,6 @@ type: software
 authors:
   - name: "AlphaMorph Research"
 abstract: "Standard-library tools for checking the evaluation pipeline of rule-based paper-trading studies: a hash-chained ledger verifier, a phantom-pricing demonstration on synthetic data, synthetic positive/negative controls for a strategy lab, and integrity-checked stored benchmark artefacts in which no strategy beat its reference. Not evidence of profitable trading. Developed with extensive AI assistance (see AI_ASSISTANCE.md)."
-version: "r3"
+version: "r8"
 license: Apache-2.0
 keywords: [paper trading, bonding curve, reproducibility, negative results, data quality]

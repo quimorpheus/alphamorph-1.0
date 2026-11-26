@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Runs E0-E7 (E4: seeds 1-3 of the stored 50; FULL_E4=1 for all 50) and compares each output with the stored expectation. Exit 0 only if every comparison matches.
+# Runs E0-E9 (E4: seeds 1-3 of the stored 50; FULL_E4=1 for all 50; E8: the quick configuration) and compares each output with the stored expectation. Exit 0 only if every comparison matches.
 set -u
 cd "$(dirname "${BASH_SOURCE[0]}")"
 PY="${PYTHON:-python3}"
@@ -25,6 +25,15 @@ if "$PY" experiments/E7_interventions/engine_acceptance.py --check --only brainf
 if "$PY" experiments/E7_interventions/run_e7_engine.py --check-unit planted:1 >/dev/null; then echo "MATCH  E7 engine-driven interventions, unit planted:1 (expected_e7_engine.json)"; else echo "DIFF   E7 engine-driven interventions"; fail=1; fi
 if "$PY" experiments/E7_interventions/intervention_acceptance.py --check --only e6_null_s1 >/dev/null 2>&1; then echo "MATCH  E7 intervention acceptance, public side (null world)"; else echo "DIFF   E7 intervention acceptance"; fail=1; fi
 if "$PY" tools/engine_replay.py record --n-tokens 40 --log "$T/log.json" --out "$T/rec.json" --every 200 >/dev/null && "$PY" tools/engine_replay.py replay "$T/rec.json" --log "$T/log.json" >/dev/null && ! "$PY" tools/engine_replay.py replay "$T/rec.json" --log "$T/log.json" --engine-seed 7 >/dev/null; then echo "MATCH  engine replay: identical replay accepted, changed seed detected"; else echo "DIFF   engine replay"; fail=1; fi
+# E8 (r8, study AM-0014): quick configuration of the published-code port against the quick run of the unmodified original, and the
+# stored registered report against the original's report. Registered run (about 10-25 minutes with 6 processes):
+#   cd experiments/E8_memory_port && python3 memory_audit.py --procs 6 --out <dir> && cmp <dir>/report.json report.json
+mkdir -p "$T/e8" "$T/e9"
+E8Q="$(cd experiments/E8_memory_port && "$PY" memory_audit.py --quick --procs 2 --out "$T/e8")"
+if [ "$E8Q" = "380642dcfa7ba1cb372bb0f3f7ad0e9018119ad3f01bbd30a6366239375f0d26" ] && "$PY" experiments/E8_memory_port/compare.py "$T/e8/report.json" experiments/E8_memory_port/ref/reference_quick.json >/dev/null && "$PY" experiments/E8_memory_port/compare.py experiments/E8_memory_port/report.json experiments/E8_memory_port/ref/original_report.json >/dev/null; then echo "MATCH  E8 memory port (quick run equals the original's quick run; stored report equals the original outside /item /base /port)"; else echo "DIFF   E8 memory port"; fail=1; fi
+# E9 (r8, study AM-0035): the registered command re-run into a temporary directory (about 1-2 minutes); it reproduces the stored
+# post-outcome exploratory report.json byte for byte. The registered artifact report_v1_defective_q1q2q3q4.json is never overwritten.
+if "$PY" experiments/E9_evaluator_contract/run_study.py --registered --out-dir "$T/e9" >/dev/null && cmp -s "$T/e9/report.json" experiments/E9_evaluator_contract/report.json; then echo "MATCH  E9 evaluator contract (re-run equals report.json byte for byte)"; else echo "DIFF   E9 evaluator contract"; fail=1; fi
 rm -rf "$T"
 [ $fail = 0 ] && echo "ALL EXPERIMENT OUTPUTS MATCH" || echo "MISMATCH"
 exit $fail

@@ -63,6 +63,44 @@ class ClaimsConsistent(unittest.TestCase):
         finally:
             cc.js = orig
 
+    def test_negative_control_a_changed_e8_band_value_is_detected(self):
+        orig = cc.read
+
+        def tampered(p):
+            t = orig(p)
+            return t.replace("A6_shuf_planted_lcb 0.34", "A6_shuf_planted_lcb 0.04") if p == "EXPERIMENTS.md" else t
+        cc.read = tampered
+        try:
+            self.assertTrue(any("A6_shuf_planted_lcb 0.34" in x for x in cc.problems()))
+        finally:
+            cc.read = orig
+
+    def test_negative_control_a_changed_e9_registered_value_is_detected(self):
+        orig = cc.js
+
+        def tampered(p):
+            d = orig(p)
+            if p.endswith("report_v1_defective_q1q2q3q4.json"):
+                d["gates"]["fpr_cr1"]["ci_hi"] = 0.049
+            return d
+        cc.js = tampered
+        try:
+            self.assertTrue(any("E9: registered and exploratory" in x for x in cc.problems()))
+        finally:
+            cc.js = orig
+
+    def test_negative_control_a_wrong_c37_status_is_detected(self):
+        orig = cc.read
+
+        def tampered(p):
+            t = orig(p)
+            return t.replace("| Inconclusive (strict size not established", "| Negative (strict size not established") if p == "CLAIMS.md" else t
+        cc.read = tampered
+        try:
+            self.assertTrue(any(x.startswith("C37: status must be Inconclusive") for x in cc.problems()))
+        finally:
+            cc.read = orig
+
 
 if __name__ == "__main__":
     unittest.main()

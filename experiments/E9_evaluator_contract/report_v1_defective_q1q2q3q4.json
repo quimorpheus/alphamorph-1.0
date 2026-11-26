@@ -1,0 +1,202 @@
+{
+ "card": "AM-0035",
+ "gates": {
+  "anti_conservative_evidence": false,
+  "contract_integrity": true,
+  "fpr_cr1": {
+   "ci_hi": 0.057317931535619676,
+   "ci_lo": 0.04183559001462435,
+   "denom": 3000,
+   "excluded": 0,
+   "rate": 0.049
+  },
+  "fpr_iid": {
+   "ci_hi": 0.5128859985736924,
+   "ci_lo": 0.47712678991356083,
+   "denom": 3000,
+   "excluded": 0,
+   "rate": 0.495
+  },
+  "mutant_fail_closed": true,
+  "mutant_results": {
+   "mut_cluster_relabel": true,
+   "mut_evaluator_crash": true,
+   "mut_input_modify": true,
+   "mut_missing_replicate": true,
+   "mut_rowsign_substitute": true,
+   "mut_separate_rng": true
+  },
+  "nominal_compatibility": true,
+  "overall_verdict": "CONTRACT_VERIFIED_SIZE_NOT_ESTABLISHED",
+  "paired_diff": {
+   "ci_hi": 0.4637872895747908,
+   "ci_lo": 0.4282127104252092,
+   "value": 0.446
+  },
+  "strict_size_gate": false,
+  "strict_size_gate_message": "M0 STRICT SIZE NOT ESTABLISHED",
+  "synthetic_control_discrimination": true
+ },
+ "milestone": "M1_synthetic_contract_only",
+ "mutant_results": {
+  "mut_cluster_relabel": true,
+  "mut_evaluator_crash": true,
+  "mut_input_modify": true,
+  "mut_missing_replicate": true,
+  "mut_rowsign_substitute": true,
+  "mut_separate_rng": true
+ },
+ "scenarios": {
+  "S1": {
+   "cell_counts": {
+    "both_reject": 147,
+    "cr1_crashed": 0,
+    "cr1_only": 0,
+    "cr1_undefined": 0,
+    "iid_crashed": 0,
+    "iid_only": 1338,
+    "iid_undefined": 0,
+    "neither": 1515
+   },
+   "delta": 0.0,
+   "descriptive": {
+    "cluster_size_max": 8,
+    "cluster_size_median": 8.0,
+    "cluster_size_min": 8,
+    "n_clusters": 30,
+    "n_rows": 240
+   },
+   "digest_match_fraction": 1.0,
+   "n_reps": 3000,
+   "name": "positive_correlation",
+   "primary": true,
+   "scenario": "S1"
+  },
+  "S2": {
+   "cell_counts": {
+    "both_reject": 105,
+    "cr1_crashed": 0,
+    "cr1_only": 0,
+    "cr1_undefined": 0,
+    "iid_crashed": 0,
+    "iid_only": 0,
+    "iid_undefined": 0,
+    "neither": 1895
+   },
+   "delta": 0.0,
+   "descriptive": {
+    "cluster_size_max": 1,
+    "cluster_size_median": 1.0,
+    "cluster_size_min": 1,
+    "n_clusters": 240,
+    "n_rows": 240
+   },
+   "digest_match_fraction": 1.0,
+   "n_reps": 2000,
+   "name": "singleton_diagnostic",
+   "primary": false,
+   "scenario": "S2"
+  },
+  "S3": {
+   "cell_counts": {
+    "both_reject": 254,
+    "cr1_crashed": 0,
+    "cr1_only": 0,
+    "cr1_undefined": 0,
+    "iid_crashed": 0,
+    "iid_only": 1144,
+    "iid_undefined": 0,
+    "neither": 602
+   },
+   "delta": 0.0,
+   "descriptive": {
+    "cluster_size_max": 40,
+    "cluster_size_median": 4,
+    "cluster_size_min": 1,
+    "n_clusters": 15,
+    "n_rows": 127
+   },
+   "digest_match_fraction": 1.0,
+   "n_reps": 2000,
+   "name": "unequal_sizes",
+   "primary": false,
+   "scenario": "S3"
+  },
+  "S4": {
+   "cell_counts": {
+    "both_reject": 0,
+    "cr1_crashed": 0,
+    "cr1_only": 0,
+    "cr1_undefined": 2000,
+    "iid_crashed": 0,
+    "iid_only": 0,
+    "iid_undefined": 0,
+    "neither": 0
+   },
+   "delta": 0.0,
+   "descriptive": {
+    "cluster_size_max": 10,
+    "cluster_size_median": 10,
+    "cluster_size_min": 10,
+    "n_clusters": 3,
+    "n_rows": 30
+   },
+   "digest_match_fraction": 1.0,
+   "n_reps": 2000,
+   "name": "low_cluster_undefined",
+   "primary": false,
+   "scenario": "S4"
+  },
+  "S5": {
+   "cell_counts": {
+    "both_reject": 0,
+    "cr1_crashed": 0,
+    "cr1_only": 0,
+    "cr1_undefined": 0,
+    "iid_crashed": 0,
+    "iid_only": 0,
+    "iid_undefined": 0,
+    "neither": 2000
+   },
+   "delta": 0.0,
+   "descriptive": {
+    "cluster_size_max": 8,
+    "cluster_size_median": 8.0,
+    "cluster_size_min": 8,
+    "n_clusters": 30,
+    "n_rows": 240
+   },
+   "digest_match_fraction": 1.0,
+   "n_reps": 2000,
+   "name": "zero_variance",
+   "primary": false,
+   "scenario": "S5"
+  },
+  "S6": {
+   "cell_counts": {
+    "both_reject": 1425,
+    "cr1_crashed": 0,
+    "cr1_only": 0,
+    "cr1_undefined": 0,
+    "iid_crashed": 0,
+    "iid_only": 339,
+    "iid_undefined": 0,
+    "neither": 236
+   },
+   "delta": 0.0,
+   "descriptive": {
+    "cluster_size_max": 150,
+    "cluster_size_median": 1,
+    "cluster_size_min": 1,
+    "n_clusters": 101,
+    "n_rows": 250
+   },
+   "digest_match_fraction": 1.0,
+   "n_reps": 2000,
+   "name": "dominant_cluster",
+   "primary": false,
+   "scenario": "S6"
+  }
+ },
+ "scope_note": "This M1 study reads no database and makes no claim about recorded data. A replicate-paired comparison on recorded data is a separate, future study and is not part of this result."
+}

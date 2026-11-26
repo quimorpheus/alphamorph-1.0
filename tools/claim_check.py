@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Checks that CLAIMS.md is consistent with the repository: (1) every claim row has a known status; (2) every backticked path or test name in its evidence
-column exists; (3) 'Supported' and 'Negative' rows cite an experiment (E0-E7) or a test; (4) 'Attributed' rows say they are not reproducible;
+column exists; (3) 'Supported' and 'Negative' rows cite an experiment (E0-E9) or a test; (4) 'Attributed' rows say they are not reproducible;
 (5) numbers quoted in EXPERIMENTS.md / README.md equal the stored experiment outputs. Exit 0 when everything holds. usage: python tools/claim_check.py"""
 import hashlib
 import json
@@ -9,7 +9,7 @@ import re
 import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-STATUS = ("Supported", "Negative", "Attributed", "Not claimed", "Not published")
+STATUS = ("Supported", "Negative", "Inconclusive", "Attributed", "Not claimed", "Not published")
 
 
 def read(p):
@@ -39,7 +39,7 @@ def problems():
                 path = tok.split(" ")[0]
                 if not os.path.exists(os.path.join(ROOT, path)) and "private" not in ev:
                     bad.append("%s: evidence path missing: %s" % (cid, path))
-        if st in ("Supported", "Negative") and not re.search(r"\bE[0-7]\b|tests/|tools/", ev):
+        if st in ("Supported", "Negative") and not re.search(r"\bE[0-9]\b|tests/|tools/", ev):
             bad.append("%s: %s claim without an experiment, test or tool reference" % (cid, st))
         if st == "Attributed" and "not reproducible" not in status.lower() + claim.lower() + ev.lower():
             bad.append("%s: attributed claim must say it is not reproducible here" % cid)
@@ -215,6 +215,96 @@ def problems():
              (iv, "`%s`" % rp["public"]["final"]["state_sha256"]),
              (iv, "({:,} observations, {:d} checkpoints".format(rp["recording"]["observations"], rp["recording"]["checkpoints"])),
              (pv, "(%d decisions)" % nd), (cl, "(%d decisions x %d interventions" % (nd, len(ia["interventions"])))]
+    # E8 (r8, study AM-0014): published-code reproduction; every quoted number comes from the stored reports
+    import importlib.util as _ilu
+    e8d = os.path.join("experiments", "E8_memory_port")
+    e8, e8o = js(os.path.join(e8d, "report.json")), js(os.path.join(e8d, "ref", "original_report.json"))
+    _s = _ilu.spec_from_file_location("_e8_compare", os.path.join(ROOT, e8d, "compare.py"))
+    _cmp = _ilu.module_from_spec(_s)
+    _s.loader.exec_module(_cmp)
+    if _cmp.diff_paths(e8, e8o, ("/item", "/base", "/port")) != []:
+        bad.append("E8: the stored report differs from the original outside the allow-list")
+    if e8["comparative_result_word"] != e8o["comparative_result_word"] or not e8["comparative_result_word"].startswith("no evidence of improvement"):
+        bad.append("E8: result word differs from the docs")
+    clo = e8["port"]["closure"]
+    if not clo["ok"] or clo["outside_root"] or clo["hash_mismatch"] or clo["forbidden_loaded"]:
+        bad.append("E8: the recorded import closure is not public-only")
+    e8b = {b["band"]: b for b in e8["bands"]}
+    failed = [b for b in e8["bands"] if b["result"] == "FAILED"]
+    e8r = read(os.path.join(e8d, "README.md"))
+    fl = ", ".join("%s %s" % (b["band"], b["value"]) for b in failed)
+    pl8, nu8 = e8["r3_planted_L0"], e8["r4_r5_null_L0"]
+    t8 = e8["r6_engagement_table_synthetic"]
+    want += [(ex, fl), (cl, fl), (ex, "(thresholds %s)" % ", ".join(str(b["threshold"]) for b in failed)),
+             (ex, "%d `degenbrain` modules loaded" % clo["n_modules"]), (cl, "%d `degenbrain` modules loaded" % clo["n_modules"]),
+             (ex, "oracle IC %s" % pl8["oracle_ic"]), (ex, "ratio %s of the oracle" % e8b["A4_ratio"]["value"]),
+             (cl, "ratio %s of the oracle IC" % e8b["A4_ratio"]["value"]),
+             (ex, "(IC %s; band A4_ratio PASS)" % pl8["g"]["unl"]["cf"]["ic"]), (ex, "(IC %s)" % pl8["g"]["unl"]["prod"]["ic"]),
+             (ex, "{:,} circuit decisions over {} candidates".format(t8["n_decisions"], t8["n_candidates_with_decisions"])),
+             (cl, "({:,} decisions, exactly 0)".format(t8["n_decisions"])),
+             (e8r, "oracle IC is %s" % pl8["oracle_ic"]),
+             (e8r, "IC(CF) is %s for `unl` (ratio %s)" % (pl8["g"]["unl"]["cf"]["ic"], pl8["g"]["unl"]["ratio_cf_over_oracle"])),
+             (e8r, "%s for `def` (ratio %s)" % (pl8["g"]["def"]["cf"]["ic"], pl8["g"]["def"]["ratio_cf_over_oracle"])),
+             (e8r, "{:,} circuit decisions over {} candidates; {:,} decisions with no own episodes".format(
+                 t8["n_decisions"], t8["n_candidates_with_decisions"], t8["own_zero_decisions"])),
+             (e8r, "the mean IC(CF) is %s (`unl`) and %s (`def`)" % (nu8["g"]["unl"]["cf"]["ic"], nu8["g"]["def"]["cf"]["ic"])),
+             (e8r, "the IMPROVEMENT rule fires in %s (`unl`) and %s (`def`)" % (nu8["g"]["unl"]["raw_improvement_rate"],
+                                                                            nu8["g"]["def"]["raw_improvement_rate"]))]
+    for b in e8["bands"]:
+        if not isinstance(b["value"], dict):
+            if "| %s |" % b["band"] not in e8r:
+                bad.append("E8 README: band row %s missing" % b["band"])
+            else:
+                row = [l for l in e8r.split("\n") if l.startswith("| %s |" % b["band"])][0]
+                cells = [c.strip() for c in row.strip("|").split("|")]
+                if cells[2] != str(b["value"]) or cells[4] != b["result"]:
+                    bad.append("E8 README: band row %s differs from report.json" % b["band"])
+    # E9 (r8, study AM-0035): the registered artifact; the exploratory re-run must agree on every S1 gate value
+    e9d = os.path.join("experiments", "E9_evaluator_contract")
+    v1, x9 = js(os.path.join(e9d, "report_v1_defective_q1q2q3q4.json")), js(os.path.join(e9d, "report.json"))
+    e9r = read(os.path.join(e9d, "README.md"))
+    g1, gx = v1["gates"], x9["gates"]
+    for k in ("fpr_cr1", "fpr_iid"):
+        if any(g1[k][f] != gx[k][f] for f in ("rate", "ci_lo", "ci_hi", "denom")):
+            bad.append("E9: registered and exploratory S1 %s differ" % k)
+    if any(g1["paired_diff"][f] != gx["paired_diff"][f] for f in ("value", "ci_lo", "ci_hi")) or g1["overall_verdict"] != gx["overall_verdict"]:
+        bad.append("E9: registered and exploratory S1 paired difference or verdict differ")
+    if g1["overall_verdict"] != "CONTRACT_VERIFIED_SIZE_NOT_ESTABLISHED" or g1["strict_size_gate"] or not g1["nominal_compatibility"]:
+        bad.append("E9: registered verdict differs from the docs")
+    # C37 (strict size): the interval contains 0.05 and its upper bound exceeds it, so the claim is neither supported nor
+    # rejected: its status must be Inconclusive in CLAIMS.md, and the summaries must say so
+    c37 = [l for l in read("CLAIMS.md").split("\n") if l.startswith("| C37 |")]
+    if g1["fpr_cr1"]["ci_lo"] <= 0.05 < g1["fpr_cr1"]["ci_hi"]:
+        if len(c37) != 1 or not [c.strip() for c in c37[0].strip().strip("|").split("|")][3].startswith("Inconclusive"):
+            bad.append("C37: status must be Inconclusive (0.05 lies inside the registered Wilson interval)")
+    else:
+        bad.append("E9: registered cluster-robust interval no longer contains 0.05; C37 status must be reviewed")
+    if not all(g1["mutant_results"].values()) or any(v1["scenarios"][s]["digest_match_fraction"] != 1.0 for s in v1["scenarios"]):
+        bad.append("E9: a mutant or digest result differs from the docs")
+    def ci6(d):
+        return "%.6f to %.6f" % (d["ci_lo"], d["ci_hi"])
+    def rej(s):
+        c = v1["scenarios"][s]["cell_counts"]
+        return c["both_reject"] + c["cr1_only"], c["both_reject"] + c["iid_only"], v1["scenarios"][s]["n_reps"]
+    s3, s6, s2 = rej("S3"), rej("S6"), rej("S2")
+    want += [(ex, "naive IID false-positive rate %s (Wilson 95%% CI %s)" % (g1["fpr_iid"]["rate"], ci6(g1["fpr_iid"]))),
+             (ex, "cluster-robust %s (Wilson 95%% CI %s)" % (g1["fpr_cr1"]["rate"], ci6(g1["fpr_cr1"]))),
+             (ex, "paired difference %s (95%% CI %s)" % (g1["paired_diff"]["value"], ci6(g1["paired_diff"]))),
+             (cl, "rejects at %s while the cluster-robust test rejects at %s, paired difference %s" % (
+                 g1["fpr_iid"]["rate"], g1["fpr_cr1"]["rate"], g1["paired_diff"]["value"])),
+             (cl, "Wilson 95%% CI %s" % ci6(g1["fpr_cr1"])), (ex, g1["strict_size_gate_message"]),
+             (rd, "CLAIMS.md C37: Inconclusive"), (ex, "CLAIMS.md C37: Inconclusive"), (e9r, "CLAIMS.md C37: Inconclusive"),
+             (ex, "{:,} of {:,} null replicates with unequal".format(s3[0], s3[2])), (ex, "{:,} of {:,} with one dominant".format(s6[0], s6[2])),
+             (cl, "S3: {:,} of {:,}; S6: {:,} of {:,}".format(s3[0], s3[2], s6[0], s6[2])),
+             (ex, "both evaluators reject in {:,} of {:,}".format(s2[0], s2[2])),
+             (e9r, "| %s (%s rejections) | Wilson [%.6f, %.6f] |" % (g1["fpr_cr1"]["rate"], "{:,}".format(rej("S1")[0]), g1["fpr_cr1"]["ci_lo"], g1["fpr_cr1"]["ci_hi"])),
+             (e9r, "| %s (%s rejections) | Wilson [%.6f, %.6f] |" % (g1["fpr_iid"]["rate"], "{:,}".format(rej("S1")[1]), g1["fpr_iid"]["ci_lo"], g1["fpr_iid"]["ci_hi"])),
+             (e9r, "| %s (IID-only {:,}, CR1-only {:,}) | [%.6f, %.6f] |".format(v1["scenarios"]["S1"]["cell_counts"]["iid_only"], v1["scenarios"]["S1"]["cell_counts"]["cr1_only"]) % (
+                 g1["paired_diff"]["value"], g1["paired_diff"]["ci_lo"], g1["paired_diff"]["ci_hi"])),
+             (e9r, "rejects in {:,} of {:,} ({})".format(s3[0], s3[2], round(s3[0] / s3[2], 4))),
+             (e9r, "naive one in {:,} of {:,} ({})".format(s3[1], s3[2], round(s3[1] / s3[2], 4))),
+             (e9r, "they reject in {:,} of {:,} ({}) and {:,} of {:,} ({})".format(s6[0], s6[2], round(s6[0] / s6[2], 4), s6[1], s6[2], round(s6[1] / s6[2], 4))),
+             (e9r, "both evaluators reject in {:,} of {:,} replicates ({})".format(s2[0], s2[2], round(s2[0] / s2[2], 4)))]
     for doc, s in want:
         if s not in doc:
             bad.append("number %r not found where expected" % s)

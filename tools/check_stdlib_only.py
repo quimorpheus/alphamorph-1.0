@@ -32,6 +32,19 @@ LOCAL = {"degenbrain", "tests", "tools", "experiments"}
 # (to prove that the engine with the null model port makes no connection attempt).
 GUARD_ONLY = {"experiments/E7_interventions/engine_acceptance.py": {"socket", "ssl", "http.client"},
               "tests/test_engine_export.py": {"socket"}}
+# r8: the E8 and E9 study folders are flat script directories whose modules import each other by name (each file puts its
+# own folder on sys.path). A top-level name that is a .py file of that folder counts as local, for the files of the folder
+# and for the tests that put the folder on sys.path; nothing else changes.
+SIBLING_DIRS = {"experiments/E8_memory_port": ("experiments/E8_memory_port/", "tests/test_e8_"),
+                "experiments/E9_evaluator_contract": ("experiments/E9_evaluator_contract/", "tests/test_e9_")}
+
+
+def _siblings(rel):
+    out = set()
+    for d, prefixes in SIBLING_DIRS.items():
+        if rel.startswith(prefixes) and os.path.isdir(os.path.join(ROOT, d)):
+            out |= {f[:-3] for f in os.listdir(os.path.join(ROOT, d)) if f.endswith(".py")}
+    return out
 
 
 def scan():
@@ -44,14 +57,16 @@ def scan():
                 p = os.path.join(dp, f)
                 with open(p) as fh:
                     tree = ast.parse(fh.read())
+                rel = os.path.relpath(p, ROOT).replace(os.sep, "/")
+                local = LOCAL | _siblings(rel)
                 for n in ast.walk(tree):
                     names = [a.name for a in n.names] if isinstance(n, ast.Import) else [n.module or ""] if isinstance(n, ast.ImportFrom) and not n.level else []
                     for x in names:
-                        if x in GUARD_ONLY.get(os.path.relpath(p, ROOT).replace(os.sep, "/"), ()):
+                        if x in GUARD_ONLY.get(rel, ()):
                             continue
                         t = x.split(".")[0]
                         banned = FORBIDDEN | (LIBRARY_ONLY if top == "degenbrain" else set())
-                        if any(x == f or x.startswith(f + ".") for f in banned) or (t and t not in LOCAL and not _is_std(t)):
+                        if any(x == f or x.startswith(f + ".") for f in banned) or (t and t not in local and not _is_std(t)):
                             bad.append((os.path.relpath(p, ROOT), x))
     return sorted(set(bad))
 
