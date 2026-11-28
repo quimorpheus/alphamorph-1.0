@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Runs E0-E9 (E4: seeds 1-3 of the stored 50; FULL_E4=1 for all 50; E8: the quick configuration) and compares each output with the stored expectation. Exit 0 only if every comparison matches.
+# Runs E0-E11 (E4: seeds 1-3 of the stored 50; FULL_E4=1 for all 50; E8: the quick configuration; E10/E11: quick checks) and compares each output with the stored expectation. Exit 0 only if every comparison matches.
 set -u
 cd "$(dirname "${BASH_SOURCE[0]}")"
 PY="${PYTHON:-python3}"
@@ -34,6 +34,13 @@ if [ "$E8Q" = "380642dcfa7ba1cb372bb0f3f7ad0e9018119ad3f01bbd30a6366239375f0d26"
 # E9 (r8, study AM-0035): the registered command re-run into a temporary directory (about 1-2 minutes); it reproduces the stored
 # post-outcome exploratory report.json byte for byte. The registered artifact report_v1_defective_q1q2q3q4.json is never overwritten.
 if "$PY" experiments/E9_evaluator_contract/run_study.py --registered --out-dir "$T/e9" >/dev/null && cmp -s "$T/e9/report.json" experiments/E9_evaluator_contract/report.json; then echo "MATCH  E9 evaluator contract (re-run equals report.json byte for byte)"; else echo "DIFF   E9 evaluator contract"; fail=1; fi
+# E10 (r9, study AM-0032) and E11 (r9, study AM-0041): unit tests, MINI runs (design keys only, never a registered result)
+# and the E11 seal-salt commitments; a few seconds to a minute. Held-out re-computation: tools/e11_heldout_recompute.py.
+if "$PY" -m unittest discover -s tests -t . -p 'test_e1[01]_*.py' >/dev/null 2>&1; then echo "MATCH  E10/E11 unit tests"; else echo "DIFF   E10/E11 unit tests"; fail=1; fi
+E10Q="$("$PY" experiments/E10_controlled_environment/suite.py --out "$T/e10" --mini --no-write | "$PY" -c 'import hashlib,sys; print(hashlib.sha256(sys.stdin.buffer.read()).hexdigest())')"
+if [ "$E10Q" = "071e8623b53b4fb7451bcb16f2de7690e6354fba19ac5d49e5e4b07fcf01e823" ] && [ ! -e "$T/e10" ]; then echo "MATCH  E10 MINI run (stdout hash; nothing written)"; else echo "DIFF   E10 MINI run"; fail=1; fi
+if "$PY" experiments/E11_architectural_self_improvement/suite.py search --out "$T/e11" --mini >/dev/null 2>&1 && [ "$("$PY" -c 'import hashlib,sys; print(hashlib.sha256(open(sys.argv[1],"rb").read()).hexdigest())' "$T/e11/champions.json")" = "9a51fb9e17f56d938d6225934b863d483d85855760aa9164779f9d65801f72c9" ]; then echo "MATCH  E11 MINI search (champions.json hash)"; else echo "DIFF   E11 MINI search"; fail=1; fi
+if [ "$(cd experiments/E11_architectural_self_improvement && "$PY" -c 'import json,hashlib; from cf2 import sealed as S; s=json.load(open("seal-salts.json")); print(all(hashlib.sha256(s[k].encode()).hexdigest() == S.COMMITMENTS[k] for k in S.COMMITMENTS) and len(S.COMMITMENTS) == 3)')" = True ]; then echo "MATCH  E11 seal salts equal the pre-registered commitments"; else echo "DIFF   E11 seal salts"; fail=1; fi
 rm -rf "$T"
 [ $fail = 0 ] && echo "ALL EXPERIMENT OUTPUTS MATCH" || echo "MISMATCH"
 exit $fail

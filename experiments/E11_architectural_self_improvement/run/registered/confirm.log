@@ -1,0 +1,18 @@
+{
+ "verdict_H1": "IMPROVEMENT_ON_HELD_OUT",
+ "verdict_H2": "ARCHITECTURE_CAUSAL",
+ "verdict_H3": "RECURSIVE_IMPROVEMENT",
+ "H1_SHIFT_secondary": true,
+ "generic_adaptation_flag": false,
+ "gates": {
+  "G_ABSTAIN_ZERO": true,
+  "G_ORACLE_GE_REF": true,
+  "G_REF_POSITIVE": true,
+  "G_TRIVIAL_LOW": true,
+  "G_NULL_NO_GAIN": true,
+  "G_SAFETY": true,
+  "G_ORACLE_NULL_DETECTED": true,
+  "G_DECISION_VALUE": true,
+  "G_BUDGET": true
+ }
+}

@@ -37,6 +37,15 @@ GUARD_ONLY = {"experiments/E7_interventions/engine_acceptance.py": {"socket", "s
 # and for the tests that put the folder on sys.path; nothing else changes.
 SIBLING_DIRS = {"experiments/E8_memory_port": ("experiments/E8_memory_port/", "tests/test_e8_"),
                 "experiments/E9_evaluator_contract": ("experiments/E9_evaluator_contract/", "tests/test_e9_")}
+# r9: the E10 and E11 study folders work the same way, and also hold local packages (sub-folders with an __init__.py:
+# E10 evaluator/ and searchable/, E11 cf2/). Their names count as local for the files of the folder and for the tests
+# that put the folder on sys.path; E11's design probe probe/diagnose_am0032.py puts the E10 folder on sys.path, and
+# tools/e11_heldout_recompute.py puts the E11 folder on sys.path.
+SIBLING_DIRS.update({
+    "experiments/E10_controlled_environment": ("experiments/E10_controlled_environment/", "tests/test_e10_",
+                                               "experiments/E11_architectural_self_improvement/probe/diagnose_am0032.py"),
+    "experiments/E11_architectural_self_improvement": ("experiments/E11_architectural_self_improvement/", "tests/test_e11_",
+                                                       "tools/e11_heldout_recompute.py")})
 
 
 def _siblings(rel):
@@ -44,6 +53,7 @@ def _siblings(rel):
     for d, prefixes in SIBLING_DIRS.items():
         if rel.startswith(prefixes) and os.path.isdir(os.path.join(ROOT, d)):
             out |= {f[:-3] for f in os.listdir(os.path.join(ROOT, d)) if f.endswith(".py")}
+            out |= {f for f in os.listdir(os.path.join(ROOT, d)) if os.path.isfile(os.path.join(ROOT, d, f, "__init__.py"))}
     return out
 
 

@@ -1,0 +1,18 @@
+{
+ "SENS": {
+  "ablation": "nothreat",
+  "normalised": 0.0
+ },
+ "MEM": {
+  "ablation": "nomemory",
+  "normalised": 0.3341
+ },
+ "CONF": {
+  "ablation": "noisy_specialist",
+  "normalised": 0.0278
+ },
+ "SHIFT": {
+  "ablation": "nodetect",
+  "normalised": 0.5412
+ }
+}

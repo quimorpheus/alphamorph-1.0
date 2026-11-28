@@ -1,0 +1,56 @@
+{
+ "abstain_all": {
+  "SENS": 0.0,
+  "MEM": 0.0,
+  "CONF": 0.0,
+  "SHIFT": 0.0,
+  "primary": 0.0,
+  "NULL_mean_R_ppm": 0.0,
+  "sec": 0.47
+ },
+ "always_enter": {
+  "SENS": -0.0247,
+  "MEM": 0.3341,
+  "CONF": 0.032,
+  "SHIFT": -0.0072,
+  "primary": 0.0835,
+  "NULL_mean_R_ppm": -517000.0,
+  "sec": 0.02
+ },
+ "random_action": {
+  "SENS": -0.0342,
+  "MEM": 0.1941,
+  "CONF": 0.0034,
+  "SHIFT": -0.0164,
+  "primary": 0.0367,
+  "NULL_mean_R_ppm": -277000.0,
+  "sec": 0.04
+ },
+ "reference": {
+  "SENS": 1.0,
+  "MEM": 1.0,
+  "CONF": 1.0,
+  "SHIFT": 1.0,
+  "primary": 1.0,
+  "NULL_mean_R_ppm": 0.0,
+  "sec": 0.11
+ },
+ "oracle_label_aware": {
+  "SENS": 1.1964,
+  "MEM": 1.0951,
+  "CONF": 1.1959,
+  "SHIFT": 1.1525,
+  "primary": 1.16,
+  "NULL_mean_R_ppm": 2141500.0,
+  "sec": 0.02
+ },
+ "default_engine": {
+  "SENS": 0.8094,
+  "MEM": 0.6874,
+  "CONF": 0.4344,
+  "SHIFT": -0.1761,
+  "primary": 0.4388,
+  "NULL_mean_R_ppm": -437000.0,
+  "sec": 7.57
+ }
+}

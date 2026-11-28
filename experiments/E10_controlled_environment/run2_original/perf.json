@@ -1,0 +1,8 @@
+{
+ "ms_per_episode": 3.8340955449893954,
+ "mutate_wrapper_ms_per_call": 16.38004808334396,
+ "n_episodes": 200,
+ "n_rounds": 60,
+ "run_wall_time_s": 281.7040291639969,
+ "total_s": 0.7668191089978791
+}

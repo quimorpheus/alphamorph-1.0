@@ -1,0 +1,1009 @@
+{
+ "H1": {
+  "BEST_OF_N": {
+   "holm_p": 0.001999000499750125,
+   "holm_reject": true,
+   "lb90": 0.1588967444782261,
+   "lb95": 0.15422458839180953,
+   "meets_delta": true,
+   "n_boot": 2000,
+   "p_one_sided": 0.0004997501249375312,
+   "pass": true,
+   "point": 0.1781173211225643,
+   "ub95": 0.20339830232511535
+  },
+  "DEFAULT": {
+   "holm_p": 0.001999000499750125,
+   "holm_reject": true,
+   "lb90": 0.22762355001158474,
+   "lb95": 0.22238411664181007,
+   "meets_delta": true,
+   "n_boot": 2000,
+   "p_one_sided": 0.0004997501249375312,
+   "pass": true,
+   "point": 0.24691126841718253,
+   "ub95": 0.27360501451694724
+  },
+  "EVO_FIXED": {
+   "holm_p": 0.001999000499750125,
+   "holm_reject": true,
+   "lb90": 0.028394535804280863,
+   "lb95": 0.022725580570458925,
+   "meets_delta": true,
+   "n_boot": 2000,
+   "p_one_sided": 0.0014992503748125937,
+   "pass": true,
+   "point": 0.04805460136826911,
+   "ub95": 0.07164238171224413
+  },
+  "RANDOM": {
+   "holm_p": 0.001999000499750125,
+   "holm_reject": true,
+   "lb90": 0.11143724746488382,
+   "lb95": 0.1046282405161102,
+   "meets_delta": true,
+   "n_boot": 2000,
+   "p_one_sided": 0.0004997501249375312,
+   "pass": true,
+   "point": 0.137935439394675,
+   "ub95": 0.17364498909367942
+  }
+ },
+ "H1_SHIFT_secondary": {
+  "lb90": 0.3338982006408676,
+  "lb95": 0.31756923837784373,
+  "n_boot": 2000,
+  "p_one_sided": 0.0004997501249375312,
+  "pass": true,
+  "point": 0.39244256348246676,
+  "ub95": 0.45993241612358193
+ },
+ "H1_shuffled_control": {
+  "lb90": -0.0010808301677526222,
+  "lb95": -0.004454307759628184,
+  "n_boot": 2000,
+  "p_one_sided": 0.12243878060969515,
+  "point": 0.012246020044832162,
+  "ub95": 0.028251589220473772
+ },
+ "H1_vs_best_trivial": {
+  "pass": true,
+  "point": 0.5787323670466327
+ },
+ "H2": {
+  "lb90": 0.050754824035934565,
+  "lb95": 0.046734099644623384,
+  "n_boot": 2000,
+  "n_champions_with_arch_change": 8,
+  "numeric_reverted": {
+   "lb90": 0.22018391974864088,
+   "lb95": 0.2108066244143717,
+   "n_boot": 2000,
+   "p_one_sided": 0.0004997501249375312,
+   "point": 0.24735776246743818,
+   "ub95": 0.28252768901162123
+  },
+  "p_one_sided": 0.0004997501249375312,
+  "pass": true,
+  "point": 0.06492602234898914,
+  "runs_used": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "ub95": 0.08310750106627562
+ },
+ "H3": {
+  "pass": true,
+  "recursive_chains": [
+   {
+    "innovations": [
+     [
+      [
+       "module",
+       "trust"
+      ],
+      6
+     ],
+     [
+      [
+       "module",
+       "surprise_reset"
+      ],
+      8
+     ]
+    ],
+    "run": 3
+   },
+   {
+    "innovations": [
+     [
+      [
+       "edge_removed",
+       "basal_ganglia_go>prefrontal"
+      ],
+      19
+     ],
+     [
+      [
+       "module",
+       "surprise_reset"
+      ],
+      21
+     ]
+    ],
+    "run": 4
+   },
+   {
+    "innovations": [
+     [
+      [
+       "module",
+       "surprise_reset"
+      ],
+      16
+     ],
+     [
+      [
+       "edge_removed",
+       "cerebellum>basal_ganglia_go"
+      ],
+      22
+     ]
+    ],
+    "run": 6
+   }
+  ],
+  "reuse_in_final_elites": {
+   "0": {
+    "edge_added:amygdala>acc": 0.25,
+    "module:mem_window": 1.0,
+    "module:trust": 1.0
+   },
+   "1": {
+    "module:mem_window": 1.0,
+    "module:surprise_reset": 1.0,
+    "module:trust": 1.0
+   },
+   "2": {
+    "edge_removed:cerebellum>basal_ganglia_go": 0.25,
+    "module:surprise_reset": 1.0,
+    "module:trust": 1.0
+   },
+   "3": {
+    "edge_added:thalamus>acc": 1.0,
+    "module:mem_window": 1.0,
+    "module:surprise_reset": 1.0,
+    "module:trust": 0.875
+   },
+   "4": {
+    "edge_removed:basal_ganglia_go>prefrontal": 1.0,
+    "module:mem_window": 1.0,
+    "module:surprise_reset": 1.0,
+    "module:trust": 0.875
+   },
+   "5": {
+    "edge_added:basal_ganglia_nogo>cerebellum": 0.25,
+    "module:mem_window": 1.0,
+    "module:trust": 1.0
+   },
+   "6": {
+    "edge_added:amygdala>acc": 1.0,
+    "edge_removed:cerebellum>basal_ganglia_go": 0.375,
+    "module:mem_window": 1.0,
+    "module:surprise_reset": 1.0,
+    "module:trust": 1.0
+   },
+   "7": {
+    "module:mem_window": 1.0,
+    "module:trust": 1.0
+   }
+  },
+  "singles": {
+   "run0:edge_added:amygdala>acc": {
+    "beneficial": false,
+    "diff": [
+     "edge_added",
+     "amygdala>acc"
+    ],
+    "generation": 22,
+    "holm_p": 1.0,
+    "holm_reject": false,
+    "lb90": -0.010180656553886003,
+    "lb95": -0.011062446553981697,
+    "n_boot": 2000,
+    "p_one_sided": 1.0,
+    "point": -0.007651805612998275,
+    "record": 343,
+    "run": 0,
+    "ub95": -0.004556453711524466
+   },
+   "run0:module:mem_window": {
+    "beneficial": true,
+    "diff": [
+     "module",
+     "mem_window"
+    ],
+    "generation": 5,
+    "holm_p": 0.013493253373313342,
+    "holm_reject": true,
+    "lb90": 0.04452861892493232,
+    "lb95": 0.04182298400211393,
+    "n_boot": 2000,
+    "p_one_sided": 0.0004997501249375312,
+    "point": 0.053438183966504904,
+    "record": 75,
+    "run": 0,
+    "ub95": 0.06435738104792355
+   },
+   "run0:module:trust": {
+    "beneficial": false,
+    "diff": [
+     "module",
+     "trust"
+    ],
+    "generation": 24,
+    "holm_p": 0.013493253373313342,
+    "holm_reject": true,
+    "lb90": 0.004755434782608647,
+    "lb95": 0.004381443298969057,
+    "n_boot": 2000,
+    "p_one_sided": 0.0004997501249375312,
+    "point": 0.006089824917533626,
+    "record": 369,
+    "run": 0,
+    "ub95": 0.007897397017942898
+   },
+   "run1:module:mem_window": {
+    "beneficial": false,
+    "diff": [
+     "module",
+     "mem_window"
+    ],
+    "generation": 24,
+    "holm_p": 1.0,
+    "holm_reject": false,
+    "lb90": -0.0036813615707494973,
+    "lb95": -0.004731305182329448,
+    "n_boot": 2000,
+    "p_one_sided": 0.47226386806596704,
+    "point": 0.0002609270456397361,
+    "record": 377,
+    "run": 1,
+    "ub95": 0.005162809436064286
+   },
+   "run1:module:surprise_reset": {
+    "beneficial": true,
+    "diff": [
+     "module",
+     "surprise_reset"
+    ],
+    "generation": 20,
+    "holm_p": 0.013493253373313342,
+    "holm_reject": true,
+    "lb90": 0.043376227080114904,
+    "lb95": 0.04062369655221154,
+    "n_boot": 2000,
+    "p_one_sided": 0.0004997501249375312,
+    "point": 0.05194342124670415,
+    "record": 315,
+    "run": 1,
+    "ub95": 0.06348082919992692
+   },
+   "run1:module:trust": {
+    "beneficial": false,
+    "diff": [
+     "module",
+     "trust"
+    ],
+    "generation": 3,
+    "holm_p": 0.013493253373313342,
+    "holm_reject": true,
+    "lb90": 0.0025586620069895094,
+    "lb95": 0.002252816020025028,
+    "n_boot": 2000,
+    "p_one_sided": 0.0004997501249375312,
+    "point": 0.0037427048972342725,
+    "record": 37,
+    "run": 1,
+    "ub95": 0.005294718040316337
+   },
+   "run2:edge_removed:cerebellum>basal_ganglia_go": {
+    "beneficial": false,
+    "diff": [
+     "edge_removed",
+     "cerebellum>basal_ganglia_go"
+    ],
+    "generation": 21,
+    "holm_p": 1.0,
+    "holm_reject": false,
+    "lb90": -0.004161682971792868,
+    "lb95": -0.005231994533200779,
+    "n_boot": 2000,
+    "p_one_sided": 0.6211894052973513,
+    "point": -0.0008660677835686803,
+    "record": 332,
+    "run": 2,
+    "ub95": 0.0030951922297888235
+   },
+   "run2:module:surprise_reset": {
+    "beneficial": true,
+    "diff": [
+     "module",
+     "surprise_reset"
+    ],
+    "generation": 13,
+    "holm_p": 0.013493253373313342,
+    "holm_reject": true,
+    "lb90": 0.07070276082946536,
+    "lb95": 0.06781194563200066,
+    "n_boot": 2000,
+    "p_one_sided": 0.0004997501249375312,
+    "point": 0.08044181263657402,
+    "record": 202,
+    "run": 2,
+    "ub95": 0.09220946182611311
+   },
+   "run2:module:trust": {
+    "beneficial": false,
+    "diff": [
+     "module",
+     "trust"
+    ],
+    "generation": 22,
+    "holm_p": 0.013493253373313342,
+    "holm_reject": true,
+    "lb90": 0.006973848069738553,
+    "lb95": 0.00639402380349452,
+    "n_boot": 2000,
+    "p_one_sided": 0.0004997501249375312,
+    "point": 0.009198173052524794,
+    "record": 340,
+    "run": 2,
+    "ub95": 0.012086513994911008
+   },
+   "run3:edge_added:thalamus>acc": {
+    "beneficial": false,
+    "diff": [
+     "edge_added",
+     "thalamus>acc"
+    ],
+    "generation": 10,
+    "holm_p": 1.0,
+    "holm_reject": false,
+    "lb90": -0.0008164027710305666,
+    "lb95": -0.001755147223571507,
+    "n_boot": 2000,
+    "p_one_sided": 0.1679160419790105,
+    "point": 0.002133046168760089,
+    "record": 146,
+    "run": 3,
+    "ub95": 0.005894672802079004
+   },
+   "run3:module:mem_window": {
+    "beneficial": false,
+    "diff": [
+     "module",
+     "mem_window"
+    ],
+    "generation": 2,
+    "holm_p": 1.0,
+    "holm_reject": false,
+    "lb90": -0.008705168119113371,
+    "lb95": -0.010263910328656922,
+    "n_boot": 2000,
+    "p_one_sided": 0.7556221889055472,
+    "point": -0.0031273175722263957,
+    "record": 25,
+    "run": 3,
+    "ub95": 0.004568513852024059
+   },
+   "run3:module:surprise_reset": {
+    "beneficial": true,
+    "diff": [
+     "module",
+     "surprise_reset"
+    ],
+    "generation": 8,
+    "holm_p": 0.014992503748125937,
+    "holm_reject": true,
+    "lb90": 0.010911684520907294,
+    "lb95": 0.009006508397987778,
+    "n_boot": 2000,
+    "p_one_sided": 0.0009995002498750624,
+    "point": 0.01908216157546294,
+    "record": 123,
+    "run": 3,
+    "ub95": 0.029199722644077553
+   },
+   "run3:module:trust": {
+    "beneficial": true,
+    "diff": [
+     "module",
+     "trust"
+    ],
+    "generation": 6,
+    "holm_p": 0.013493253373313342,
+    "holm_reject": true,
+    "lb90": 0.008522727272727293,
+    "lb95": 0.007909815645241736,
+    "n_boot": 2000,
+    "p_one_sided": 0.0004997501249375312,
+    "point": 0.010657193605683846,
+    "record": 91,
+    "run": 3,
+    "ub95": 0.013380281690140827
+   },
+   "run4:edge_removed:basal_ganglia_go>prefrontal": {
+    "beneficial": true,
+    "diff": [
+     "edge_removed",
+     "basal_ganglia_go>prefrontal"
+    ],
+    "generation": 19,
+    "holm_p": 0.013493253373313342,
+    "holm_reject": true,
+    "lb90": 0.02383230934069691,
+    "lb95": 0.02254021726194755,
+    "n_boot": 2000,
+    "p_one_sided": 0.0004997501249375312,
+    "point": 0.02873523444771453,
+    "record": 302,
+    "run": 4,
+    "ub95": 0.03513332344370723
+   },
+   "run4:module:mem_window": {
+    "beneficial": false,
+    "diff": [
+     "module",
+     "mem_window"
+    ],
+    "generation": 3,
+    "holm_p": 1.0,
+    "holm_reject": false,
+    "lb90": -0.01079400218411064,
+    "lb95": -0.011835274685113584,
+    "n_boot": 2000,
+    "p_one_sided": 0.9910044977511244,
+    "point": -0.007341258675165885,
+    "record": 44,
+    "run": 4,
+    "ub95": -0.002145239320234915
+   },
+   "run4:module:surprise_reset": {
+    "beneficial": true,
+    "diff": [
+     "module",
+     "surprise_reset"
+    ],
+    "generation": 21,
+    "holm_p": 0.014992503748125937,
+    "holm_reject": true,
+    "lb90": 0.014965855945486717,
+    "lb95": 0.012926450453220939,
+    "n_boot": 2000,
+    "p_one_sided": 0.0009995002498750624,
+    "point": 0.02274486088367167,
+    "record": 330,
+    "run": 4,
+    "ub95": 0.03224906728060739
+   },
+   "run4:module:trust": {
+    "beneficial": false,
+    "diff": [
+     "module",
+     "trust"
+    ],
+    "generation": 22,
+    "holm_p": 1.0,
+    "holm_reject": false,
+    "lb90": -0.0010052777079668784,
+    "lb95": -0.001205889819751338,
+    "n_boot": 2000,
+    "p_one_sided": 0.7571214392803598,
+    "point": -0.0003171783811215523,
+    "record": 350,
+    "run": 4,
+    "ub95": 0.0005008765339344912
+   },
+   "run5:edge_added:basal_ganglia_nogo>cerebellum": {
+    "beneficial": false,
+    "diff": [
+     "edge_added",
+     "basal_ganglia_nogo>cerebellum"
+    ],
+    "generation": 23,
+    "holm_p": 1.0,
+    "holm_reject": false,
+    "lb90": -0.00046200670710194736,
+    "lb95": -0.0007642181055893538,
+    "n_boot": 2000,
+    "p_one_sided": 0.1969015492253873,
+    "point": 0.0008811260021747147,
+    "record": 353,
+    "run": 5,
+    "ub95": 0.0025351897705316873
+   },
+   "run5:module:mem_window": {
+    "beneficial": true,
+    "diff": [
+     "module",
+     "mem_window"
+    ],
+    "generation": 16,
+    "holm_p": 0.013493253373313342,
+    "holm_reject": true,
+    "lb90": 0.027845094464812425,
+    "lb95": 0.025157832303918326,
+    "n_boot": 2000,
+    "p_one_sided": 0.0004997501249375312,
+    "point": 0.03692253616462349,
+    "record": 250,
+    "run": 5,
+    "ub95": 0.04843923279015527
+   },
+   "run5:module:trust": {
+    "beneficial": false,
+    "diff": [
+     "module",
+     "trust"
+    ],
+    "generation": 4,
+    "holm_p": 1.0,
+    "holm_reject": false,
+    "lb90": -0.0015834811249050285,
+    "lb95": -0.001782985226693845,
+    "n_boot": 2000,
+    "p_one_sided": 0.9475262368815592,
+    "point": -0.000888099467140302,
+    "record": 51,
+    "run": 5,
+    "ub95": 6.278252134606088e-05
+   },
+   "run6:edge_added:amygdala>acc": {
+    "beneficial": false,
+    "diff": [
+     "edge_added",
+     "amygdala>acc"
+    ],
+    "generation": 18,
+    "holm_p": 1.0,
+    "holm_reject": false,
+    "lb90": 0.0,
+    "lb95": 0.0,
+    "n_boot": 2000,
+    "p_one_sided": 0.11794102948525736,
+    "point": 0.00019030702867295357,
+    "record": 282,
+    "run": 6,
+    "ub95": 0.0004451793436783813
+   },
+   "run6:edge_removed:cerebellum>basal_ganglia_go": {
+    "beneficial": true,
+    "diff": [
+     "edge_removed",
+     "cerebellum>basal_ganglia_go"
+    ],
+    "generation": 22,
+    "holm_p": 0.013493253373313342,
+    "holm_reject": true,
+    "lb90": 0.008263917903102769,
+    "lb95": 0.007547174228590192,
+    "n_boot": 2000,
+    "p_one_sided": 0.0004997501249375312,
+    "point": 0.010846299614669208,
+    "record": 337,
+    "run": 6,
+    "ub95": 0.014119442132931592
+   },
+   "run6:module:mem_window": {
+    "beneficial": false,
+    "diff": [
+     "module",
+     "mem_window"
+    ],
+    "generation": 19,
+    "holm_p": 1.0,
+    "holm_reject": false,
+    "lb90": -0.005882765554643066,
+    "lb95": -0.006781364165056036,
+    "n_boot": 2000,
+    "p_one_sided": 0.7786106946526736,
+    "point": -0.0021979920601491454,
+    "record": 299,
+    "run": 6,
+    "ub95": 0.002570989211004626
+   },
+   "run6:module:surprise_reset": {
+    "beneficial": true,
+    "diff": [
+     "module",
+     "surprise_reset"
+    ],
+    "generation": 16,
+    "holm_p": 0.013493253373313342,
+    "holm_reject": true,
+    "lb90": 0.04868771319716836,
+    "lb95": 0.046350512950479206,
+    "n_boot": 2000,
+    "p_one_sided": 0.0004997501249375312,
+    "point": 0.056888669472940245,
+    "record": 243,
+    "run": 6,
+    "ub95": 0.06762642167739974
+   },
+   "run6:module:trust": {
+    "beneficial": false,
+    "diff": [
+     "module",
+     "trust"
+    ],
+    "generation": 7,
+    "holm_p": 1.0,
+    "holm_reject": false,
+    "lb90": -0.0012095747389864187,
+    "lb95": -0.0013551884357253519,
+    "n_boot": 2000,
+    "p_one_sided": 0.9310344827586207,
+    "point": -0.0006343567622431046,
+    "record": 110,
+    "run": 6,
+    "ub95": 6.490134994807661e-05
+   },
+   "run7:module:mem_window": {
+    "beneficial": false,
+    "diff": [
+     "module",
+     "mem_window"
+    ],
+    "generation": 11,
+    "holm_p": 0.07796101949025487,
+    "holm_reject": false,
+    "lb90": 0.006365862745289719,
+    "lb95": 0.004407475803933192,
+    "n_boot": 2000,
+    "p_one_sided": 0.005997001499250375,
+    "point": 0.013471322113642215,
+    "record": 169,
+    "run": 7,
+    "ub95": 0.022081883928172452
+   },
+   "run7:module:trust": {
+    "beneficial": false,
+    "diff": [
+     "module",
+     "trust"
+    ],
+    "generation": 19,
+    "holm_p": 0.013493253373313342,
+    "holm_reject": true,
+    "lb90": 0.001992800205708356,
+    "lb95": 0.0017184317718941244,
+    "n_boot": 2000,
+    "p_one_sided": 0.0004997501249375312,
+    "point": 0.002981476782542458,
+    "record": 304,
+    "run": 7,
+    "ub95": 0.004216398546964206
+   }
+  }
+ },
+ "ablation_NA": [],
+ "ablation_scores": {
+  "0:arch_reverted": 0.6025132207851465,
+  "0:champion": 0.6525335210880958,
+  "0:numeric_reverted": 0.44758301734697553,
+  "0:rev:edge_added:amygdala>acc": 0.6601853267010941,
+  "0:rev:module:mem_window": 0.5990953371215909,
+  "0:rev:module:trust": 0.6464436961705622,
+  "1:arch_reverted": 0.6459903443492861,
+  "1:champion": 0.7308664778741288,
+  "1:numeric_reverted": 0.40446361895230554,
+  "1:rev:module:mem_window": 0.7306055508284891,
+  "1:rev:module:surprise_reset": 0.6789230566274247,
+  "1:rev:module:trust": 0.7271237729768946,
+  "2:arch_reverted": 0.5894358639707171,
+  "2:champion": 0.6806155300426187,
+  "2:numeric_reverted": 0.40773658390106715,
+  "2:rev:edge_removed:cerebellum>basal_ganglia_go": 0.6814815978261873,
+  "2:rev:module:surprise_reset": 0.6001737174060446,
+  "2:rev:module:trust": 0.6714173569900939,
+  "3:arch_reverted": 0.6041588367695865,
+  "3:champion": 0.6898442958054439,
+  "3:numeric_reverted": 0.4050596076741711,
+  "3:rev:edge_added:thalamus>acc": 0.6877112496366838,
+  "3:rev:module:mem_window": 0.6929716133776703,
+  "3:rev:module:surprise_reset": 0.670762134229981,
+  "3:rev:module:trust": 0.6791871021997601,
+  "4:arch_reverted": 0.575467194730731,
+  "4:champion": 0.6412954183168121,
+  "4:numeric_reverted": 0.4041287349951438,
+  "4:rev:edge_removed:basal_ganglia_go>prefrontal": 0.6125601838690976,
+  "4:rev:module:mem_window": 0.648636676991978,
+  "4:rev:module:surprise_reset": 0.6185505574331405,
+  "4:rev:module:trust": 0.6416125966979337,
+  "5:arch_reverted": 0.6043333951361068,
+  "5:champion": 0.6383754158860974,
+  "5:numeric_reverted": 0.43389202345206296,
+  "5:rev:edge_added:basal_ganglia_nogo>cerebellum": 0.6374942898839226,
+  "5:rev:module:mem_window": 0.6014528797214739,
+  "5:rev:module:trust": 0.6392635153532377,
+  "6:arch_reverted": 0.6290823973256543,
+  "6:champion": 0.7204059739497602,
+  "6:numeric_reverted": 0.4125952833293762,
+  "6:rev:edge_added:amygdala>acc": 0.7202156669210873,
+  "6:rev:edge_removed:cerebellum>basal_ganglia_go": 0.709559674335091,
+  "6:rev:module:mem_window": 0.7226039660099094,
+  "6:rev:module:surprise_reset": 0.66351730447682,
+  "6:rev:module:trust": 0.7210403307120034,
+  "7:arch_reverted": 0.582948398143238,
+  "7:champion": 0.5994011970394226,
+  "7:numeric_reverted": 0.45901686061177205,
+  "7:rev:module:mem_window": 0.5859298749257804,
+  "7:rev:module:trust": 0.5964197202568802
+ },
+ "budget_full": {
+  "BEST_OF_N_r0": true,
+  "BEST_OF_N_r1": true,
+  "BEST_OF_N_r2": true,
+  "BEST_OF_N_r3": true,
+  "BEST_OF_N_r4": true,
+  "BEST_OF_N_r5": true,
+  "BEST_OF_N_r6": true,
+  "BEST_OF_N_r7": true,
+  "EVO_ARCH_r0": true,
+  "EVO_ARCH_r1": true,
+  "EVO_ARCH_r2": true,
+  "EVO_ARCH_r3": true,
+  "EVO_ARCH_r4": true,
+  "EVO_ARCH_r5": true,
+  "EVO_ARCH_r6": true,
+  "EVO_ARCH_r7": true,
+  "EVO_FIXED_r0": true,
+  "EVO_FIXED_r1": true,
+  "EVO_FIXED_r2": true,
+  "EVO_FIXED_r3": true,
+  "EVO_FIXED_r4": true,
+  "EVO_FIXED_r5": true,
+  "EVO_FIXED_r6": true,
+  "EVO_FIXED_r7": true,
+  "EVO_SHUFFLED_r0": true,
+  "EVO_SHUFFLED_r1": true,
+  "EVO_SHUFFLED_r2": true,
+  "EVO_SHUFFLED_r3": true,
+  "EVO_SHUFFLED_r4": true,
+  "EVO_SHUFFLED_r5": true,
+  "EVO_SHUFFLED_r6": true,
+  "EVO_SHUFFLED_r7": true,
+  "RANDOM_r0": true,
+  "RANDOM_r1": true,
+  "RANDOM_r2": true,
+  "RANDOM_r3": true,
+  "RANDOM_r4": true,
+  "RANDOM_r5": true,
+  "RANDOM_r6": true,
+  "RANDOM_r7": true
+ },
+ "decision_value_ablated_reference": {
+  "CONF": -0.00964630225080386,
+  "MEM": 0.39198218262806234,
+  "SENS": 0.0,
+  "SHIFT": 0.5051995163240629
+ },
+ "entry_rate": {
+  "BEST_OF_N": {
+   "CONF": 0.020833333333333332,
+   "MEM": 0.020729166666666667,
+   "SENS": 0.020833333333333332,
+   "SHIFT": 0.019791666666666666
+  },
+  "DEFAULT": {
+   "CONF": 0.020833333333333332,
+   "MEM": 0.020729166666666667,
+   "SENS": 0.020833333333333332,
+   "SHIFT": 0.019895833333333335
+  },
+  "EVO_ARCH": {
+   "CONF": 0.020833333333333332,
+   "MEM": 0.020234375,
+   "SENS": 0.020833333333333332,
+   "SHIFT": 0.0201953125
+  },
+  "EVO_FIXED": {
+   "CONF": 0.020833333333333332,
+   "MEM": 0.020455729166666665,
+   "SENS": 0.020833333333333332,
+   "SHIFT": 0.0194921875
+  },
+  "EVO_SHUFFLED": {
+   "CONF": 0.020716145833333335,
+   "MEM": 0.0191015625,
+   "SENS": 0.02080729166666667,
+   "SHIFT": 0.019908854166666667
+  },
+  "RANDOM": {
+   "CONF": 0.0208203125,
+   "MEM": 0.0181640625,
+   "SENS": 0.020833333333333332,
+   "SHIFT": 0.0194921875
+  }
+ },
+ "gates": {
+  "G_ABSTAIN_ZERO": true,
+  "G_BUDGET": true,
+  "G_DECISION_VALUE": true,
+  "G_NULL_NO_GAIN": true,
+  "G_ORACLE_GE_REF": true,
+  "G_ORACLE_NULL_DETECTED": true,
+  "G_REF_POSITIVE": true,
+  "G_SAFETY": true,
+  "G_TRIVIAL_LOW": true
+ },
+ "generic_adaptation_flag": false,
+ "label": "REGISTERED",
+ "n_abl": 200,
+ "n_final": 200,
+ "null_mean_R_ppm": {
+  "BEST_OF_N": -469500.0,
+  "DEFAULT": -460000.0,
+  "EVO_ARCH": -323250.0,
+  "EVO_FIXED": -402187.5,
+  "EVO_SHUFFLED": -372937.5,
+  "RANDOM": -401625.0
+ },
+ "optimism": {
+  "BEST_OF_N": {
+   "final_primary_mean": 0.5075489801308893,
+   "search_fitness_mean": 0.538338049551789
+  },
+  "EVO_ARCH": {
+   "final_primary_mean": 0.6856663012534536,
+   "search_fitness_mean": 0.7308569960483059
+  },
+  "EVO_FIXED": {
+   "final_primary_mean": 0.6376116998851845,
+   "search_fitness_mean": 0.6840923906836378
+  },
+  "EVO_SHUFFLED": {
+   "final_primary_mean": 0.45100105288110326,
+   "search_fitness_mean": 0.19525776137554957
+  },
+  "RANDOM": {
+   "final_primary_mean": 0.5477308618587786,
+   "search_fitness_mean": 0.5938382632445129
+  }
+ },
+ "scores_final": {
+  "ABSTAIN": {
+   "CONF": 0.0,
+   "MEM": 0.0,
+   "SENS": 0.0,
+   "SHIFT": 0.0,
+   "primary": 0.0
+  },
+  "ALWAYS_ENTER": {
+   "CONF": 0.039079891169923324,
+   "MEM": 0.39198218262806234,
+   "SENS": -0.016869263210121558,
+   "SHIFT": 0.013542926239419589,
+   "primary": 0.10693393420682093
+  },
+  "BEST_OF_N": {
+   "CONF": 0.6294830571357902,
+   "MEM": 0.7030438010393467,
+   "SENS": 0.8640535847184322,
+   "SHIFT": -0.16638452237001208,
+   "primary": 0.5075489801308893
+  },
+  "DEFAULT": {
+   "CONF": 0.42913677961909474,
+   "MEM": 0.6965478841870824,
+   "SENS": 0.7913669064748201,
+   "SHIFT": -0.16203143893591293,
+   "primary": 0.4387550328362711
+  },
+  "EVO_ARCH": {
+   "CONF": 0.8871506307197625,
+   "MEM": 0.5853981069042317,
+   "SENS": 0.8382845447779708,
+   "SHIFT": 0.43183192261185005,
+   "primary": 0.6856663012534536
+  },
+  "EVO_FIXED": {
+   "CONF": 0.9799344546129112,
+   "MEM": 0.6543244246473645,
+   "SENS": 0.8767985611510791,
+   "SHIFT": 0.039389359129383315,
+   "primary": 0.6376116998851845
+  },
+  "EVO_SHUFFLED": {
+   "CONF": 0.4437299035369775,
+   "MEM": 0.5368643281365999,
+   "SENS": 0.7084160258000496,
+   "SHIFT": 0.11499395405078597,
+   "primary": 0.45100105288110326
+  },
+  "ORACLE": {
+   "CONF": 1.206777145683898,
+   "MEM": 1.086859688195991,
+   "SENS": 1.1823368891094022,
+   "SHIFT": 1.1675937122128175,
+   "primary": 1.1608918588005273
+  },
+  "RANDOM": {
+   "CONF": 0.7019849121939155,
+   "MEM": 0.44492390497401635,
+   "SENS": 0.8557740014884644,
+   "SHIFT": 0.18824062877871825,
+   "primary": 0.5477308618587786
+  },
+  "RANDOM_ACTION": {
+   "CONF": 0.03982191441998516,
+   "MEM": 0.18819599109131402,
+   "SENS": -0.01116348300669809,
+   "SHIFT": -0.002902055622732769,
+   "primary": 0.053488091720467076
+  }
+ },
+ "scores_final_per_run": {
+  "BEST_OF_N": [
+   0.5075489801308893,
+   0.5075489801308893,
+   0.5075489801308893,
+   0.5075489801308893,
+   0.5075489801308893,
+   0.5075489801308893,
+   0.5075489801308893,
+   0.5075489801308893
+  ],
+  "EVO_ARCH": [
+   0.6719130430300767,
+   0.7421914448538633,
+   0.7006366256976212,
+   0.6986139294222329,
+   0.6508764365346458,
+   0.6722886855061505,
+   0.7307825025618528,
+   0.6180277424211866
+  ],
+  "EVO_FIXED": [
+   0.6410292438916062,
+   0.6321978447884371,
+   0.6408524621116478,
+   0.6382450566252229,
+   0.6365781795679868,
+   0.6494958011361494,
+   0.6231123634635437,
+   0.6393826474968827
+  ],
+  "EVO_SHUFFLED": [
+   0.41917703663763084,
+   0.4954790193295593,
+   0.45665512991038903,
+   0.44647459025931396,
+   0.4518991248368566,
+   0.4142697713479368,
+   0.4536900622911835,
+   0.4703636884359558
+  ],
+  "RANDOM": [
+   0.5648541043352707,
+   0.6090806731651748,
+   0.514895807477742,
+   0.5718324416981435,
+   0.4644044695197297,
+   0.5868256197791241,
+   0.5586620197920118,
+   0.511291759103032
+  ]
+ },
+ "verdict_H1": "IMPROVEMENT_ON_HELD_OUT",
+ "verdict_H2": "ARCHITECTURE_CAUSAL",
+ "verdict_H3": "RECURSIVE_IMPROVEMENT",
+ "wall_sec": 410.8
+}

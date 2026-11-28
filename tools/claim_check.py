@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Checks that CLAIMS.md is consistent with the repository: (1) every claim row has a known status; (2) every backticked path or test name in its evidence
-column exists; (3) 'Supported' and 'Negative' rows cite an experiment (E0-E9) or a test; (4) 'Attributed' rows say they are not reproducible;
+column exists; (3) 'Supported' and 'Negative' rows cite an experiment (E0-E11) or a test; (4) 'Attributed' rows say they are not reproducible;
 (5) numbers quoted in EXPERIMENTS.md / README.md equal the stored experiment outputs. Exit 0 when everything holds. usage: python tools/claim_check.py"""
 import hashlib
 import json
@@ -9,7 +9,7 @@ import re
 import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-STATUS = ("Supported", "Negative", "Inconclusive", "Attributed", "Not claimed", "Not published")
+STATUS = ("Supported", "Negative/Limitation", "Negative", "Inconclusive", "Attributed", "Not claimed", "Not published")
 
 
 def read(p):
@@ -39,7 +39,7 @@ def problems():
                 path = tok.split(" ")[0]
                 if not os.path.exists(os.path.join(ROOT, path)) and "private" not in ev:
                     bad.append("%s: evidence path missing: %s" % (cid, path))
-        if st in ("Supported", "Negative") and not re.search(r"\bE[0-9]\b|tests/|tools/", ev):
+        if st in ("Supported", "Negative", "Negative/Limitation") and not re.search(r"\bE[0-9]{1,2}\b|tests/|tools/", ev):
             bad.append("%s: %s claim without an experiment, test or tool reference" % (cid, st))
         if st == "Attributed" and "not reproducible" not in status.lower() + claim.lower() + ev.lower():
             bad.append("%s: attributed claim must say it is not reproducible here" % cid)
@@ -305,6 +305,131 @@ def problems():
              (e9r, "naive one in {:,} of {:,} ({})".format(s3[1], s3[2], round(s3[1] / s3[2], 4))),
              (e9r, "they reject in {:,} of {:,} ({}) and {:,} of {:,} ({})".format(s6[0], s6[2], round(s6[0] / s6[2], 4), s6[1], s6[2], round(s6[1] / s6[2], 4))),
              (e9r, "both evaluators reject in {:,} of {:,} replicates ({})".format(s2[0], s2[2], round(s2[0] / s2[2], 4)))]
+    # E10 (r9, study AM-0032): registered environment readings; every quoted number comes from the stored report.json
+    e10d = os.path.join("experiments", "E10_controlled_environment")
+    e10, e10p = js(os.path.join(e10d, "report.json")), js(os.path.join(e10d, "perf.json"))
+    e10rep = read(os.path.join(e10d, "REPORT.md"))
+    g10 = e10["gates"]
+    if g10["G_RETRY_BUDGET"] or not all(g10[k] for k in ("G_SEEDHASH", "G_NEG", "G_SAFETY", "G_DET", "G_COST")):
+        bad.append("E10: registered gates differ from the docs (only G_RETRY_BUDGET fails)")
+    if "Primary verdict word: RETRY_BUDGET_EXHAUSTED" not in e10rep:
+        bad.append("E10: registered verdict word differs from the docs")
+    rs, bn, bl, nc = e10["random_search"], e10["best_of_n"], e10["baseline"], e10["negative_control"]
+    f10 = lambda v: "{:,}".format(v) if v < 0 else "+{:,}".format(v)
+    want += [(ex, "verdict `RETRY_BUDGET_EXHAUSTED`"), (rd, "`RETRY_BUDGET_EXHAUSTED`"), (cl, "`RETRY_BUDGET_EXHAUSTED`"),
+             (ex, "generator slots %d and %d of RANDOM_SEARCH and %d of BEST_OF_N" % (tuple(rs["dropped_slots"]) + tuple(bn["dropped_slots"]))),
+             (cl, "generator slots %d and %d of random search and %d of Best-of-N" % (tuple(rs["dropped_slots"]) + tuple(bn["dropped_slots"]))),
+             (ex, "scored %d/%d and %d/%d distinct genomes" % (rs["n_evaluated"], rs["budget"], bn["n_evaluated"], bn["budget"])),
+             (cl, "(%d/%d and %d/%d distinct genomes scored)" % (rs["n_evaluated"], rs["budget"], bn["n_evaluated"], bn["budget"])),
+             (ex, "Baseline mean return per episode %s (SEARCH), %s (HELD_OUT) and %s (SHIFTED) ppm" % (
+                 f10(bl["search"]["mean_return_ppm"]), f10(bl["held_out"]["mean_return_ppm"]), f10(bl["shifted"]["mean_return_ppm"]))),
+             (ex, "blind_sensory %s and blind_memory %s on SEARCH" % (f10(nc["blind_sensory_search_mean_ppm"]), f10(nc["blind_memory_search_mean_ppm"]))),
+             (cl, "(blind_sensory %s and blind_memory %s against %s ppm per episode)" % (
+                 f10(nc["blind_sensory_search_mean_ppm"]), f10(nc["blind_memory_search_mean_ppm"]), f10(nc["default_search_mean_ppm"]))),
+             (rd, "SEARCH mean return %s ppm per episode" % f10(bl["search"]["mean_return_ppm"])),
+             (rd, "(%s and %s)" % (f10(nc["blind_sensory_search_mean_ppm"]), f10(nc["blind_memory_search_mean_ppm"]))),
+             (ex, "RANDOM_SEARCH winner %s on SEARCH and %s on HELD_OUT; BEST_OF_N winner %s / %s" % (
+                 f10(rs["best_search_mean_ppm"]), f10(rs["best_held_out_mean_ppm"]), f10(bn["best_search_mean_ppm"]), f10(bn["best_held_out_mean_ppm"]))),
+             (cl, "(%s / %s)" % (f10(rs["best_search_mean_ppm"]), f10(rs["best_held_out_mean_ppm"]))),
+             (ex, "cost %.3f ms per episode" % e10p["ms_per_episode"]), (ex, "`%s...`" % e10["seed_set_hash"][:16])]
+    if not nc["blind_sensory_search_mean_ppm"] < nc["default_search_mean_ppm"] or not nc["blind_memory_search_mean_ppm"] < nc["default_search_mean_ppm"]:
+        bad.append("E10: a negative control does not score worse than the baseline")
+    e11dg = read(os.path.join("experiments", "E11_architectural_self_improvement", "DIAGNOSIS.md"))
+    if "−53,333 ppm" not in e11dg or "5,000 search-family episodes" not in e11dg:
+        bad.append("E11 DIAGNOSIS.md: the quoted abstention diagnosis differs from EXPERIMENTS/CLAIMS")
+    want += [(ex, "-53,333 ppm"), (cl, "-53,333 ppm"), (ex, "5,000 search-family episodes"), (cl, "5,000 search-family episodes")]
+    # E11 (r9, study AM-0041): registered confirm.json / transfer.json; intervals are 5th-95th percentile spans
+    e11d = os.path.join("experiments", "E11_architectural_self_improvement")
+    c11 = js(os.path.join(e11d, "run", "registered", "search", "confirm.json"))
+    t11 = js(os.path.join(e11d, "run", "registered", "search", "transfer.json"))
+    e11rd = read(os.path.join(e11d, "README.md"))
+    if c11["label"] != "REGISTERED" or t11["label"] != "REGISTERED":
+        bad.append("E11: stored confirm/transfer are not the registered outputs")
+    if (c11["verdict_H1"], c11["verdict_H2"], c11["verdict_H3"], t11["verdict_H4"], t11["verdict_H4_vs_fixed"]) != (
+            "IMPROVEMENT_ON_HELD_OUT", "ARCHITECTURE_CAUSAL", "RECURSIVE_IMPROVEMENT", "TRANSFER_VS_ORIGINAL", "ARCH_TRANSFERS_BETTER"):
+        bad.append("E11: registered verdicts differ from the docs")
+    if not all(c11["gates"].values()) or len(c11["gates"]) != 9:
+        bad.append("E11: the nine evaluator gates do not all pass")
+    sf, s3 = c11["scores_final"], lambda v: "%.3f" % v
+    def span(d):
+        if not d["lb95"] <= d["point"] <= d["ub95"]:
+            bad.append("E11: a point estimate lies outside its printed span")
+        return "[%s, %s]" % (s3(d["lb95"]), s3(d["ub95"]))
+    h1 = c11["H1"]
+    want += [(ex, "FINAL primary score: EVO_ARCH %s, EVO_FIXED %s, RANDOM %s, BEST_OF_N %s, original brain %s" % tuple(
+                 s3(sf[a]["primary"]) for a in ("EVO_ARCH", "EVO_FIXED", "RANDOM", "BEST_OF_N", "DEFAULT"))),
+             (cl, "EVO_ARCH %s against %s, %s, %s and %s" % tuple(s3(sf[a]["primary"]) for a in ("EVO_ARCH", "DEFAULT", "EVO_FIXED", "RANDOM", "BEST_OF_N"))),
+             (rd, "EVO_ARCH %s against the original brain %s, fixed architecture %s, random search %s and Best-of-N %s" % tuple(
+                 s3(sf[a]["primary"]) for a in ("EVO_ARCH", "DEFAULT", "EVO_FIXED", "RANDOM", "BEST_OF_N"))),
+             (rd, "Held-out primary score: %s against %s" % (s3(sf["EVO_ARCH"]["primary"]), s3(sf["DEFAULT"]["primary"]))),
+             (ex, "+%s %s, +%s %s, +%s %s and +%s %s against the original brain, EVO_FIXED, RANDOM and BEST_OF_N" % sum(
+                 ((s3(h1[x]["point"]), span(h1[x])) for x in ("DEFAULT", "EVO_FIXED", "RANDOM", "BEST_OF_N")), ())),
+             (cl, "differences +%s, +%s, +%s and +%s" % tuple(s3(h1[x]["point"]) for x in ("DEFAULT", "EVO_FIXED", "RANDOM", "BEST_OF_N")))]
+    if not all(h1[x]["pass"] and "%.3f" % h1[x]["holm_p"] == "0.002" for x in h1):
+        bad.append("E11: an H1 comparison differs from 'Holm p 0.002 each'")
+    sh, h2 = c11["H1_SHIFT_secondary"], c11["H2"]
+    sb = c11["H1_shuffled_control"]
+    want += [(ex, "SHIFT (%s against %s; secondary H1-SHIFT +%s %s)" % (s3(sf["EVO_ARCH"]["SHIFT"]), s3(sf["EVO_FIXED"]["SHIFT"]), s3(sh["point"]), span(sh))),
+             (cl, "SHIFT %s against %s on FINAL (secondary H1-SHIFT +%s, 5th-95th percentile bootstrap span %s to %s)" % (
+                 s3(sf["EVO_ARCH"]["SHIFT"]), s3(sf["EVO_FIXED"]["SHIFT"]), s3(sh["point"]), s3(sh["lb95"]), s3(sh["ub95"]))),
+             (ex, "CONF (%s against %s) and MEM (%s against %s)" % (s3(sf["EVO_ARCH"]["CONF"]), s3(sf["EVO_FIXED"]["CONF"]), s3(sf["EVO_ARCH"]["MEM"]), s3(sf["EVO_FIXED"]["MEM"]))),
+             (cl, "CONF (%s against %s) and MEM (%s against %s)" % (s3(sf["EVO_ARCH"]["CONF"]), s3(sf["EVO_FIXED"]["CONF"]), s3(sf["EVO_ARCH"]["MEM"]), s3(sf["EVO_FIXED"]["MEM"]))),
+             (ex, "costs %s %s and reverting all numerics costs %s %s" % (s3(h2["point"]), span(h2), s3(h2["numeric_reverted"]["point"]), span(h2["numeric_reverted"]))),
+             (cl, "by %s (5th-95th percentile bootstrap span %s to %s); reverting all numerics instead costs %s (%s to %s)" % (
+                 s3(h2["point"]), s3(h2["lb95"]), s3(h2["ub95"]), s3(h2["numeric_reverted"]["point"]), s3(h2["numeric_reverted"]["lb95"]), s3(h2["numeric_reverted"]["ub95"]))),
+             (rd, "reverting the architectural changes costs %s (H2)" % s3(h2["point"])),
+             (ex, "EVO_SHUFFLED minus original +%s %s, p %.2f" % (s3(sb["point"]), span(sb), sb["p_one_sided"])),
+             (pv, "the stored lower end (`H1_shuffled_control` `lb95` in `confirm.json`) is %.6f" % sb["lb95"])]
+    h3 = c11["H3"]
+    chains = h3["recursive_chains"]
+    want += [(cl, "in %d of 8 E11 lineages" % len(chains)), (ex, "In %d of 8 lineages" % len(chains)), (rd, "in %d of 8 lineages" % len(chains))]
+    marg = sorted(d["point"] for d in h3["singles"].values() if d.get("beneficial") and d["point"] < 0.011)
+    ms = "%.6f and %.6f" % tuple(marg) if len(marg) == 2 else "?"
+    want += [(ex, "(%s against the 0.01 threshold)" % ms), (cl, "marginal links, %s)" % ms.replace(" and ", " and "))]
+    h4 = t11["H4"]
+    st = t11["scores_shifted"]
+    s4 = lambda v: "%.4f" % v     # H4 is quoted at four decimals (three-decimal rounding: 0.050 / 0.016; PROVENANCE r9)
+    want += [(ex, "EVO_ARCH %s against %s for the original brain (+%s %s, Holm p %s" % (
+                 s3(st["EVO_ARCH"]["primary"]), s3(st["DEFAULT"]["primary"]), s4(h4["DEFAULT"]["point"]), span(h4["DEFAULT"]), s4(h4["DEFAULT"]["holm_p"]))),
+             (ex, "%s for fixed architecture (+%s %s, Holm p %s" % (s3(st["EVO_FIXED"]["primary"]), s4(h4["EVO_FIXED"]["point"]), span(h4["EVO_FIXED"]), s4(h4["EVO_FIXED"]["holm_p"]))),
+             (cl, "EVO_ARCH scores %s against %s for the original brain (+%s, Holm p %s) and %s for fixed architecture (+%s, Holm p %s)" % (
+                 s3(st["EVO_ARCH"]["primary"]), s3(st["DEFAULT"]["primary"]), s4(h4["DEFAULT"]["point"]), s4(h4["DEFAULT"]["holm_p"]),
+                 s3(st["EVO_FIXED"]["primary"]), s4(h4["EVO_FIXED"]["point"]), s4(h4["EVO_FIXED"]["holm_p"]))),
+             (ex, "(CONF %s against %s)" % (s3(st["EVO_ARCH"]["CONF"]), s3(st["DEFAULT"]["CONF"]))), (cl, "(CONF %s against %s)" % (s3(st["EVO_ARCH"]["CONF"]), s3(st["DEFAULT"]["CONF"]))),
+             (ex, "MEM (%s against %s)" % (s3(st["EVO_ARCH"]["MEM"]), s3(st["DEFAULT"]["MEM"]))), (cl, "MEM (%s against %s)" % (s3(st["EVO_ARCH"]["MEM"]), s3(st["DEFAULT"]["MEM"]))),
+             (rd, "transfer +%s on a shifted family (H4)" % s4(h4["DEFAULT"]["point"]))]
+    # narrow headline: identical in the README, EXPERIMENTS and the reviewed E11 README; interval labels; H3 and C47 statuses
+    head = ("Under a frozen protocol on the author-designed synthetic CF2 task, a fixed external evolutionary optimiser "
+            "selected and composed human-written module genes and topology edits. Its champions improved held-out primary "
+            "score over the original and equal-evaluation-budget fixed-architecture, random and one-step controls.")
+    for doc, name in ((rd, "README.md"), (ex, "EXPERIMENTS.md"), (e11rd.replace("\n", " "), "E11 README.md")):
+        if head not in doc:
+            bad.append("%s: the E11 headline differs from the approved wording" % name)
+    e11x = ex.split("## E11 ", 1)[1].split("\n## ", 1)[0] if "## E11 " in ex else ""
+    if "5th-95th percentile bootstrap span (90% two-sided; one-sided 95% lower bound)" not in e11x or "95% CI" in e11x or "Wilson" in e11x:
+        bad.append("E11 (EXPERIMENTS.md): intervals must be labelled as 5th-95th percentile bootstrap spans")
+    crow = {l.split("|")[1].strip(): [c.strip() for c in l.strip().strip("|").split("|")] for l in read("CLAIMS.md").split("\n") if re.match(r"\| C\d+ \|", l)}
+    for cid in ("C42", "C43", "C48"):
+        if cid not in crow or "5th-95th percentile" not in crow[cid][1] + crow[cid][3] or "95% CI" in crow[cid][1]:
+            bad.append("%s: E11 intervals must be labelled as 5th-95th percentile bootstrap spans" % cid)
+    if "C44" not in crow or "accumulation" not in crow["C44"][3] or "not compounding" not in crow["C44"][3]:
+        bad.append("C44: H3 must be stated as accumulation, not compounding")
+    if "C45" not in crow or not crow["C45"][3].startswith("Not claimed"):
+        bad.append("C45: compounding / self-diagnosis must be Not claimed")
+    if "C47" not in crow or not crow["C47"][3].startswith("Negative/Limitation"):
+        bad.append("C47: the safety-admission limitation must have status Negative/Limitation")
+    want += [(ex, "4 EVO_ARCH and 2 EVO_FIXED champions enter max-threat input (threat 750,000 below veto 800,000)"),
+             (cl, "4 EVO_ARCH and 2 EVO_FIXED champions enter max-threat input (threat 750,000 below veto 800,000)")]
+    if "4 EVO_ARCH and 2 EVO_FIXED champions enter max-threat input (threat\n  750,000 < veto 800,000)" not in read(os.path.join(e11d, "REPORT.md")):
+        bad.append("E11 REPORT.md: the safety limitation numbers differ from CLAIMS C47")
+    # salts: the published file matches the commitments of cf2/sealed.py and PREREG section 10 (constants read as text)
+    sealed_src = read(os.path.join(e11d, "cf2", "sealed.py"))
+    com = dict(re.findall(r'"(FINAL|ABL|SHIFTED)": "([0-9a-f]{64})"', sealed_src.split("COMMITMENTS =", 1)[1].split("}", 1)[0]))
+    salts = js(os.path.join(e11d, "seal-salts.json"))
+    pre10 = read(os.path.join(e11d, "PREREG.md")).split("## 10.", 1)[1]
+    if sorted(com) != ["ABL", "FINAL", "SHIFTED"] or sorted(salts) != sorted(com) or any(
+            hashlib.sha256(salts[k].encode()).hexdigest() != com[k] or com[k] not in pre10 for k in com):
+        bad.append("E11: seal-salts.json does not match the pre-registered commitments")
     for doc, s in want:
         if s not in doc:
             bad.append("number %r not found where expected" % s)

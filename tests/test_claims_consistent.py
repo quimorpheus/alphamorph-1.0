@@ -101,6 +101,56 @@ class ClaimsConsistent(unittest.TestCase):
         finally:
             cc.read = orig
 
+    def test_negative_control_a_changed_e10_number_is_detected(self):
+        orig = cc.read
+
+        def tampered(p):
+            t = orig(p)
+            return t.replace("blind_memory -936,800 on SEARCH", "blind_memory -936,000 on SEARCH") if p == "EXPERIMENTS.md" else t
+        cc.read = tampered
+        try:
+            self.assertTrue(any("-936,800 on SEARCH" in x for x in cc.problems()))
+        finally:
+            cc.read = orig
+
+    def test_negative_control_a_changed_e11_result_is_detected(self):
+        orig = cc.js
+
+        def tampered(p):
+            d = orig(p)
+            if p.endswith("confirm.json"):
+                d["H1"]["EVO_FIXED"]["point"] = 0.0512
+            return d
+        cc.js = tampered
+        try:
+            self.assertTrue(any("+0.048" in x or "+0.051" in x for x in cc.problems()))
+        finally:
+            cc.js = orig
+
+    def test_negative_control_a_wrong_c47_status_is_detected(self):
+        orig = cc.read
+
+        def tampered(p):
+            t = orig(p)
+            return t.replace("| Negative/Limitation (found by", "| Supported (found by") if p == "CLAIMS.md" else t
+        cc.read = tampered
+        try:
+            self.assertTrue(any(x.startswith("C47:") for x in cc.problems()))
+        finally:
+            cc.read = orig
+
+    def test_negative_control_an_unlabelled_e11_interval_is_detected(self):
+        orig = cc.read
+
+        def tampered(p):
+            t = orig(p)
+            return t.replace("5th-95th percentile bootstrap span 0.047 to 0.083", "95% CI 0.047 to 0.083") if p == "CLAIMS.md" else t
+        cc.read = tampered
+        try:
+            self.assertTrue(any(x.startswith("C43:") for x in cc.problems()))
+        finally:
+            cc.read = orig
+
 
 if __name__ == "__main__":
     unittest.main()

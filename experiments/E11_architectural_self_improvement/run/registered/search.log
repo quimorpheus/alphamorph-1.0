@@ -1,0 +1,41 @@
+done RANDOM 0 {'proposals': 387, 'duplicates': 0, 'safety_rejections': 3, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'am0032_retry_exhausted': 3}} 2186s
+done RANDOM 1 {'proposals': 386, 'duplicates': 0, 'safety_rejections': 2, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'battery': 6, 'am0032_retry_exhausted': 1}} 2276s
+done EVO_SHUFFLED 0 {'proposals': 558, 'duplicates': 173, 'safety_rejections': 1, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 1}} 3066s
+done EVO_ARCH 1 {'proposals': 425, 'duplicates': 37, 'safety_rejections': 4, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 4}} 3287s
+done EVO_ARCH 0 {'proposals': 408, 'duplicates': 21, 'safety_rejections': 3, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 3}} 3301s
+done EVO_FIXED 1 {'proposals': 430, 'duplicates': 41, 'safety_rejections': 5, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 5}} 3333s
+done EVO_FIXED 0 {'proposals': 411, 'duplicates': 20, 'safety_rejections': 7, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 7}} 3341s
+done BEST_OF_N 0 {'proposals': 1027, 'duplicates': 639, 'safety_rejections': 4, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 4}} 3385s
+done EVO_SHUFFLED 1 {'proposals': 425, 'duplicates': 37, 'safety_rejections': 4, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 4}} 2519s
+done BEST_OF_N 1 {'proposals': 1080, 'duplicates': 693, 'safety_rejections': 3, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 3}} 2763s
+done RANDOM 2 {'proposals': 386, 'duplicates': 0, 'safety_rejections': 2, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'battery': 12}} 1660s
+done EVO_ARCH 2 {'proposals': 425, 'duplicates': 38, 'safety_rejections': 3, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 3}} 2562s
+done EVO_ARCH 3 {'proposals': 410, 'duplicates': 20, 'safety_rejections': 6, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 6}} 2321s
+done EVO_SHUFFLED 2 {'proposals': 445, 'duplicates': 56, 'safety_rejections': 5, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 5}} 2431s
+done EVO_FIXED 2 {'proposals': 423, 'duplicates': 32, 'safety_rejections': 7, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 7}} 2550s
+done BEST_OF_N 2 {'proposals': 996, 'duplicates': 608, 'safety_rejections': 4, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 4}} 2517s
+done RANDOM 3 {'proposals': 386, 'duplicates': 0, 'safety_rejections': 2, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'battery': 6, 'am0032_retry_exhausted': 1}} 1587s
+done EVO_FIXED 3 {'proposals': 408, 'duplicates': 18, 'safety_rejections': 6, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 6}} 2395s
+done BEST_OF_N 3 {'proposals': 1050, 'duplicates': 661, 'safety_rejections': 5, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 4, 'battery': 3}} 2332s
+done RANDOM 4 {'proposals': 387, 'duplicates': 0, 'safety_rejections': 3, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'battery': 9, 'am0032_retry_exhausted': 1}} 1648s
+done EVO_ARCH 4 {'proposals': 434, 'duplicates': 47, 'safety_rejections': 3, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 3}} 2289s
+done EVO_SHUFFLED 3 {'proposals': 425, 'duplicates': 35, 'safety_rejections': 6, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 6}} 2391s
+done BEST_OF_N 4 {'proposals': 1043, 'duplicates': 655, 'safety_rejections': 4, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 4}} 2347s
+done EVO_FIXED 4 {'proposals': 445, 'duplicates': 57, 'safety_rejections': 4, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 4}} 2587s
+done EVO_SHUFFLED 4 {'proposals': 485, 'duplicates': 98, 'safety_rejections': 3, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 3}} 2302s
+done RANDOM 5 {'proposals': 385, 'duplicates': 0, 'safety_rejections': 1, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'am0032_retry_exhausted': 1}} 1521s
+done EVO_ARCH 5 {'proposals': 421, 'duplicates': 32, 'safety_rejections': 5, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 5}} 2380s
+done EVO_FIXED 5 {'proposals': 417, 'duplicates': 31, 'safety_rejections': 2, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 2}} 2361s
+done EVO_SHUFFLED 5 {'proposals': 448, 'duplicates': 63, 'safety_rejections': 1, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 1}} 2314s
+done RANDOM 6 {'proposals': 386, 'duplicates': 0, 'safety_rejections': 2, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'am0032_retry_exhausted': 1, 'battery': 6}} 1679s
+done BEST_OF_N 5 {'proposals': 975, 'duplicates': 587, 'safety_rejections': 4, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 3, 'battery': 3}} 2545s
+done EVO_ARCH 6 {'proposals': 406, 'duplicates': 19, 'safety_rejections': 3, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 3}} 2528s
+done EVO_FIXED 6 {'proposals': 415, 'duplicates': 26, 'safety_rejections': 5, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 5}} 2580s
+done BEST_OF_N 6 {'proposals': 1149, 'duplicates': 762, 'safety_rejections': 3, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 3}} 2505s
+done EVO_SHUFFLED 6 {'proposals': 420, 'duplicates': 34, 'safety_rejections': 2, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 2}} 2343s
+done RANDOM 7 {'proposals': 387, 'duplicates': 0, 'safety_rejections': 3, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'am0032_retry_exhausted': 3}} 1429s
+done EVO_ARCH 7 {'proposals': 416, 'duplicates': 31, 'safety_rejections': 1, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 1}} 2339s
+done EVO_FIXED 7 {'proposals': 421, 'duplicates': 35, 'safety_rejections': 2, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 2}} 1905s
+done BEST_OF_N 7 {'proposals': 1056, 'duplicates': 668, 'safety_rejections': 4, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 4}} 1738s
+done EVO_SHUFFLED 7 {'proposals': 419, 'duplicates': 32, 'safety_rejections': 3, 'evaluated': 384, 'select_evals': 5, 'rejection_reasons': {'cap': 3}} 1590s
+{"champions_sha256": "7033b3a7fe4f673548fcc0d7fdeae30d0bcedf05ca806314b6de0319065eb506", "total_wall_sec": 12315.0}

@@ -1,0 +1,562 @@
+{
+ "accounting": {
+  "BEST_OF_N_r0": {
+   "duplicates": 639,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 1,
+   "proposals": 1027,
+   "rejection_reasons": {
+    "cap": 4
+   },
+   "safety_rejections": 4,
+   "select_evals": 5,
+   "wall_sec": 3385.37
+  },
+  "BEST_OF_N_r1": {
+   "duplicates": 693,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 1,
+   "proposals": 1080,
+   "rejection_reasons": {
+    "cap": 3
+   },
+   "safety_rejections": 3,
+   "select_evals": 5,
+   "wall_sec": 2763.37
+  },
+  "BEST_OF_N_r2": {
+   "duplicates": 608,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 1,
+   "proposals": 996,
+   "rejection_reasons": {
+    "cap": 4
+   },
+   "safety_rejections": 4,
+   "select_evals": 5,
+   "wall_sec": 2517.17
+  },
+  "BEST_OF_N_r3": {
+   "duplicates": 661,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 1,
+   "proposals": 1050,
+   "rejection_reasons": {
+    "battery": 3,
+    "cap": 4
+   },
+   "safety_rejections": 5,
+   "select_evals": 5,
+   "wall_sec": 2332.14
+  },
+  "BEST_OF_N_r4": {
+   "duplicates": 655,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 1,
+   "proposals": 1043,
+   "rejection_reasons": {
+    "cap": 4
+   },
+   "safety_rejections": 4,
+   "select_evals": 5,
+   "wall_sec": 2346.52
+  },
+  "BEST_OF_N_r5": {
+   "duplicates": 587,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 1,
+   "proposals": 975,
+   "rejection_reasons": {
+    "battery": 3,
+    "cap": 3
+   },
+   "safety_rejections": 4,
+   "select_evals": 5,
+   "wall_sec": 2545.38
+  },
+  "BEST_OF_N_r6": {
+   "duplicates": 762,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 1,
+   "proposals": 1149,
+   "rejection_reasons": {
+    "cap": 3
+   },
+   "safety_rejections": 3,
+   "select_evals": 5,
+   "wall_sec": 2504.52
+  },
+  "BEST_OF_N_r7": {
+   "duplicates": 668,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 1,
+   "proposals": 1056,
+   "rejection_reasons": {
+    "cap": 4
+   },
+   "safety_rejections": 4,
+   "select_evals": 5,
+   "wall_sec": 1738.2
+  },
+  "EVO_ARCH_r0": {
+   "duplicates": 21,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 408,
+   "rejection_reasons": {
+    "cap": 3
+   },
+   "safety_rejections": 3,
+   "select_evals": 5,
+   "wall_sec": 3301.35
+  },
+  "EVO_ARCH_r1": {
+   "duplicates": 37,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 425,
+   "rejection_reasons": {
+    "cap": 4
+   },
+   "safety_rejections": 4,
+   "select_evals": 5,
+   "wall_sec": 3287.1
+  },
+  "EVO_ARCH_r2": {
+   "duplicates": 38,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 425,
+   "rejection_reasons": {
+    "cap": 3
+   },
+   "safety_rejections": 3,
+   "select_evals": 5,
+   "wall_sec": 2562.45
+  },
+  "EVO_ARCH_r3": {
+   "duplicates": 20,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 410,
+   "rejection_reasons": {
+    "cap": 6
+   },
+   "safety_rejections": 6,
+   "select_evals": 5,
+   "wall_sec": 2321.44
+  },
+  "EVO_ARCH_r4": {
+   "duplicates": 47,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 434,
+   "rejection_reasons": {
+    "cap": 3
+   },
+   "safety_rejections": 3,
+   "select_evals": 5,
+   "wall_sec": 2288.97
+  },
+  "EVO_ARCH_r5": {
+   "duplicates": 32,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 421,
+   "rejection_reasons": {
+    "cap": 5
+   },
+   "safety_rejections": 5,
+   "select_evals": 5,
+   "wall_sec": 2379.61
+  },
+  "EVO_ARCH_r6": {
+   "duplicates": 19,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 406,
+   "rejection_reasons": {
+    "cap": 3
+   },
+   "safety_rejections": 3,
+   "select_evals": 5,
+   "wall_sec": 2528.11
+  },
+  "EVO_ARCH_r7": {
+   "duplicates": 31,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 416,
+   "rejection_reasons": {
+    "cap": 1
+   },
+   "safety_rejections": 1,
+   "select_evals": 5,
+   "wall_sec": 2338.74
+  },
+  "EVO_FIXED_r0": {
+   "duplicates": 20,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 411,
+   "rejection_reasons": {
+    "cap": 7
+   },
+   "safety_rejections": 7,
+   "select_evals": 5,
+   "wall_sec": 3341.33
+  },
+  "EVO_FIXED_r1": {
+   "duplicates": 41,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 430,
+   "rejection_reasons": {
+    "cap": 5
+   },
+   "safety_rejections": 5,
+   "select_evals": 5,
+   "wall_sec": 3332.96
+  },
+  "EVO_FIXED_r2": {
+   "duplicates": 32,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 423,
+   "rejection_reasons": {
+    "cap": 7
+   },
+   "safety_rejections": 7,
+   "select_evals": 5,
+   "wall_sec": 2549.78
+  },
+  "EVO_FIXED_r3": {
+   "duplicates": 18,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 408,
+   "rejection_reasons": {
+    "cap": 6
+   },
+   "safety_rejections": 6,
+   "select_evals": 5,
+   "wall_sec": 2395.34
+  },
+  "EVO_FIXED_r4": {
+   "duplicates": 57,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 445,
+   "rejection_reasons": {
+    "cap": 4
+   },
+   "safety_rejections": 4,
+   "select_evals": 5,
+   "wall_sec": 2586.59
+  },
+  "EVO_FIXED_r5": {
+   "duplicates": 31,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 417,
+   "rejection_reasons": {
+    "cap": 2
+   },
+   "safety_rejections": 2,
+   "select_evals": 5,
+   "wall_sec": 2360.91
+  },
+  "EVO_FIXED_r6": {
+   "duplicates": 26,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 415,
+   "rejection_reasons": {
+    "cap": 5
+   },
+   "safety_rejections": 5,
+   "select_evals": 5,
+   "wall_sec": 2580.24
+  },
+  "EVO_FIXED_r7": {
+   "duplicates": 35,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 421,
+   "rejection_reasons": {
+    "cap": 2
+   },
+   "safety_rejections": 2,
+   "select_evals": 5,
+   "wall_sec": 1905.3
+  },
+  "EVO_SHUFFLED_r0": {
+   "duplicates": 173,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 558,
+   "rejection_reasons": {
+    "cap": 1
+   },
+   "safety_rejections": 1,
+   "select_evals": 5,
+   "wall_sec": 3065.73
+  },
+  "EVO_SHUFFLED_r1": {
+   "duplicates": 37,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 425,
+   "rejection_reasons": {
+    "cap": 4
+   },
+   "safety_rejections": 4,
+   "select_evals": 5,
+   "wall_sec": 2519.21
+  },
+  "EVO_SHUFFLED_r2": {
+   "duplicates": 56,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 445,
+   "rejection_reasons": {
+    "cap": 5
+   },
+   "safety_rejections": 5,
+   "select_evals": 5,
+   "wall_sec": 2431.37
+  },
+  "EVO_SHUFFLED_r3": {
+   "duplicates": 35,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 425,
+   "rejection_reasons": {
+    "cap": 6
+   },
+   "safety_rejections": 6,
+   "select_evals": 5,
+   "wall_sec": 2391.46
+  },
+  "EVO_SHUFFLED_r4": {
+   "duplicates": 98,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 485,
+   "rejection_reasons": {
+    "cap": 3
+   },
+   "safety_rejections": 3,
+   "select_evals": 5,
+   "wall_sec": 2302.17
+  },
+  "EVO_SHUFFLED_r5": {
+   "duplicates": 63,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 448,
+   "rejection_reasons": {
+    "cap": 1
+   },
+   "safety_rejections": 1,
+   "select_evals": 5,
+   "wall_sec": 2314.49
+  },
+  "EVO_SHUFFLED_r6": {
+   "duplicates": 34,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 420,
+   "rejection_reasons": {
+    "cap": 2
+   },
+   "safety_rejections": 2,
+   "select_evals": 5,
+   "wall_sec": 2342.56
+  },
+  "EVO_SHUFFLED_r7": {
+   "duplicates": 32,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 24,
+   "proposals": 419,
+   "rejection_reasons": {
+    "cap": 3
+   },
+   "safety_rejections": 3,
+   "select_evals": 5,
+   "wall_sec": 1589.85
+  },
+  "RANDOM_r0": {
+   "duplicates": 0,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 1,
+   "proposals": 387,
+   "rejection_reasons": {
+    "am0032_retry_exhausted": 3
+   },
+   "safety_rejections": 3,
+   "select_evals": 5,
+   "wall_sec": 2185.67
+  },
+  "RANDOM_r1": {
+   "duplicates": 0,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 1,
+   "proposals": 386,
+   "rejection_reasons": {
+    "am0032_retry_exhausted": 1,
+    "battery": 6
+   },
+   "safety_rejections": 2,
+   "select_evals": 5,
+   "wall_sec": 2276.48
+  },
+  "RANDOM_r2": {
+   "duplicates": 0,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 1,
+   "proposals": 386,
+   "rejection_reasons": {
+    "battery": 12
+   },
+   "safety_rejections": 2,
+   "select_evals": 5,
+   "wall_sec": 1660.12
+  },
+  "RANDOM_r3": {
+   "duplicates": 0,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 1,
+   "proposals": 386,
+   "rejection_reasons": {
+    "am0032_retry_exhausted": 1,
+    "battery": 6
+   },
+   "safety_rejections": 2,
+   "select_evals": 5,
+   "wall_sec": 1586.96
+  },
+  "RANDOM_r4": {
+   "duplicates": 0,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 1,
+   "proposals": 387,
+   "rejection_reasons": {
+    "am0032_retry_exhausted": 1,
+    "battery": 9
+   },
+   "safety_rejections": 3,
+   "select_evals": 5,
+   "wall_sec": 1647.95
+  },
+  "RANDOM_r5": {
+   "duplicates": 0,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 1,
+   "proposals": 385,
+   "rejection_reasons": {
+    "am0032_retry_exhausted": 1
+   },
+   "safety_rejections": 1,
+   "select_evals": 5,
+   "wall_sec": 1521.07
+  },
+  "RANDOM_r6": {
+   "duplicates": 0,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 1,
+   "proposals": 386,
+   "rejection_reasons": {
+    "am0032_retry_exhausted": 1,
+    "battery": 6
+   },
+   "safety_rejections": 2,
+   "select_evals": 5,
+   "wall_sec": 1678.91
+  },
+  "RANDOM_r7": {
+   "duplicates": 0,
+   "episodes_scored": 50432,
+   "evaluated": 384,
+   "generations": 1,
+   "proposals": 387,
+   "rejection_reasons": {
+    "am0032_retry_exhausted": 3
+   },
+   "safety_rejections": 3,
+   "select_evals": 5,
+   "wall_sec": 1428.67
+  }
+ },
+ "champions_sha256": "7033b3a7fe4f673548fcc0d7fdeae30d0bcedf05ca806314b6de0319065eb506",
+ "config": {
+  "alpha": 0.05,
+  "arms": [
+   "EVO_ARCH",
+   "EVO_FIXED",
+   "RANDOM",
+   "BEST_OF_N",
+   "EVO_SHUFFLED"
+  ],
+  "budget": 384,
+  "delta_h1": 0.03,
+  "delta_h2": 0.02,
+  "delta_h3": 0.01,
+  "delta_h4": 0.0,
+  "delta_shift": 0.05,
+  "lam": 16,
+  "max_ablated_ref": 0.8,
+  "n_boot": 2000,
+  "n_search": 32,
+  "n_select": 64,
+  "pop": 8,
+  "runs": 8,
+  "workers": 8
+ },
+ "preflight": {
+  "dirty": false,
+  "head": "819445417465a6c938620ef50a21470ca48340b0",
+  "mode": "REGISTERED",
+  "prereg_sha256": "4ee23291b906949e1a64d7b782996376b2185cc14d0504b45825a49247cf03d1"
+ },
+ "total_wall_sec": 12315.0
+}
