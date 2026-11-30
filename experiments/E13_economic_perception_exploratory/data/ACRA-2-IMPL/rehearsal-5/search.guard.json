@@ -1,0 +1,9 @@
+{
+ "limit_cpu_s": 1800.0,
+ "cpu_s": 456.518,
+ "status": "COMPLETED",
+ "terminated": false,
+ "started": 1795987102.1006072,
+ "unit": "cpuguard-ae8939e9-606729.scope",
+ "ended": 1795987342.6877475
+}

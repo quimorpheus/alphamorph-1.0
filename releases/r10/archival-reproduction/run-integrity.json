@@ -1,0 +1,28 @@
+{
+ "ended": "2026-11-30T19:00:15Z",
+ "expected_ledger_sha256": "9b8dbc5bf9490b120844ba358013c63bcd81e54b65875e9ebbd004f3b73643b0",
+ "guard": {
+  "cpu_s": 1149.91,
+  "limit_cpu_s": 2160.0,
+  "status": "COMPLETED",
+  "terminated": false
+ },
+ "ledger_sha256_after": "9b8dbc5bf9490b120844ba358013c63bcd81e54b65875e9ebbd004f3b73643b0",
+ "ledger_sha256_before": "9b8dbc5bf9490b120844ba358013c63bcd81e54b65875e9ebbd004f3b73643b0",
+ "ledger_unchanged": true,
+ "mode": "real",
+ "out_files": [
+  "archival_report.json",
+  "confirm.json",
+  "confirm_final_tables.json"
+ ],
+ "rc": 0,
+ "report_present": true,
+ "seal_mode_mtime_size_after": "400 1795833622 231",
+ "seal_mode_mtime_size_before": "400 1795833622 231",
+ "seal_unchanged": true,
+ "started": "2026-11-30T18:53:40Z",
+ "tree_files": 541,
+ "tree_inventory_unchanged": true,
+ "verdict": "MATCH"
+}

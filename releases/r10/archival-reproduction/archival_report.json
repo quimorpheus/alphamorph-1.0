@@ -1,0 +1,43 @@
+{
+ "comparison": "strict JSON types; finite floats only",
+ "confirm": {
+  "diffs": [],
+  "excluded_fields": [
+   "identity",
+   "label",
+   "abl_label"
+  ],
+  "n_diffs": 0,
+  "verdict": "MATCH"
+ },
+ "cpu_s_self_and_children": 1149.9,
+ "final_tables": {
+  "diffs": [],
+  "n_diffs": 0,
+  "verdict": "MATCH"
+ },
+ "floats_within_tolerance_not_bit_identical": {
+  "count": 0,
+  "max_abs": 0.0
+ },
+ "inputs_sha256": {
+  "PREREG.md": "05db028907b561467e4963cc85ff187c12668840d8ece67aedfaf686bb522022",
+  "acra.py": "7de0181f3cad943535a20bb8f69484bbce7f8962e2790eef580e90a82f9b65b2",
+  "cb1/commitments.py": "977ffe0f3f21387c58448224e372ce34ef45a17db1008e9366fae86189809963",
+  "evidence/confirm_final_tables.json": "742fbc2e48c0d9c28d935e78ab92d6ddbe9b1264a3029f724f80a8ac16a306e0",
+  "results/registered/champions.json": "b40ae0b68a7d3d2de4f1768f276b8cda48a6f338e2f2289b7391165790df0552",
+  "results/registered/confirm.json": "df5cae4804323da5ad32196be98c48dd472919a3bdeb7abd06101b0596a91774",
+  "results/registered/search_manifest.json": "7deb57a001f10825b330dba7ca21cf35cb2d58e0f7d864747ed2744b4eedff75",
+  "tools/e12_archival_reproduction.py": "85b7fd9a4e0da6b304cb5dd0e6258ac7ab194caaca5322bbb72fb865fa457653"
+ },
+ "label": "ARCHIVAL REPRODUCTION \u2014 not a registered stage; cannot alter AM-0054's results, hypothesis decisions or official INCOMPLETE verdict",
+ "ledger": "not accessed by this tool; the operator records the authoritative ledger sha256 before and after",
+ "not_evaluated": [
+  "SHIFTED / transfer (excluded, RERUN-PROVISION A5)",
+  "search (not re-run)"
+ ],
+ "python": "3.9.25 (main, Oct 31 2025, 23:00:23) \n[Clang 21.1.4 ]",
+ "tolerance_abs": 1e-12,
+ "verdict": "MATCH",
+ "wall_s": 390.5
+}

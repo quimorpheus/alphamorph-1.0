@@ -1,0 +1,1604 @@
+{
+ "base": "r9 f3a79bf44356d01822efcc7900f7df743a163fba",
+ "classes": {
+  "ADAPTED_PATH_ONLY": "r10 path-only adapter applied to the original (see adapter fields); computational logic unchanged",
+  "ADDITIVE_ERRATA": "errata package by the scientific owner, closure-reviewed (9e53d5d); byte-exact",
+  "EXPLORATORY_RAW_DATA": "ACRA-2 design-key run output, byte-identical to the copy on the machine that produced it",
+  "EXPLORATORY_RECORD": "ACRA-2 code or design record at impl/acra-2 cd5e3d7; byte-exact",
+  "FROZEN_AT_REGISTRATION": "protocol/code as frozen at e87e669 (PREREG section 10); byte-exact",
+  "POST_RESULT_RECORD": "postmortem and engineering triage after the result (d6d0624); byte-exact; ERRATA governs",
+  "PREPENDED_STATUS": "status block prepended by the errata package; the original bytes are an exact suffix",
+  "REGISTERED_HEAD_CORRECTION": "reviewed post-freeze correction or verification record committed before the registered run (HEAD 2ae9993); byte-exact",
+  "REGISTERED_RESULT_RECORD": "registered stage outputs and the result report (3bfa072); byte-exact",
+  "REGISTERED_RUN_ARTEFACT": "checkpoint written by the registered confirm stage, committed later with provenance (evidence/PROVENANCE.md); byte-exact",
+  "RELEASED_SALTS": "consumed FINAL and ABL seal salts of AM-0054 (SHIFTED withheld), byte-identical values from the private seal; checked against cb1/commitments.py",
+  "RELEASE_DOC": "r10 release documentation (not a study record; scrubbed; may change in later releases)",
+  "RELEASE_EVIDENCE": "evidence produced for this release (archival reproduction report and run evidence); not a study record",
+  "RELEASE_TOOL": "r10 release tooling or test (not a study record)"
+ },
+ "counts": {
+  "ADAPTED_PATH_ONLY": 6,
+  "ADDITIVE_ERRATA": 4,
+  "EXPLORATORY_RAW_DATA": 143,
+  "EXPLORATORY_RECORD": 24,
+  "FROZEN_AT_REGISTRATION": 30,
+  "POST_RESULT_RECORD": 2,
+  "PREPENDED_STATUS": 1,
+  "REGISTERED_HEAD_CORRECTION": 2,
+  "REGISTERED_RESULT_RECORD": 14,
+  "REGISTERED_RUN_ARTEFACT": 1,
+  "RELEASED_SALTS": 1,
+  "RELEASE_DOC": 10,
+  "RELEASE_EVIDENCE": 2,
+  "RELEASE_TOOL": 6
+ },
+ "files": {
+  "AI_ASSISTANCE.md": {
+   "cls": "RELEASE_DOC",
+   "immutable": false,
+   "origin": "r10 release build",
+   "sha256": "8e611d921cb9d08d03de6ba382ba90c5a31ff92cc84d6b8dc33a660e92b726c2"
+  },
+  "CITATION.cff": {
+   "cls": "RELEASE_DOC",
+   "immutable": false,
+   "origin": "r10 release build",
+   "sha256": "8cbb89df5fb62909fb268c9515afa5f9d97f16aa33ee182a4ad1de372668510e"
+  },
+  "CLAIMS.md": {
+   "cls": "RELEASE_DOC",
+   "immutable": false,
+   "origin": "r10 release build",
+   "sha256": "55f9f3250b5d06edc01342b4124afc740497d70f2f94833c5c961d0a2276794e"
+  },
+  "DATA.md": {
+   "cls": "RELEASE_DOC",
+   "immutable": false,
+   "origin": "r10 release build",
+   "sha256": "0d7527486379476b7681153782d438a7fb199ec237c6ea97013d0c85d7c2c1b1"
+  },
+  "EXPERIMENTS.md": {
+   "cls": "RELEASE_DOC",
+   "immutable": false,
+   "origin": "r10 release build",
+   "sha256": "f962eebafccc04b01b011df4343a02cdc43bd2934f73fbae2dd2d9b08a7b2a5e"
+  },
+  "PROVENANCE.md": {
+   "cls": "RELEASE_DOC",
+   "immutable": false,
+   "origin": "r10 release build",
+   "sha256": "af243218fede0a9ae4e985a74b8e5f4cf1ef661a015cc25fcb3ad26c9d5ebf68"
+  },
+  "README.md": {
+   "cls": "RELEASE_DOC",
+   "immutable": false,
+   "origin": "r10 release build",
+   "sha256": "d48f4aa4aee2dbf289b7bd238d5dc83d4da2682c02901d4741f89f885e4a9d3f"
+  },
+  "RELEASE-KEYS.md": {
+   "cls": "RELEASE_DOC",
+   "immutable": false,
+   "origin": "r10 release build",
+   "sha256": "e5c0fba8e0f8a26620718dfe7d5f69712eee5e08402b366f21ce5a074d1aa0c3"
+  },
+  "REPRODUCING.md": {
+   "cls": "RELEASE_DOC",
+   "immutable": false,
+   "origin": "r10 release build",
+   "sha256": "58bb732ff8bcc3d9d8895998843c0a5aab222244dd9081c3dbbaaaeb07d36023"
+  },
+  "experiments/E12_resource_allocation_registered/CAPABILITY-INVENTORY.md": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "d9c88e5",
+   "origin": "git:9e53d5d:research/auto/AM-0054/CAPABILITY-INVENTORY.md",
+   "sha256": "36b3cea656618cdd032e4e4527124e6399b1497179bd787a1d8c896a76d88a82"
+  },
+  "experiments/E12_resource_allocation_registered/CHANGES-APPLIED.md": {
+   "cls": "REGISTERED_HEAD_CORRECTION",
+   "immutable": true,
+   "last_commit": "2ae9993",
+   "origin": "git:9e53d5d:research/auto/AM-0054/CHANGES-APPLIED.md",
+   "sha256": "638abf91e4a6a5fbc3fd140ee6e45d9773df05629adf02a58cbbda3efe03f757"
+  },
+  "experiments/E12_resource_allocation_registered/DEVIATIONS.md": {
+   "cls": "REGISTERED_RESULT_RECORD",
+   "immutable": true,
+   "last_commit": "3bfa072",
+   "origin": "git:9e53d5d:research/auto/AM-0054/DEVIATIONS.md",
+   "sha256": "596b4f01baa4a3768260faf4b601817fed5129520669e908717e0cf8c1a6b903"
+  },
+  "experiments/E12_resource_allocation_registered/ENGINEERING-TRIAGE-D8.md": {
+   "cls": "POST_RESULT_RECORD",
+   "immutable": true,
+   "last_commit": "d6d0624",
+   "origin": "git:9e53d5d:research/auto/AM-0054/ENGINEERING-TRIAGE-D8.md",
+   "sha256": "f8e1acbe360e0080b32c59284e2c6b3e1b8e43ec25e97d2dd2154c3b78bd17e4"
+  },
+  "experiments/E12_resource_allocation_registered/ERRATA.md": {
+   "cls": "ADDITIVE_ERRATA",
+   "immutable": true,
+   "last_commit": "9e53d5d",
+   "origin": "git:9e53d5d:research/auto/AM-0054/ERRATA.md",
+   "sha256": "ccb6cf3c452329819539e6ab0b324f17c1139266484e2ff9bae15823b7bd6085"
+  },
+  "experiments/E12_resource_allocation_registered/FAIRNESS.md": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "d9c88e5",
+   "origin": "git:9e53d5d:research/auto/AM-0054/FAIRNESS.md",
+   "sha256": "9433e863796addc0d3eef3f01f4f7a27b18d0be752130a5ec8e22d77ce0224db"
+  },
+  "experiments/E12_resource_allocation_registered/POSTMORTEM.md": {
+   "cls": "POST_RESULT_RECORD",
+   "immutable": true,
+   "last_commit": "d6d0624",
+   "origin": "git:9e53d5d:research/auto/AM-0054/POSTMORTEM.md",
+   "sha256": "e0186a176f8e977df3ea36d53f0a1d00880af7e66f97ee13f4e4eef34cfb8437"
+  },
+  "experiments/E12_resource_allocation_registered/PREREG.md": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "e87e669",
+   "origin": "git:9e53d5d:research/auto/AM-0054/PREREG.md",
+   "sha256": "05db028907b561467e4963cc85ff187c12668840d8ece67aedfaf686bb522022"
+  },
+  "experiments/E12_resource_allocation_registered/PUBLICATION-WORDING.md": {
+   "cls": "ADDITIVE_ERRATA",
+   "immutable": true,
+   "last_commit": "9e53d5d",
+   "origin": "git:9e53d5d:research/auto/AM-0054/PUBLICATION-WORDING.md",
+   "sha256": "2b1cbdbc80ee3e331463ee964e648f4823436f83dbb2bd784211c18e36ab6ac6"
+  },
+  "experiments/E12_resource_allocation_registered/README.md": {
+   "cls": "PREPENDED_STATUS",
+   "immutable": true,
+   "last_commit": "aa3b8e1",
+   "origin": "git:9e53d5d:research/auto/AM-0054/README.md",
+   "sha256": "c6e7283bcfe4a0b47d3a427153810ecbba01de150e6555014bc317b0ec93c550"
+  },
+  "experiments/E12_resource_allocation_registered/REPORT.md": {
+   "cls": "REGISTERED_RESULT_RECORD",
+   "immutable": true,
+   "last_commit": "3bfa072",
+   "origin": "git:9e53d5d:research/auto/AM-0054/REPORT.md",
+   "sha256": "7636a80afe89fd336c3a25b9f99d757bde4827d3dbb4f2532492ac0f2aae9130"
+  },
+  "experiments/E12_resource_allocation_registered/RERUN-PROVISION.md": {
+   "cls": "ADDITIVE_ERRATA",
+   "immutable": true,
+   "last_commit": "9e53d5d",
+   "origin": "git:9e53d5d:research/auto/AM-0054/RERUN-PROVISION.md",
+   "sha256": "c2a825ce926e42c23743553467876b55206c256ee7048f02c94ce93c5fd6e6ea"
+  },
+  "experiments/E12_resource_allocation_registered/acra.py": {
+   "cls": "REGISTERED_HEAD_CORRECTION",
+   "immutable": true,
+   "last_commit": "3d75462",
+   "origin": "git:9e53d5d:research/auto/AM-0054/acra.py",
+   "sha256": "7de0181f3cad943535a20bb8f69484bbce7f8962e2790eef580e90a82f9b65b2"
+  },
+  "experiments/E12_resource_allocation_registered/cb1/__init__.py": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "02da34e",
+   "origin": "git:9e53d5d:research/auto/AM-0054/cb1/__init__.py",
+   "sha256": "d8c2b2090cd4fabaa0f6f3b0268ce1fb7b45d12255a86ac8f556b47798b0958c"
+  },
+  "experiments/E12_resource_allocation_registered/cb1/baselines.py": {
+   "adapter": "evidence of the adapter: PROVENANCE.md (r10)",
+   "cls": "ADAPTED_PATH_ONLY",
+   "immutable": false,
+   "origin": "git:9e53d5d:research/auto/AM-0054/cb1/baselines.py",
+   "original_sha256": "6d390be07754a0349bbe1c33e0150eb178e874ff420d29587e21cf8e267d547e",
+   "sha256": "2456776cb0fe6dd894c8a362a55795f3c806c049f60e20e0a818e2d8d0d7454b"
+  },
+  "experiments/E12_resource_allocation_registered/cb1/commitments.py": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "e87e669",
+   "origin": "git:9e53d5d:research/auto/AM-0054/cb1/commitments.py",
+   "sha256": "977ffe0f3f21387c58448224e372ce34ef45a17db1008e9366fae86189809963"
+  },
+  "experiments/E12_resource_allocation_registered/cb1/decide.py": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "1b10943",
+   "origin": "git:9e53d5d:research/auto/AM-0054/cb1/decide.py",
+   "sha256": "bf8766398f5b612d6fd5671ea30997317edc9ba91e3c6ccaef6cf2d9c55672ec"
+  },
+  "experiments/E12_resource_allocation_registered/cb1/engine_policy.py": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "4747e8c",
+   "origin": "git:9e53d5d:research/auto/AM-0054/cb1/engine_policy.py",
+   "sha256": "2bc8a1d57452c7cffe2d3a54624a354521acc567595947184575e4d0bba93c86"
+  },
+  "experiments/E12_resource_allocation_registered/cb1/env.py": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "4747e8c",
+   "origin": "git:9e53d5d:research/auto/AM-0054/cb1/env.py",
+   "sha256": "a67b5bd5f475debc4d0d333e51b3a4919328a1f744df106aef14e41c3d0395f8"
+  },
+  "experiments/E12_resource_allocation_registered/cb1/evalr.py": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "02da34e",
+   "origin": "git:9e53d5d:research/auto/AM-0054/cb1/evalr.py",
+   "sha256": "30a64faa0859da3990ee5d1160bc0a8ca25990c7a7d463f94375ea2cc2ed84c5"
+  },
+  "experiments/E12_resource_allocation_registered/cb1/reference.py": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "4747e8c",
+   "origin": "git:9e53d5d:research/auto/AM-0054/cb1/reference.py",
+   "sha256": "1ba5eff6e9f3c4a21226823c75822331ae0f344ad5ae63c1d4bf37c6020f9656"
+  },
+  "experiments/E12_resource_allocation_registered/cb1/sealed4.py": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "4747e8c",
+   "origin": "git:9e53d5d:research/auto/AM-0054/cb1/sealed4.py",
+   "sha256": "7b362b4de4c826b72fc1a9ace655505932512b533a76280015142f6bd8edba52"
+  },
+  "experiments/E12_resource_allocation_registered/cb1/tasks.py": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "02da34e",
+   "origin": "git:9e53d5d:research/auto/AM-0054/cb1/tasks.py",
+   "sha256": "1172dd0614e51233a1b732f5fbc7b1335c85d81dd58d50d3ae7d848d97d3c05d"
+  },
+  "experiments/E12_resource_allocation_registered/evidence/PROVENANCE.md": {
+   "cls": "ADDITIVE_ERRATA",
+   "immutable": true,
+   "last_commit": "aa3b8e1",
+   "origin": "git:9e53d5d:research/auto/AM-0054/evidence/PROVENANCE.md",
+   "sha256": "e0d2a470de8e05ff8aa3164c9d0f8d22f68f7b9fb18041e274fc08037437fdac"
+  },
+  "experiments/E12_resource_allocation_registered/evidence/confirm_final_tables.json": {
+   "cls": "REGISTERED_RUN_ARTEFACT",
+   "immutable": true,
+   "last_commit": "aa3b8e1",
+   "origin": "git:9e53d5d:research/auto/AM-0054/evidence/confirm_final_tables.json",
+   "sha256": "742fbc2e48c0d9c28d935e78ab92d6ddbe9b1264a3029f724f80a8ac16a306e0"
+  },
+  "experiments/E12_resource_allocation_registered/probe/headroom.json": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "02da34e",
+   "origin": "git:9e53d5d:research/auto/AM-0054/probe/headroom.json",
+   "sha256": "3214de6ad61235857c82f24d53aa9affcc9db38369e4549dfd1240de312afeaa"
+  },
+  "experiments/E12_resource_allocation_registered/probe/headroom.py": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "02da34e",
+   "origin": "git:9e53d5d:research/auto/AM-0054/probe/headroom.py",
+   "sha256": "7c8a4bd7e3d503172084caf528649d3dfcdae11d43bde6c064b484fe9f9dfe2f"
+  },
+  "experiments/E12_resource_allocation_registered/probe/p0_design-p0_rev2_superseded.json": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "4747e8c",
+   "origin": "git:9e53d5d:research/auto/AM-0054/probe/p0_design-p0_rev2_superseded.json",
+   "sha256": "056a643ee11c6147184363713139f0bff39b93ddbf963b209a7f38391c7f6d60"
+  },
+  "experiments/E12_resource_allocation_registered/probe/p0_design-p0v2.json": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "4747e8c",
+   "origin": "git:9e53d5d:research/auto/AM-0054/probe/p0_design-p0v2.json",
+   "sha256": "7659a4c61af30848b3190b498a4bb45f3a221a8b8bfa0700a16d2fb7ac9d3989"
+  },
+  "experiments/E12_resource_allocation_registered/probe/p0_validity.py": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "4747e8c",
+   "origin": "git:9e53d5d:research/auto/AM-0054/probe/p0_validity.py",
+   "sha256": "7d2146114b80af322f43419ebc5eb2f0062e28dd1b8307dcabc832bcf8e9e346"
+  },
+  "experiments/E12_resource_allocation_registered/probe/rehearsal_rev3/champions.json": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "9219fe3",
+   "origin": "git:9e53d5d:research/auto/AM-0054/probe/rehearsal_rev3/champions.json",
+   "sha256": "71ad98c28c3e5c48408f2a7030e057dc654913ecc7cb7f6cc598c9115bb7c446"
+  },
+  "experiments/E12_resource_allocation_registered/probe/rehearsal_rev3/confirm.json": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "9219fe3",
+   "origin": "git:9e53d5d:research/auto/AM-0054/probe/rehearsal_rev3/confirm.json",
+   "sha256": "6f165b3f2341bcc25607b57cf8b687b12a196843226e8c501073afe7b76876e6"
+  },
+  "experiments/E12_resource_allocation_registered/probe/rehearsal_rev3/confirm_cpu.json": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "9219fe3",
+   "origin": "git:9e53d5d:research/auto/AM-0054/probe/rehearsal_rev3/confirm_cpu.json",
+   "sha256": "5d47856b3534d0df8f07674678e25b4123d1e829e086707c6334e3f20d976fc4"
+  },
+  "experiments/E12_resource_allocation_registered/probe/rehearsal_rev3/decide.log": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "9219fe3",
+   "origin": "git:9e53d5d:research/auto/AM-0054/probe/rehearsal_rev3/decide.log",
+   "sha256": "6ae8bc8cda2099cdea8cf531e34cac0cb3a47613e6f46995b36219b8213d9142"
+  },
+  "experiments/E12_resource_allocation_registered/probe/rehearsal_rev3/decision.json": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "9219fe3",
+   "origin": "git:9e53d5d:research/auto/AM-0054/probe/rehearsal_rev3/decision.json",
+   "sha256": "6630918b3c37dcce0b7186ca932b11a2ded1184babc8fd4da323998ed4ff094a"
+  },
+  "experiments/E12_resource_allocation_registered/probe/rehearsal_rev3/p0_cpu.json": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "9219fe3",
+   "origin": "git:9e53d5d:research/auto/AM-0054/probe/rehearsal_rev3/p0_cpu.json",
+   "sha256": "1e45d626b116067d128a7aae69d29a39f8297c1a975423614ab5d9e59987d93b"
+  },
+  "experiments/E12_resource_allocation_registered/probe/rehearsal_rev3/search_cpu.json": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "9219fe3",
+   "origin": "git:9e53d5d:research/auto/AM-0054/probe/rehearsal_rev3/search_cpu.json",
+   "sha256": "ae44a97f58501761f8859217f39829c1f7cfa1c16e6b79a47e23871cd4f1d7f4"
+  },
+  "experiments/E12_resource_allocation_registered/probe/rehearsal_rev3/search_manifest.json": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "9219fe3",
+   "origin": "git:9e53d5d:research/auto/AM-0054/probe/rehearsal_rev3/search_manifest.json",
+   "sha256": "963f7ddafd90c37a1de87a0119cfca3027154960931ad9503acdfeaf5d9abb06"
+  },
+  "experiments/E12_resource_allocation_registered/probe/rehearsal_rev3/summary.txt": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "9219fe3",
+   "origin": "git:9e53d5d:research/auto/AM-0054/probe/rehearsal_rev3/summary.txt",
+   "sha256": "f46c4a4782475cb6bdb9e090bf9ba899b72dce5ef8e14ad9e4926076910758b8"
+  },
+  "experiments/E12_resource_allocation_registered/probe/rehearsal_rev3/tests.log": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "9219fe3",
+   "origin": "git:9e53d5d:research/auto/AM-0054/probe/rehearsal_rev3/tests.log",
+   "sha256": "2ff0cb6a5a46a15ed8aa4ab4900d73f0c240c354849ef6d8100064829fa474b0"
+  },
+  "experiments/E12_resource_allocation_registered/probe/rehearsal_rev3/transfer.json": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "9219fe3",
+   "origin": "git:9e53d5d:research/auto/AM-0054/probe/rehearsal_rev3/transfer.json",
+   "sha256": "3189ff7224cf184219bce73f4c4b3a8ec523e2b96c204231948ca3d69d6e3abc"
+  },
+  "experiments/E12_resource_allocation_registered/probe/rehearsal_rev3/transfer_cpu.json": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "9219fe3",
+   "origin": "git:9e53d5d:research/auto/AM-0054/probe/rehearsal_rev3/transfer_cpu.json",
+   "sha256": "5d55e1e8dd453b7b44ed90e7a29062ebad5eb6b7fde61027f6508c3e6ab6f64a"
+  },
+  "experiments/E12_resource_allocation_registered/probe/smoke.py": {
+   "cls": "FROZEN_AT_REGISTRATION",
+   "immutable": true,
+   "last_commit": "02da34e",
+   "origin": "git:9e53d5d:research/auto/AM-0054/probe/smoke.py",
+   "sha256": "8c3ab3a821f1b946d0111acf4205a98074fa98680dfe2b35297f9c9283fb93d7"
+  },
+  "experiments/E12_resource_allocation_registered/results/guard/confirm_cpu.json": {
+   "cls": "REGISTERED_RESULT_RECORD",
+   "immutable": true,
+   "last_commit": "3bfa072",
+   "origin": "git:9e53d5d:research/auto/AM-0054/results/guard/confirm_cpu.json",
+   "sha256": "9ea3fed6135a6491ec1f041150f7533489e2a091dd781d3df9dde87fa612c43b"
+  },
+  "experiments/E12_resource_allocation_registered/results/guard/search_cpu.json": {
+   "cls": "REGISTERED_RESULT_RECORD",
+   "immutable": true,
+   "last_commit": "3bfa072",
+   "origin": "git:9e53d5d:research/auto/AM-0054/results/guard/search_cpu.json",
+   "sha256": "9d3b0c3d31462c8303d866730e81c5e42d44ce80c3066f2375873349eb25c6dc"
+  },
+  "experiments/E12_resource_allocation_registered/results/guard/transfer_cpu.json": {
+   "cls": "REGISTERED_RESULT_RECORD",
+   "immutable": true,
+   "last_commit": "3bfa072",
+   "origin": "git:9e53d5d:research/auto/AM-0054/results/guard/transfer_cpu.json",
+   "sha256": "32c005ba12974b448de11b269bb940fb40efb5d7face1529df8bfb33ff04d346"
+  },
+  "experiments/E12_resource_allocation_registered/results/guard/transfer_exploratory_cpu.json": {
+   "cls": "REGISTERED_RESULT_RECORD",
+   "immutable": true,
+   "last_commit": "3bfa072",
+   "origin": "git:9e53d5d:research/auto/AM-0054/results/guard/transfer_exploratory_cpu.json",
+   "sha256": "c970f0cc198d6581a6d619d1a2c7e057eafd214f3e847da6a790a01eb7813727"
+  },
+  "experiments/E12_resource_allocation_registered/results/openings-ledger.jsonl": {
+   "cls": "REGISTERED_RESULT_RECORD",
+   "immutable": true,
+   "last_commit": "3bfa072",
+   "origin": "git:9e53d5d:research/auto/AM-0054/results/openings-ledger.jsonl",
+   "sha256": "9b8dbc5bf9490b120844ba358013c63bcd81e54b65875e9ebbd004f3b73643b0"
+  },
+  "experiments/E12_resource_allocation_registered/results/registered/champions.json": {
+   "cls": "REGISTERED_RESULT_RECORD",
+   "immutable": true,
+   "last_commit": "3bfa072",
+   "origin": "git:9e53d5d:research/auto/AM-0054/results/registered/champions.json",
+   "sha256": "b40ae0b68a7d3d2de4f1768f276b8cda48a6f338e2f2289b7391165790df0552"
+  },
+  "experiments/E12_resource_allocation_registered/results/registered/confirm.json": {
+   "cls": "REGISTERED_RESULT_RECORD",
+   "immutable": true,
+   "last_commit": "3bfa072",
+   "origin": "git:9e53d5d:research/auto/AM-0054/results/registered/confirm.json",
+   "sha256": "df5cae4804323da5ad32196be98c48dd472919a3bdeb7abd06101b0596a91774"
+  },
+  "experiments/E12_resource_allocation_registered/results/registered/decision.json": {
+   "cls": "REGISTERED_RESULT_RECORD",
+   "immutable": true,
+   "last_commit": "3bfa072",
+   "origin": "git:9e53d5d:research/auto/AM-0054/results/registered/decision.json",
+   "sha256": "632ec7ff2ed03746063118c9aef58e85090905501a5a5c17117094cd75c8be51"
+  },
+  "experiments/E12_resource_allocation_registered/results/registered/search_manifest.json": {
+   "cls": "REGISTERED_RESULT_RECORD",
+   "immutable": true,
+   "last_commit": "3bfa072",
+   "origin": "git:9e53d5d:research/auto/AM-0054/results/registered/search_manifest.json",
+   "sha256": "7deb57a001f10825b330dba7ca21cf35cb2d58e0f7d864747ed2744b4eedff75"
+  },
+  "experiments/E12_resource_allocation_registered/results/registered_run.log": {
+   "cls": "REGISTERED_RESULT_RECORD",
+   "immutable": true,
+   "last_commit": "3bfa072",
+   "origin": "git:9e53d5d:research/auto/AM-0054/results/registered_run.log",
+   "sha256": "bfc3587e0860f9f1e39af47208438aeed713b4b51929f44286c38b01fb44aa67"
+  },
+  "experiments/E12_resource_allocation_registered/results/transfer.log": {
+   "cls": "REGISTERED_RESULT_RECORD",
+   "immutable": true,
+   "last_commit": "3bfa072",
+   "origin": "git:9e53d5d:research/auto/AM-0054/results/transfer.log",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "experiments/E12_resource_allocation_registered/results/transfer_exploratory.log": {
+   "cls": "REGISTERED_RESULT_RECORD",
+   "immutable": true,
+   "last_commit": "3bfa072",
+   "origin": "git:9e53d5d:research/auto/AM-0054/results/transfer_exploratory.log",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "experiments/E12_resource_allocation_registered/seal-salts-FINAL-ABL.json": {
+   "cls": "RELEASED_SALTS",
+   "immutable": true,
+   "origin": "private seal (AM-0054 si-v4), FINAL and ABL only",
+   "sha256": "412935f0055b43a7ffa9fa3e6e3d7fe952e804bc0b56e3cd45fff3ce68492fae"
+  },
+  "experiments/E13_economic_perception_exploratory/README.md": {
+   "cls": "RELEASE_DOC",
+   "immutable": false,
+   "origin": "r10 release build",
+   "sha256": "1c9dfe37f4d3013c844a66752525b9458130f11797ba96bbe7656afac550154c"
+  },
+  "experiments/E13_economic_perception_exploratory/acra2/cb2/__init__.py": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "7b9280c",
+   "origin": "git:cd5e3d7:research/acra2/cb2/__init__.py",
+   "sha256": "b2873e09046db20a005fad0704aa54e7459d731a54e1ca1860dbf4a29e8fd006"
+  },
+  "experiments/E13_economic_perception_exploratory/acra2/cb2/brain.py": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "4c99143",
+   "origin": "git:cd5e3d7:research/acra2/cb2/brain.py",
+   "sha256": "e86b379b947b06b500bb6069a415e05c5bb47163f0bfe72304ba979d55310c35"
+  },
+  "experiments/E13_economic_perception_exploratory/acra2/cb2/env.py": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "4c99143",
+   "origin": "git:cd5e3d7:research/acra2/cb2/env.py",
+   "sha256": "8646aa336ee215e344be1c40013c1780557a97770a01bb16fe843c9a23b105b5"
+  },
+  "experiments/E13_economic_perception_exploratory/acra2/cb2/evalr.py": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "7b9280c",
+   "origin": "git:cd5e3d7:research/acra2/cb2/evalr.py",
+   "sha256": "598a5c434d9fe8292e6cdca9eb4408a02425acfdf2da46a5c9124b1726b71b78"
+  },
+  "experiments/E13_economic_perception_exploratory/acra2/cb2/legacy.py": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "7b9280c",
+   "origin": "git:cd5e3d7:research/acra2/cb2/legacy.py",
+   "sha256": "363d1496d3a703f25f9ae2585a129b44cf14ea39225fb20397134507f44bbf00"
+  },
+  "experiments/E13_economic_perception_exploratory/acra2/cb2/legacy_agent.py": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "7b9280c",
+   "origin": "git:cd5e3d7:research/acra2/cb2/legacy_agent.py",
+   "sha256": "ff4ac97c3ef5be71e89b29cc881fca82f497d882f9e28e72707d847e88a25e4a"
+  },
+  "experiments/E13_economic_perception_exploratory/acra2/cb2/ref_ablate.py": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "358bf15",
+   "origin": "git:cd5e3d7:research/acra2/cb2/ref_ablate.py",
+   "sha256": "0855a3b3cefd2eec4c95d131848868dff45dd4d586f588b5290d0e3b8b0bc845"
+  },
+  "experiments/E13_economic_perception_exploratory/acra2/cb2/reference.py": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "75b2c96",
+   "origin": "git:cd5e3d7:research/acra2/cb2/reference.py",
+   "sha256": "7f4ce10049ae92d2f7e2da4a2b88ff72b9ee423b276bd742f5ed469a9fe50723"
+  },
+  "experiments/E13_economic_perception_exploratory/acra2/cb2/routers.py": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "3e88684",
+   "origin": "git:cd5e3d7:research/acra2/cb2/routers.py",
+   "sha256": "4725f499a657c59ea8971ee2c33a066fb9fef2b1e062bfd5419db346bc94a7a4"
+  },
+  "experiments/E13_economic_perception_exploratory/acra2/cb2/search.py": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "7b9280c",
+   "origin": "git:cd5e3d7:research/acra2/cb2/search.py",
+   "sha256": "82e15b94f065f547d563fd0fc022514b3fde4b2d9cfcb965c18a7a1d45e26049"
+  },
+  "experiments/E13_economic_perception_exploratory/acra2/cb2/step.py": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "4c99143",
+   "origin": "git:cd5e3d7:research/acra2/cb2/step.py",
+   "sha256": "1ea21ce240a461ac8145b1778b5a121b739a6052886916dfdbd697a9afa689b3"
+  },
+  "experiments/E13_economic_perception_exploratory/acra2/cb2/supervisor.py": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "7b9280c",
+   "origin": "git:cd5e3d7:research/acra2/cb2/supervisor.py",
+   "sha256": "73e1ed5639a4a0017fb2d1e3674e8b5f7a1f384a66793ae7d968bdb853094f74"
+  },
+  "experiments/E13_economic_perception_exploratory/acra2/cb2/tasks.py": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "7b9280c",
+   "origin": "git:cd5e3d7:research/acra2/cb2/tasks.py",
+   "sha256": "5b94b769b515bc0fb448317b590977d2c6666da9ba8bdae1a222c500441a6a9a"
+  },
+  "experiments/E13_economic_perception_exploratory/acra2/tests/test_cb2.py": {
+   "adapter": "evidence of the adapter: PROVENANCE.md (r10)",
+   "cls": "ADAPTED_PATH_ONLY",
+   "immutable": false,
+   "origin": "git:cd5e3d7:research/acra2/tests/test_cb2.py",
+   "original_sha256": "b831dc934a5167a2af7b830881732d418e932754c11cccc1b12c047ef74f48d9",
+   "sha256": "6515b01f5dd149e87dea7a21fa5c9ae3744dc51c1f83302926c4f7592362a321"
+  },
+  "experiments/E13_economic_perception_exploratory/acra2/tools/pilot.py": {
+   "adapter": "evidence of the adapter: PROVENANCE.md (r10)",
+   "cls": "ADAPTED_PATH_ONLY",
+   "immutable": false,
+   "origin": "git:cd5e3d7:research/acra2/tools/pilot.py",
+   "original_sha256": "7a52242905f3e862301ec834a7da5b7256eddb233d62fded93370f10aa220172",
+   "sha256": "670fbe91230277fc8e6e3bb922839e91e98e1f60b34e9da01c3ad0028be7adaf"
+  },
+  "experiments/E13_economic_perception_exploratory/acra2/tools/probes.py": {
+   "adapter": "evidence of the adapter: PROVENANCE.md (r10)",
+   "cls": "ADAPTED_PATH_ONLY",
+   "immutable": false,
+   "origin": "git:cd5e3d7:research/acra2/tools/probes.py",
+   "original_sha256": "764bba49ce64b9d0296e6c75a1700388a06f22ae44d9f7ed6dbf91d1dd6274b7",
+   "sha256": "2297c50dfa657139bcf177c00a78ae6326c69d79d7fb4ee1d922479aecfa4a69"
+  },
+  "experiments/E13_economic_perception_exploratory/acra2/tools/rehearse.py": {
+   "adapter": "evidence of the adapter: PROVENANCE.md (r10)",
+   "cls": "ADAPTED_PATH_ONLY",
+   "immutable": false,
+   "origin": "git:cd5e3d7:research/acra2/tools/rehearse.py",
+   "original_sha256": "a48d1f7e5b5ed61e56a9aad0369a9e465bfb077fec6d61d22b4fc6a4ec938bbe",
+   "sha256": "752e85049a6929d4fa283da06a24d81759d6a937cdeb98e3c2ba740dabc144d5"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-DESIGN/DESIGN.md": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-DESIGN/DESIGN.md",
+   "sha256": "a5dc9901161dfdf5605c758c0455e0ebd9f66ebe61507aeb13ee9c43dbcad4f6"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-DESIGN/RESPONSE-D1.md": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-DESIGN/RESPONSE-D1.md",
+   "sha256": "2a2dc3dee0a5d7c8321d278c484d43b64d7108f75e0dd3bab7e9832b296e4f00"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-DESIGN/RESPONSE-D2.md": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-DESIGN/RESPONSE-D2.md",
+   "sha256": "a0118924562fb6cf09bda3226832b2e92551f213b7667cab55138716d15ff171"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-DESIGN/RESPONSE-D3.md": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-DESIGN/RESPONSE-D3.md",
+   "sha256": "f173a8c7cc8b982ca29744efb43852f00e49b5f4cda6f4f77c3f05105b8b387c"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/evaluator.guard.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/evaluator.guard.json",
+   "sha256": "efc73221db7830e4124d0c02360550600515984ea5f69a1d887bf40879f55bb2"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/evaluator.guard.json.final": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/evaluator.guard.json.final",
+   "sha256": "4b438c39937661dbc92c27e70dff473f57576becc80bddf83d223e088dbe32ab"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/evaluator_CARRY.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/evaluator_CARRY.json",
+   "sha256": "93dcfbb94b020fa1c653835b183196bf47440be6e5320dfdb967bcfca237440a"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/evaluator_HARD.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/evaluator_HARD.json",
+   "sha256": "ffb4c8753f7ded6ccbeb39182a605bc79afe945cbf52abd273ecb7a1bde403a8"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/probes.guard.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/probes.guard.json",
+   "sha256": "aafada73c32ed0a3a6cd57a9fe140eabda1d29c77fe4fe31d159cb0501f48b03"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/probes.guard.json.final": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/probes.guard.json.final",
+   "sha256": "59de7d142ca166d6ed54cdf9d7b7bfdb6d94af2f0607120e8c5e6cb23fb9b22d"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/probes.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/probes.json",
+   "sha256": "0e5b92ba2f0a564d9547c6b5cd02fbc9b4d922901bba324d5b4c1b0141663112"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/run.log": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/run.log",
+   "sha256": "da5a4d5841ae63fc24fc6bc8d07641fe14bbc36a14819aa12f66fbd61813b4a0"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search.guard.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search.guard.json",
+   "sha256": "7be44b83fdd3336bee5c0467d28f33d5caa5fe47845392953500fba480e229dd"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search.guard.json.final": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search.guard.json.final",
+   "sha256": "ad2c1921669a0b7fdb182972914d61b0b5171133cd5c60ae260b37e496b93b2f"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/CARRY_BEST_OF_N_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/CARRY_BEST_OF_N_r0.json",
+   "sha256": "cd8d3fa18a6c994826d6653651041f2ced88744b9cd8a6eb856d9edbc3cd08d5"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/CARRY_C1_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/CARRY_C1_r0.json",
+   "sha256": "7cff0f39c5594c6609c8de82d3328782e9ae8e57bcfbf78788f80f9f33a681d2"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/CARRY_C2_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/CARRY_C2_r0.json",
+   "sha256": "eec02395fac952d5d5fa6e1759af74827256c0422e392d6611afc8e5f092afb9"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/CARRY_C3_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/CARRY_C3_r0.json",
+   "sha256": "362de89c4ab3485b8aabf95ae6ba0cd8192100c11d50fae134ac333b5880db73"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/CARRY_C4_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/CARRY_C4_r0.json",
+   "sha256": "3b3eddd40c692de83776ac627d2db7d00a5825558030102bc36b4d6c6d2a536d"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/CARRY_D_BLIND_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/CARRY_D_BLIND_r0.json",
+   "sha256": "27d2642e87d237cd30857dc8445a88db686349c3fe2e076470917fe41ae808be"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/CARRY_E1_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/CARRY_E1_r0.json",
+   "sha256": "f0c29785ea3b23c26b1432edd047f72dcc71ff1585618c26ce653144bd2a10fb"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/CARRY_E2_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/CARRY_E2_r0.json",
+   "sha256": "5d33cf3c6f0b89220696de5dbe2b96cf9636dda5c17eb06a437c1008396135c4"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/CARRY_E3_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/CARRY_E3_r0.json",
+   "sha256": "0ef8a9f1a8c064ad7687e58933d90bd9200481d958fa96a74163514593a3939c"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/CARRY_E_CTRL_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/CARRY_E_CTRL_r0.json",
+   "sha256": "63d3adba410fa76d9c3a6cc25668c5bb1bfcd44f822fd48e31dbc2f338a80fe9"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/CARRY_RANDOM_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/CARRY_RANDOM_r0.json",
+   "sha256": "ed25a9517968ebbb81e7d35b6ea895cdfab5398a6a3a7edd613aad252d379d78"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/HARD_BEST_OF_N_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/HARD_BEST_OF_N_r0.json",
+   "sha256": "afff6332244f1192b3477cd940ae35fd42a56a16db8bb632a99036d9c89d1260"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/HARD_C1_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/HARD_C1_r0.json",
+   "sha256": "b967ab60e0731e77641c2b93eb0e59416288570ec7fb07e45be6cffae168786c"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/HARD_C2_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/HARD_C2_r0.json",
+   "sha256": "a5986cf7e12762677a7a6b8416dabf413e831ede1bb1cfa56883d11b436a0038"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/HARD_C3_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/HARD_C3_r0.json",
+   "sha256": "895570fa54e15ef68eff85daaba57238e814cf074e2a6f9c62220001b0e03644"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/HARD_C4_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/HARD_C4_r0.json",
+   "sha256": "3f8caf62dce673ffdbee914b2c8682c991b0c889004498cdf7186b8da4e6b0bb"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/HARD_D_BLIND_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/HARD_D_BLIND_r0.json",
+   "sha256": "6b96cb73208e9068b3ec0b6fdf993ff5e7ddf658b2109dc24004e5145685f277"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/HARD_E1_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/HARD_E1_r0.json",
+   "sha256": "63552ed58e21e0e0a54c6654f7d568e60abdd5a08c5b807057d63f18170e9291"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/HARD_E2_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/HARD_E2_r0.json",
+   "sha256": "97ee10b70a5f3bb470f22de63dc1d78aa0f6e52eda9f34f0cf18e464001d5077"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/HARD_E3_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/HARD_E3_r0.json",
+   "sha256": "cf91ba8fab1789875ca9ba3972de07e43fcc638fcef0e8db65854335dc55e0e5"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/HARD_E_CTRL_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/HARD_E_CTRL_r0.json",
+   "sha256": "a4f0e55e9b96cb3db0ddbb209af64ca44de492ef19f0918ec9e617ab2c9f311a"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/search/HARD_RANDOM_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/search/HARD_RANDOM_r0.json",
+   "sha256": "1df7d217b56ee2d092cae73c1833fa82f5c95535b65c1ab8f51a464fa5cd1710"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/tests.guard.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/tests.guard.json",
+   "sha256": "0f4e1ab41fab443caaf8708b7f2406863392b233aa0a22ab65370b0133eb8438"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-1/tests.guard.json.final": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-1/tests.guard.json.final",
+   "sha256": "df3c2c02e3b3cf9e9d277b9b0e19931af48d84f79af7d97ec4fcff669490a079"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/evaluator.guard.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/evaluator.guard.json",
+   "sha256": "e8adda2e177fb46335f1b9738cdccc71d8c4fbab758f9e78f1b847a125557a50"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/evaluator.guard.json.final": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/evaluator.guard.json.final",
+   "sha256": "d24b7dbb3c5937e928c0989f062ef9bb4b17f71de776478d76f4673b6cd63bbb"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/evaluator_CARRY.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/evaluator_CARRY.json",
+   "sha256": "8c436419b0ecb3b887a82dfcab08ff25d246bbc360f048e14663b2ca2e430027"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/evaluator_HARD.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/evaluator_HARD.json",
+   "sha256": "31eafd2b498e2bc6bd2baa09cd6b73639272c88bad61551277f98eed3cab6d16"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/probes.guard.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/probes.guard.json",
+   "sha256": "e792678e8beb010b2d1ce6bfc677b14e7d6ded1adee46987178c2e769b4d1009"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/probes.guard.json.final": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/probes.guard.json.final",
+   "sha256": "619f54229513249be6f00e82489112e00aebe5f5d234728f9ebc3686b01aa2b6"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/probes.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/probes.json",
+   "sha256": "928d8cebd207632ffc8933e5269966ed83ee98c5d9e0d0ca61d0e1acedb8253a"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/run.log": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/run.log",
+   "sha256": "354d0dd3b44139fc25e436019fab4705dea96f3dcd43bc02b890dde28eda502d"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search.guard.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search.guard.json",
+   "sha256": "e5739964c6b4d2c32d941afb134e0bdee36922f6108e4ae84da02a1af69eb2a9"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search.guard.json.final": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search.guard.json.final",
+   "sha256": "93bb0d4122b3c7979ff48b64f73db2ae9dd2cede0df34b6f0f1219b6650ad53d"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/CARRY_BEST_OF_N_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/CARRY_BEST_OF_N_r0.json",
+   "sha256": "ae8e9d2550aeec8b2312ecee43925fbbc0dad52d5b643f7c9d0ea035688dfc3a"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/CARRY_C1_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/CARRY_C1_r0.json",
+   "sha256": "10801188b5b8b16489853b2ed439c06fdb2c3113bd076bb872d9b3b3c29f257e"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/CARRY_C2_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/CARRY_C2_r0.json",
+   "sha256": "8b5d8778512a04dbe977f5da8c2ea08a3853721d646b1a5d5a770093822c658f"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/CARRY_C3_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/CARRY_C3_r0.json",
+   "sha256": "2a303a826f7aef54462d4fd2ea44f57cca791a0974daec6b65fc4185480bf4e4"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/CARRY_C4_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/CARRY_C4_r0.json",
+   "sha256": "2d3458e11bffde54e18edb61a96b75ef1c0100e2607adc978072d4f5ff849a2d"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/CARRY_D_BLIND_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/CARRY_D_BLIND_r0.json",
+   "sha256": "68b8b65c6b2254fa228a275f72f3c8bf9299937ecd03a2ea8f55ff4fd20c9e91"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/CARRY_E1_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/CARRY_E1_r0.json",
+   "sha256": "84210b916349495eaa67e6061847d4692575e5d5e9fdbeaf49dd35db5dc892f8"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/CARRY_E2_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/CARRY_E2_r0.json",
+   "sha256": "dfd396cda1aabb49b4a514b425217e122b8ebb5560ae1ea73c059c88a7e83007"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/CARRY_E3_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/CARRY_E3_r0.json",
+   "sha256": "d97fdd77c68ca4584441f3587bb467751a851c3762d454f051d2c0a69d0bd6ea"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/CARRY_E_CTRL_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/CARRY_E_CTRL_r0.json",
+   "sha256": "f7aadec5b2024123aab6bc8c569a77c1550f5e0b96d3e59130e968b899a01955"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/CARRY_RANDOM_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/CARRY_RANDOM_r0.json",
+   "sha256": "1d2427b49299ba4518f34c46040d3a073770b3e91e88c058304803696c6472b2"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/HARD_BEST_OF_N_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/HARD_BEST_OF_N_r0.json",
+   "sha256": "c1938b356facbf95c0d812b750cbe19a5d047360c8a42b4781afec29ebe4343a"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/HARD_C1_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/HARD_C1_r0.json",
+   "sha256": "21cb263b068ac4bb6aa7e04a19bba2449472ca9750256e9547a32127d7bd2f5c"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/HARD_C2_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/HARD_C2_r0.json",
+   "sha256": "cb3fd1875e6e7688e9db0ce54901ad5969db559e813a7991a1443d7dbd4f5fed"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/HARD_C3_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/HARD_C3_r0.json",
+   "sha256": "654a27172581dfdfc3f9ec71b0d2b21bdd23e551a8d0c2f507b1d6278ff5cadd"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/HARD_C4_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/HARD_C4_r0.json",
+   "sha256": "00e59c4808d24baed7cfa973afa8974e077bcc74cbf709e529b75aa46b805c60"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/HARD_D_BLIND_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/HARD_D_BLIND_r0.json",
+   "sha256": "fe39a3ad5c479a305fc229076f19e59108ed4b849b695a8be53c7a1ae1f3d3b7"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/HARD_E1_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/HARD_E1_r0.json",
+   "sha256": "d384b3444d9563943c3b687f282c0413cdb5f34e41444707a555b5160dd807af"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/HARD_E2_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/HARD_E2_r0.json",
+   "sha256": "d694c6d028b42fcf9dff50c6ebfe88cbfcd6c8735895de2a5ee93304a6fe6198"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/HARD_E3_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/HARD_E3_r0.json",
+   "sha256": "4e2f03b51c8dc8136add68b1ed099fd91b8b0c3437234cb05aae3e1c88ca7da3"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/HARD_E_CTRL_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/HARD_E_CTRL_r0.json",
+   "sha256": "c714afd1ac7891012c456ed9e3e6238541dd33c34ace37212af3718fb95a3f06"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/search/HARD_RANDOM_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/search/HARD_RANDOM_r0.json",
+   "sha256": "cb42d223f400376e112485c472151f716f6fa9159bc4262756e86a780b982ac8"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/tests.guard.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/tests.guard.json",
+   "sha256": "055322b5e47973dbdc0ef85d856ab1d6d7768157851257705d2267ac0df50417"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-2/tests.guard.json.final": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-2/tests.guard.json.final",
+   "sha256": "41041eac11c398c31ee4004c1d6e5c5e8789d474e0fa03bb3223e0cf095ede36"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-3/c4.log": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-3/c4.log",
+   "sha256": "a367ce81b1084a2b6936a73a88fbe8da22b9a9cfb2010dc73e429d036e8ddaed"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-3/search.guard.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-3/search.guard.json",
+   "sha256": "a0e3c9060d6cad750d361a7dfc66d562e460d57e71ad35ee44e73e84903d8052"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-3/search.guard.json.final": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-3/search.guard.json.final",
+   "sha256": "5f4b0aa37ca4ed651c6ae077c243b9a1458b12cff8d41e2676f8edab371a10a9"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-3/search/CARRY_C4_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-3/search/CARRY_C4_r0.json",
+   "sha256": "efa2f5b50c3f6256146e6f669a3e029763031a9c1e3639c44e63b72727675d13"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-3/search/HARD_C4_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-3/search/HARD_C4_r0.json",
+   "sha256": "65440e20f3d20ae4ca43957dc2af8b17354b83b79536bec2f299bc774fd16e01"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-3/tests.guard.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-3/tests.guard.json",
+   "sha256": "dbdaa3331a7d3d947cdbdf3cb785c9d1d141ef9b0cd8c0a4d9982dbb32b682cc"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-3/tests.guard.json.final": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-3/tests.guard.json.final",
+   "sha256": "6c3cbc90d082ba08adbdbd1fe64568a23b933d7cf7b868ef8a201567caf54210"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-4/search.guard.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-4/search.guard.json",
+   "sha256": "85b7fa319d976d765ba45d17578f360b6e32762ec73c3142cb49fc88ab7b059e"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-4/search.guard.json.final": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-4/search.guard.json.final",
+   "sha256": "d710d09248b2296b91e4014bed00465d65fb63d067802b5bddfd036ce41a2eb1"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-4/search/CARRY_C4_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-4/search/CARRY_C4_r0.json",
+   "sha256": "be353cd390d10c4bc3c5e3bd1716cfa0ebd99032a90d82d0761e30108eca40e3"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-4/search/HARD_C4_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-4/search/HARD_C4_r0.json",
+   "sha256": "13f125de26f5ee56ef11ddbffef5e6fad585f650716ac6196f86f5b03ed33590"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-4/tests.guard.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-4/tests.guard.json",
+   "sha256": "3bc05512c37e435f0b383ca29433fb33f0991f7c1746651a8fb8a193fb1d1b3c"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-4/tests.guard.json.final": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-4/tests.guard.json.final",
+   "sha256": "d5104540f605c8aff2f65aa3003969166e91d4f8304451c414fbee6de522b4a9"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-5/search.guard.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-5/search.guard.json",
+   "sha256": "a23119f28bfb22b8c12b19856dcdd9a778ffc3f160c22775053225d4ed9ea5df"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-5/search.guard.json.final": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-5/search.guard.json.final",
+   "sha256": "e4ad61d8b3bf6319172522566f0bf99bd399bfaf353e168850413ba196176659"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-5/search/CARRY_C4_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-5/search/CARRY_C4_r0.json",
+   "sha256": "b30d7a6db33921d9dfa9b3df91fe681b4e5591a680126baa0674c3b83c6276d8"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-5/search/HARD_C4_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-5/search/HARD_C4_r0.json",
+   "sha256": "2b6c107dfab466420facdd8ea285830b052946e143c53474b82e220c7ac3acae"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-5/tests.guard.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-5/tests.guard.json",
+   "sha256": "3eeb5b9026b6faf410d0d2a2e526b2cd1ddde55885b2cf2faa841da5be657efc"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-IMPL/rehearsal-5/tests.guard.json.final": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-IMPL/rehearsal-5/tests.guard.json.final",
+   "sha256": "ac16fd4985b8862b8228cf86ddfb11828cbd7ebf0c9762832f0d50927250fb41"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/adequacy.guard.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/adequacy.guard.json",
+   "sha256": "7f5b8336b7cd4f049eede7dede90f683f299362086e0596edf8fb651835b47fc"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/adequacy.guard.json.final": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/adequacy.guard.json.final",
+   "sha256": "57939e6ec7d64d6f48b70f2b242ea8638814076352a54f525ad549fcaf6221c0"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/adequacy.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/adequacy.json",
+   "sha256": "b83be51c6884f2897e76aafde0370337dec33bed7b52904db1eb7292cd5aa3e3"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/analysis-declared.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/analysis-declared.json",
+   "sha256": "0030abc6a3c0cb59e44c0cd824463708864da2faa9bb14e823646e7f95407b27"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/analysis.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/analysis.json",
+   "sha256": "0d1abbe2ddf67017acb6ed0dc7e104ad459b111662e1d0835623b8cd6c5bfb32"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/confirm.guard.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/confirm.guard.json",
+   "sha256": "7580a464bd3cc40bc5cfc4270ed2fb99af42420ba9b1ca3548bfdfec107fbb09"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/confirm.guard.json.final": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/confirm.guard.json.final",
+   "sha256": "e00c449794daf226a6dc170d7681b015e3c2d70eaa21174dfc6d7141c3ab1e15"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/confirm.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/confirm.json",
+   "sha256": "c56886b4a586875d376badfdfbe4c399af48ea58303cbd048514d177adc62796"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/run.log": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/run.log",
+   "sha256": "ba52ddd531fdc21f6610562e336c578d035a7b9d5c77f6e18f6ff351e027678f"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search.guard.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search.guard.json",
+   "sha256": "0377f9637fb2728f79a512c20ea98fde2824f5306440528b098d62588e307ca7"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search.guard.json.final": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search.guard.json.final",
+   "sha256": "f1edd54523f2593fda933ec8987fca5bcbc2fccbcdf476cbe65a540e0cf467c5"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/CARRY_C2_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/CARRY_C2_r0.json",
+   "sha256": "0d66de3838ba7706ba5b3c622975de7905f83d7eec9387d1ea1029d0eaf4a8ff"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/CARRY_C2_r1.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/CARRY_C2_r1.json",
+   "sha256": "f194fa062ecdcc88f911aa6ad52d1726f8ca084e4929b7e51d39b7029ce94242"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/CARRY_C2_r2.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/CARRY_C2_r2.json",
+   "sha256": "087ffb88ab6ea1206183ad9a44fe2dd4d3b33242141830e69e788d92fb1acdd2"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/CARRY_C4_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/CARRY_C4_r0.json",
+   "sha256": "63a9c703fbf8756961d5e9b36d4e150e95b2c6c72409e5eaebc967960451a58e"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/CARRY_C4_r1.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/CARRY_C4_r1.json",
+   "sha256": "39fb1e1cf875dc3ddd66c67e7e5677c49c5b01296890248c6bcf5ea08a761b9c"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/CARRY_C4_r2.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/CARRY_C4_r2.json",
+   "sha256": "0a807e816e58eb0b67969bda44b6ac206638f05fab4a8068d14048c25661af31"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/CARRY_D_BLIND_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/CARRY_D_BLIND_r0.json",
+   "sha256": "e84caf24fd3a2fa8e8c11fbb48450a8623ed0fa785ce3e28992c02930e9231da"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/CARRY_D_BLIND_r1.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/CARRY_D_BLIND_r1.json",
+   "sha256": "bdb6ef57c3c1a1bcd2924c6479369de3ac961da50339479a89ec5a18e3da828b"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/CARRY_D_BLIND_r2.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/CARRY_D_BLIND_r2.json",
+   "sha256": "8c42070da8b31773914d4e22fa199dee19c795bd0fee279d444b5a579ba29a64"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/CARRY_E1_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/CARRY_E1_r0.json",
+   "sha256": "388a689ea29697a4ccab7c136128820be7bdcdd255714e83134a8c94d947a995"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/CARRY_E1_r1.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/CARRY_E1_r1.json",
+   "sha256": "4d36cee2c2116fbf389d37df47f13aad8250e4087fb131cefe4fe727951e80eb"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/CARRY_E1_r2.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/CARRY_E1_r2.json",
+   "sha256": "66f95fe5783330c614f3b0ee8c0b99ca8f5b96feeb5695a83b4f69ee9ba19d94"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/CARRY_E2_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/CARRY_E2_r0.json",
+   "sha256": "2f17e8dfb1ef34f93a48e43547e17a6357c3a28842e496a62d5c50e91fb645d8"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/CARRY_E2_r1.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/CARRY_E2_r1.json",
+   "sha256": "eb9f609f7db4195e97577f260a3f77389a80488b6ff4d6824a4959cb43a2d0e9"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/CARRY_E2_r2.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/CARRY_E2_r2.json",
+   "sha256": "c0d1e65371067c248334ef859352d9e54b5b604ed0f3b2a8060629fec80a5b6a"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/CARRY_E3_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/CARRY_E3_r0.json",
+   "sha256": "5d0fe9339969c902c1b2a6a02ff2d890051eb7859693835f0f034ab70d89c0ea"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/CARRY_E3_r1.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/CARRY_E3_r1.json",
+   "sha256": "f9c0b15ee8c8785003d221f7574caf04ba61263d13588de8f6c2fd41b0da88f2"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/CARRY_E3_r2.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/CARRY_E3_r2.json",
+   "sha256": "4a71010e99f2aef8c2dd3761d5da1629634d05a8b5334bd4fb13c2d4d915e389"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/HARD_C2_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/HARD_C2_r0.json",
+   "sha256": "8f9093f41560cc8d9dfa0253059c9e0d9f5c6b8e08af15ca61415ff6c72abe08"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/HARD_C2_r1.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/HARD_C2_r1.json",
+   "sha256": "dd42905b3873a89f5555547326d18221730e8d27f42697bd8dedd024f2a6eb38"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/HARD_C2_r2.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/HARD_C2_r2.json",
+   "sha256": "760e6a4bdf53a6b89f466a1a336ca411586673e8845fb3b4dc83ad5c77a114f5"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/HARD_C4_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/HARD_C4_r0.json",
+   "sha256": "a24789ede51fd83b7b18cf3879d985fbe0b2fad56f3616d536c58fe79ef9bd03"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/HARD_C4_r1.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/HARD_C4_r1.json",
+   "sha256": "9343d89f532690169ff8d862957117d50eabeae6401aff4ee2c64c1f5d89b0c8"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/HARD_C4_r2.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/HARD_C4_r2.json",
+   "sha256": "6dc36b5d570dbf81e30887e6e036e13e94160a16eadc1b5577fa1e64472a5ebf"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/HARD_D_BLIND_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/HARD_D_BLIND_r0.json",
+   "sha256": "2e26230eb115ce2c1ade059682eb68f0dccb86dda4abcda8acc77c0d3da53f47"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/HARD_D_BLIND_r1.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/HARD_D_BLIND_r1.json",
+   "sha256": "79102a60d0bf8846c4abdf045ff66fbcfcaea08b222d252d0281591d3d945a0f"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/HARD_D_BLIND_r2.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/HARD_D_BLIND_r2.json",
+   "sha256": "20e6377792171bf46eb8f7e349d35124ecc317845789e3371cf0c638dce2b2bb"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/HARD_E1_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/HARD_E1_r0.json",
+   "sha256": "bafad25aaf8b2e847eec9319d24a8d66749b833fde0033247962ea23f86ae163"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/HARD_E1_r1.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/HARD_E1_r1.json",
+   "sha256": "b3831636aacbe24fa0aac02d82a1c06e176a1a67e8f89dd3c85c0135e4addd9d"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/HARD_E1_r2.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/HARD_E1_r2.json",
+   "sha256": "0516de120f1131919240cd51a8eb5ef94659e6b9478d70c429e7d9655f1ff913"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/HARD_E2_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/HARD_E2_r0.json",
+   "sha256": "dc83462626171e4909206276b0416ff2ba3127079780717c1c7252de1c1dc4a5"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/HARD_E2_r1.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/HARD_E2_r1.json",
+   "sha256": "a3c7070ec129c2dbd7ef617e3ddc2383469b64855c1f262dcdebbdb7593bf20d"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/HARD_E2_r2.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/HARD_E2_r2.json",
+   "sha256": "2a725083cff5dff1b04cf764d85b91963dc01cf7d0d2a482b9764923c1bd8bf9"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/HARD_E3_r0.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/HARD_E3_r0.json",
+   "sha256": "49e08a46a8e9a73921740efefc45388d187ca0409d21c327c6c18a0a763da3a7"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/HARD_E3_r1.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/HARD_E3_r1.json",
+   "sha256": "2cf751abdc9b3d89d4252cd77f8d40b6f9a953146410d3e01f1da430046dca41"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/search/HARD_E3_r2.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/search/HARD_E3_r2.json",
+   "sha256": "381d13f2350f60b37fabfb9c5e78b5d7f91b33c0b3bce3477e8b28c4cdc12721"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/tests.guard.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/tests.guard.json",
+   "sha256": "1a08b188f5a05a15e9465a495c1fe3bc6170e7f663b250e5ceb149caa831abc4"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/tests.guard.json.final": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/tests.guard.json.final",
+   "sha256": "fa52ad11dc05c08e2480e97bb46df637361ccb81ab53829b0fb08cbec41a63cb"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/use.guard.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/use.guard.json",
+   "sha256": "c276152d188a563b3c669aaf2579b90fbe10193ed4c36c589e8dd2231c585370"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/use.guard.json.final": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/use.guard.json.final",
+   "sha256": "c33a9b35cda6a556f1b5e7c086fd42fb97e3befe8c30d65de3d7a2646da0c980"
+  },
+  "experiments/E13_economic_perception_exploratory/data/ACRA-2-PREREG/pilot-1/use.json": {
+   "cls": "EXPLORATORY_RAW_DATA",
+   "immutable": true,
+   "origin": "execution-host-copy:ACRA-2-PREREG/pilot-1/use.json",
+   "sha256": "2217e8b47137ff2547cbc9e0d1bc7f06a1de457b7ec18daff2e3690f7afc4355"
+  },
+  "experiments/E13_economic_perception_exploratory/design/CLOSURE-AND-FEASIBILITY.md": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "cd5e3d7",
+   "origin": "git:cd5e3d7:research/design/ACRA-2/CLOSURE-AND-FEASIBILITY.md",
+   "sha256": "786cdbb7915c69a70a67705094ac30dc36632de58c8549fc92bb870a77bb0a87"
+  },
+  "experiments/E13_economic_perception_exploratory/design/DESIGN.md": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "cc64901",
+   "origin": "git:cd5e3d7:research/design/ACRA-2/DESIGN.md",
+   "sha256": "a5dc9901161dfdf5605c758c0455e0ebd9f66ebe61507aeb13ee9c43dbcad4f6"
+  },
+  "experiments/E13_economic_perception_exploratory/design/IMPLEMENTATION.md": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "2d347b8",
+   "origin": "git:cd5e3d7:research/design/ACRA-2/IMPLEMENTATION.md",
+   "sha256": "71c0b19a44037ce7c31d9e282864743c41afb86284ff2fd4b7e8be2f9ba8bd45"
+  },
+  "experiments/E13_economic_perception_exploratory/design/PILOT-DECLARATION.md": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "358bf15",
+   "origin": "git:cd5e3d7:research/design/ACRA-2/PILOT-DECLARATION.md",
+   "sha256": "d989fe36fec4fb4ac2e0cb326c52977189d0eeaed359c44272670fe39c1eab81"
+  },
+  "experiments/E13_economic_perception_exploratory/design/PILOT-RESULTS.md": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "9f70786",
+   "origin": "git:cd5e3d7:research/design/ACRA-2/PILOT-RESULTS.md",
+   "sha256": "91b7570d6cc757e46a04106ebb76b5ea2ee6e4eece64d3d72b606152ba7d4ad4"
+  },
+  "experiments/E13_economic_perception_exploratory/design/QA-GPT-D1.md": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "cc64901",
+   "origin": "git:cd5e3d7:research/design/ACRA-2/QA-GPT-D1.md",
+   "sha256": "2d5e88f1f36e954c952bb5e10a4e4acc6d6a6048f3c02c7cfee7480cfb9a6680"
+  },
+  "experiments/E13_economic_perception_exploratory/design/QA-GPT-D2.md": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "ee1529c",
+   "origin": "git:cd5e3d7:research/design/ACRA-2/QA-GPT-D2.md",
+   "sha256": "9bf80509d4b3f5c6a450af160e75021eb17a5cbb507b04c2045f671e85b07ed8"
+  },
+  "experiments/E13_economic_perception_exploratory/design/QA-GPT-D3.md": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "8a4d8ce",
+   "origin": "git:cd5e3d7:research/design/ACRA-2/QA-GPT-D3.md",
+   "sha256": "2bea277221dd9c3c5a43219b87eb3f057dc44eef670ba886b5e8fa6f4bd57338"
+  },
+  "experiments/E13_economic_perception_exploratory/design/RESPONSE-D1.md": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "cc64901",
+   "origin": "git:cd5e3d7:research/design/ACRA-2/RESPONSE-D1.md",
+   "sha256": "2a2dc3dee0a5d7c8321d278c484d43b64d7108f75e0dd3bab7e9832b296e4f00"
+  },
+  "experiments/E13_economic_perception_exploratory/design/RESPONSE-D2.md": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "ee1529c",
+   "origin": "git:cd5e3d7:research/design/ACRA-2/RESPONSE-D2.md",
+   "sha256": "a0118924562fb6cf09bda3226832b2e92551f213b7667cab55138716d15ff171"
+  },
+  "experiments/E13_economic_perception_exploratory/design/RESPONSE-D3.md": {
+   "cls": "EXPLORATORY_RECORD",
+   "immutable": true,
+   "last_commit": "8a4d8ce",
+   "origin": "git:cd5e3d7:research/design/ACRA-2/RESPONSE-D3.md",
+   "sha256": "f173a8c7cc8b982ca29744efb43852f00e49b5f4cda6f4f77c3f05105b8b387c"
+  },
+  "releases/r10/archival-reproduction/archival_report.json": {
+   "cls": "RELEASE_EVIDENCE",
+   "immutable": true,
+   "origin": "archival run real-1 (30 Nov 2026)",
+   "sha256": "72b8a8ef8d48259d78d2b28b5f064a70c32c2d3a8a5cf4f497002921ea823584"
+  },
+  "releases/r10/archival-reproduction/run-integrity.json": {
+   "cls": "RELEASE_EVIDENCE",
+   "immutable": true,
+   "origin": "archival run real-1 (30 Nov 2026)",
+   "sha256": "db2cbee6d559931c74146ffb03d97fab5ab2219442363790e1ffbb2dcd79a4cb"
+  },
+  "reproduce.sh": {
+   "cls": "RELEASE_TOOL",
+   "immutable": false,
+   "origin": "r10 release build",
+   "sha256": "dd5159327559acaea8a94dcd83782e66ec3b8c2b8dc729a614e8e79e38db8458"
+  },
+  "tests/test_claims_consistent.py": {
+   "cls": "RELEASE_TOOL",
+   "immutable": false,
+   "origin": "r10 release build",
+   "sha256": "68cbbc9349058876294c40c2fad756fb028216bb4d79aa509cc88678f6d44552"
+  },
+  "tests/test_e12_am0054_cb1.py": {
+   "adapter": "evidence of the adapter: PROVENANCE.md (r10)",
+   "cls": "ADAPTED_PATH_ONLY",
+   "immutable": false,
+   "origin": "git:9e53d5d:tests/test_auto_am_0054_cb1.py",
+   "original_sha256": "e9cad0ee248915d38aa1656fbaa478dad52cd896ebda543b4306c4484426dc09",
+   "sha256": "7696339d5858bb11cc5601fd7a17f456b037decf9f5c470f74c52e4d925ca584"
+  },
+  "tests/test_e12_archival_tool.py": {
+   "cls": "RELEASE_TOOL",
+   "immutable": false,
+   "origin": "r10 release build",
+   "sha256": "5c22b19387bece61ec0a3b199aff1ad8c2ad4dd51f90e644aa90716814542374"
+  },
+  "tools/check_stdlib_only.py": {
+   "cls": "RELEASE_TOOL",
+   "immutable": false,
+   "origin": "r10 release build",
+   "sha256": "7fdb9637dfd751f1025be9c544d1ed4f3168b95808fdcb38f64482b45f794da0"
+  },
+  "tools/claim_check.py": {
+   "cls": "RELEASE_TOOL",
+   "immutable": false,
+   "origin": "r10 release build",
+   "sha256": "7452bab6bf95799235e38db3c7a56f99d9356e435e61e7470fa08e30210f984b"
+  },
+  "tools/e12_archival_reproduction.py": {
+   "cls": "RELEASE_TOOL",
+   "immutable": false,
+   "origin": "r10 release build",
+   "sha256": "85b7fd9a4e0da6b304cb5dd0e6258ac7ab194caaca5322bbb72fb865fa457653"
+  }
+ },
+ "release": "r10"
+}

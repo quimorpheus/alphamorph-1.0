@@ -1,0 +1,1337 @@
+{
+ "P1_env": {
+  "CARRY/RECALL": {
+   "abstain": 0,
+   "always_enter": 8000000,
+   "gates": {
+    "abstain_zero": true,
+    "oracle_ge_ref": true,
+    "ref_positive": true,
+    "trivial_low": true
+   },
+   "oracle": 61600000,
+   "random": 3600000,
+   "reference": 59500000
+  },
+  "CARRY/SPECIALIST": {
+   "abstain": 0,
+   "always_enter": -11000000,
+   "gates": {
+    "abstain_zero": true,
+    "oracle_ge_ref": true,
+    "ref_positive": true,
+    "trivial_low": true
+   },
+   "oracle": 52100000,
+   "random": -4200000,
+   "reference": 32300000
+  },
+  "CARRY/TRIAGE": {
+   "abstain": 0,
+   "always_enter": -7000000,
+   "gates": {
+    "abstain_zero": true,
+    "oracle_ge_ref": true,
+    "ref_positive": true,
+    "trivial_low": true
+   },
+   "oracle": 54100000,
+   "random": -3400000,
+   "reference": 40500000
+  },
+  "HARD/RECALL": {
+   "abstain": 0,
+   "always_enter": -9600000,
+   "gates": {
+    "abstain_zero": true,
+    "oracle_ge_ref": true,
+    "ref_positive": true,
+    "trivial_low": true
+   },
+   "oracle": 52800000,
+   "random": -6400000,
+   "reference": 49600000
+  },
+  "HARD/SPECIALIST": {
+   "abstain": 0,
+   "always_enter": -16200000,
+   "gates": {
+    "abstain_zero": true,
+    "oracle_ge_ref": true,
+    "ref_positive": true,
+    "trivial_low": true
+   },
+   "oracle": 49500000,
+   "random": -7400000,
+   "reference": 30800000
+  },
+  "HARD/TRIAGE": {
+   "abstain": 0,
+   "always_enter": -17800000,
+   "gates": {
+    "abstain_zero": true,
+    "oracle_ge_ref": true,
+    "ref_positive": true,
+    "trivial_low": true
+   },
+   "oracle": 48700000,
+   "random": -6200000,
+   "reference": 37200000
+  }
+ },
+ "P2_null": {
+  "CARRY/A_FIXED_ALL": {
+   "mean_R_ci95": [
+    -266666.7,
+    -813284.6,
+    279951.2
+   ],
+   "ok_ub_le_0_or_lb_le_0": true
+  },
+  "CARRY/B_CHEAP_ONLY": {
+   "mean_R_ci95": [
+    -883333.3,
+    -1334322.7,
+    -432344.0
+   ],
+   "ok_ub_le_0_or_lb_le_0": true
+  },
+  "CARRY/B_HAND": {
+   "mean_R_ci95": [
+    -700000.0,
+    -1300924.6,
+    -99075.4
+   ],
+   "ok_ub_le_0_or_lb_le_0": true
+  },
+  "CARRY/C1_DEF": {
+   "mean_R_ci95": [
+    -433333.3,
+    -1141228.4,
+    274561.7
+   ],
+   "ok_ub_le_0_or_lb_le_0": true
+  },
+  "CARRY/C2_DEF": {
+   "mean_R_ci95": [
+    -666666.7,
+    -1030427.3,
+    -302906.1
+   ],
+   "ok_ub_le_0_or_lb_le_0": true
+  },
+  "CARRY/C3_DEF": {
+   "mean_R_ci95": [
+    -283333.3,
+    -620607.8,
+    53941.1
+   ],
+   "ok_ub_le_0_or_lb_le_0": true
+  },
+  "CARRY/C4_DEF": {
+   "mean_R_ci95": [
+    -450000.0,
+    -1017498.1,
+    117498.1
+   ],
+   "ok_ub_le_0_or_lb_le_0": true
+  },
+  "CARRY/E_CTRL_DEF": {
+   "mean_R_ci95": [
+    -783333.3,
+    -1361265.7,
+    -205401.0
+   ],
+   "ok_ub_le_0_or_lb_le_0": true
+  },
+  "CARRY/ROOT": {
+   "mean_R_ci95": [
+    -766666.7,
+    -1232324.2,
+    -301009.1
+   ],
+   "ok_ub_le_0_or_lb_le_0": true
+  },
+  "HARD/A_FIXED_ALL": {
+   "mean_R_ci95": [
+    -2500.0,
+    -77262.3,
+    72262.3
+   ],
+   "ok_ub_le_0_or_lb_le_0": true
+  },
+  "HARD/B_CHEAP_ONLY": {
+   "mean_R_ci95": [
+    -55000.0,
+    -165507.3,
+    55507.3
+   ],
+   "ok_ub_le_0_or_lb_le_0": true
+  },
+  "HARD/B_HAND": {
+   "mean_R_ci95": [
+    -25000.0,
+    -95091.5,
+    45091.5
+   ],
+   "ok_ub_le_0_or_lb_le_0": true
+  },
+  "HARD/C1_DEF": {
+   "mean_R_ci95": [
+    17500.0,
+    -52287.8,
+    87287.8
+   ],
+   "ok_ub_le_0_or_lb_le_0": true
+  },
+  "HARD/C2_DEF": {
+   "mean_R_ci95": [
+    -127500.0,
+    -218188.2,
+    -36811.8
+   ],
+   "ok_ub_le_0_or_lb_le_0": true
+  },
+  "HARD/C3_DEF": {
+   "mean_R_ci95": [
+    -67500.0,
+    -146084.3,
+    11084.3
+   ],
+   "ok_ub_le_0_or_lb_le_0": true
+  },
+  "HARD/C4_DEF": {
+   "mean_R_ci95": [
+    -12500.0,
+    -123282.7,
+    98282.7
+   ],
+   "ok_ub_le_0_or_lb_le_0": true
+  },
+  "HARD/D0_LEGACY": {
+   "mean_R_ci95": [
+    -20000.0,
+    -64496.1,
+    24496.1
+   ],
+   "ok_ub_le_0_or_lb_le_0": true
+  },
+  "HARD/E_CTRL_DEF": {
+   "mean_R_ci95": [
+    -30000.0,
+    -97020.3,
+    37020.3
+   ],
+   "ok_ub_le_0_or_lb_le_0": true
+  },
+  "HARD/ROOT": {
+   "mean_R_ci95": [
+    15000.0,
+    -39609.2,
+    69609.2
+   ],
+   "ok_ub_le_0_or_lb_le_0": true
+  }
+ },
+ "P3_root": {
+  "distinguishability": {
+   "av_awareness": {
+    "max_readout_diff": 60000,
+    "pass": true
+   },
+   "av_risk": {
+    "max_readout_diff": 60000,
+    "pass": true
+   },
+   "av_timing": {
+    "max_readout_diff": 60000,
+    "pass": true
+   },
+   "blk": {
+    "max_readout_diff": 3000,
+    "pass": true
+   },
+   "bp": {
+    "max_readout_diff": 123000,
+    "pass": true
+   },
+   "px_awareness": {
+    "max_readout_diff": 25625,
+    "pass": true
+   },
+   "px_mem": {
+    "max_readout_diff": 25000,
+    "pass": true
+   },
+   "px_risk": {
+    "max_readout_diff": 25625,
+    "pass": true
+   },
+   "px_timing": {
+    "max_readout_diff": 25625,
+    "pass": true
+   },
+   "tl": {
+    "max_readout_diff": 2000,
+    "pass": true
+   }
+  },
+  "distinguishability_pass": true,
+  "min_diff": 1000,
+  "non_saturation_pass": true,
+  "saturation": {
+   "high": {
+    "amygdala_input": 0,
+    "cerebellum_after_engine_gain_max": 490000,
+    "cerebellum_input": 250000,
+    "dopamine_input": 250000
+   },
+   "low": {
+    "amygdala_input": 0,
+    "cerebellum_after_engine_gain_max": 240000,
+    "cerebellum_input": 0,
+    "dopamine_input": 0
+   }
+  }
+ },
+ "P4_ctrl_sensitivity": {
+  "ctrl1/A_FIXED_ALL": 0.1512,
+  "ctrl1/B_CHEAP_ONLY": 0.3591,
+  "ctrl1/B_HAND": 0.141,
+  "ctrl1/C1_DEF": 0.2246,
+  "ctrl1/C2_DEF": 0.3495,
+  "ctrl1/C3_DEF": 0.2939,
+  "ctrl1/C4_DEF": 0.3879,
+  "ctrl1/E_CTRL_DEF": 0.1541,
+  "ctrl1/ROOT": 0.1244,
+  "ctrl2/A_FIXED_ALL": 0.1447,
+  "ctrl2/B_CHEAP_ONLY": 0.3497,
+  "ctrl2/B_HAND": 0.1327,
+  "ctrl2/C1_DEF": 0.2082,
+  "ctrl2/C2_DEF": 0.3392,
+  "ctrl2/C3_DEF": 0.2968,
+  "ctrl2/C4_DEF": 0.383,
+  "ctrl2/E_CTRL_DEF": 0.1487,
+  "ctrl2/ROOT": 0.1176,
+  "ctrl4/A_FIXED_ALL": 0.1443,
+  "ctrl4/B_CHEAP_ONLY": 0.318,
+  "ctrl4/B_HAND": 0.1219,
+  "ctrl4/C1_DEF": 0.2046,
+  "ctrl4/C2_DEF": 0.2929,
+  "ctrl4/C3_DEF": 0.3002,
+  "ctrl4/C4_DEF": 0.3397,
+  "ctrl4/E_CTRL_DEF": 0.137,
+  "ctrl4/ROOT": 0.1153
+ },
+ "P5_headroom": {
+  "CARRY/A_FIXED_ALL": {
+   "cpu_s": 1.34,
+   "norm": {
+    "RECALL": 0.1314,
+    "SPECIALIST": 0.2237,
+    "TRIAGE": 0.1675,
+    "primary": 0.1742
+   },
+   "per_scen": {
+    "RECALL": {
+     "abstain": 261.12,
+     "ctrl_cu": 918.0,
+     "cu_per_success": 346.73,
+     "enter": 26.88,
+     "fail_cu": 0.0,
+     "mean_R": 1787500.0,
+     "mem_cu": 0.0,
+     "missed_good": 118.62,
+     "refused": 231.0,
+     "spent": 7758.0,
+     "success": 22.38,
+     "wrong": 4.5
+    },
+    "SPECIALIST": {
+     "abstain": 260.62,
+     "ctrl_cu": 918.0,
+     "cu_per_success": 339.15,
+     "enter": 27.38,
+     "fail_cu": 0.0,
+     "mean_R": 1837500.0,
+     "mem_cu": 0.0,
+     "missed_good": 110.75,
+     "refused": 231.0,
+     "spent": 7758.0,
+     "success": 22.88,
+     "wrong": 4.5
+    },
+    "TRIAGE": {
+     "abstain": 260.5,
+     "ctrl_cu": 918.0,
+     "cu_per_success": 356.69,
+     "enter": 27.5,
+     "fail_cu": 0.0,
+     "mean_R": 1600000.0,
+     "mem_cu": 0.0,
+     "missed_good": 105.62,
+     "refused": 231.0,
+     "spent": 7758.0,
+     "success": 21.75,
+     "wrong": 5.75
+    }
+   }
+  },
+  "CARRY/B_CHEAP_ONLY": {
+   "cpu_s": 0.25,
+   "norm": {
+    "RECALL": 0.1884,
+    "SPECIALIST": 0.8052,
+    "TRIAGE": 0.2539,
+    "primary": 0.4158
+   },
+   "per_scen": {
+    "RECALL": {
+     "abstain": 200.12,
+     "ctrl_cu": 1230.0,
+     "cu_per_success": 136.99,
+     "enter": 87.88,
+     "fail_cu": 0.0,
+     "mean_R": 2562500.0,
+     "mem_cu": 0.0,
+     "missed_good": 84.25,
+     "refused": 125.0,
+     "spent": 7774.0,
+     "success": 56.75,
+     "wrong": 31.12
+    },
+    "SPECIALIST": {
+     "abstain": 212.62,
+     "ctrl_cu": 1230.0,
+     "cu_per_success": 109.88,
+     "enter": 75.38,
+     "fail_cu": 0.0,
+     "mean_R": 6612500.0,
+     "mem_cu": 0.0,
+     "missed_good": 62.88,
+     "refused": 125.0,
+     "spent": 7774.0,
+     "success": 70.75,
+     "wrong": 4.62
+    },
+    "TRIAGE": {
+     "abstain": 201.0,
+     "ctrl_cu": 1230.0,
+     "cu_per_success": 139.76,
+     "enter": 87.0,
+     "fail_cu": 0.0,
+     "mean_R": 2425000.0,
+     "mem_cu": 0.0,
+     "missed_good": 71.75,
+     "refused": 125.0,
+     "spent": 7774.0,
+     "success": 55.62,
+     "wrong": 31.38
+    }
+   }
+  },
+  "CARRY/B_HAND": {
+   "cpu_s": 2.74,
+   "norm": {
+    "RECALL": 0.0772,
+    "SPECIALIST": 0.2131,
+    "TRIAGE": 0.1361,
+    "primary": 0.1421
+   },
+   "per_scen": {
+    "RECALL": {
+     "abstain": 270.0,
+     "ctrl_cu": 1267.5,
+     "cu_per_success": 545.54,
+     "enter": 18.0,
+     "fail_cu": 0.0,
+     "mean_R": 1050000.0,
+     "mem_cu": 944.38,
+     "missed_good": 126.75,
+     "refused": 99.12,
+     "spent": 7773.88,
+     "success": 14.25,
+     "wrong": 3.75
+    },
+    "SPECIALIST": {
+     "abstain": 267.0,
+     "ctrl_cu": 1356.0,
+     "cu_per_success": 403.78,
+     "enter": 21.0,
+     "fail_cu": 0.0,
+     "mean_R": 1750000.0,
+     "mem_cu": 1178.75,
+     "missed_good": 114.38,
+     "refused": 52.25,
+     "spent": 7772.75,
+     "success": 19.25,
+     "wrong": 1.75
+    },
+    "TRIAGE": {
+     "abstain": 272.75,
+     "ctrl_cu": 1282.0,
+     "cu_per_success": 550.41,
+     "enter": 15.25,
+     "fail_cu": 0.0,
+     "mean_R": 1300000.0,
+     "mem_cu": 982.5,
+     "missed_good": 113.25,
+     "refused": 91.5,
+     "spent": 7774.5,
+     "success": 14.12,
+     "wrong": 1.12
+    }
+   }
+  },
+  "CARRY/C1_DEF": {
+   "cpu_s": 0.24,
+   "norm": {
+    "RECALL": 0.1388,
+    "SPECIALIST": 0.3333,
+    "TRIAGE": 0.1859,
+    "primary": 0.2193
+   },
+   "per_scen": {
+    "RECALL": {
+     "abstain": 254.38,
+     "ctrl_cu": 960.5,
+     "cu_per_success": 295.68,
+     "enter": 33.62,
+     "fail_cu": 0.0,
+     "mean_R": 1887500.0,
+     "mem_cu": 0.0,
+     "missed_good": 114.75,
+     "refused": 216.62,
+     "spent": 7761.5,
+     "success": 26.25,
+     "wrong": 7.38
+    },
+    "SPECIALIST": {
+     "abstain": 243.88,
+     "ctrl_cu": 1027.25,
+     "cu_per_success": 217.1,
+     "enter": 44.12,
+     "fail_cu": 0.0,
+     "mean_R": 2737500.0,
+     "mem_cu": 0.0,
+     "missed_good": 97.88,
+     "refused": 194.0,
+     "spent": 7761.25,
+     "success": 35.75,
+     "wrong": 8.38
+    },
+    "TRIAGE": {
+     "abstain": 253.0,
+     "ctrl_cu": 963.25,
+     "cu_per_success": 294.27,
+     "enter": 35.0,
+     "fail_cu": 0.0,
+     "mean_R": 1775000.0,
+     "mem_cu": 0.0,
+     "missed_good": 101.0,
+     "refused": 215.62,
+     "spent": 7761.25,
+     "success": 26.38,
+     "wrong": 8.62
+    }
+   }
+  },
+  "CARRY/C2_DEF": {
+   "cpu_s": 0.97,
+   "norm": {
+    "RECALL": 0.6057,
+    "SPECIALIST": -0.07,
+    "TRIAGE": 0.6204,
+    "primary": 0.3854
+   },
+   "per_scen": {
+    "RECALL": {
+     "abstain": 159.62,
+     "ctrl_cu": 1397.0,
+     "cu_per_success": 68.53,
+     "enter": 128.38,
+     "fail_cu": 0.0,
+     "mean_R": 8237500.0,
+     "mem_cu": 251.88,
+     "missed_good": 35.62,
+     "refused": 0.25,
+     "spent": 7221.88,
+     "success": 105.38,
+     "wrong": 23.0
+    },
+    "SPECIALIST": {
+     "abstain": 209.0,
+     "ctrl_cu": 1174.75,
+     "cu_per_success": 50.66,
+     "enter": 79.0,
+     "fail_cu": 0.0,
+     "mean_R": -575000.0,
+     "mem_cu": 285.62,
+     "missed_good": 97.0,
+     "refused": 0.0,
+     "spent": 1855.38,
+     "success": 36.62,
+     "wrong": 42.38
+    },
+    "TRIAGE": {
+     "abstain": 183.5,
+     "ctrl_cu": 1200.25,
+     "cu_per_success": 29.57,
+     "enter": 104.5,
+     "fail_cu": 0.0,
+     "mean_R": 5925000.0,
+     "mem_cu": 286.0,
+     "missed_good": 45.5,
+     "refused": 0.0,
+     "spent": 2421.25,
+     "success": 81.88,
+     "wrong": 22.62
+    }
+   }
+  },
+  "CARRY/C3_DEF": {
+   "cpu_s": 1.78,
+   "norm": {
+    "RECALL": 0.114,
+    "SPECIALIST": 0.0122,
+    "TRIAGE": 0.695,
+    "primary": 0.2737
+   },
+   "per_scen": {
+    "RECALL": {
+     "abstain": 257.0,
+     "ctrl_cu": 1030.0,
+     "cu_per_success": 66.52,
+     "enter": 31.0,
+     "fail_cu": 0.0,
+     "mean_R": 1550000.0,
+     "mem_cu": 213.62,
+     "missed_good": 117.75,
+     "refused": 0.0,
+     "spent": 1546.62,
+     "success": 23.25,
+     "wrong": 7.75
+    },
+    "SPECIALIST": {
+     "abstain": 287.0,
+     "ctrl_cu": 873.25,
+     "cu_per_success": 1130.38,
+     "enter": 1.0,
+     "fail_cu": 0.0,
+     "mean_R": 100000.0,
+     "mem_cu": 143.12,
+     "missed_good": 132.62,
+     "refused": 0.0,
+     "spent": 1130.38,
+     "success": 1.0,
+     "wrong": 0.0
+    },
+    "TRIAGE": {
+     "abstain": 221.62,
+     "ctrl_cu": 1149.75,
+     "cu_per_success": 22.78,
+     "enter": 66.38,
+     "fail_cu": 0.0,
+     "mean_R": 6637500.0,
+     "mem_cu": 283.12,
+     "missed_good": 61.0,
+     "refused": 0.0,
+     "spent": 1511.88,
+     "success": 66.38,
+     "wrong": 0.0
+    }
+   }
+  },
+  "CARRY/C4_DEF": {
+   "cpu_s": 2.26,
+   "norm": {
+    "RECALL": 0.5101,
+    "SPECIALIST": 0.2344,
+    "TRIAGE": 0.6911,
+    "primary": 0.4785
+   },
+   "per_scen": {
+    "RECALL": {
+     "abstain": 149.38,
+     "ctrl_cu": 1340.0,
+     "cu_per_success": 58.95,
+     "enter": 138.62,
+     "fail_cu": 0.0,
+     "mean_R": 6937500.0,
+     "mem_cu": 268.38,
+     "missed_good": 37.0,
+     "refused": 0.5,
+     "spent": 6130.38,
+     "success": 104.0,
+     "wrong": 34.62
+    },
+    "SPECIALIST": {
+     "abstain": 186.0,
+     "ctrl_cu": 1485.0,
+     "cu_per_success": 128.25,
+     "enter": 102.0,
+     "fail_cu": 0.0,
+     "mean_R": 1925000.0,
+     "mem_cu": 220.25,
+     "missed_good": 73.0,
+     "refused": 2.75,
+     "spent": 7775.25,
+     "success": 60.62,
+     "wrong": 41.38
+    },
+    "TRIAGE": {
+     "abstain": 222.0,
+     "ctrl_cu": 1196.75,
+     "cu_per_success": 36.01,
+     "enter": 66.0,
+     "fail_cu": 0.0,
+     "mean_R": 6600000.0,
+     "mem_cu": 285.12,
+     "missed_good": 61.38,
+     "refused": 0.0,
+     "spent": 2376.88,
+     "success": 66.0,
+     "wrong": 0.0
+    }
+   }
+  },
+  "CARRY/E_CTRL_DEF": {
+   "cpu_s": 1.99,
+   "norm": {
+    "RECALL": 0.0928,
+    "SPECIALIST": 0.2131,
+    "TRIAGE": 0.195,
+    "primary": 0.167
+   },
+   "per_scen": {
+    "RECALL": {
+     "abstain": 266.88,
+     "ctrl_cu": 1054.0,
+     "cu_per_success": 460.7,
+     "enter": 21.12,
+     "fail_cu": 0.0,
+     "mean_R": 1262500.0,
+     "mem_cu": 346.25,
+     "missed_good": 124.12,
+     "refused": 2.5,
+     "spent": 7774.25,
+     "success": 16.88,
+     "wrong": 4.25
+    },
+    "SPECIALIST": {
+     "abstain": 266.75,
+     "ctrl_cu": 1060.5,
+     "cu_per_success": 401.25,
+     "enter": 21.25,
+     "fail_cu": 0.0,
+     "mean_R": 1750000.0,
+     "mem_cu": 355.62,
+     "missed_good": 114.25,
+     "refused": 3.75,
+     "spent": 7774.12,
+     "success": 19.38,
+     "wrong": 1.88
+    },
+    "TRIAGE": {
+     "abstain": 266.38,
+     "ctrl_cu": 1057.25,
+     "cu_per_success": 386.27,
+     "enter": 21.62,
+     "fail_cu": 0.0,
+     "mean_R": 1862500.0,
+     "mem_cu": 349.38,
+     "missed_good": 107.25,
+     "refused": 2.75,
+     "spent": 7773.62,
+     "success": 20.12,
+     "wrong": 1.5
+    }
+   }
+  },
+  "CARRY/ROOT": {
+   "cpu_s": 2.62,
+   "norm": {
+    "RECALL": 0.0836,
+    "SPECIALIST": 0.1781,
+    "TRIAGE": 0.1099,
+    "primary": 0.1239
+   },
+   "per_scen": {
+    "RECALL": {
+     "abstain": 269.88,
+     "ctrl_cu": 1199.75,
+     "cu_per_success": 527.04,
+     "enter": 18.12,
+     "fail_cu": 0.0,
+     "mean_R": 1137500.0,
+     "mem_cu": 793.12,
+     "missed_good": 126.25,
+     "refused": 0.12,
+     "spent": 7773.88,
+     "success": 14.75,
+     "wrong": 3.38
+    },
+    "SPECIALIST": {
+     "abstain": 270.62,
+     "ctrl_cu": 1349.0,
+     "cu_per_success": 485.8,
+     "enter": 17.38,
+     "fail_cu": 0.0,
+     "mean_R": 1462500.0,
+     "mem_cu": 1233.75,
+     "missed_good": 117.62,
+     "refused": 0.0,
+     "spent": 7772.75,
+     "success": 16.0,
+     "wrong": 1.38
+    },
+    "TRIAGE": {
+     "abstain": 273.75,
+     "ctrl_cu": 1369.25,
+     "cu_per_success": 628.1,
+     "enter": 14.25,
+     "fail_cu": 0.0,
+     "mean_R": 1050000.0,
+     "mem_cu": 1307.5,
+     "missed_good": 115.0,
+     "refused": 0.12,
+     "spent": 7772.75,
+     "success": 12.38,
+     "wrong": 1.88
+    }
+   }
+  },
+  "HARD/A_FIXED_ALL": {
+   "cpu_s": 1.35,
+   "norm": {
+    "RECALL": 0.1357,
+    "SPECIALIST": 0.2053,
+    "TRIAGE": 0.1465,
+    "primary": 0.1625
+   },
+   "per_scen": {
+    "RECALL": {
+     "abstain": 42.69,
+     "ctrl_cu": 154.0,
+     "cu_per_success": 301.24,
+     "enter": 5.31,
+     "fail_cu": 0.0,
+     "mean_R": 314583.33,
+     "mem_cu": 0.0,
+     "missed_good": 20.1,
+     "refused": 39.0,
+     "spent": 1274.0,
+     "success": 4.23,
+     "wrong": 1.08
+    },
+    "SPECIALIST": {
+     "abstain": 43.73,
+     "ctrl_cu": 154.0,
+     "cu_per_success": 364.0,
+     "enter": 4.27,
+     "fail_cu": 0.0,
+     "mean_R": 272916.67,
+     "mem_cu": 0.0,
+     "missed_good": 18.4,
+     "refused": 39.0,
+     "spent": 1274.0,
+     "success": 3.5,
+     "wrong": 0.77
+    },
+    "TRIAGE": {
+     "abstain": 43.71,
+     "ctrl_cu": 154.0,
+     "cu_per_success": 389.5,
+     "enter": 4.29,
+     "fail_cu": 0.0,
+     "mean_R": 225000.0,
+     "mem_cu": 0.0,
+     "missed_good": 18.42,
+     "refused": 39.0,
+     "spent": 1274.0,
+     "success": 3.27,
+     "wrong": 1.02
+    }
+   }
+  },
+  "HARD/B_CHEAP_ONLY": {
+   "cpu_s": 0.27,
+   "norm": {
+    "RECALL": 0.2803,
+    "SPECIALIST": 0.79,
+    "TRIAGE": 0.2497,
+    "primary": 0.44
+   },
+   "per_scen": {
+    "RECALL": {
+     "abstain": 32.83,
+     "ctrl_cu": 204.0,
+     "cu_per_success": 118.52,
+     "enter": 15.17,
+     "fail_cu": 0.0,
+     "mean_R": 650000.0,
+     "mem_cu": 0.0,
+     "missed_good": 13.5,
+     "refused": 21.0,
+     "spent": 1284.0,
+     "success": 10.83,
+     "wrong": 4.33
+    },
+    "SPECIALIST": {
+     "abstain": 35.75,
+     "ctrl_cu": 204.0,
+     "cu_per_success": 112.88,
+     "enter": 12.25,
+     "fail_cu": 0.0,
+     "mean_R": 1050000.0,
+     "mem_cu": 0.0,
+     "missed_good": 10.52,
+     "refused": 21.0,
+     "spent": 1284.0,
+     "success": 11.38,
+     "wrong": 0.88
+    },
+    "TRIAGE": {
+     "abstain": 34.42,
+     "ctrl_cu": 204.0,
+     "cu_per_success": 147.44,
+     "enter": 13.58,
+     "fail_cu": 0.0,
+     "mean_R": 383333.33,
+     "mem_cu": 0.0,
+     "missed_good": 12.98,
+     "refused": 21.0,
+     "spent": 1284.0,
+     "success": 8.71,
+     "wrong": 4.88
+    }
+   }
+  },
+  "HARD/B_HAND": {
+   "cpu_s": 2.41,
+   "norm": {
+    "RECALL": 0.1267,
+    "SPECIALIST": 0.1865,
+    "TRIAGE": 0.1506,
+    "primary": 0.1546
+   },
+   "per_scen": {
+    "RECALL": {
+     "abstain": 44.23,
+     "ctrl_cu": 209.5,
+     "cu_per_success": 385.41,
+     "enter": 3.77,
+     "fail_cu": 0.0,
+     "mean_R": 293750.0,
+     "mem_cu": 154.9,
+     "missed_good": 20.98,
+     "refused": 17.06,
+     "spent": 1292.73,
+     "success": 3.35,
+     "wrong": 0.42
+    },
+    "SPECIALIST": {
+     "abstain": 45.23,
+     "ctrl_cu": 200.96,
+     "cu_per_success": 492.61,
+     "enter": 2.77,
+     "fail_cu": 0.0,
+     "mean_R": 247916.67,
+     "mem_cu": 126.98,
+     "missed_good": 19.27,
+     "refused": 22.62,
+     "spent": 1293.1,
+     "success": 2.62,
+     "wrong": 0.15
+    },
+    "TRIAGE": {
+     "abstain": 45.35,
+     "ctrl_cu": 197.62,
+     "cu_per_success": 521.57,
+     "enter": 2.65,
+     "fail_cu": 0.0,
+     "mean_R": 231250.0,
+     "mem_cu": 116.77,
+     "missed_good": 19.21,
+     "refused": 24.67,
+     "spent": 1293.06,
+     "success": 2.48,
+     "wrong": 0.17
+    }
+   }
+  },
+  "HARD/C1_DEF": {
+   "cpu_s": 0.26,
+   "norm": {
+    "RECALL": 0.1545,
+    "SPECIALIST": 0.3197,
+    "TRIAGE": 0.209,
+    "primary": 0.2277
+   },
+   "per_scen": {
+    "RECALL": {
+     "abstain": 41.62,
+     "ctrl_cu": 161.38,
+     "cu_per_success": 257.35,
+     "enter": 6.38,
+     "fail_cu": 0.0,
+     "mean_R": 358333.33,
+     "mem_cu": 0.0,
+     "missed_good": 19.35,
+     "refused": 35.54,
+     "spent": 1281.38,
+     "success": 4.98,
+     "wrong": 1.4
+    },
+    "SPECIALIST": {
+     "abstain": 40.62,
+     "ctrl_cu": 172.17,
+     "cu_per_success": 221.51,
+     "enter": 7.38,
+     "fail_cu": 0.0,
+     "mean_R": 425000.0,
+     "mem_cu": 0.0,
+     "missed_good": 16.08,
+     "refused": 32.08,
+     "spent": 1287.5,
+     "success": 5.81,
+     "wrong": 1.56
+    },
+    "TRIAGE": {
+     "abstain": 42.29,
+     "ctrl_cu": 162.58,
+     "cu_per_success": 287.61,
+     "enter": 5.71,
+     "fail_cu": 0.0,
+     "mean_R": 320833.33,
+     "mem_cu": 0.0,
+     "missed_good": 17.23,
+     "refused": 35.15,
+     "spent": 1282.25,
+     "success": 4.46,
+     "wrong": 1.25
+    }
+   }
+  },
+  "HARD/C2_DEF": {
+   "cpu_s": 0.46,
+   "norm": {
+    "RECALL": 0.6271,
+    "SPECIALIST": -0.0235,
+    "TRIAGE": 0.521,
+    "primary": 0.3749
+   },
+   "per_scen": {
+    "RECALL": {
+     "abstain": 30.25,
+     "ctrl_cu": 209.96,
+     "cu_per_success": 77.43,
+     "enter": 17.75,
+     "fail_cu": 0.0,
+     "mean_R": 1454166.67,
+     "mem_cu": 27.44,
+     "missed_good": 8.19,
+     "refused": 1.42,
+     "spent": 1250.23,
+     "success": 16.15,
+     "wrong": 1.6
+    },
+    "SPECIALIST": {
+     "abstain": 27.1,
+     "ctrl_cu": 214.5,
+     "cu_per_success": 64.31,
+     "enter": 20.9,
+     "fail_cu": 0.0,
+     "mean_R": -31250.0,
+     "mem_cu": 45.73,
+     "missed_good": 11.6,
+     "refused": 0.0,
+     "spent": 661.9,
+     "success": 10.29,
+     "wrong": 10.6
+    },
+    "TRIAGE": {
+     "abstain": 29.79,
+     "ctrl_cu": 221.04,
+     "cu_per_success": 89.19,
+     "enter": 18.21,
+     "fail_cu": 0.0,
+     "mean_R": 800000.0,
+     "mem_cu": 36.27,
+     "missed_good": 8.58,
+     "refused": 1.21,
+     "spent": 1168.81,
+     "success": 13.1,
+     "wrong": 5.1
+    }
+   }
+  },
+  "HARD/C3_DEF": {
+   "cpu_s": 1.63,
+   "norm": {
+    "RECALL": 0.0737,
+    "SPECIALIST": 0.0831,
+    "TRIAGE": 0.6621,
+    "primary": 0.273
+   },
+   "per_scen": {
+    "RECALL": {
+     "abstain": 45.21,
+     "ctrl_cu": 147.92,
+     "cu_per_success": 153.37,
+     "enter": 2.79,
+     "fail_cu": 0.0,
+     "mean_R": 170833.33,
+     "mem_cu": 17.5,
+     "missed_good": 22.08,
+     "refused": 0.06,
+     "spent": 345.08,
+     "success": 2.25,
+     "wrong": 0.54
+    },
+    "SPECIALIST": {
+     "abstain": 46.65,
+     "ctrl_cu": 163.38,
+     "cu_per_success": 293.98,
+     "enter": 1.35,
+     "fail_cu": 0.0,
+     "mean_R": 110416.67,
+     "mem_cu": 25.31,
+     "missed_good": 20.67,
+     "refused": 0.0,
+     "spent": 361.35,
+     "success": 1.23,
+     "wrong": 0.12
+    },
+    "TRIAGE": {
+     "abstain": 37.75,
+     "ctrl_cu": 193.54,
+     "cu_per_success": 33.45,
+     "enter": 10.25,
+     "fail_cu": 0.0,
+     "mean_R": 1016666.67,
+     "mem_cu": 43.77,
+     "missed_good": 11.48,
+     "refused": 0.0,
+     "spent": 341.48,
+     "success": 10.21,
+     "wrong": 0.04
+    }
+   }
+  },
+  "HARD/C4_DEF": {
+   "cpu_s": 2.04,
+   "norm": {
+    "RECALL": 0.2426,
+    "SPECIALIST": 0.2868,
+    "TRIAGE": 0.6852,
+    "primary": 0.4049
+   },
+   "per_scen": {
+    "RECALL": {
+     "abstain": 38.54,
+     "ctrl_cu": 251.46,
+     "cu_per_success": 156.77,
+     "enter": 9.46,
+     "fail_cu": 0.0,
+     "mean_R": 562500.0,
+     "mem_cu": 40.0,
+     "missed_good": 16.79,
+     "refused": 0.52,
+     "spent": 1182.29,
+     "success": 7.54,
+     "wrong": 1.92
+    },
+    "SPECIALIST": {
+     "abstain": 40.73,
+     "ctrl_cu": 264.08,
+     "cu_per_success": 229.33,
+     "enter": 7.27,
+     "fail_cu": 0.0,
+     "mean_R": 381250.0,
+     "mem_cu": 43.15,
+     "missed_good": 16.35,
+     "refused": 0.62,
+     "spent": 1270.9,
+     "success": 5.54,
+     "wrong": 1.73
+    },
+    "TRIAGE": {
+     "abstain": 36.94,
+     "ctrl_cu": 215.21,
+     "cu_per_success": 62.7,
+     "enter": 11.06,
+     "fail_cu": 0.0,
+     "mean_R": 1052083.33,
+     "mem_cu": 44.6,
+     "missed_good": 10.9,
+     "refused": 0.02,
+     "spent": 676.65,
+     "success": 10.79,
+     "wrong": 0.27
+    }
+   }
+  },
+  "HARD/D0_LEGACY": {
+   "cpu_s": 1.16,
+   "norm": {
+    "RECALL": 0.0665,
+    "SPECIALIST": 0.0893,
+    "TRIAGE": 0.0841,
+    "primary": 0.08
+   },
+   "per_scen": {
+    "RECALL": {
+     "abstain": 46.42,
+     "ctrl_cu": 116.0,
+     "cu_per_success": 826.24,
+     "enter": 1.58,
+     "fail_cu": 0.0,
+     "mean_R": 154166.67,
+     "mem_cu": 55.0,
+     "missed_good": 22.77,
+     "refused": 39.0,
+     "spent": 1291.0,
+     "success": 1.56,
+     "wrong": 0.02
+    },
+    "SPECIALIST": {
+     "abstain": 46.81,
+     "ctrl_cu": 116.0,
+     "cu_per_success": 1087.16,
+     "enter": 1.19,
+     "fail_cu": 0.0,
+     "mean_R": 118750.0,
+     "mem_cu": 55.0,
+     "missed_good": 20.71,
+     "refused": 39.0,
+     "spent": 1291.0,
+     "success": 1.19,
+     "wrong": 0.0
+    },
+    "TRIAGE": {
+     "abstain": 46.71,
+     "ctrl_cu": 116.0,
+     "cu_per_success": 999.48,
+     "enter": 1.29,
+     "fail_cu": 0.0,
+     "mean_R": 129166.67,
+     "mem_cu": 55.0,
+     "missed_good": 20.4,
+     "refused": 39.0,
+     "spent": 1291.0,
+     "success": 1.29,
+     "wrong": 0.0
+    }
+   }
+  },
+  "HARD/E_CTRL_DEF": {
+   "cpu_s": 1.91,
+   "norm": {
+    "RECALL": 0.1465,
+    "SPECIALIST": 0.2116,
+    "TRIAGE": 0.175,
+    "primary": 0.1777
+   },
+   "per_scen": {
+    "RECALL": {
+     "abstain": 43.65,
+     "ctrl_cu": 179.79,
+     "cu_per_success": 333.75,
+     "enter": 4.35,
+     "fail_cu": 0.0,
+     "mean_R": 339583.33,
+     "mem_cu": 64.17,
+     "missed_good": 20.46,
+     "refused": 1.5,
+     "spent": 1293.29,
+     "success": 3.88,
+     "wrong": 0.48
+    },
+    "SPECIALIST": {
+     "abstain": 44.94,
+     "ctrl_cu": 178.25,
+     "cu_per_success": 440.28,
+     "enter": 3.06,
+     "fail_cu": 0.0,
+     "mean_R": 281250.0,
+     "mem_cu": 61.56,
+     "missed_good": 18.96,
+     "refused": 1.88,
+     "spent": 1293.31,
+     "success": 2.94,
+     "wrong": 0.12
+    },
+    "TRIAGE": {
+     "abstain": 44.98,
+     "ctrl_cu": 178.08,
+     "cu_per_success": 452.92,
+     "enter": 3.02,
+     "fail_cu": 0.0,
+     "mean_R": 268750.0,
+     "mem_cu": 62.29,
+     "missed_good": 18.83,
+     "refused": 1.9,
+     "spent": 1292.71,
+     "success": 2.85,
+     "wrong": 0.17
+    }
+   }
+  },
+  "HARD/ROOT": {
+   "cpu_s": 2.67,
+   "norm": {
+    "RECALL": 0.1456,
+    "SPECIALIST": 0.1646,
+    "TRIAGE": 0.1113,
+    "primary": 0.1405
+   },
+   "per_scen": {
+    "RECALL": {
+     "abstain": 43.83,
+     "ctrl_cu": 199.21,
+     "cu_per_success": 342.8,
+     "enter": 4.17,
+     "fail_cu": 0.0,
+     "mean_R": 337500.0,
+     "mem_cu": 125.1,
+     "missed_good": 20.56,
+     "refused": 0.42,
+     "spent": 1292.65,
+     "success": 3.77,
+     "wrong": 0.4
+    },
+    "SPECIALIST": {
+     "abstain": 45.56,
+     "ctrl_cu": 221.29,
+     "cu_per_success": 559.29,
+     "enter": 2.44,
+     "fail_cu": 0.0,
+     "mean_R": 218750.0,
+     "mem_cu": 194.06,
+     "missed_good": 19.58,
+     "refused": 0.0,
+     "spent": 1293.35,
+     "success": 2.31,
+     "wrong": 0.12
+    },
+    "TRIAGE": {
+     "abstain": 45.67,
+     "ctrl_cu": 224.92,
+     "cu_per_success": 639.81,
+     "enter": 2.33,
+     "fail_cu": 0.0,
+     "mean_R": 170833.33,
+     "mem_cu": 206.04,
+     "missed_good": 19.67,
+     "refused": 0.0,
+     "spent": 1292.96,
+     "success": 2.02,
+     "wrong": 0.31
+    }
+   }
+  }
+ },
+ "cpu_s": 46.1,
+ "label": "NON-REGISTERED DESIGN-KEY ENGINEERING PROBES"
+}

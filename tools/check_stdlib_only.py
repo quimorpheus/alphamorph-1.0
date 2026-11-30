@@ -45,7 +45,15 @@ SIBLING_DIRS.update({
     "experiments/E10_controlled_environment": ("experiments/E10_controlled_environment/", "tests/test_e10_",
                                                "experiments/E11_architectural_self_improvement/probe/diagnose_am0032.py"),
     "experiments/E11_architectural_self_improvement": ("experiments/E11_architectural_self_improvement/", "tests/test_e11_",
-                                                       "tools/e11_heldout_recompute.py")})
+                                                       "tools/e11_heldout_recompute.py",
+                                                       # r10: E12 (AM-0054) imports the E11 cf2 package
+                                                       "experiments/E12_resource_allocation_registered/", "tests/test_e12_",
+                                                       "tools/e12_archival_reproduction.py")})
+# r10: E12 holds cb1/ and acra.py; E13 holds cb2/ under acra2/ (its tests and tools put acra2/ on sys.path).
+SIBLING_DIRS.update({
+    "experiments/E12_resource_allocation_registered": ("experiments/E12_resource_allocation_registered/", "tests/test_e12_",
+                                                       "tools/e12_archival_reproduction.py"),
+    "experiments/E13_economic_perception_exploratory/acra2": ("experiments/E13_economic_perception_exploratory/",)})
 
 
 def _siblings(rel):

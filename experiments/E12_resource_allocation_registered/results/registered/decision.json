@@ -1,0 +1,24 @@
+{
+ "H7": null,
+ "claims": {
+  "1_REDUCED_SPENDING": "SUPPRESSED_INCOMPLETE",
+  "2_TASK_EFFICIENCY": "SUPPRESSED_INCOMPLETE",
+  "3_ROBUST_TRANSFER": "SUPPRESSED_INCOMPLETE",
+  "4_EVOLUTIONARY_ARCH_SI": "SUPPRESSED_INCOMPLETE"
+ },
+ "commercial": "SUPPRESSED_INCOMPLETE",
+ "mode": null,
+ "modules": {
+  "CASCADE": "SUPPRESSED_INCOMPLETE",
+  "MEM": "SUPPRESSED_INCOMPLETE",
+  "PRICE": "SUPPRESSED_INCOMPLETE"
+ },
+ "notes": [
+  "Tests passing is not evidence of improved decision quality.",
+  "Negative words (NO_*, BEATS_NONE, NOT_*) are not evidence of no effect: run-level power is a planning assumption."
+ ],
+ "reasons": [
+  "missing stage artefact: transfer"
+ ],
+ "study_verdict": "INCOMPLETE"
+}

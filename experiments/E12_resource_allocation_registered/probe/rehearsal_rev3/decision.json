@@ -1,0 +1,59 @@
+{
+ "H7": {
+  "break_even_episodes_vs_comparator": 282785.08087164164,
+  "cpu_sec_by_arm": {
+   "BEST_OF_N": 155.7,
+   "C_CACHE_EVO": 25.8,
+   "C_CACHE_TUNED": 14.9,
+   "C_EVO": 14.4,
+   "C_TUNED": 12.5,
+   "EVO_ARCH": 192.0,
+   "EVO_FIXED": 158.9,
+   "RANDOM": 107.3
+  },
+  "episodes_scored": {
+   "BEST_OF_N": 19152,
+   "C_CACHE_EVO": 19152,
+   "C_CACHE_TUNED": 19152,
+   "C_EVO": 19152,
+   "C_TUNED": 19152,
+   "EVO_ARCH": 19152,
+   "EVO_FIXED": 19152,
+   "RANDOM": 19152
+  },
+  "note": "equal scored-candidate budget per arm is NOT equal CPU or equal inference cu; no compute-adjusted economic claim is made",
+  "search_inference_cu": {
+   "BEST_OF_N": 26412863,
+   "C_CACHE_EVO": 22589248,
+   "C_CACHE_TUNED": 11461459,
+   "C_EVO": 24952962,
+   "C_TUNED": 16009488,
+   "EVO_ARCH": 24951691,
+   "EVO_FIXED": 24900640,
+   "RANDOM": 10135564
+  }
+ },
+ "claims": {
+  "1_REDUCED_SPENDING": "NOT_ESTABLISHED",
+  "2_TASK_EFFICIENCY": "NET_VALUE_GAIN_ONLY",
+  "3_ROBUST_TRANSFER": "PARTIAL:D_ENGINE_DEFAULT",
+  "4_EVOLUTIONARY_ARCH_SI": "NOT_DEMONSTRATED"
+ },
+ "commercial": "DO_NOT_RECOMMEND",
+ "comparator": "C_CACHE_DEFAULT",
+ "modules": {
+  "CASCADE": "NO_MODULE_JUSTIFIED",
+  "MEM": "NO_MODULE_JUSTIFIED",
+  "PRICE": "NO_MODULE_JUSTIFIED"
+ },
+ "notes": [
+  "Tests passing is not evidence of improved decision quality.",
+  "Negative words (NO_*, BEATS_NONE, NOT_*) are not evidence of no effect: run-level power is a planning assumption."
+ ],
+ "pooled_cu_per_success": {
+  "C_CACHE_DEFAULT": 59.551537645811244,
+  "D_ENGINE_DEFAULT": 872.3270440251572,
+  "EVO_ARCH": 71.27279775172012
+ },
+ "study_verdict": "INCONCLUSIVE"
+}

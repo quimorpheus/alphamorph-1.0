@@ -1,0 +1,85 @@
+HEAD 4c99143cf751a4582d1a2a8b057d59e2d63842dd dirty=0 start Sun Nov 29 08:56:47 PM CET 2026
+== tests (inside guard, pipefail)
+----------------------------------------------------------------------
+Ran 45 tests in 14.655s
+
+OK
+tests rc=0
+== probes
+{
+"cpu_s": 46.1,
+"P3_nonsat": true,
+"P3_dist": true,
+"P1_gates": {
+"HARD/TRIAGE": {
+"abstain_zero": true,
+"ref_positive": true,
+"oracle_ge_ref": true,
+"trivial_low": true
+},
+"HARD/RECALL": {
+"abstain_zero": true,
+"ref_positive": true,
+"oracle_ge_ref": true,
+"trivial_low": true
+},
+"HARD/SPECIALIST": {
+"abstain_zero": true,
+"ref_positive": true,
+"oracle_ge_ref": true,
+"trivial_low": true
+},
+"CARRY/TRIAGE": {
+"abstain_zero": true,
+"ref_positive": true,
+"oracle_ge_ref": true,
+"trivial_low": true
+},
+"CARRY/RECALL": {
+"abstain_zero": true,
+"ref_positive": true,
+"oracle_ge_ref": true,
+"trivial_low": true
+},
+"CARRY/SPECIALIST": {
+"abstain_zero": true,
+"ref_positive": true,
+"oracle_ge_ref": true,
+"trivial_low": true
+}
+}
+}
+COMPLETE exit peak_tree_rss_mb 109.7 child_cpu_s 47.15
+probes rc=0
+== search rehearsal (R=1, full per-run config, both regimes, 3 workers)
+HARD E3 cpu=226 rss=48MB evaluated=384
+HARD E2 cpu=252 rss=48MB evaluated=384
+HARD E1 cpu=278 rss=48MB evaluated=384
+HARD D_BLIND cpu=225 rss=47MB evaluated=384
+HARD RANDOM cpu=253 rss=49MB evaluated=384
+HARD BEST_OF_N cpu=268 rss=49MB evaluated=384
+CARRY E1 cpu=279 rss=48MB evaluated=384
+CARRY E3 cpu=247 rss=49MB evaluated=384
+CARRY E2 cpu=314 rss=48MB evaluated=384
+CARRY D_BLIND cpu=213 rss=46MB evaluated=384
+HARD C1 cpu=26 rss=43MB evaluated=384
+HARD C2 cpu=46 rss=43MB evaluated=384
+CARRY RANDOM cpu=268 rss=49MB evaluated=384
+CARRY BEST_OF_N cpu=263 rss=48MB evaluated=384
+HARD C3 cpu=157 rss=43MB evaluated=384
+CARRY C1 cpu=28 rss=43MB evaluated=384
+HARD C4 cpu=206 rss=43MB evaluated=384
+CARRY C2 cpu=61 rss=43MB evaluated=384
+HARD E_CTRL cpu=211 rss=43MB evaluated=384
+CARRY C3 cpu=205 rss=43MB evaluated=384
+CARRY C4 cpu=229 rss=43MB evaluated=384
+CARRY E_CTRL cpu=217 rss=43MB evaluated=384
+search wall 1553 s
+COMPLETE exit peak_tree_rss_mb 136.6 child_cpu_s 4494.92
+search rc=0
+== evaluator at full champion count (132 per regime)
+HARD {'regime': 'HARD', 'champion_jobs': 132, 'units_per_scenario': 48, 'wall_s': 133.4, 'cpu_s_total': 394.6, 'max_worker_peak_rss_mb': 37.9, 'max_cache_entries': 144}
+CARRY {'regime': 'CARRY', 'champion_jobs': 132, 'units_per_scenario': 8, 'wall_s': 144.0, 'cpu_s_total': 425.1, 'max_worker_peak_rss_mb': 38.1, 'max_cache_entries': 144}
+COMPLETE exit peak_tree_rss_mb 130.9 child_cpu_s 826.2
+evaluator rc=0
+DONE Sun Nov 29 09:28:31 PM CET 2026

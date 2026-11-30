@@ -334,6 +334,34 @@ def problems():
              (ex, "cost %.3f ms per episode" % e10p["ms_per_episode"]), (ex, "`%s...`" % e10["seed_set_hash"][:16])]
     if not nc["blind_sensory_search_mean_ppm"] < nc["default_search_mean_ppm"] or not nc["blind_memory_search_mean_ppm"] < nc["default_search_mean_ppm"]:
         bad.append("E10: a negative control does not score worse than the baseline")
+    # r10: E12 (AM-0054). Verdict word, the 13 confirm-stage scores at three decimals, the H2/H3b/H4 stage labels and
+    # bounds (ERRATA rounding: plain three-decimal rounding of the stored value), and the E13 power/adequacy figures.
+    e12 = os.path.join("experiments", "E12_resource_allocation_registered", "results", "registered")
+    dec12, c12 = js(os.path.join(e12, "decision.json")), js(os.path.join(e12, "confirm.json"))
+    if dec12.get("study_verdict") != "INCOMPLETE" or "verdict INCOMPLETE" not in rd.replace("Official registered study verdict: INCOMPLETE", "verdict INCOMPLETE"):
+        bad.append("E12: official verdict differs from the docs")
+    sc12 = dict(c12["arm_primary"], **{k: c12["primary"][k] for k in ("A_FIXED_ALL", "B_CHEAP_ONLY", "C_DEFAULT", "C_CACHE_DEFAULT", "D_ENGINE_DEFAULT")})
+    for k, v in sc12.items():
+        if "%s %.3f" % (k, v) not in ex:
+            bad.append("E12: score %s %.3f not quoted in EXPERIMENTS.md" % (k, v))
+    f3 = lambda x: ("+" if x >= 0 else "−") + "%.3f" % abs(x)
+    for lab, d in (("H2", c12["H2"]), ("H3b", c12["H3b"])):
+        want_s = "%s [%s, %s]" % (f3(d["point"]), f3(d["lb95"]), f3(d["ub95"]))
+        if want_s not in ex or d["verdict"] not in ex:
+            bad.append("E12: %s value or stage label differs from the docs (%s %s)" % (lab, d["verdict"], want_s))
+    for lab, d in (("architecture", c12["H4"]["arch"]), ("numeric", c12["H4"]["numeric"])):
+        if "%s %s [%s, %s]" % (lab, f3(d["point"]), f3(d["lb95"]), f3(d["ub95"])) not in ex:
+            bad.append("E12: H4 %s differs from the docs" % lab)
+    if not all(c12["gates"].values()) or "All registered gates G1–G9 held" not in ex:
+        bad.append("E12: gates differ from the docs")
+    a13 = js(os.path.join("experiments", "E13_economic_perception_exploratory", "data", "ACRA-2-PREREG", "pilot-1", "analysis-declared.json"))
+    npt = sorted(v["n_runs_needed_point"] for v in a13["power"].values())
+    nub = sorted(v["n_runs_needed_ucb80"] for v in a13["power"].values())
+    if a13["power_decision"]["feasibility"] != "NOT_FEASIBLE" or "%d-%d runs per arm at point variance, %d-%d" % (npt[0], npt[-1], nub[0], nub[-1]) not in ex:
+        bad.append("E13: power figures differ from the docs")
+    econ = a13["adequacy"]["S2_inversion/HARD/TRIAGE"]["ECON"]
+    if a13["adequacy_decision"]["environment"] != "UNDETERMINED" or "%.3f [%.3f, %.3f]" % (econ["evi"], econ["ci95"][0], econ["ci95"][1]) not in ex:
+        bad.append("E13: adequacy figures differ from the docs")
     e11dg = read(os.path.join("experiments", "E11_architectural_self_improvement", "DIAGNOSIS.md"))
     if "−53,333 ppm" not in e11dg or "5,000 search-family episodes" not in e11dg:
         bad.append("E11 DIAGNOSIS.md: the quoted abstention diagnosis differs from EXPERIMENTS/CLAIMS")

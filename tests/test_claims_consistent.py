@@ -113,12 +113,26 @@ class ClaimsConsistent(unittest.TestCase):
         finally:
             cc.read = orig
 
+    def test_negative_control_a_changed_e12_confirm_score_is_detected(self):
+        orig = cc.js
+
+        def tampered(p):
+            d = orig(p)
+            if p.endswith(os.path.join("registered", "confirm.json")) and "arm_primary" in d and "EVO_ARCH" in d["arm_primary"]:
+                d["arm_primary"]["EVO_ARCH"] = 0.4741
+            return d
+        cc.js = tampered
+        try:
+            self.assertTrue(any("E12: score EVO_ARCH 0.474" in x for x in cc.problems()))
+        finally:
+            cc.js = orig
+
     def test_negative_control_a_changed_e11_result_is_detected(self):
         orig = cc.js
 
         def tampered(p):
             d = orig(p)
-            if p.endswith("confirm.json"):
+            if p.endswith("confirm.json") and "E11_architectural_self_improvement" in p:
                 d["H1"]["EVO_FIXED"]["point"] = 0.0512
             return d
         cc.js = tampered

@@ -1,0 +1,44 @@
+# ACRA-2 design rev2 — response to independent critique D1 (gpt-6.1-sol, CHANGES_REQUIRED)
+
+This document AMENDS DESIGN.md (rev1, sha 2d0ca159…). Where they conflict, this document governs. Design only;
+nothing implemented, registered or opened. Verified against code before writing: engine.py:252–285 ignores
+partial non-veto votes until every consulted specialist has answered; engine.py:307 computes the request from
+pre-settle thalamic attention; env.py:76–78 rejects memory(0); cpu_budget_guard.py has no memory limit.
+
+## Key scientific consequence (answers Founder item 8 concretely)
+The existing circuit can receive an economic scalar (cerebellum / `friction_ppm`), but it **cannot integrate
+evidence one pathway at a time** and its request decision is taken **before** settling, so economic inputs cannot
+influence it within an evaluation. Equivalent actions therefore require one identified, testable change to the
+research-layer adapter: partial-vote integration and post-settle readouts. That is the minimal "new structure" and
+it is declared as such. L0 (no structural change) is retained only as a limited-interface diagnostic arm.
+
+| D1 finding | resolution (binding for the PREREG) |
+|---|---|
+| 1 information equivalence (MATERIAL) | One frozen public feature vector Φ computed by environment code `public_features(view)`, identical object for every arm: relative prices ×3, memory price, budget pressure, time left, availability ×3, block-budget state (CARRY only). Fixed integer scaling to [0, 1e6] with declared clamps; a test proves no component saturates over the registered parameter ranges (incl. the ×8 cerebellum gain at engine.py:321). Brains receive Φ as **input sources in the edge genome** (input→existing node edges; no new nodes). Design probe: distinct Φ states must remain distinguishable at the readouts for the root genome. Any adapter-side ordering by price is controller logic and is either removed or given identically to all arms. |
+| 2 action equivalence (MATERIAL) | Executable transition machine shared by all arms (gateway-enforced): step 0 initial decision (charged); options per step = `memory(k)` k∈1..8 once per round or skip (skip = no call, no charge), `consult(s)` one at a time (risk first, env rule), `stop→enter/abstain`; max 5 charged steps per round, reserve sized for 5; refused purchase leaves remaining options; failed pathway cannot be re-bought that round; repeated calls return the cached result uncharged (env.py behaviour). Brain decision at a step = one settle of `evaluate_partial`: byte-identical to `engine.evaluate` when all consulted votes are present (equivalence test on a recorded corpus), otherwise combines the present votes with their alloc weights; risk veto stays absolute. Production engine untouched. Equal simulated charges; CPU reported separately. |
+| 3 H2 conflation (MATERIAL) | One common root for every brain arm: default engine genome + Φ input edges at zero weight + root readouts (current thalamic rule generalised). Identical numeric gene domains. Architectural genes = the discrete set {internal edge add/remove/sign, input-edge presence, readout source set, memory/escalation order gene, AM-0041 module switches}. Arms, each an INDEPENDENT search from the root at equal budget: E1 numeric only; E3 numeric + readout/input genes, internal edges fixed (output-router capacity); E2 numeric + all architectural genes. Post-selection RETUNE (champion topology, numeric re-search from root numerics, equal budget) is reported, never added. Contrasts reported separately (E2−E1, E2−E3, E2−E0 hand), no additive decomposition. PARAMETERS_SUFFICIENT requires equivalence (two one-sided tests within ±Δ_eq); otherwise INCONCLUSIVE. |
+| 4 ladder not falsifiable (MATERIAL) | Rung fixed now, not after outcomes: registered brain interface = L1 (the lowest rung that realises the routers' action space, per finding 2). L0 = diagnostic arm only. L2 is out of scope; it can only enter through a separately approved design amendment, never after a disappointing confirm. B_HAND is written at L1. Development cap for adapter + hand wiring declared in the implementation request. |
+| 5 baseline strength (MATERIAL) | C3 VOI-greedy: online Beta-Bernoulli posterior per (pathway, score-bin) learned only from the arm's own bought votes and entered-round feedback; no law access, no offline labelled training. C4 receding-horizon public-belief planner (horizon H rounds, shadow price on budget), non-myopic. C1/C2 as AM-0054. All hyperparameters tuned at the brains' budget; every fitting and SELECT evaluation counted. Champion rule identical for all arms and equal to AM-0054's SELECT top-5 rule (rev1's "best search mean" withdrawn). Baseline code frozen and hash-recorded before any brain probe runs; all hand engineering disclosed. Equal candidate counts AND equal scored episodes reported; CPU reported. |
+| 6 CARRY / quality (MATERIAL) | λ withdrawn. CARRY = block of 6 episodes sharing one budget; unspent budget at block end is worth 0, so abstain-all = 0 exactly and conservation pays only through later work. Reference normalisation per block. Verdict-bearing non-inferiority gates vs the strongest router: verified successes per episode (margin m_s) and wrong-commit rate (margin m_w); denominators = all rounds. |
+| 7 unnecessary expenditure (NON_MATERIAL) | Renamed "decision-invariant purchase cost": fixed-trace deletion replay from the pre-purchase state; descriptive only, never called recoverable savings. |
+| 8 statistics (MATERIAL) | Estimand: per-run champion mean over confirm episodes (blocks in CARRY), paired by key; hierarchical bootstrap (runs, then blocks/episodes as clusters). Confirmatory family (Holm): H2a E2−E1, H2b E2−E3, H3 E2 vs strongest router (strongest chosen on SELECT, non-inferiority margin δ), and the two quality gates. H1, H4, H5 secondary with their own Holm family. N runs from rehearsal variance including search-run variance, 80% power for Δ_min (H2) and δ (H3) under Holm. INCONCLUSIVE unless superiority / equivalence / non-inferiority is established. Perception: constant-replacement ablation AND retrained-blind arm D, both preregistered. |
+| 9 transfer (MATERIAL) | Frozen before search: cell list, cell weights, held-out parameter regions, margins, missing-cell rule. Mandatory cells (quality gates, NULL) must pass in every cell. ≥ 2 held-out task laws (not one), joint shifts included. Transfer = no re-search; within-episode adaptation reported separately. Disclosure: held-out laws are known structures with sealed parameters, not unseen concepts; claims bounded to this benchmark. Held-out parameter values proposed by the independent reviewer and sealed without the author seeing them. |
+| 10 integrity (MATERIAL) | Study-local supervisor (not shared infra): polls aggregate RSS of the whole process tree (/proc on the VPS), kills the tree at the cap and itself writes the stage record with exit cause; stages complete atomically (tmp + rename) and only the supervisor marks completion; stale artefacts refused by identity envelope. Cache tests: on/off equivalence, cross-parameter collision, bounded size, hit across pickling. New package import allowlist (AST scan + runtime import hook) forbids `cb1.sealed4`, AM-0054 `run/` and `results/`, legacy champions. PREREG binds source, dependencies, generator versions, seals, research-protocols commit; protocol approval or Founder waiver before freeze. |
+| 11 cost / commercial (NON_MATERIAL) | Cost itemised below and kept provisional. Pilot criterion strengthened: a separately approved real-model pilot must show a powered, economically meaningful gain (pre-set minimum $ / verified task), not only the sign; throughput/SLA and real monetary overhead reported. Base superiority is the chosen product criterion for this hypothesis, not a universal necessity. |
+
+## Revised arm list (supersedes DESIGN.md §4 table where different)
+Searched (equal budget each): C1, C2, C3, C4, D (blind, L1 actions), E1, E3, E2, RANDOM, BEST_OF_N = 10 arms.
+Unsearched: A, B, E0 `B_HAND`, L0 diagnostic. Post-selection: RETUNE, BLIND-constant. Ceiling: REF.
+
+## Revised provisional cost (CPU only; replaces DESIGN.md §10 total)
+Per searched arm-run ≈ 1,500 CPU-s (AM-0054 EVO) × 1.5–2.0 (step machine) ≈ 2,250–3,000 CPU-s.
+| item | CPU-h |
+|---|---|
+| design probes (equivalence, saturation, distinguishability, ctrl_cu sensitivity, leakage) | 1–3 |
+| search: 10 arms × 12 runs × 2 regimes (HARD, CARRY) | 15–20 |
+| RETUNE + ablations | 2–4 |
+| confirm | 1–2 |
+| transfer (≥ 2 laws, joint shifts, ~20 cells) | 3–6 |
+| full dress rehearsal on design keys (≈ the same workload) | 22–35 |
+| **total, provisional** | **≈ 45–70 CPU-h** (≈ 12–18 h wall at 4 cores, run in windows that do not contend with BOC-2) |
+Engineering ≈ 2,500–3,500 lines incl. tests (research layer only). Reviews ≈ 6–9 GPT rounds. No paid inference.

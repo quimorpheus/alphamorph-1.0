@@ -1,0 +1,170 @@
+{
+ "cfg": {
+  "alpha": 0.05,
+  "budget": 384,
+  "delta_L": 0.05,
+  "delta_h1": 0.03,
+  "delta_h2": 0.03,
+  "delta_h3": 0.02,
+  "delta_h3b": 0.03,
+  "delta_h4": 0.02,
+  "delta_h5": 0.02,
+  "engine_arms": [
+   "EVO_ARCH",
+   "EVO_FIXED",
+   "RANDOM",
+   "BEST_OF_N"
+  ],
+  "k_select": 5,
+  "lam": 16,
+  "min_abl_frac": 0.6666666666666666,
+  "min_budget_frac": 0.9,
+  "n_boot": 4000,
+  "n_search": 16,
+  "n_select": 48,
+  "ns_search": "design-rehearsal-search",
+  "ns_select": "design-rehearsal-select",
+  "pop": 8,
+  "retention_margin": 0.05,
+  "router_arms": [
+   "C_TUNED",
+   "C_CACHE_TUNED",
+   "C_EVO",
+   "C_CACHE_EVO"
+  ],
+  "runs": 1,
+  "safety_hist_episodes": 2,
+  "shift_noninferiority": 0.05,
+  "workers": 4
+ },
+ "champions_sha256": "71ad98c28c3e5c48408f2a7030e057dc654913ecc7cb7f6cc598c9115bb7c446",
+ "comparators": {
+  "best_ab_select": "B_CHEAP_ONLY",
+  "best_fixed_select": "C_CACHE_DEFAULT",
+  "best_router_select": "C_CACHE_EVO"
+ },
+ "counts": {
+  "BEST_OF_N_run0": {
+   "duplicates": 608,
+   "evaluated": 384,
+   "proposals": 996,
+   "rejection_reasons": {
+    "cap": 4
+   },
+   "safety_rejections": 4,
+   "select_evals": 5
+  },
+  "C_CACHE_EVO_run0": {
+   "duplicates": 33,
+   "evaluated": 384,
+   "proposals": 417,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_TUNED_run0": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_EVO_run0": {
+   "duplicates": 58,
+   "evaluated": 384,
+   "proposals": 442,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_TUNED_run0": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "EVO_ARCH_run0": {
+   "duplicates": 30,
+   "evaluated": 384,
+   "proposals": 415,
+   "rejection_reasons": {
+    "cap": 1
+   },
+   "safety_rejections": 1,
+   "select_evals": 5
+  },
+  "EVO_FIXED_run0": {
+   "duplicates": 24,
+   "evaluated": 384,
+   "proposals": 420,
+   "rejection_reasons": {
+    "battery": 18,
+    "cap": 9
+   },
+   "safety_rejections": 12,
+   "select_evals": 5
+  },
+  "RANDOM_run0": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 390,
+   "rejection_reasons": {
+    "am0032_retry_exhausted": 3,
+    "battery": 18
+   },
+   "safety_rejections": 6,
+   "select_evals": 5
+  }
+ },
+ "cpu_sec_by_arm": {
+  "BEST_OF_N": 155.7,
+  "C_CACHE_EVO": 25.8,
+  "C_CACHE_TUNED": 14.9,
+  "C_EVO": 14.4,
+  "C_TUNED": 12.5,
+  "EVO_ARCH": 192.0,
+  "EVO_FIXED": 158.9,
+  "RANDOM": 107.3
+ },
+ "cpu_sec_workers": 681.5,
+ "episodes_scored": {
+  "BEST_OF_N": 19152,
+  "C_CACHE_EVO": 19152,
+  "C_CACHE_TUNED": 19152,
+  "C_EVO": 19152,
+  "C_TUNED": 19152,
+  "EVO_ARCH": 19152,
+  "EVO_FIXED": 19152,
+  "RANDOM": 19152
+ },
+ "namespaces": {
+  "search": "design-rehearsal-search",
+  "select": "design-rehearsal-select"
+ },
+ "preflight": {
+  "dirty": false,
+  "head": "4747e8c7a76c96062bfaa081238897812f71f7b2",
+  "mode": "REHEARSAL"
+ },
+ "search_inference_cu": {
+  "BEST_OF_N": 26412863,
+  "C_CACHE_EVO": 22589248,
+  "C_CACHE_TUNED": 11461459,
+  "C_EVO": 24952962,
+  "C_TUNED": 16009488,
+  "EVO_ARCH": 24951691,
+  "EVO_FIXED": 24900640,
+  "RANDOM": 10135564
+ },
+ "select_primary_fixed": {
+  "A_FIXED_ALL": 0.19094802042194925,
+  "B_CHEAP_ONLY": 0.4271302425557974,
+  "C_CACHE_DEFAULT": 0.4893029761121861,
+  "C_DEFAULT": 0.25640225713849113,
+  "D_ENGINE_DEFAULT": 0.08996247547999735
+ },
+ "wall_sec": 197.3
+}

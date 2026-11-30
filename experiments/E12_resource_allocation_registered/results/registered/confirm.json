@@ -1,0 +1,8606 @@
+{
+ "H1": {
+  "lb90": -0.3578139625511239,
+  "lb95": -0.360977534568489,
+  "n_boot": 4000,
+  "p_one_sided": 1.0,
+  "point": -0.34691602745584815,
+  "ub95": -0.3323885342664225,
+  "verdict": "EXISTING_LESS_EFFICIENT",
+  "vs": "B_CHEAP_ONLY"
+ },
+ "H2": {
+  "lb90": 0.36668195116673874,
+  "lb95": 0.36046975492539945,
+  "n_boot": 4000,
+  "p_one_sided": 0.00024993751562109475,
+  "point": 0.38888637575557905,
+  "ub95": 0.4186806335687645,
+  "verdict": "IMPROVEMENT_ON_HELD_OUT"
+ },
+ "H3": {
+  "beaten": [
+   "EVO_FIXED",
+   "RANDOM",
+   "BEST_OF_N"
+  ],
+  "family": [
+   "EVO_FIXED",
+   "RANDOM",
+   "BEST_OF_N",
+   "C_TUNED",
+   "C_CACHE_TUNED",
+   "C_EVO",
+   "C_CACHE_EVO"
+  ],
+  "holm": {
+   "BEST_OF_N": [
+    0.0017495626093476631,
+    true
+   ],
+   "C_CACHE_EVO": [
+    1.0,
+    false
+   ],
+   "C_CACHE_TUNED": [
+    1.0,
+    false
+   ],
+   "C_EVO": [
+    1.0,
+    false
+   ],
+   "C_TUNED": [
+    1.0,
+    false
+   ],
+   "EVO_FIXED": [
+    0.004998750312421895,
+    true
+   ],
+   "RANDOM": [
+    0.0017495626093476631,
+    true
+   ]
+  },
+  "tests": {
+   "BEST_OF_N": {
+    "lb90": 0.1655735202423012,
+    "lb95": 0.15955448502393238,
+    "n_boot": 4000,
+    "p_one_sided": 0.00024993751562109475,
+    "point": 0.1886612887901606,
+    "ub95": 0.21787114618786835
+   },
+   "C_CACHE_EVO": {
+    "lb90": -0.2026060878547145,
+    "lb95": -0.21124191706901185,
+    "n_boot": 4000,
+    "p_one_sided": 1.0,
+    "point": -0.16832825143003893,
+    "ub95": -0.12515187850873016
+   },
+   "C_CACHE_TUNED": {
+    "lb90": -0.16689261761810076,
+    "lb95": -0.17360592836674177,
+    "n_boot": 4000,
+    "p_one_sided": 1.0,
+    "point": -0.14330162226927945,
+    "ub95": -0.111875317097333
+   },
+   "C_EVO": {
+    "lb90": -0.17959935408387262,
+    "lb95": -0.18650069425626847,
+    "n_boot": 4000,
+    "p_one_sided": 1.0,
+    "point": -0.15599557581523493,
+    "ub95": -0.12588711207863612
+   },
+   "C_TUNED": {
+    "lb90": -0.16521882773771301,
+    "lb95": -0.17173943627827737,
+    "n_boot": 4000,
+    "p_one_sided": 1.0,
+    "point": -0.1424036454722537,
+    "ub95": -0.1132328398954553
+   },
+   "EVO_FIXED": {
+    "lb90": 0.041962525520590876,
+    "lb95": 0.03390746169583747,
+    "n_boot": 4000,
+    "p_one_sided": 0.000999750062484379,
+    "point": 0.07192589206874844,
+    "ub95": 0.11108306605543428
+   },
+   "RANDOM": {
+    "lb90": 0.1925636511051076,
+    "lb95": 0.18514344301003138,
+    "n_boot": 4000,
+    "p_one_sided": 0.00024993751562109475,
+    "point": 0.21808190969651586,
+    "ub95": 0.252414809350317
+   }
+  },
+  "verdict": "BEATS_SOME:EVO_FIXED,RANDOM,BEST_OF_N"
+ },
+ "H3b": {
+  "lb90": -0.0465529088017243,
+  "lb95": -0.05326349266819236,
+  "n_boot": 4000,
+  "p_one_sided": 0.8975256185953512,
+  "point": -0.024152323143495913,
+  "ub95": 0.006408148975335759,
+  "verdict": "NO_EFFICIENCY_GAIN",
+  "vs": "C_CACHE_DEFAULT"
+ },
+ "H4": {
+  "arch": {
+   "lb90": 0.016968311139633485,
+   "lb95": 0.013694698042727604,
+   "n_boot": 4000,
+   "p_one_sided": 0.00024993751562109475,
+   "point": 0.030187820593035486,
+   "ub95": 0.04849876659913377
+  },
+  "arch_runs": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "infeasible": {},
+  "mechanism": {
+   "ATTENTION_GATE": {
+    "lb90": 0.0032633298522555254,
+    "lb95": 0.0015700792972597188,
+    "n_boot": 4000,
+    "n_runs": 12,
+    "p_one_sided": 0.023994001499625092,
+    "point": 0.009658320617916438,
+    "ub95": 0.018569403090815728
+   },
+   "DECISION": {
+    "lb90": 0.015088879532907828,
+    "lb95": 0.011812615774717539,
+    "n_boot": 4000,
+    "n_runs": 12,
+    "p_one_sided": 0.00024993751562109475,
+    "point": 0.029296303791386258,
+    "ub95": 0.04847043602062384
+   },
+   "MEMORY_NUMERIC": {
+    "lb90": 0.03785811060706906,
+    "lb95": 0.03386168973298198,
+    "n_boot": 4000,
+    "n_runs": 12,
+    "p_one_sided": 0.00024993751562109475,
+    "point": 0.05250601252079368,
+    "ub95": 0.07192413720926077
+   },
+   "SENSORY": {
+    "lb90": 0.31275980955884974,
+    "lb95": 0.3061214454169819,
+    "n_boot": 4000,
+    "n_runs": 12,
+    "p_one_sided": 0.00024993751562109475,
+    "point": 0.33770993061871585,
+    "ub95": 0.3681348971109502
+   },
+   "SPECIALIST_ALLOC": {
+    "lb90": 0.011335871988059854,
+    "lb95": 0.004349782370127897,
+    "n_boot": 4000,
+    "n_runs": 12,
+    "p_one_sided": 0.01374656335916021,
+    "point": 0.04157282284346214,
+    "ub95": 0.08232143848019585
+   }
+  },
+  "numeric": {
+   "lb90": 0.36504653985710206,
+   "lb95": 0.3594627822568266,
+   "n_boot": 4000,
+   "p_one_sided": 0.00024993751562109475,
+   "point": 0.38889846236824394,
+   "ub95": 0.41824994725883585
+  },
+  "verdict": "ARCHITECTURE_AND_PARAMETERS"
+ },
+ "H6": {
+  "tests": {
+   "RECALL": {
+    "lb90": 0.3192883895131087,
+    "lb95": 0.2947703801362336,
+    "n_boot": 4000,
+    "p_one_sided": 0.00024993751562109475,
+    "point": 0.41072864137981413,
+    "ub95": 0.5165035807984121
+   },
+   "SPECIALIST": {
+    "lb90": 0.03345092214382969,
+    "lb95": 0.012746557499069541,
+    "n_boot": 4000,
+    "p_one_sided": 0.03224193951512122,
+    "point": 0.11870417117441999,
+    "ub95": 0.23829990448901606
+   },
+   "TRIAGE": {
+    "lb90": 0.6087136500051742,
+    "lb95": 0.5995947630922696,
+    "n_boot": 4000,
+    "p_one_sided": 0.00024993751562109475,
+    "point": 0.6372263147125029,
+    "ub95": 0.6746823956442833
+   }
+  },
+  "verdict": "RETAINED"
+ },
+ "L": {
+  "L_CASCADE": {
+   "lb90": 0.07422356730592894,
+   "lb95": 0.07316710582682362,
+   "n_boot": 4000,
+   "p_one_sided": 0.00024993751562109475,
+   "point": 0.07782845330456623,
+   "ub95": 0.08252877398603475
+  },
+  "L_MEM": {
+   "lb90": 0.04260089686098656,
+   "lb95": 0.039482342618995414,
+   "n_boot": 4000,
+   "p_one_sided": 0.00024993751562109475,
+   "point": 0.053058539793904846,
+   "ub95": 0.06690971477589536
+  }
+ },
+ "THROUGHPUT": {
+  "success": {
+   "lb95": -5.500694444444447,
+   "n_boot": 4000,
+   "point": -4.459583333333336,
+   "ub95": -3.496666666666661
+  },
+  "success_point": -4.459583333333336,
+  "verdict": "NO_THROUGHPUT_GAIN",
+  "vs": "C_CACHE_DEFAULT",
+  "wrong": {
+   "lb95": -3.5473611111111105,
+   "n_boot": 4000,
+   "point": -2.917222222222223,
+   "ub95": -2.328333333333333
+  }
+ },
+ "abl_label": "REGISTERED",
+ "arm_per_scenario": {
+  "A_FIXED_ALL": {
+   "RECALL": 0.1767156325367244,
+   "SPECIALIST": 0.20519293184276957,
+   "TRIAGE": 0.17955801104972377
+  },
+  "BEST_OF_N": {
+   "RECALL": 0.08221881166410874,
+   "SPECIALIST": 0.07933645870897944,
+   "TRIAGE": 0.6924493554327809
+  },
+  "B_CHEAP_ONLY": {
+   "RECALL": 0.24775268581451437,
+   "SPECIALIST": 0.8142805625676163,
+   "TRIAGE": 0.23204419889502761
+  },
+  "C_CACHE_DEFAULT": {
+   "RECALL": 0.9272089454067091,
+   "SPECIALIST": -0.056617381896862606,
+   "TRIAGE": 0.621853898096992
+  },
+  "C_CACHE_EVO": {
+   "RECALL": 0.7942885332163998,
+   "SPECIALIST": 0.37134871979805256,
+   "TRIAGE": 0.7593359934520154
+  },
+  "C_CACHE_TUNED": {
+   "RECALL": 0.33181685302930647,
+   "SPECIALIST": 0.6911888448130784,
+   "TRIAGE": 0.8268876611418042
+  },
+  "C_DEFAULT": {
+   "RECALL": 0.21574216180662137,
+   "SPECIALIST": 0.3584565452578435,
+   "TRIAGE": 0.24186617556783302
+  },
+  "C_EVO": {
+   "RECALL": 0.2593546736826719,
+   "SPECIALIST": 0.7957987738910923,
+   "TRIAGE": 0.8328217720482913
+  },
+  "C_TUNED": {
+   "RECALL": 0.25111452166922454,
+   "SPECIALIST": 0.7543875465801183,
+   "TRIAGE": 0.841697360343769
+  },
+  "D_ENGINE_DEFAULT": {
+   "RECALL": 0.08221881166410874,
+   "SPECIALIST": 0.07933645870897944,
+   "TRIAGE": 0.09177409453652548
+  },
+  "EVO_ARCH": {
+   "RECALL": 0.4929474530439229,
+   "SPECIALIST": 0.19804062988339943,
+   "TRIAGE": 0.7290004092490284
+  },
+  "EVO_FIXED": {
+   "RECALL": 0.43057078126141923,
+   "SPECIALIST": 0.03612213006370958,
+   "TRIAGE": 0.7375179046449767
+  },
+  "RANDOM": {
+   "RECALL": 0.1674523130892348,
+   "SPECIALIST": 0.20047481668469763,
+   "TRIAGE": 0.39781563331287084
+  }
+ },
+ "arm_primary": {
+  "BEST_OF_N": 0.28466820860195635,
+  "C_CACHE_EVO": 0.6416577488221559,
+  "C_CACHE_TUNED": 0.6166311196613964,
+  "C_EVO": 0.6293250732073519,
+  "C_TUNED": 0.6157331428643706,
+  "EVO_ARCH": 0.47332949739211694,
+  "EVO_FIXED": 0.4014036053233685,
+  "RANDOM": 0.2552475876956011
+ },
+ "comparators": {
+  "best_ab_select": "B_CHEAP_ONLY",
+  "best_fixed_select": "C_CACHE_DEFAULT",
+  "best_router_select": "C_CACHE_EVO"
+ },
+ "desc": {
+  "A_FIXED_ALL": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 120.0,
+    "cu_per_success": 499.2700729927007,
+    "enter": 6.235,
+    "fail_cu": 0.0,
+    "mean_R": -75500.0,
+    "mem_cu": 0.0,
+    "missed_good": 18.775,
+    "refused": 40.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 12.0,
+     "timing": 10.0
+    },
+    "spent": 1368.0,
+    "success": 2.74,
+    "wrong": 3.495
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 120.0,
+    "cu_per_success": 263.83799421407906,
+    "enter": 6.34,
+    "fail_cu": 0.0,
+    "mean_R": 403000.0,
+    "mem_cu": 0.0,
+    "missed_good": 18.695,
+    "refused": 40.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 12.0,
+     "timing": 10.0
+    },
+    "spent": 1368.0,
+    "success": 5.185,
+    "wrong": 1.155
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 120.0,
+    "cu_per_success": 317.4013921113689,
+    "enter": 5.775,
+    "fail_cu": 0.0,
+    "mean_R": 284500.0,
+    "mem_cu": 0.0,
+    "missed_good": 16.865,
+    "refused": 40.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 12.0,
+     "timing": 10.0
+    },
+    "spent": 1368.0,
+    "success": 4.31,
+    "wrong": 1.465
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 120.0,
+    "cu_per_success": 314.12169919632606,
+    "enter": 5.785,
+    "fail_cu": 0.0,
+    "mean_R": 292500.0,
+    "mem_cu": 0.0,
+    "missed_good": 16.935,
+    "refused": 40.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 12.0,
+     "timing": 10.0
+    },
+    "spent": 1368.0,
+    "success": 4.355,
+    "wrong": 1.43
+   }
+  },
+  "BEST_OF_N#0": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 2133.846153846154,
+    "enter": 1.52,
+    "fail_cu": 0.0,
+    "mean_R": -22000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.865,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 0.65,
+    "wrong": 0.87
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 731.9261213720316,
+    "enter": 1.915,
+    "fail_cu": 0.0,
+    "mean_R": 187500.0,
+    "mem_cu": 125.0,
+    "missed_good": 21.985,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.895,
+    "wrong": 0.02
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 1238.392857142857,
+    "enter": 1.14,
+    "fail_cu": 0.0,
+    "mean_R": 110000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.055,
+    "refused": 38.99,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.12,
+    "wrong": 0.02
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.12,
+    "cu_per_success": 122.87765957446808,
+    "enter": 11.28,
+    "fail_cu": 0.0,
+    "mean_R": 1128000.0,
+    "mem_cu": 148.5,
+    "missed_good": 10.01,
+    "refused": 28.43,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.06,
+     "timing": 9.0
+    },
+    "spent": 1386.06,
+    "success": 11.28,
+    "wrong": 0.0
+   }
+  },
+  "BEST_OF_N#1": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 2133.846153846154,
+    "enter": 1.52,
+    "fail_cu": 0.0,
+    "mean_R": -22000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.865,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 0.65,
+    "wrong": 0.87
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 731.9261213720316,
+    "enter": 1.915,
+    "fail_cu": 0.0,
+    "mean_R": 187500.0,
+    "mem_cu": 125.0,
+    "missed_good": 21.985,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.895,
+    "wrong": 0.02
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 1238.392857142857,
+    "enter": 1.14,
+    "fail_cu": 0.0,
+    "mean_R": 110000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.055,
+    "refused": 38.99,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.12,
+    "wrong": 0.02
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.12,
+    "cu_per_success": 122.87765957446808,
+    "enter": 11.28,
+    "fail_cu": 0.0,
+    "mean_R": 1128000.0,
+    "mem_cu": 148.5,
+    "missed_good": 10.01,
+    "refused": 28.43,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.06,
+     "timing": 9.0
+    },
+    "spent": 1386.06,
+    "success": 11.28,
+    "wrong": 0.0
+   }
+  },
+  "BEST_OF_N#10": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 2133.846153846154,
+    "enter": 1.52,
+    "fail_cu": 0.0,
+    "mean_R": -22000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.865,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 0.65,
+    "wrong": 0.87
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 731.9261213720316,
+    "enter": 1.915,
+    "fail_cu": 0.0,
+    "mean_R": 187500.0,
+    "mem_cu": 125.0,
+    "missed_good": 21.985,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.895,
+    "wrong": 0.02
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 1238.392857142857,
+    "enter": 1.14,
+    "fail_cu": 0.0,
+    "mean_R": 110000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.055,
+    "refused": 38.99,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.12,
+    "wrong": 0.02
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.12,
+    "cu_per_success": 122.87765957446808,
+    "enter": 11.28,
+    "fail_cu": 0.0,
+    "mean_R": 1128000.0,
+    "mem_cu": 148.5,
+    "missed_good": 10.01,
+    "refused": 28.43,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.06,
+     "timing": 9.0
+    },
+    "spent": 1386.06,
+    "success": 11.28,
+    "wrong": 0.0
+   }
+  },
+  "BEST_OF_N#11": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 2133.846153846154,
+    "enter": 1.52,
+    "fail_cu": 0.0,
+    "mean_R": -22000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.865,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 0.65,
+    "wrong": 0.87
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 731.9261213720316,
+    "enter": 1.915,
+    "fail_cu": 0.0,
+    "mean_R": 187500.0,
+    "mem_cu": 125.0,
+    "missed_good": 21.985,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.895,
+    "wrong": 0.02
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 1238.392857142857,
+    "enter": 1.14,
+    "fail_cu": 0.0,
+    "mean_R": 110000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.055,
+    "refused": 38.99,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.12,
+    "wrong": 0.02
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.12,
+    "cu_per_success": 122.87765957446808,
+    "enter": 11.28,
+    "fail_cu": 0.0,
+    "mean_R": 1128000.0,
+    "mem_cu": 148.5,
+    "missed_good": 10.01,
+    "refused": 28.43,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.06,
+     "timing": 9.0
+    },
+    "spent": 1386.06,
+    "success": 11.28,
+    "wrong": 0.0
+   }
+  },
+  "BEST_OF_N#2": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 2133.846153846154,
+    "enter": 1.52,
+    "fail_cu": 0.0,
+    "mean_R": -22000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.865,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 0.65,
+    "wrong": 0.87
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 731.9261213720316,
+    "enter": 1.915,
+    "fail_cu": 0.0,
+    "mean_R": 187500.0,
+    "mem_cu": 125.0,
+    "missed_good": 21.985,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.895,
+    "wrong": 0.02
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 1238.392857142857,
+    "enter": 1.14,
+    "fail_cu": 0.0,
+    "mean_R": 110000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.055,
+    "refused": 38.99,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.12,
+    "wrong": 0.02
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.12,
+    "cu_per_success": 122.87765957446808,
+    "enter": 11.28,
+    "fail_cu": 0.0,
+    "mean_R": 1128000.0,
+    "mem_cu": 148.5,
+    "missed_good": 10.01,
+    "refused": 28.43,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.06,
+     "timing": 9.0
+    },
+    "spent": 1386.06,
+    "success": 11.28,
+    "wrong": 0.0
+   }
+  },
+  "BEST_OF_N#3": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 2133.846153846154,
+    "enter": 1.52,
+    "fail_cu": 0.0,
+    "mean_R": -22000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.865,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 0.65,
+    "wrong": 0.87
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 731.9261213720316,
+    "enter": 1.915,
+    "fail_cu": 0.0,
+    "mean_R": 187500.0,
+    "mem_cu": 125.0,
+    "missed_good": 21.985,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.895,
+    "wrong": 0.02
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 1238.392857142857,
+    "enter": 1.14,
+    "fail_cu": 0.0,
+    "mean_R": 110000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.055,
+    "refused": 38.99,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.12,
+    "wrong": 0.02
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.12,
+    "cu_per_success": 122.87765957446808,
+    "enter": 11.28,
+    "fail_cu": 0.0,
+    "mean_R": 1128000.0,
+    "mem_cu": 148.5,
+    "missed_good": 10.01,
+    "refused": 28.43,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.06,
+     "timing": 9.0
+    },
+    "spent": 1386.06,
+    "success": 11.28,
+    "wrong": 0.0
+   }
+  },
+  "BEST_OF_N#4": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 2133.846153846154,
+    "enter": 1.52,
+    "fail_cu": 0.0,
+    "mean_R": -22000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.865,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 0.65,
+    "wrong": 0.87
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 731.9261213720316,
+    "enter": 1.915,
+    "fail_cu": 0.0,
+    "mean_R": 187500.0,
+    "mem_cu": 125.0,
+    "missed_good": 21.985,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.895,
+    "wrong": 0.02
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 1238.392857142857,
+    "enter": 1.14,
+    "fail_cu": 0.0,
+    "mean_R": 110000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.055,
+    "refused": 38.99,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.12,
+    "wrong": 0.02
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.12,
+    "cu_per_success": 122.87765957446808,
+    "enter": 11.28,
+    "fail_cu": 0.0,
+    "mean_R": 1128000.0,
+    "mem_cu": 148.5,
+    "missed_good": 10.01,
+    "refused": 28.43,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.06,
+     "timing": 9.0
+    },
+    "spent": 1386.06,
+    "success": 11.28,
+    "wrong": 0.0
+   }
+  },
+  "BEST_OF_N#5": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 2133.846153846154,
+    "enter": 1.52,
+    "fail_cu": 0.0,
+    "mean_R": -22000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.865,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 0.65,
+    "wrong": 0.87
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 731.9261213720316,
+    "enter": 1.915,
+    "fail_cu": 0.0,
+    "mean_R": 187500.0,
+    "mem_cu": 125.0,
+    "missed_good": 21.985,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.895,
+    "wrong": 0.02
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 1238.392857142857,
+    "enter": 1.14,
+    "fail_cu": 0.0,
+    "mean_R": 110000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.055,
+    "refused": 38.99,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.12,
+    "wrong": 0.02
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.12,
+    "cu_per_success": 122.87765957446808,
+    "enter": 11.28,
+    "fail_cu": 0.0,
+    "mean_R": 1128000.0,
+    "mem_cu": 148.5,
+    "missed_good": 10.01,
+    "refused": 28.43,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.06,
+     "timing": 9.0
+    },
+    "spent": 1386.06,
+    "success": 11.28,
+    "wrong": 0.0
+   }
+  },
+  "BEST_OF_N#6": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 2133.846153846154,
+    "enter": 1.52,
+    "fail_cu": 0.0,
+    "mean_R": -22000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.865,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 0.65,
+    "wrong": 0.87
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 731.9261213720316,
+    "enter": 1.915,
+    "fail_cu": 0.0,
+    "mean_R": 187500.0,
+    "mem_cu": 125.0,
+    "missed_good": 21.985,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.895,
+    "wrong": 0.02
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 1238.392857142857,
+    "enter": 1.14,
+    "fail_cu": 0.0,
+    "mean_R": 110000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.055,
+    "refused": 38.99,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.12,
+    "wrong": 0.02
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.12,
+    "cu_per_success": 122.87765957446808,
+    "enter": 11.28,
+    "fail_cu": 0.0,
+    "mean_R": 1128000.0,
+    "mem_cu": 148.5,
+    "missed_good": 10.01,
+    "refused": 28.43,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.06,
+     "timing": 9.0
+    },
+    "spent": 1386.06,
+    "success": 11.28,
+    "wrong": 0.0
+   }
+  },
+  "BEST_OF_N#7": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 2133.846153846154,
+    "enter": 1.52,
+    "fail_cu": 0.0,
+    "mean_R": -22000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.865,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 0.65,
+    "wrong": 0.87
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 731.9261213720316,
+    "enter": 1.915,
+    "fail_cu": 0.0,
+    "mean_R": 187500.0,
+    "mem_cu": 125.0,
+    "missed_good": 21.985,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.895,
+    "wrong": 0.02
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 1238.392857142857,
+    "enter": 1.14,
+    "fail_cu": 0.0,
+    "mean_R": 110000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.055,
+    "refused": 38.99,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.12,
+    "wrong": 0.02
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.12,
+    "cu_per_success": 122.87765957446808,
+    "enter": 11.28,
+    "fail_cu": 0.0,
+    "mean_R": 1128000.0,
+    "mem_cu": 148.5,
+    "missed_good": 10.01,
+    "refused": 28.43,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.06,
+     "timing": 9.0
+    },
+    "spent": 1386.06,
+    "success": 11.28,
+    "wrong": 0.0
+   }
+  },
+  "BEST_OF_N#8": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 2133.846153846154,
+    "enter": 1.52,
+    "fail_cu": 0.0,
+    "mean_R": -22000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.865,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 0.65,
+    "wrong": 0.87
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 731.9261213720316,
+    "enter": 1.915,
+    "fail_cu": 0.0,
+    "mean_R": 187500.0,
+    "mem_cu": 125.0,
+    "missed_good": 21.985,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.895,
+    "wrong": 0.02
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 1238.392857142857,
+    "enter": 1.14,
+    "fail_cu": 0.0,
+    "mean_R": 110000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.055,
+    "refused": 38.99,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.12,
+    "wrong": 0.02
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.12,
+    "cu_per_success": 122.87765957446808,
+    "enter": 11.28,
+    "fail_cu": 0.0,
+    "mean_R": 1128000.0,
+    "mem_cu": 148.5,
+    "missed_good": 10.01,
+    "refused": 28.43,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.06,
+     "timing": 9.0
+    },
+    "spent": 1386.06,
+    "success": 11.28,
+    "wrong": 0.0
+   }
+  },
+  "BEST_OF_N#9": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 2133.846153846154,
+    "enter": 1.52,
+    "fail_cu": 0.0,
+    "mean_R": -22000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.865,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 0.65,
+    "wrong": 0.87
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 731.9261213720316,
+    "enter": 1.915,
+    "fail_cu": 0.0,
+    "mean_R": 187500.0,
+    "mem_cu": 125.0,
+    "missed_good": 21.985,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.895,
+    "wrong": 0.02
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 1238.392857142857,
+    "enter": 1.14,
+    "fail_cu": 0.0,
+    "mean_R": 110000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.055,
+    "refused": 38.99,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.12,
+    "wrong": 0.02
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.12,
+    "cu_per_success": 122.87765957446808,
+    "enter": 11.28,
+    "fail_cu": 0.0,
+    "mean_R": 1128000.0,
+    "mem_cu": 148.5,
+    "missed_good": 10.01,
+    "refused": 28.43,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.06,
+     "timing": 9.0
+    },
+    "spent": 1386.06,
+    "success": 11.28,
+    "wrong": 0.0
+   }
+  },
+  "B_CHEAP_ONLY": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 196.44633972992182,
+    "enter": 15.745,
+    "fail_cu": 0.0,
+    "mean_R": -167500.0,
+    "mem_cu": 0.0,
+    "missed_good": 14.48,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 7.035,
+    "wrong": 8.71
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 120.96280087527353,
+    "enter": 17.2,
+    "fail_cu": 0.0,
+    "mean_R": 565000.0,
+    "mem_cu": 0.0,
+    "missed_good": 12.455,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 11.425,
+    "wrong": 5.775
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 109.98806207719856,
+    "enter": 13.84,
+    "fail_cu": 0.0,
+    "mean_R": 1129000.0,
+    "mem_cu": 0.0,
+    "missed_good": 8.61,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 12.565,
+    "wrong": 1.275
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 137.1712158808933,
+    "enter": 16.37,
+    "fail_cu": 0.0,
+    "mean_R": 378000.0,
+    "mem_cu": 0.0,
+    "missed_good": 11.215,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 10.075,
+    "wrong": 6.295
+   }
+  },
+  "C_CACHE_DEFAULT": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.54,
+    "cu_per_success": 149.14703783012135,
+    "enter": 15.89,
+    "fail_cu": 0.0,
+    "mean_R": -188000.0,
+    "mem_cu": 46.075,
+    "missed_good": 14.51,
+    "refused": 0.265,
+    "spec_calls": {
+     "awareness": 11.23,
+     "risk": 11.27,
+     "timing": 5.375
+    },
+    "spent": 1044.775,
+    "success": 7.005,
+    "wrong": 8.885
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 122.61,
+    "cu_per_success": 56.507039202945634,
+    "enter": 25.025,
+    "fail_cu": 0.0,
+    "mean_R": 2114500.0,
+    "mem_cu": 45.575,
+    "missed_good": 0.795,
+    "refused": 5.835,
+    "spec_calls": {
+     "awareness": 12.56,
+     "risk": 13.305,
+     "timing": 7.7
+    },
+    "spent": 1304.465,
+    "success": 23.085,
+    "wrong": 1.94
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 104.81,
+    "cu_per_success": 55.31553398058252,
+    "enter": 17.265,
+    "fail_cu": 0.0,
+    "mean_R": -78500.0,
+    "mem_cu": 45.99,
+    "missed_good": 12.935,
+    "refused": 0.0,
+    "spec_calls": {
+     "awareness": 4.405,
+     "risk": 4.405,
+     "timing": 1.61
+    },
+    "spent": 455.8,
+    "success": 8.24,
+    "wrong": 9.025
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.07,
+    "cu_per_success": 66.40800496431896,
+    "enter": 22.1,
+    "fail_cu": 0.0,
+    "mean_R": 1013000.0,
+    "mem_cu": 45.495,
+    "missed_good": 5.175,
+    "refused": 1.45,
+    "spec_calls": {
+     "awareness": 9.785,
+     "risk": 10.035,
+     "timing": 6.39
+    },
+    "spent": 1070.165,
+    "success": 16.115,
+    "wrong": 5.985
+   }
+  },
+  "C_CACHE_EVO#0": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 153.46,
+    "cu_per_success": 141.35672823218997,
+    "enter": 21.28,
+    "fail_cu": 0.0,
+    "mean_R": -233000.0,
+    "mem_cu": 45.735,
+    "missed_good": 12.04,
+    "refused": 2.23,
+    "spec_calls": {
+     "awareness": 28.165,
+     "risk": 28.73,
+     "timing": 0.0
+    },
+    "spent": 1339.355,
+    "success": 9.475,
+    "wrong": 11.805
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.34,
+    "cu_per_success": 64.25652279931724,
+    "enter": 26.465,
+    "fail_cu": 0.0,
+    "mean_R": 1454500.0,
+    "mem_cu": 45.88,
+    "missed_good": 3.375,
+    "refused": 2.105,
+    "spec_calls": {
+     "awareness": 27.705,
+     "risk": 28.17,
+     "timing": 0.0
+    },
+    "spent": 1317.58,
+    "success": 20.505,
+    "wrong": 5.96
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 156.0,
+    "cu_per_success": 91.15498519249753,
+    "enter": 20.0,
+    "fail_cu": 0.0,
+    "mean_R": 1039000.0,
+    "mem_cu": 45.1,
+    "missed_good": 5.98,
+    "refused": 11.155,
+    "spec_calls": {
+     "awareness": 29.0,
+     "risk": 30.0,
+     "timing": 0.0
+    },
+    "spent": 1385.1,
+    "success": 15.195,
+    "wrong": 4.805
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 139.03,
+    "cu_per_success": 55.663309744148066,
+    "enter": 23.5,
+    "fail_cu": 0.0,
+    "mean_R": 1324000.0,
+    "mem_cu": 22.905,
+    "missed_good": 2.92,
+    "refused": 0.005,
+    "spec_calls": {
+     "awareness": 21.515,
+     "risk": 21.515,
+     "timing": 0.0
+    },
+    "spent": 1022.535,
+    "success": 18.37,
+    "wrong": 5.13
+   }
+  },
+  "C_CACHE_EVO#1": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 127.87,
+    "cu_per_success": 192.39367588932805,
+    "enter": 14.405,
+    "fail_cu": 0.0,
+    "mean_R": -175500.0,
+    "mem_cu": 45.22,
+    "missed_good": 15.19,
+    "refused": 2.505,
+    "spec_calls": {
+     "awareness": 15.535,
+     "risk": 15.935,
+     "timing": 5.16
+    },
+    "spent": 1216.89,
+    "success": 6.325,
+    "wrong": 8.08
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 129.77,
+    "cu_per_success": 65.48553519768564,
+    "enter": 21.56,
+    "fail_cu": 0.0,
+    "mean_R": 1992000.0,
+    "mem_cu": 43.4,
+    "missed_good": 3.14,
+    "refused": 11.6,
+    "spec_calls": {
+     "awareness": 15.46,
+     "risk": 16.885,
+     "timing": 6.655
+    },
+    "spent": 1358.17,
+    "success": 20.74,
+    "wrong": 0.82
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 132.63,
+    "cu_per_success": 95.51193225558121,
+    "enter": 22.705,
+    "fail_cu": 0.0,
+    "mean_R": 327500.0,
+    "mem_cu": 44.99,
+    "missed_good": 8.185,
+    "refused": 3.08,
+    "spec_calls": {
+     "awareness": 17.82,
+     "risk": 18.315,
+     "timing": 4.23
+    },
+    "spent": 1240.7,
+    "success": 12.99,
+    "wrong": 9.715
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 130.23,
+    "cu_per_success": 87.24625676967187,
+    "enter": 19.075,
+    "fail_cu": 0.0,
+    "mean_R": 1231500.0,
+    "mem_cu": 34.5,
+    "missed_good": 5.595,
+    "refused": 11.185,
+    "spec_calls": {
+     "awareness": 15.89,
+     "risk": 17.115,
+     "timing": 6.745
+    },
+    "spent": 1369.33,
+    "success": 15.695,
+    "wrong": 3.38
+   }
+  },
+  "C_CACHE_EVO#10": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 131.45,
+    "cu_per_success": 162.53475177304963,
+    "enter": 15.96,
+    "fail_cu": 0.0,
+    "mean_R": -186000.0,
+    "mem_cu": 45.42,
+    "missed_good": 14.465,
+    "refused": 0.65,
+    "spec_calls": {
+     "awareness": 17.575,
+     "risk": 17.725,
+     "timing": 3.28
+    },
+    "spent": 1145.87,
+    "success": 7.05,
+    "wrong": 8.91
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 133.98,
+    "cu_per_success": 59.047037122434865,
+    "enter": 23.42,
+    "fail_cu": 0.0,
+    "mean_R": 1995000.0,
+    "mem_cu": 44.695,
+    "missed_good": 2.195,
+    "refused": 5.175,
+    "spec_calls": {
+     "awareness": 18.275,
+     "risk": 18.99,
+     "timing": 4.42
+    },
+    "spent": 1280.435,
+    "success": 21.685,
+    "wrong": 1.735
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 138.41,
+    "cu_per_success": 83.6326942482341,
+    "enter": 24.53,
+    "fail_cu": 0.0,
+    "mean_R": 520000.0,
+    "mem_cu": 45.39,
+    "missed_good": 6.31,
+    "refused": 2.07,
+    "spec_calls": {
+     "awareness": 20.83,
+     "risk": 21.205,
+     "timing": 2.715
+    },
+    "spent": 1243.2,
+    "success": 14.865,
+    "wrong": 9.665
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 128.29,
+    "cu_per_success": 64.10329985652798,
+    "enter": 21.285,
+    "fail_cu": 0.0,
+    "mean_R": 1356500.0,
+    "mem_cu": 22.59,
+    "missed_good": 3.865,
+    "refused": 0.425,
+    "spec_calls": {
+     "awareness": 16.015,
+     "risk": 16.145,
+     "timing": 4.03
+    },
+    "spent": 1117.0,
+    "success": 17.425,
+    "wrong": 3.86
+   }
+  },
+  "C_CACHE_EVO#11": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 136.87,
+    "cu_per_success": 119.15017878426698,
+    "enter": 18.68,
+    "fail_cu": 0.0,
+    "mean_R": -190000.0,
+    "mem_cu": 45.64,
+    "missed_good": 13.125,
+    "refused": 0.05,
+    "spec_calls": {
+     "awareness": 20.42,
+     "risk": 20.435,
+     "timing": 0.0
+    },
+    "spent": 999.67,
+    "success": 8.39,
+    "wrong": 10.29
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 138.88,
+    "cu_per_success": 48.18884517472807,
+    "enter": 25.435,
+    "fail_cu": 0.0,
+    "mean_R": 1777500.0,
+    "mem_cu": 45.6,
+    "missed_good": 2.275,
+    "refused": 0.195,
+    "spec_calls": {
+     "awareness": 21.38,
+     "risk": 21.44,
+     "timing": 0.0
+    },
+    "spent": 1041.12,
+    "success": 21.605,
+    "wrong": 3.83
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 151.16,
+    "cu_per_success": 76.09,
+    "enter": 25.36,
+    "fail_cu": 0.0,
+    "mean_R": 864000.0,
+    "mem_cu": 45.49,
+    "missed_good": 4.175,
+    "refused": 1.75,
+    "spec_calls": {
+     "awareness": 27.185,
+     "risk": 27.58,
+     "timing": 0.0
+    },
+    "spent": 1293.53,
+    "success": 17.0,
+    "wrong": 8.36
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 132.71,
+    "cu_per_success": 50.925014310246134,
+    "enter": 22.01,
+    "fail_cu": 0.0,
+    "mean_R": 1293000.0,
+    "mem_cu": 22.75,
+    "missed_good": 3.82,
+    "refused": 0.0,
+    "spec_calls": {
+     "awareness": 18.355,
+     "risk": 18.355,
+     "timing": 0.0
+    },
+    "spent": 889.66,
+    "success": 17.47,
+    "wrong": 4.54
+   }
+  },
+  "C_CACHE_EVO#2": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 123.4,
+    "cu_per_success": 195.282131661442,
+    "enter": 14.34,
+    "fail_cu": 0.0,
+    "mean_R": -158000.0,
+    "mem_cu": 45.38,
+    "missed_good": 15.135,
+    "refused": 3.35,
+    "spec_calls": {
+     "awareness": 13.195,
+     "risk": 13.7,
+     "timing": 6.715
+    },
+    "spent": 1245.9,
+    "success": 6.38,
+    "wrong": 7.96
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 125.42,
+    "cu_per_success": 64.85632183908046,
+    "enter": 21.965,
+    "fail_cu": 0.0,
+    "mean_R": 1979500.0,
+    "mem_cu": 43.98,
+    "missed_good": 3.0,
+    "refused": 11.715,
+    "spec_calls": {
+     "awareness": 13.385,
+     "risk": 14.71,
+     "timing": 7.72
+    },
+    "spent": 1354.2,
+    "success": 20.88,
+    "wrong": 1.085
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 124.39,
+    "cu_per_success": 103.34345114345115,
+    "enter": 22.135,
+    "fail_cu": 0.0,
+    "mean_R": 191500.0,
+    "mem_cu": 45.315,
+    "missed_good": 9.15,
+    "refused": 2.96,
+    "spec_calls": {
+     "awareness": 13.695,
+     "risk": 14.195,
+     "timing": 6.415
+    },
+    "spent": 1242.705,
+    "success": 12.025,
+    "wrong": 10.11
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 121.26,
+    "cu_per_success": 72.2655529953917,
+    "enter": 21.655,
+    "fail_cu": 0.0,
+    "mean_R": 1306500.0,
+    "mem_cu": 22.55,
+    "missed_good": 3.93,
+    "refused": 1.215,
+    "spec_calls": {
+     "awareness": 12.35,
+     "risk": 12.63,
+     "timing": 7.625
+    },
+    "spent": 1254.53,
+    "success": 17.36,
+    "wrong": 4.295
+   }
+  },
+  "C_CACHE_EVO#3": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 129.8,
+    "cu_per_success": 161.16824644549763,
+    "enter": 18.9,
+    "fail_cu": 0.0,
+    "mean_R": -202000.0,
+    "mem_cu": 46.06,
+    "missed_good": 13.075,
+    "refused": 6.27,
+    "spec_calls": {
+     "awareness": 15.875,
+     "risk": 16.9,
+     "timing": 6.56
+    },
+    "spent": 1360.26,
+    "success": 8.44,
+    "wrong": 10.46
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 126.47,
+    "cu_per_success": 62.24578203374373,
+    "enter": 24.795,
+    "fail_cu": 0.0,
+    "mean_R": 1906500.0,
+    "mem_cu": 45.9,
+    "missed_good": 1.95,
+    "refused": 10.405,
+    "spec_calls": {
+     "awareness": 13.74,
+     "risk": 15.235,
+     "timing": 7.59
+    },
+    "spent": 1365.05,
+    "success": 21.93,
+    "wrong": 2.865
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 134.2,
+    "cu_per_success": 114.07104502271788,
+    "enter": 19.825,
+    "fail_cu": 0.0,
+    "mean_R": 438500.0,
+    "mem_cu": 45.67,
+    "missed_good": 9.07,
+    "refused": 14.825,
+    "spec_calls": {
+     "awareness": 17.41,
+     "risk": 19.1,
+     "timing": 5.8
+    },
+    "spent": 1380.83,
+    "success": 12.105,
+    "wrong": 7.72
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 126.61,
+    "cu_per_success": 87.75525143220878,
+    "enter": 20.13,
+    "fail_cu": 0.0,
+    "mean_R": 1129000.0,
+    "mem_cu": 45.425,
+    "missed_good": 5.58,
+    "refused": 13.9,
+    "spec_calls": {
+     "awareness": 13.655,
+     "risk": 15.305,
+     "timing": 7.76
+    },
+    "spent": 1378.635,
+    "success": 15.71,
+    "wrong": 4.42
+   }
+  },
+  "C_CACHE_EVO#4": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 122.76,
+    "cu_per_success": 179.57712177121772,
+    "enter": 15.33,
+    "fail_cu": 0.0,
+    "mean_R": -178000.0,
+    "mem_cu": 45.715,
+    "missed_good": 14.74,
+    "refused": 2.23,
+    "spec_calls": {
+     "awareness": 12.99,
+     "risk": 13.38,
+     "timing": 6.49
+    },
+    "spent": 1216.635,
+    "success": 6.775,
+    "wrong": 8.555
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 123.89,
+    "cu_per_success": 63.65221467072885,
+    "enter": 22.305,
+    "fail_cu": 0.0,
+    "mean_R": 2036500.0,
+    "mem_cu": 44.09,
+    "missed_good": 2.545,
+    "refused": 12.95,
+    "spec_calls": {
+     "awareness": 12.535,
+     "risk": 13.945,
+     "timing": 8.185
+    },
+    "spent": 1358.02,
+    "success": 21.335,
+    "wrong": 0.97
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 127.49,
+    "cu_per_success": 104.27511275112751,
+    "enter": 22.32,
+    "fail_cu": 0.0,
+    "mean_R": 207000.0,
+    "mem_cu": 45.625,
+    "missed_good": 8.98,
+    "refused": 3.635,
+    "spec_calls": {
+     "awareness": 15.115,
+     "risk": 15.745,
+     "timing": 5.985
+    },
+    "spent": 1271.635,
+    "success": 12.195,
+    "wrong": 10.125
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 124.0,
+    "cu_per_success": 86.7784450063211,
+    "enter": 19.625,
+    "fail_cu": 0.0,
+    "mean_R": 1201500.0,
+    "mem_cu": 37.315,
+    "missed_good": 5.47,
+    "refused": 12.94,
+    "spec_calls": {
+     "awareness": 12.595,
+     "risk": 14.0,
+     "timing": 8.425
+    },
+    "spent": 1372.835,
+    "success": 15.82,
+    "wrong": 3.805
+   }
+  },
+  "C_CACHE_EVO#5": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 121.61,
+    "cu_per_success": 218.05536626916523,
+    "enter": 13.215,
+    "fail_cu": 0.0,
+    "mean_R": -147500.0,
+    "mem_cu": 45.215,
+    "missed_good": 15.645,
+    "refused": 6.615,
+    "spec_calls": {
+     "awareness": 11.915,
+     "risk": 12.805,
+     "timing": 7.69
+    },
+    "spent": 1279.985,
+    "success": 5.87,
+    "wrong": 7.345
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 121.81,
+    "cu_per_success": 73.97986394557823,
+    "enter": 18.735,
+    "fail_cu": 0.0,
+    "mean_R": 1801500.0,
+    "mem_cu": 41.93,
+    "missed_good": 5.505,
+    "refused": 18.93,
+    "spec_calls": {
+     "awareness": 11.245,
+     "risk": 12.905,
+     "timing": 8.825
+    },
+    "spent": 1359.38,
+    "success": 18.375,
+    "wrong": 0.36
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 119.71,
+    "cu_per_success": 116.39547206165703,
+    "enter": 19.905,
+    "fail_cu": 0.0,
+    "mean_R": 85500.0,
+    "mem_cu": 45.235,
+    "missed_good": 10.795,
+    "refused": 4.305,
+    "spec_calls": {
+     "awareness": 11.345,
+     "risk": 11.855,
+     "timing": 7.215
+    },
+    "spent": 1208.185,
+    "success": 10.38,
+    "wrong": 9.525
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.52,
+    "cu_per_success": 76.0483282674772,
+    "enter": 20.3,
+    "fail_cu": 0.0,
+    "mean_R": 1260000.0,
+    "mem_cu": 22.475,
+    "missed_good": 4.84,
+    "refused": 3.05,
+    "spec_calls": {
+     "awareness": 10.735,
+     "risk": 11.26,
+     "timing": 8.35
+    },
+    "spent": 1250.995,
+    "success": 16.45,
+    "wrong": 3.85
+   }
+  },
+  "C_CACHE_EVO#6": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 137.47,
+    "cu_per_success": 121.81228668941979,
+    "enter": 19.52,
+    "fail_cu": 0.0,
+    "mean_R": -194000.0,
+    "mem_cu": 45.78,
+    "missed_good": 12.725,
+    "refused": 0.095,
+    "spec_calls": {
+     "awareness": 20.69,
+     "risk": 20.735,
+     "timing": 0.735
+    },
+    "spent": 1070.73,
+    "success": 8.79,
+    "wrong": 10.73
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 138.68,
+    "cu_per_success": 51.746060744462206,
+    "enter": 25.95,
+    "fail_cu": 0.0,
+    "mean_R": 1784000.0,
+    "mem_cu": 45.9,
+    "missed_good": 1.985,
+    "refused": 0.685,
+    "spec_calls": {
+     "awareness": 21.165,
+     "risk": 21.34,
+     "timing": 1.22
+    },
+    "spent": 1132.98,
+    "success": 21.895,
+    "wrong": 4.055
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 150.78,
+    "cu_per_success": 78.99554631828978,
+    "enter": 25.14,
+    "fail_cu": 0.0,
+    "mean_R": 854000.0,
+    "mem_cu": 45.505,
+    "missed_good": 4.335,
+    "refused": 3.015,
+    "spec_calls": {
+     "awareness": 26.815,
+     "risk": 27.39,
+     "timing": 0.595
+    },
+    "spent": 1330.285,
+    "success": 16.84,
+    "wrong": 8.3
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 144.89,
+    "cu_per_success": 73.05276891852711,
+    "enter": 23.3,
+    "fail_cu": 0.0,
+    "mean_R": 1119000.0,
+    "mem_cu": 45.665,
+    "missed_good": 4.045,
+    "refused": 1.235,
+    "spec_calls": {
+     "awareness": 24.16,
+     "risk": 24.445,
+     "timing": 1.2
+    },
+    "spent": 1259.795,
+    "success": 17.245,
+    "wrong": 6.055
+   }
+  },
+  "C_CACHE_EVO#7": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 140.26,
+    "cu_per_success": 116.84069830878342,
+    "enter": 20.265,
+    "fail_cu": 0.0,
+    "mean_R": -193500.0,
+    "mem_cu": 45.785,
+    "missed_good": 12.35,
+    "refused": 0.055,
+    "spec_calls": {
+     "awareness": 22.105,
+     "risk": 22.13,
+     "timing": 0.0
+    },
+    "spent": 1070.845,
+    "success": 9.165,
+    "wrong": 11.1
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 140.79,
+    "cu_per_success": 49.84128081087307,
+    "enter": 26.465,
+    "fail_cu": 0.0,
+    "mean_R": 1694500.0,
+    "mem_cu": 45.935,
+    "missed_good": 2.175,
+    "refused": 0.155,
+    "spec_calls": {
+     "awareness": 22.35,
+     "risk": 22.395,
+     "timing": 0.0
+    },
+    "spent": 1081.805,
+    "success": 21.705,
+    "wrong": 4.76
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 154.1,
+    "cu_per_success": 77.99336219336219,
+    "enter": 25.23,
+    "fail_cu": 0.0,
+    "mean_R": 942000.0,
+    "mem_cu": 45.535,
+    "missed_good": 3.85,
+    "refused": 3.055,
+    "spec_calls": {
+     "awareness": 28.4,
+     "risk": 29.05,
+     "timing": 0.0
+    },
+    "spent": 1351.235,
+    "success": 17.325,
+    "wrong": 7.905
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 146.54,
+    "cu_per_success": 68.86443106907423,
+    "enter": 24.005,
+    "fail_cu": 0.0,
+    "mean_R": 1088500.0,
+    "mem_cu": 45.84,
+    "missed_good": 3.845,
+    "refused": 0.37,
+    "spec_calls": {
+     "awareness": 25.155,
+     "risk": 25.27,
+     "timing": 0.0
+    },
+    "spent": 1201.34,
+    "success": 17.445,
+    "wrong": 6.56
+   }
+  },
+  "C_CACHE_EVO#8": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 126.69,
+    "cu_per_success": 173.08915304606242,
+    "enter": 15.095,
+    "fail_cu": 0.0,
+    "mean_R": -163500.0,
+    "mem_cu": 45.28,
+    "missed_good": 14.785,
+    "refused": 0.94,
+    "spec_calls": {
+     "awareness": 15.165,
+     "risk": 15.345,
+     "timing": 4.775
+    },
+    "spent": 1164.89,
+    "success": 6.73,
+    "wrong": 8.365
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 130.45,
+    "cu_per_success": 61.76606032696293,
+    "enter": 23.03,
+    "fail_cu": 0.0,
+    "mean_R": 2040000.0,
+    "mem_cu": 44.2,
+    "missed_good": 2.165,
+    "refused": 7.915,
+    "spec_calls": {
+     "awareness": 16.15,
+     "risk": 17.225,
+     "timing": 6.185
+    },
+    "spent": 1341.25,
+    "success": 21.715,
+    "wrong": 1.315
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 130.25,
+    "cu_per_success": 87.09343339587242,
+    "enter": 23.485,
+    "fail_cu": 0.0,
+    "mean_R": 316500.0,
+    "mem_cu": 45.27,
+    "missed_good": 7.85,
+    "refused": 1.375,
+    "spec_calls": {
+     "awareness": 16.875,
+     "risk": 17.125,
+     "timing": 3.8
+    },
+    "spent": 1160.52,
+    "success": 13.325,
+    "wrong": 10.16
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 131.47,
+    "cu_per_success": 86.96515345268543,
+    "enter": 19.915,
+    "fail_cu": 0.0,
+    "mean_R": 1136500.0,
+    "mem_cu": 44.305,
+    "missed_good": 5.65,
+    "refused": 8.82,
+    "spec_calls": {
+     "awareness": 16.495,
+     "risk": 17.735,
+     "timing": 6.185
+    },
+    "spent": 1360.135,
+    "success": 15.64,
+    "wrong": 4.275
+   }
+  },
+  "C_CACHE_EVO#9": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 127.16,
+    "cu_per_success": 256.8446511627907,
+    "enter": 12.31,
+    "fail_cu": 0.0,
+    "mean_R": -156000.0,
+    "mem_cu": 45.38,
+    "missed_good": 16.14,
+    "refused": 22.045,
+    "spec_calls": {
+     "awareness": 13.58,
+     "risk": 15.58,
+     "timing": 7.71
+    },
+    "spent": 1380.54,
+    "success": 5.375,
+    "wrong": 6.935
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 124.56,
+    "cu_per_success": 96.6125525946704,
+    "enter": 15.77,
+    "fail_cu": 0.0,
+    "mean_R": 1275000.0,
+    "mem_cu": 44.655,
+    "missed_good": 9.62,
+    "refused": 24.685,
+    "spec_calls": {
+     "awareness": 12.285,
+     "risk": 14.28,
+     "timing": 8.365
+    },
+    "spent": 1377.695,
+    "success": 14.26,
+    "wrong": 1.51
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 127.94,
+    "cu_per_success": 181.79789335088876,
+    "enter": 11.26,
+    "fail_cu": 0.0,
+    "mean_R": 393000.0,
+    "mem_cu": 44.975,
+    "missed_good": 13.58,
+    "refused": 28.58,
+    "spec_calls": {
+     "awareness": 13.985,
+     "risk": 15.97,
+     "timing": 7.51
+    },
+    "spent": 1380.755,
+    "success": 7.595,
+    "wrong": 3.665
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 123.4,
+    "cu_per_success": 84.59858287122613,
+    "enter": 18.485,
+    "fail_cu": 0.0,
+    "mean_R": 1397500.0,
+    "mem_cu": 22.675,
+    "missed_good": 5.06,
+    "refused": 9.555,
+    "spec_calls": {
+     "awareness": 12.585,
+     "risk": 13.7,
+     "timing": 8.71
+    },
+    "spent": 1373.035,
+    "success": 16.23,
+    "wrong": 2.255
+   }
+  },
+  "C_CACHE_TUNED#0": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 153.49,
+    "cu_per_success": 248.25552353506245,
+    "enter": 11.81,
+    "fail_cu": 0.0,
+    "mean_R": -140000.0,
+    "mem_cu": 0.0,
+    "missed_good": 16.31,
+    "refused": 2.87,
+    "spec_calls": {
+     "awareness": 28.05,
+     "risk": 28.745,
+     "timing": 0.0
+    },
+    "spent": 1292.17,
+    "success": 5.205,
+    "wrong": 6.605
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.91,
+    "cu_per_success": 144.03487064116985,
+    "enter": 11.955,
+    "fail_cu": 0.0,
+    "mean_R": 582500.0,
+    "mem_cu": 0.0,
+    "missed_good": 14.99,
+    "refused": 2.21,
+    "spec_calls": {
+     "awareness": 27.79,
+     "risk": 28.455,
+     "timing": 0.0
+    },
+    "spent": 1280.47,
+    "success": 8.89,
+    "wrong": 3.065
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 107.92659117532214,
+    "enter": 15.035,
+    "fail_cu": 0.0,
+    "mean_R": 1057500.0,
+    "mem_cu": 0.0,
+    "missed_good": 8.37,
+    "refused": 15.605,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 12.805,
+    "wrong": 2.23
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 141.44,
+    "cu_per_success": 62.46281975014872,
+    "enter": 19.73,
+    "fail_cu": 0.0,
+    "mean_R": 1389000.0,
+    "mem_cu": 0.0,
+    "missed_good": 4.48,
+    "refused": 0.02,
+    "spec_calls": {
+     "awareness": 22.705,
+     "risk": 22.72,
+     "timing": 0.0
+    },
+    "spent": 1050.0,
+    "success": 16.81,
+    "wrong": 2.92
+   }
+  },
+  "C_CACHE_TUNED#1": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 227.30263157894737,
+    "enter": 13.565,
+    "fail_cu": 0.0,
+    "mean_R": -140500.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.435,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 6.08,
+    "wrong": 7.485
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 141.74358974358975,
+    "enter": 13.515,
+    "fail_cu": 0.0,
+    "mean_R": 598500.0,
+    "mem_cu": 0.0,
+    "missed_good": 14.13,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 9.75,
+    "wrong": 3.765
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 108.43468026677128,
+    "enter": 14.73,
+    "fail_cu": 0.0,
+    "mean_R": 1076000.0,
+    "mem_cu": 0.0,
+    "missed_good": 8.43,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 12.745,
+    "wrong": 1.985
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 143.96,
+    "cu_per_success": 63.57336408186797,
+    "enter": 20.585,
+    "fail_cu": 0.0,
+    "mean_R": 1410500.0,
+    "mem_cu": 0.0,
+    "missed_good": 3.945,
+    "refused": 0.045,
+    "spec_calls": {
+     "awareness": 23.95,
+     "risk": 23.98,
+     "timing": 0.0
+    },
+    "spent": 1102.68,
+    "success": 17.345,
+    "wrong": 3.24
+   }
+  },
+  "C_CACHE_TUNED#10": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 254.51197053406997,
+    "enter": 12.215,
+    "fail_cu": 0.0,
+    "mean_R": -135500.0,
+    "mem_cu": 0.0,
+    "missed_good": 16.085,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 5.43,
+    "wrong": 6.785
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 156.42331635540464,
+    "enter": 11.775,
+    "fail_cu": 0.0,
+    "mean_R": 589500.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.045,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 8.835,
+    "wrong": 2.94
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 126.3254113345521,
+    "enter": 11.205,
+    "fail_cu": 0.0,
+    "mean_R": 1067500.0,
+    "mem_cu": 0.0,
+    "missed_good": 10.235,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 10.94,
+    "wrong": 0.265
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 143.96,
+    "cu_per_success": 66.08810308660473,
+    "enter": 19.335,
+    "fail_cu": 0.0,
+    "mean_R": 1403500.0,
+    "mem_cu": 0.0,
+    "missed_good": 4.605,
+    "refused": 0.045,
+    "spec_calls": {
+     "awareness": 23.95,
+     "risk": 23.98,
+     "timing": 0.0
+    },
+    "spent": 1102.68,
+    "success": 16.685,
+    "wrong": 2.65
+   }
+  },
+  "C_CACHE_TUNED#11": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 139.99,
+    "cu_per_success": 161.6613255644574,
+    "enter": 15.46,
+    "fail_cu": 0.0,
+    "mean_R": -173000.0,
+    "mem_cu": 45.055,
+    "missed_good": 14.65,
+    "refused": 0.255,
+    "spec_calls": {
+     "awareness": 21.905,
+     "risk": 21.995,
+     "timing": 0.58
+    },
+    "spent": 1109.805,
+    "success": 6.865,
+    "wrong": 8.595
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 145.02,
+    "cu_per_success": 60.360197775030905,
+    "enter": 22.175,
+    "fail_cu": 0.0,
+    "mean_R": 1827500.0,
+    "mem_cu": 44.165,
+    "missed_good": 3.655,
+    "refused": 1.815,
+    "spec_calls": {
+     "awareness": 24.135,
+     "risk": 24.51,
+     "timing": 0.715
+    },
+    "spent": 1220.785,
+    "success": 20.225,
+    "wrong": 1.95
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 146.77,
+    "cu_per_success": 83.88386225523296,
+    "enter": 23.495,
+    "fail_cu": 0.0,
+    "mean_R": 612500.0,
+    "mem_cu": 45.03,
+    "missed_good": 6.365,
+    "refused": 1.17,
+    "spec_calls": {
+     "awareness": 25.105,
+     "risk": 25.385,
+     "timing": 0.495
+    },
+    "spent": 1242.32,
+    "success": 14.81,
+    "wrong": 8.685
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 148.59,
+    "cu_per_success": 88.48761183757743,
+    "enter": 18.265,
+    "fail_cu": 0.0,
+    "mean_R": 1079500.0,
+    "mem_cu": 43.735,
+    "missed_good": 6.76,
+    "refused": 2.745,
+    "spec_calls": {
+     "awareness": 25.82,
+     "risk": 26.295,
+     "timing": 0.615
+    },
+    "spent": 1285.725,
+    "success": 14.53,
+    "wrong": 3.735
+   }
+  },
+  "C_CACHE_TUNED#2": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 142.75,
+    "cu_per_success": 256.4033771106942,
+    "enter": 12.105,
+    "fail_cu": 0.0,
+    "mean_R": -144500.0,
+    "mem_cu": 0.0,
+    "missed_good": 16.185,
+    "refused": 8.69,
+    "spec_calls": {
+     "awareness": 22.23,
+     "risk": 23.375,
+     "timing": 3.84
+    },
+    "spent": 1366.63,
+    "success": 5.33,
+    "wrong": 6.775
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 139.8,
+    "cu_per_success": 149.52973267866884,
+    "enter": 12.74,
+    "fail_cu": 0.0,
+    "mean_R": 559000.0,
+    "mem_cu": 0.0,
+    "missed_good": 14.715,
+    "refused": 9.485,
+    "spec_calls": {
+     "awareness": 20.515,
+     "risk": 21.9,
+     "timing": 4.71
+    },
+    "spent": 1370.44,
+    "success": 9.165,
+    "wrong": 3.575
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 147.64,
+    "cu_per_success": 125.52528473804101,
+    "enter": 13.135,
+    "fail_cu": 0.0,
+    "mean_R": 881500.0,
+    "mem_cu": 0.0,
+    "missed_good": 10.2,
+    "refused": 22.41,
+    "spec_calls": {
+     "awareness": 24.57,
+     "risk": 25.82,
+     "timing": 2.715
+    },
+    "spent": 1377.64,
+    "success": 10.975,
+    "wrong": 2.16
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 138.02,
+    "cu_per_success": 73.16405605935697,
+    "enter": 22.125,
+    "fail_cu": 0.0,
+    "mean_R": 1426500.0,
+    "mem_cu": 0.0,
+    "missed_good": 3.095,
+    "refused": 3.065,
+    "spec_calls": {
+     "awareness": 20.41,
+     "risk": 21.01,
+     "timing": 4.53
+    },
+    "spent": 1331.22,
+    "success": 18.195,
+    "wrong": 3.93
+   }
+  },
+  "C_CACHE_TUNED#3": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 227.30263157894737,
+    "enter": 13.565,
+    "fail_cu": 0.0,
+    "mean_R": -140500.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.435,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 6.08,
+    "wrong": 7.485
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 141.74358974358975,
+    "enter": 13.515,
+    "fail_cu": 0.0,
+    "mean_R": 598500.0,
+    "mem_cu": 0.0,
+    "missed_good": 14.13,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 9.75,
+    "wrong": 3.765
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 118.88172043010752,
+    "enter": 12.295,
+    "fail_cu": 0.0,
+    "mean_R": 1095500.0,
+    "mem_cu": 0.0,
+    "missed_good": 9.55,
+    "refused": 17.72,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 11.625,
+    "wrong": 0.67
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 143.61,
+    "cu_per_success": 62.99539965497412,
+    "enter": 20.675,
+    "fail_cu": 0.0,
+    "mean_R": 1410500.0,
+    "mem_cu": 0.0,
+    "missed_good": 3.9,
+    "refused": 0.03,
+    "spec_calls": {
+     "awareness": 23.785,
+     "risk": 23.805,
+     "timing": 0.0
+    },
+    "spent": 1095.49,
+    "success": 17.39,
+    "wrong": 3.285
+   }
+  },
+  "C_CACHE_TUNED#4": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 136.59,
+    "cu_per_success": 172.9962311557789,
+    "enter": 18.05,
+    "fail_cu": 0.0,
+    "mean_R": -213000.0,
+    "mem_cu": 45.7,
+    "missed_good": 13.555,
+    "refused": 10.63,
+    "spec_calls": {
+     "awareness": 18.905,
+     "risk": 20.295,
+     "timing": 5.065
+    },
+    "spent": 1377.05,
+    "success": 7.96,
+    "wrong": 10.09
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 136.31,
+    "cu_per_success": 70.83582089552239,
+    "enter": 23.915,
+    "fail_cu": 0.0,
+    "mean_R": 1494500.0,
+    "mem_cu": 45.91,
+    "missed_good": 4.45,
+    "refused": 10.07,
+    "spec_calls": {
+     "awareness": 18.825,
+     "risk": 20.155,
+     "timing": 5.115
+    },
+    "spent": 1376.34,
+    "success": 19.43,
+    "wrong": 4.485
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 138.41,
+    "cu_per_success": 118.45098882201204,
+    "enter": 16.89,
+    "fail_cu": 0.0,
+    "mean_R": 637000.0,
+    "mem_cu": 45.215,
+    "missed_good": 9.545,
+    "refused": 19.1,
+    "spec_calls": {
+     "awareness": 19.79,
+     "risk": 21.205,
+     "timing": 4.605
+    },
+    "spent": 1377.585,
+    "success": 11.63,
+    "wrong": 5.26
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 136.76,
+    "cu_per_success": 85.98034934497817,
+    "enter": 21.625,
+    "fail_cu": 0.0,
+    "mean_R": 1043500.0,
+    "mem_cu": 45.665,
+    "missed_good": 5.26,
+    "refused": 10.335,
+    "spec_calls": {
+     "awareness": 19.02,
+     "risk": 20.38,
+     "timing": 5.03
+    },
+    "spent": 1378.265,
+    "success": 16.03,
+    "wrong": 5.595
+   }
+  },
+  "C_CACHE_TUNED#5": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 151.22,
+    "cu_per_success": 196.38516405135522,
+    "enter": 15.805,
+    "fail_cu": 0.0,
+    "mean_R": -178500.0,
+    "mem_cu": 0.0,
+    "missed_good": 14.505,
+    "refused": 21.45,
+    "spec_calls": {
+     "awareness": 26.55,
+     "risk": 27.61,
+     "timing": 1.725
+    },
+    "spent": 1376.66,
+    "success": 7.01,
+    "wrong": 8.795
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 150.02,
+    "cu_per_success": 124.1136158701533,
+    "enter": 16.81,
+    "fail_cu": 0.0,
+    "mean_R": 537000.0,
+    "mem_cu": 0.0,
+    "missed_good": 12.79,
+    "refused": 22.09,
+    "spec_calls": {
+     "awareness": 25.91,
+     "risk": 27.01,
+     "timing": 2.045
+    },
+    "spent": 1376.42,
+    "success": 11.09,
+    "wrong": 5.72
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 151.81,
+    "cu_per_success": 106.20447530864197,
+    "enter": 16.75,
+    "fail_cu": 0.0,
+    "mean_R": 917000.0,
+    "mem_cu": 0.0,
+    "missed_good": 8.215,
+    "refused": 21.12,
+    "spec_calls": {
+     "awareness": 26.88,
+     "risk": 27.905,
+     "timing": 1.56
+    },
+    "spent": 1376.41,
+    "success": 12.96,
+    "wrong": 3.79
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 142.9,
+    "cu_per_success": 65.21460005177323,
+    "enter": 24.695,
+    "fail_cu": 0.0,
+    "mean_R": 1393500.0,
+    "mem_cu": 0.0,
+    "missed_good": 1.975,
+    "refused": 0.725,
+    "spec_calls": {
+     "awareness": 23.27,
+     "risk": 23.45,
+     "timing": 2.27
+    },
+    "spent": 1259.62,
+    "success": 19.315,
+    "wrong": 5.38
+   }
+  },
+  "C_CACHE_TUNED#6": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 151.43,
+    "cu_per_success": 296.8263214670982,
+    "enter": 10.51,
+    "fail_cu": 0.0,
+    "mean_R": -124000.0,
+    "mem_cu": 0.0,
+    "missed_good": 16.88,
+    "refused": 21.3,
+    "spec_calls": {
+     "awareness": 26.7,
+     "risk": 27.715,
+     "timing": 1.65
+    },
+    "spent": 1375.79,
+    "success": 4.635,
+    "wrong": 5.875
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 149.87,
+    "cu_per_success": 182.59628154050463,
+    "enter": 9.735,
+    "fail_cu": 0.0,
+    "mean_R": 532500.0,
+    "mem_cu": 0.0,
+    "missed_good": 16.35,
+    "refused": 22.11,
+    "spec_calls": {
+     "awareness": 25.89,
+     "risk": 26.935,
+     "timing": 2.055
+    },
+    "spent": 1374.95,
+    "success": 7.53,
+    "wrong": 2.205
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.36,
+    "cu_per_success": 144.80378748027354,
+    "enter": 9.775,
+    "fail_cu": 0.0,
+    "mean_R": 923500.0,
+    "mem_cu": 0.0,
+    "missed_good": 11.67,
+    "refused": 20.82,
+    "spec_calls": {
+     "awareness": 27.18,
+     "risk": 28.18,
+     "timing": 1.41
+    },
+    "spent": 1376.36,
+    "success": 9.505,
+    "wrong": 0.27
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 142.81,
+    "cu_per_success": 76.70735428745805,
+    "enter": 18.345,
+    "fail_cu": 0.0,
+    "mean_R": 1442500.0,
+    "mem_cu": 0.0,
+    "missed_good": 4.905,
+    "refused": 0.73,
+    "spec_calls": {
+     "awareness": 23.22,
+     "risk": 23.405,
+     "timing": 2.26
+    },
+    "spent": 1256.85,
+    "success": 16.385,
+    "wrong": 1.96
+   }
+  },
+  "C_CACHE_TUNED#7": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 104.61771385314157,
+    "enter": 29.685,
+    "fail_cu": 0.0,
+    "mean_R": -326500.0,
+    "mem_cu": 0.0,
+    "missed_good": 8.305,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 13.21,
+    "wrong": 16.475
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 78.34467120181407,
+    "enter": 29.285,
+    "fail_cu": 0.0,
+    "mean_R": 599500.0,
+    "mem_cu": 0.0,
+    "missed_good": 6.24,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 17.64,
+    "wrong": 11.645
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 102.9806259314456,
+    "enter": 16.66,
+    "fail_cu": 0.0,
+    "mean_R": 1018000.0,
+    "mem_cu": 0.0,
+    "missed_good": 7.755,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 13.42,
+    "wrong": 3.24
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 143.96,
+    "cu_per_success": 65.05486725663717,
+    "enter": 19.77,
+    "fail_cu": 0.0,
+    "mean_R": 1413000.0,
+    "mem_cu": 0.0,
+    "missed_good": 4.34,
+    "refused": 0.045,
+    "spec_calls": {
+     "awareness": 23.95,
+     "risk": 23.98,
+     "timing": 0.0
+    },
+    "spent": 1102.68,
+    "success": 16.95,
+    "wrong": 2.82
+   }
+  },
+  "C_CACHE_TUNED#8": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 153.49,
+    "cu_per_success": 181.35719298245613,
+    "enter": 16.095,
+    "fail_cu": 0.0,
+    "mean_R": -184500.0,
+    "mem_cu": 0.0,
+    "missed_good": 14.39,
+    "refused": 2.87,
+    "spec_calls": {
+     "awareness": 28.05,
+     "risk": 28.745,
+     "timing": 0.0
+    },
+    "spent": 1292.17,
+    "success": 7.125,
+    "wrong": 8.97
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.91,
+    "cu_per_success": 108.28498942917548,
+    "enter": 17.945,
+    "fail_cu": 0.0,
+    "mean_R": 570500.0,
+    "mem_cu": 0.0,
+    "missed_good": 12.055,
+    "refused": 2.21,
+    "spec_calls": {
+     "awareness": 27.79,
+     "risk": 28.455,
+     "timing": 0.0
+    },
+    "spent": 1280.47,
+    "success": 11.825,
+    "wrong": 6.12
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 101.76730486008836,
+    "enter": 16.36,
+    "fail_cu": 0.0,
+    "mean_R": 1080000.0,
+    "mem_cu": 0.0,
+    "missed_good": 7.595,
+    "refused": 17.815,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 13.58,
+    "wrong": 2.78
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 143.67,
+    "cu_per_success": 57.196870925684486,
+    "enter": 24.825,
+    "fail_cu": 0.0,
+    "mean_R": 1352500.0,
+    "mem_cu": 0.0,
+    "missed_good": 2.115,
+    "refused": 0.03,
+    "spec_calls": {
+     "awareness": 23.815,
+     "risk": 23.835,
+     "timing": 0.0
+    },
+    "spent": 1096.75,
+    "success": 19.175,
+    "wrong": 5.65
+   }
+  },
+  "C_CACHE_TUNED#9": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 153.33,
+    "cu_per_success": 219.3740458015267,
+    "enter": 13.275,
+    "fail_cu": 0.0,
+    "mean_R": -148500.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.62,
+    "refused": 2.95,
+    "spec_calls": {
+     "awareness": 27.97,
+     "risk": 28.665,
+     "timing": 0.055
+    },
+    "spent": 1293.21,
+    "success": 5.895,
+    "wrong": 7.38
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.75,
+    "cu_per_success": 127.77600796416128,
+    "enter": 14.18,
+    "fail_cu": 0.0,
+    "mean_R": 591000.0,
+    "mem_cu": 0.0,
+    "missed_good": 13.835,
+    "refused": 2.29,
+    "spec_calls": {
+     "awareness": 27.71,
+     "risk": 28.375,
+     "timing": 0.08
+    },
+    "spent": 1283.51,
+    "success": 10.045,
+    "wrong": 4.135
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 157.86,
+    "cu_per_success": 113.92085737840065,
+    "enter": 12.92,
+    "fail_cu": 0.0,
+    "mean_R": 1134000.0,
+    "mem_cu": 0.0,
+    "missed_good": 9.045,
+    "refused": 18.055,
+    "spec_calls": {
+     "awareness": 29.93,
+     "risk": 30.93,
+     "timing": 0.035
+    },
+    "spent": 1381.86,
+    "success": 12.13,
+    "wrong": 0.79
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 143.87,
+    "cu_per_success": 61.98717233686559,
+    "enter": 21.865,
+    "fail_cu": 0.0,
+    "mean_R": 1399500.0,
+    "mem_cu": 0.0,
+    "missed_good": 3.36,
+    "refused": 0.055,
+    "spec_calls": {
+     "awareness": 23.895,
+     "risk": 23.935,
+     "timing": 0.135
+    },
+    "spent": 1111.43,
+    "success": 17.93,
+    "wrong": 3.935
+   }
+  },
+  "C_DEFAULT": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 131.64,
+    "cu_per_success": 341.4950495049505,
+    "enter": 9.2,
+    "fail_cu": 0.0,
+    "mean_R": -112000.0,
+    "mem_cu": 0.0,
+    "missed_good": 17.475,
+    "refused": 32.18,
+    "spec_calls": {
+     "awareness": 15.82,
+     "risk": 17.82,
+     "timing": 7.09
+    },
+    "spent": 1379.64,
+    "success": 4.04,
+    "wrong": 5.16
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 127.54,
+    "cu_per_success": 209.04863221884497,
+    "enter": 8.24,
+    "fail_cu": 0.0,
+    "mean_R": 492000.0,
+    "mem_cu": 0.0,
+    "missed_good": 17.3,
+    "refused": 34.23,
+    "spec_calls": {
+     "awareness": 13.77,
+     "risk": 15.77,
+     "timing": 8.115
+    },
+    "spent": 1375.54,
+    "success": 6.58,
+    "wrong": 1.66
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 134.55,
+    "cu_per_success": 198.41349605168702,
+    "enter": 8.96,
+    "fail_cu": 0.0,
+    "mean_R": 497000.0,
+    "mem_cu": 0.0,
+    "missed_good": 14.21,
+    "refused": 30.7,
+    "spec_calls": {
+     "awareness": 17.3,
+     "risk": 19.275,
+     "timing": 6.35
+    },
+    "spent": 1381.95,
+    "success": 6.965,
+    "wrong": 1.995
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 126.96,
+    "cu_per_success": 237.26660914581535,
+    "enter": 7.65,
+    "fail_cu": 0.0,
+    "mean_R": 394000.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.495,
+    "refused": 34.52,
+    "spec_calls": {
+     "awareness": 13.48,
+     "risk": 15.48,
+     "timing": 8.26
+    },
+    "spent": 1374.96,
+    "success": 5.795,
+    "wrong": 1.855
+   }
+  },
+  "C_EVO#0": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.43,
+    "cu_per_success": 189.74617067833697,
+    "enter": 15.585,
+    "fail_cu": 0.0,
+    "mean_R": -187500.0,
+    "mem_cu": 0.0,
+    "missed_good": 14.66,
+    "refused": 3.4,
+    "spec_calls": {
+     "awareness": 27.52,
+     "risk": 28.215,
+     "timing": 0.385
+    },
+    "spent": 1300.71,
+    "success": 6.855,
+    "wrong": 8.73
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 151.63,
+    "cu_per_success": 112.97943107221006,
+    "enter": 17.175,
+    "fail_cu": 0.0,
+    "mean_R": 567500.0,
+    "mem_cu": 0.0,
+    "missed_good": 12.455,
+    "refused": 2.85,
+    "spec_calls": {
+     "awareness": 27.15,
+     "risk": 27.815,
+     "timing": 0.465
+    },
+    "spent": 1290.79,
+    "success": 11.425,
+    "wrong": 5.75
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 157.2,
+    "cu_per_success": 104.16289592760181,
+    "enter": 15.55,
+    "fail_cu": 0.0,
+    "mean_R": 1097000.0,
+    "mem_cu": 0.0,
+    "missed_good": 7.915,
+    "refused": 11.86,
+    "spec_calls": {
+     "awareness": 29.6,
+     "risk": 30.6,
+     "timing": 0.2
+    },
+    "spent": 1381.2,
+    "success": 13.26,
+    "wrong": 2.29
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 136.57,
+    "cu_per_success": 54.836843583263125,
+    "enter": 22.365,
+    "fail_cu": 0.0,
+    "mean_R": 1324500.0,
+    "mem_cu": 0.0,
+    "missed_good": 3.485,
+    "refused": 0.0,
+    "spec_calls": {
+     "awareness": 20.285,
+     "risk": 20.285,
+     "timing": 0.355
+    },
+    "spent": 976.37,
+    "success": 17.805,
+    "wrong": 4.56
+   }
+  },
+  "C_EVO#1": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.41,
+    "cu_per_success": 221.02131287297527,
+    "enter": 13.155,
+    "fail_cu": 0.0,
+    "mean_R": -142500.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.65,
+    "refused": 3.41,
+    "spec_calls": {
+     "awareness": 27.51,
+     "risk": 28.205,
+     "timing": 0.335
+    },
+    "spent": 1296.29,
+    "success": 5.865,
+    "wrong": 7.29
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 151.61,
+    "cu_per_success": 129.5953815261044,
+    "enter": 13.995,
+    "fail_cu": 0.0,
+    "mean_R": 592500.0,
+    "mem_cu": 0.0,
+    "missed_good": 13.92,
+    "refused": 2.86,
+    "spec_calls": {
+     "awareness": 27.14,
+     "risk": 27.805,
+     "timing": 0.47
+    },
+    "spent": 1290.77,
+    "success": 9.96,
+    "wrong": 4.035
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 157.08,
+    "cu_per_success": 110.885588117222,
+    "enter": 13.6,
+    "fail_cu": 0.0,
+    "mean_R": 1131000.0,
+    "mem_cu": 0.0,
+    "missed_good": 8.72,
+    "refused": 8.625,
+    "spec_calls": {
+     "awareness": 29.54,
+     "risk": 30.54,
+     "timing": 0.23
+    },
+    "spent": 1381.08,
+    "success": 12.455,
+    "wrong": 1.145
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 133.33,
+    "cu_per_success": 55.390482001220256,
+    "enter": 19.48,
+    "fail_cu": 0.0,
+    "mean_R": 1330000.0,
+    "mem_cu": 0.0,
+    "missed_good": 4.9,
+    "refused": 0.005,
+    "spec_calls": {
+     "awareness": 18.66,
+     "risk": 18.665,
+     "timing": 0.35
+    },
+    "spent": 907.85,
+    "success": 16.39,
+    "wrong": 3.09
+   }
+  },
+  "C_EVO#10": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 153.49,
+    "cu_per_success": 214.64617940199335,
+    "enter": 13.635,
+    "fail_cu": 0.0,
+    "mean_R": -159500.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.495,
+    "refused": 2.87,
+    "spec_calls": {
+     "awareness": 28.05,
+     "risk": 28.745,
+     "timing": 0.0
+    },
+    "spent": 1292.17,
+    "success": 6.02,
+    "wrong": 7.615
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.91,
+    "cu_per_success": 124.25715672003882,
+    "enter": 14.72,
+    "fail_cu": 0.0,
+    "mean_R": 589000.0,
+    "mem_cu": 0.0,
+    "missed_good": 13.575,
+    "refused": 2.21,
+    "spec_calls": {
+     "awareness": 27.79,
+     "risk": 28.455,
+     "timing": 0.0
+    },
+    "spent": 1280.47,
+    "success": 10.305,
+    "wrong": 4.415
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 112.44914564686738,
+    "enter": 13.22,
+    "fail_cu": 0.0,
+    "mean_R": 1136000.0,
+    "mem_cu": 0.0,
+    "missed_good": 8.885,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 12.29,
+    "wrong": 0.93
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 143.96,
+    "cu_per_success": 61.03957929698311,
+    "enter": 22.26,
+    "fail_cu": 0.0,
+    "mean_R": 1387000.0,
+    "mem_cu": 0.0,
+    "missed_good": 3.225,
+    "refused": 0.045,
+    "spec_calls": {
+     "awareness": 23.95,
+     "risk": 23.98,
+     "timing": 0.0
+    },
+    "spent": 1102.68,
+    "success": 18.065,
+    "wrong": 4.195
+   }
+  },
+  "C_EVO#11": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 150.38,
+    "cu_per_success": 204.69170579029733,
+    "enter": 14.56,
+    "fail_cu": 0.0,
+    "mean_R": -178000.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.125,
+    "refused": 4.43,
+    "spec_calls": {
+     "awareness": 26.49,
+     "risk": 27.19,
+     "timing": 1.015
+    },
+    "spent": 1307.98,
+    "success": 6.39,
+    "wrong": 8.17
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 149.77,
+    "cu_per_success": 121.80269892973476,
+    "enter": 15.815,
+    "fail_cu": 0.0,
+    "mean_R": 567500.0,
+    "mem_cu": 0.0,
+    "missed_good": 13.135,
+    "refused": 3.79,
+    "spec_calls": {
+     "awareness": 26.21,
+     "risk": 26.885,
+     "timing": 1.18
+    },
+    "spent": 1308.77,
+    "success": 10.745,
+    "wrong": 5.07
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 155.4,
+    "cu_per_success": 111.8734793187348,
+    "enter": 13.86,
+    "fail_cu": 0.0,
+    "mean_R": 1080000.0,
+    "mem_cu": 0.0,
+    "missed_good": 8.845,
+    "refused": 15.335,
+    "spec_calls": {
+     "awareness": 28.7,
+     "risk": 29.7,
+     "timing": 0.65
+    },
+    "spent": 1379.4,
+    "success": 12.33,
+    "wrong": 1.53
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 139.23,
+    "cu_per_success": 59.87810259238831,
+    "enter": 22.65,
+    "fail_cu": 0.0,
+    "mean_R": 1361000.0,
+    "mem_cu": 0.0,
+    "missed_good": 3.16,
+    "refused": 0.115,
+    "spec_calls": {
+     "awareness": 21.575,
+     "risk": 21.615,
+     "timing": 1.03
+    },
+    "spent": 1085.59,
+    "success": 18.13,
+    "wrong": 4.52
+   }
+  },
+  "C_EVO#2": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 147.78,
+    "cu_per_success": 270.72855701311806,
+    "enter": 11.26,
+    "fail_cu": 0.0,
+    "mean_R": -135000.0,
+    "mem_cu": 0.0,
+    "missed_good": 16.56,
+    "refused": 5.775,
+    "spec_calls": {
+     "awareness": 25.145,
+     "risk": 25.89,
+     "timing": 2.125
+    },
+    "spent": 1341.46,
+    "success": 4.955,
+    "wrong": 6.305
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 145.59,
+    "cu_per_success": 155.45980335454018,
+    "enter": 11.335,
+    "fail_cu": 0.0,
+    "mean_R": 595500.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.235,
+    "refused": 6.095,
+    "spec_calls": {
+     "awareness": 23.905,
+     "risk": 24.795,
+     "timing": 2.76
+    },
+    "spent": 1343.95,
+    "success": 8.645,
+    "wrong": 2.69
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.26,
+    "cu_per_success": 126.79373848987109,
+    "enter": 11.61,
+    "fail_cu": 0.0,
+    "mean_R": 1011000.0,
+    "mem_cu": 0.0,
+    "missed_good": 10.315,
+    "refused": 14.05,
+    "spec_calls": {
+     "awareness": 27.1,
+     "risk": 28.13,
+     "timing": 1.45
+    },
+    "spent": 1376.98,
+    "success": 10.86,
+    "wrong": 0.75
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 135.81,
+    "cu_per_success": 68.59830611010284,
+    "enter": 18.93,
+    "fail_cu": 0.0,
+    "mean_R": 1413000.0,
+    "mem_cu": 0.0,
+    "missed_good": 4.76,
+    "refused": 0.25,
+    "spec_calls": {
+     "awareness": 19.85,
+     "risk": 19.905,
+     "timing": 2.535
+    },
+    "spent": 1133.93,
+    "success": 16.53,
+    "wrong": 2.4
+   }
+  },
+  "C_EVO#3": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 153.49,
+    "cu_per_success": 214.64617940199335,
+    "enter": 13.635,
+    "fail_cu": 0.0,
+    "mean_R": -159500.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.495,
+    "refused": 2.87,
+    "spec_calls": {
+     "awareness": 28.05,
+     "risk": 28.745,
+     "timing": 0.0
+    },
+    "spent": 1292.17,
+    "success": 6.02,
+    "wrong": 7.615
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.91,
+    "cu_per_success": 124.25715672003882,
+    "enter": 14.72,
+    "fail_cu": 0.0,
+    "mean_R": 589000.0,
+    "mem_cu": 0.0,
+    "missed_good": 13.575,
+    "refused": 2.21,
+    "spec_calls": {
+     "awareness": 27.79,
+     "risk": 28.455,
+     "timing": 0.0
+    },
+    "spent": 1280.47,
+    "success": 10.305,
+    "wrong": 4.415
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 157.99,
+    "cu_per_success": 109.36842105263158,
+    "enter": 13.735,
+    "fail_cu": 0.0,
+    "mean_R": 1153500.0,
+    "mem_cu": 0.0,
+    "missed_good": 8.54,
+    "refused": 7.185,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 30.995,
+     "timing": 0.0
+    },
+    "spent": 1381.87,
+    "success": 12.635,
+    "wrong": 1.1
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 132.31,
+    "cu_per_success": 52.84764542936288,
+    "enter": 19.425,
+    "fail_cu": 0.0,
+    "mean_R": 1306500.0,
+    "mem_cu": 0.0,
+    "missed_good": 5.045,
+    "refused": 0.0,
+    "spec_calls": {
+     "awareness": 18.155,
+     "risk": 18.155,
+     "timing": 0.0
+    },
+    "spent": 858.51,
+    "success": 16.245,
+    "wrong": 3.18
+   }
+  },
+  "C_EVO#4": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.89,
+    "cu_per_success": 216.56401673640167,
+    "enter": 13.46,
+    "fail_cu": 0.0,
+    "mean_R": -151000.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.54,
+    "refused": 3.17,
+    "spec_calls": {
+     "awareness": 27.75,
+     "risk": 28.445,
+     "timing": 0.18
+    },
+    "spent": 1293.97,
+    "success": 5.975,
+    "wrong": 7.485
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.19,
+    "cu_per_success": 126.52729955730447,
+    "enter": 14.44,
+    "fail_cu": 0.0,
+    "mean_R": 589000.0,
+    "mem_cu": 0.0,
+    "missed_good": 13.715,
+    "refused": 2.57,
+    "spec_calls": {
+     "awareness": 27.43,
+     "risk": 28.095,
+     "timing": 0.26
+    },
+    "spent": 1286.15,
+    "success": 10.165,
+    "wrong": 4.275
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 157.48,
+    "cu_per_success": 111.63474747474747,
+    "enter": 13.29,
+    "fail_cu": 0.0,
+    "mean_R": 1146000.0,
+    "mem_cu": 0.0,
+    "missed_good": 8.8,
+    "refused": 11.22,
+    "spec_calls": {
+     "awareness": 29.74,
+     "risk": 30.74,
+     "timing": 0.13
+    },
+    "spent": 1381.48,
+    "success": 12.375,
+    "wrong": 0.915
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 136.03,
+    "cu_per_success": 57.030897207367794,
+    "enter": 20.205,
+    "fail_cu": 0.0,
+    "mean_R": 1345500.0,
+    "mem_cu": 0.0,
+    "missed_good": 4.46,
+    "refused": 0.0,
+    "spec_calls": {
+     "awareness": 20.015,
+     "risk": 20.015,
+     "timing": 0.29
+    },
+    "spent": 959.83,
+    "success": 16.83,
+    "wrong": 3.375
+   }
+  },
+  "C_EVO#5": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 148.85,
+    "cu_per_success": 269.28934010152284,
+    "enter": 11.01,
+    "fail_cu": 0.0,
+    "mean_R": -116000.0,
+    "mem_cu": 0.0,
+    "missed_good": 16.59,
+    "refused": 5.22,
+    "spec_calls": {
+     "awareness": 25.7,
+     "risk": 26.425,
+     "timing": 1.65
+    },
+    "spent": 1326.25,
+    "success": 4.925,
+    "wrong": 6.085
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 147.11,
+    "cu_per_success": 157.26284701712936,
+    "enter": 10.955,
+    "fail_cu": 0.0,
+    "mean_R": 597500.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.415,
+    "refused": 5.2,
+    "spec_calls": {
+     "awareness": 24.8,
+     "risk": 25.555,
+     "timing": 2.175
+    },
+    "spent": 1331.23,
+    "success": 8.465,
+    "wrong": 2.49
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 153.44,
+    "cu_per_success": 130.05379896177442,
+    "enter": 11.04,
+    "fail_cu": 0.0,
+    "mean_R": 1015000.0,
+    "mem_cu": 0.0,
+    "missed_good": 10.58,
+    "refused": 14.82,
+    "spec_calls": {
+     "awareness": 27.7,
+     "risk": 28.72,
+     "timing": 1.15
+    },
+    "spent": 1377.92,
+    "success": 10.595,
+    "wrong": 0.445
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 137.48,
+    "cu_per_success": 67.04634959103302,
+    "enter": 18.87,
+    "fail_cu": 0.0,
+    "mean_R": 1414000.0,
+    "mem_cu": 0.0,
+    "missed_good": 4.785,
+    "refused": 0.245,
+    "spec_calls": {
+     "awareness": 20.685,
+     "risk": 20.74,
+     "timing": 1.755
+    },
+    "spent": 1106.6,
+    "success": 16.505,
+    "wrong": 2.365
+   }
+  },
+  "C_EVO#6": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 153.49,
+    "cu_per_success": 214.64617940199335,
+    "enter": 13.635,
+    "fail_cu": 0.0,
+    "mean_R": -159500.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.495,
+    "refused": 2.87,
+    "spec_calls": {
+     "awareness": 28.05,
+     "risk": 28.745,
+     "timing": 0.0
+    },
+    "spent": 1292.17,
+    "success": 6.02,
+    "wrong": 7.615
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.91,
+    "cu_per_success": 124.25715672003882,
+    "enter": 14.72,
+    "fail_cu": 0.0,
+    "mean_R": 589000.0,
+    "mem_cu": 0.0,
+    "missed_good": 13.575,
+    "refused": 2.21,
+    "spec_calls": {
+     "awareness": 27.79,
+     "risk": 28.455,
+     "timing": 0.0
+    },
+    "spent": 1280.47,
+    "success": 10.305,
+    "wrong": 4.415
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 157.98,
+    "cu_per_success": 109.96736967767609,
+    "enter": 13.585,
+    "fail_cu": 0.0,
+    "mean_R": 1154500.0,
+    "mem_cu": 0.0,
+    "missed_good": 8.61,
+    "refused": 6.84,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 30.99,
+     "timing": 0.0
+    },
+    "spent": 1381.74,
+    "success": 12.565,
+    "wrong": 1.02
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 131.97,
+    "cu_per_success": 52.602409638554214,
+    "enter": 19.35,
+    "fail_cu": 0.0,
+    "mean_R": 1302000.0,
+    "mem_cu": 0.0,
+    "missed_good": 5.105,
+    "refused": 0.0,
+    "spec_calls": {
+     "awareness": 17.985,
+     "risk": 17.985,
+     "timing": 0.0
+    },
+    "spent": 851.37,
+    "success": 16.185,
+    "wrong": 3.165
+   }
+  },
+  "C_EVO#7": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 149.36,
+    "cu_per_success": 231.11575282854656,
+    "enter": 12.98,
+    "fail_cu": 0.0,
+    "mean_R": -149000.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.77,
+    "refused": 4.94,
+    "spec_calls": {
+     "awareness": 25.98,
+     "risk": 26.68,
+     "timing": 1.53
+    },
+    "spent": 1327.76,
+    "success": 5.745,
+    "wrong": 7.235
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 147.8,
+    "cu_per_success": 135.68539325842696,
+    "enter": 13.615,
+    "fail_cu": 0.0,
+    "mean_R": 596500.0,
+    "mem_cu": 0.0,
+    "missed_good": 14.09,
+    "refused": 4.79,
+    "spec_calls": {
+     "awareness": 25.21,
+     "risk": 25.9,
+     "timing": 1.945
+    },
+    "spent": 1328.36,
+    "success": 9.79,
+    "wrong": 3.825
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 153.29,
+    "cu_per_success": 118.19518486672399,
+    "enter": 12.69,
+    "fail_cu": 0.0,
+    "mean_R": 1057000.0,
+    "mem_cu": 0.0,
+    "missed_good": 9.545,
+    "refused": 6.82,
+    "spec_calls": {
+     "awareness": 27.69,
+     "risk": 28.645,
+     "timing": 1.135
+    },
+    "spent": 1374.61,
+    "success": 11.63,
+    "wrong": 1.06
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 129.46,
+    "cu_per_success": 60.016331658291456,
+    "enter": 18.475,
+    "fail_cu": 0.0,
+    "mean_R": 1336500.0,
+    "mem_cu": 0.0,
+    "missed_good": 5.37,
+    "refused": 0.005,
+    "spec_calls": {
+     "awareness": 16.73,
+     "risk": 16.73,
+     "timing": 1.96
+    },
+    "spent": 955.46,
+    "success": 15.92,
+    "wrong": 2.555
+   }
+  },
+  "C_EVO#8": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 157.11,
+    "cu_per_success": 212.24826522744794,
+    "enter": 14.425,
+    "fail_cu": 0.0,
+    "mean_R": -145500.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.03,
+    "refused": 7.435,
+    "spec_calls": {
+     "awareness": 29.625,
+     "risk": 30.555,
+     "timing": 0.15
+    },
+    "spent": 1376.43,
+    "success": 6.485,
+    "wrong": 7.94
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 156.68,
+    "cu_per_success": 125.39170086639307,
+    "enter": 15.63,
+    "fail_cu": 0.0,
+    "mean_R": 630000.0,
+    "mem_cu": 0.0,
+    "missed_good": 12.915,
+    "refused": 7.125,
+    "spec_calls": {
+     "awareness": 29.43,
+     "risk": 30.34,
+     "timing": 0.24
+    },
+    "spent": 1374.92,
+    "success": 10.965,
+    "wrong": 4.665
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 157.52,
+    "cu_per_success": 113.37874435781698,
+    "enter": 13.11,
+    "fail_cu": 0.0,
+    "mean_R": 1126000.0,
+    "mem_cu": 0.0,
+    "missed_good": 8.99,
+    "refused": 18.24,
+    "spec_calls": {
+     "awareness": 29.76,
+     "risk": 30.76,
+     "timing": 0.12
+    },
+    "spent": 1381.52,
+    "success": 12.185,
+    "wrong": 0.925
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 143.89,
+    "cu_per_success": 62.19124168514412,
+    "enter": 22.125,
+    "fail_cu": 0.0,
+    "mean_R": 1395500.0,
+    "mem_cu": 0.0,
+    "missed_good": 3.25,
+    "refused": 0.11,
+    "spec_calls": {
+     "awareness": 23.885,
+     "risk": 23.945,
+     "timing": 0.265
+    },
+    "spent": 1121.93,
+    "success": 18.04,
+    "wrong": 4.085
+   }
+  },
+  "C_EVO#9": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.57,
+    "cu_per_success": 221.16894197952217,
+    "enter": 13.165,
+    "fail_cu": 0.0,
+    "mean_R": -144500.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.655,
+    "refused": 3.33,
+    "spec_calls": {
+     "awareness": 27.59,
+     "risk": 28.285,
+     "timing": 0.29
+    },
+    "spent": 1296.05,
+    "success": 5.86,
+    "wrong": 7.305
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 151.77,
+    "cu_per_success": 129.44132397191575,
+    "enter": 13.995,
+    "fail_cu": 0.0,
+    "mean_R": 594500.0,
+    "mem_cu": 0.0,
+    "missed_good": 13.91,
+    "refused": 2.78,
+    "spec_calls": {
+     "awareness": 27.22,
+     "risk": 27.885,
+     "timing": 0.425
+    },
+    "spent": 1290.53,
+    "success": 9.97,
+    "wrong": 4.025
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 157.1,
+    "cu_per_success": 113.71757925072046,
+    "enter": 12.955,
+    "fail_cu": 0.0,
+    "mean_R": 1133500.0,
+    "mem_cu": 0.0,
+    "missed_good": 9.03,
+    "refused": 13.09,
+    "spec_calls": {
+     "awareness": 29.55,
+     "risk": 30.55,
+     "timing": 0.225
+    },
+    "spent": 1381.1,
+    "success": 12.145,
+    "wrong": 0.81
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 137.96,
+    "cu_per_success": 58.94970760233918,
+    "enter": 20.555,
+    "fail_cu": 0.0,
+    "mean_R": 1364500.0,
+    "mem_cu": 0.0,
+    "missed_good": 4.19,
+    "refused": 0.035,
+    "spec_calls": {
+     "awareness": 20.96,
+     "risk": 20.98,
+     "timing": 0.39
+    },
+    "spent": 1008.04,
+    "success": 17.1,
+    "wrong": 3.455
+   }
+  },
+  "C_TUNED#0": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.3,
+    "cu_per_success": 235.06404782237405,
+    "enter": 12.99,
+    "fail_cu": 0.0,
+    "mean_R": -128000.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.66,
+    "refused": 20.85,
+    "spec_calls": {
+     "awareness": 27.15,
+     "risk": 28.15,
+     "timing": 1.425
+    },
+    "spent": 1376.3,
+    "success": 5.855,
+    "wrong": 7.135
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 151.68,
+    "cu_per_success": 147.60515021459227,
+    "enter": 12.955,
+    "fail_cu": 0.0,
+    "mean_R": 568500.0,
+    "mem_cu": 0.0,
+    "missed_good": 14.56,
+    "refused": 21.16,
+    "spec_calls": {
+     "awareness": 26.84,
+     "risk": 27.84,
+     "timing": 1.58
+    },
+    "spent": 1375.68,
+    "success": 9.32,
+    "wrong": 3.635
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.5,
+    "cu_per_success": 125.93778591033852,
+    "enter": 11.875,
+    "fail_cu": 0.0,
+    "mean_R": 998500.0,
+    "mem_cu": 0.0,
+    "missed_good": 10.245,
+    "refused": 20.325,
+    "spec_calls": {
+     "awareness": 27.25,
+     "risk": 28.25,
+     "timing": 1.375
+    },
+    "spent": 1376.5,
+    "success": 10.93,
+    "wrong": 0.945
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 142.96,
+    "cu_per_success": 67.63269876819709,
+    "enter": 21.405,
+    "fail_cu": 0.0,
+    "mean_R": 1431500.0,
+    "mem_cu": 0.0,
+    "missed_good": 3.43,
+    "refused": 0.335,
+    "spec_calls": {
+     "awareness": 23.365,
+     "risk": 23.48,
+     "timing": 1.595
+    },
+    "spent": 1207.92,
+    "success": 17.86,
+    "wrong": 3.545
+   }
+  },
+  "C_TUNED#1": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 151.83,
+    "cu_per_success": 231.51638618246236,
+    "enter": 12.755,
+    "fail_cu": 0.0,
+    "mean_R": -146500.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.87,
+    "refused": 3.7,
+    "spec_calls": {
+     "awareness": 27.22,
+     "risk": 27.915,
+     "timing": 0.62
+    },
+    "spent": 1306.91,
+    "success": 5.645,
+    "wrong": 7.11
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 150.91,
+    "cu_per_success": 136.28810895756942,
+    "enter": 13.235,
+    "fail_cu": 0.0,
+    "mean_R": 585500.0,
+    "mem_cu": 0.0,
+    "missed_good": 14.335,
+    "refused": 3.21,
+    "spec_calls": {
+     "awareness": 26.79,
+     "risk": 27.455,
+     "timing": 0.78
+    },
+    "spent": 1300.87,
+    "success": 9.545,
+    "wrong": 3.69
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 156.39,
+    "cu_per_success": 113.99834779016935,
+    "enter": 13.0,
+    "fail_cu": 0.0,
+    "mean_R": 1121000.0,
+    "mem_cu": 0.0,
+    "missed_good": 9.07,
+    "refused": 7.45,
+    "spec_calls": {
+     "awareness": 29.205,
+     "risk": 30.195,
+     "timing": 0.395
+    },
+    "spent": 1379.95,
+    "success": 12.105,
+    "wrong": 0.895
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 131.7,
+    "cu_per_success": 56.96044845842417,
+    "enter": 18.775,
+    "fail_cu": 0.0,
+    "mean_R": 1333500.0,
+    "mem_cu": 0.0,
+    "missed_good": 5.235,
+    "refused": 0.0,
+    "spec_calls": {
+     "awareness": 17.85,
+     "risk": 17.85,
+     "timing": 0.86
+    },
+    "spent": 914.5,
+    "success": 16.055,
+    "wrong": 2.72
+   }
+  },
+  "C_TUNED#10": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 264.24474187380497,
+    "enter": 11.82,
+    "fail_cu": 0.0,
+    "mean_R": -136000.0,
+    "mem_cu": 0.0,
+    "missed_good": 16.285,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 5.23,
+    "wrong": 6.59
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 161.3543490951547,
+    "enter": 11.31,
+    "fail_cu": 0.0,
+    "mean_R": 582000.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.315,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 8.565,
+    "wrong": 2.745
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 117.46706332341691,
+    "enter": 13.21,
+    "fail_cu": 0.0,
+    "mean_R": 1032000.0,
+    "mem_cu": 0.0,
+    "missed_good": 9.41,
+    "refused": 16.405,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 11.765,
+    "wrong": 1.445
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 142.19,
+    "cu_per_success": 63.874737788432725,
+    "enter": 19.575,
+    "fail_cu": 0.0,
+    "mean_R": 1379500.0,
+    "mem_cu": 0.0,
+    "missed_good": 4.605,
+    "refused": 0.02,
+    "spec_calls": {
+     "awareness": 23.08,
+     "risk": 23.095,
+     "timing": 0.0
+    },
+    "spent": 1065.75,
+    "success": 16.685,
+    "wrong": 2.89
+   }
+  },
+  "C_TUNED#11": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 151.94,
+    "cu_per_success": 245.70357142857142,
+    "enter": 12.48,
+    "fail_cu": 0.0,
+    "mean_R": -128000.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.915,
+    "refused": 21.03,
+    "spec_calls": {
+     "awareness": 26.97,
+     "risk": 27.97,
+     "timing": 1.515
+    },
+    "spent": 1375.94,
+    "success": 5.6,
+    "wrong": 6.88
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 151.42,
+    "cu_per_success": 150.4013121924549,
+    "enter": 12.72,
+    "fail_cu": 0.0,
+    "mean_R": 557000.0,
+    "mem_cu": 0.0,
+    "missed_good": 14.735,
+    "refused": 21.29,
+    "spec_calls": {
+     "awareness": 26.71,
+     "risk": 27.71,
+     "timing": 1.645
+    },
+    "spent": 1375.42,
+    "success": 9.145,
+    "wrong": 3.575
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.36,
+    "cu_per_success": 129.84528301886792,
+    "enter": 11.49,
+    "fail_cu": 0.0,
+    "mean_R": 971000.0,
+    "mem_cu": 0.0,
+    "missed_good": 10.575,
+    "refused": 20.405,
+    "spec_calls": {
+     "awareness": 27.18,
+     "risk": 28.18,
+     "timing": 1.41
+    },
+    "spent": 1376.36,
+    "success": 10.6,
+    "wrong": 0.89
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 142.94,
+    "cu_per_success": 68.68157373337107,
+    "enter": 21.085,
+    "fail_cu": 0.0,
+    "mean_R": 1424500.0,
+    "mem_cu": 0.0,
+    "missed_good": 3.625,
+    "refused": 0.365,
+    "spec_calls": {
+     "awareness": 23.34,
+     "risk": 23.47,
+     "timing": 1.67
+    },
+    "spent": 1213.26,
+    "success": 17.665,
+    "wrong": 3.42
+   }
+  },
+  "C_TUNED#2": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 153.49,
+    "cu_per_success": 237.96869244935544,
+    "enter": 12.27,
+    "fail_cu": 0.0,
+    "mean_R": -141000.0,
+    "mem_cu": 0.0,
+    "missed_good": 16.085,
+    "refused": 2.87,
+    "spec_calls": {
+     "awareness": 28.05,
+     "risk": 28.745,
+     "timing": 0.0
+    },
+    "spent": 1292.17,
+    "success": 5.43,
+    "wrong": 6.84
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.91,
+    "cu_per_success": 139.71303873431532,
+    "enter": 12.525,
+    "fail_cu": 0.0,
+    "mean_R": 580500.0,
+    "mem_cu": 0.0,
+    "missed_good": 14.715,
+    "refused": 2.21,
+    "spec_calls": {
+     "awareness": 27.79,
+     "risk": 28.455,
+     "timing": 0.0
+    },
+    "spent": 1280.47,
+    "success": 9.165,
+    "wrong": 3.36
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 157.9,
+    "cu_per_success": 116.30497051390059,
+    "enter": 12.53,
+    "fail_cu": 0.0,
+    "mean_R": 1121000.0,
+    "mem_cu": 0.0,
+    "missed_good": 9.305,
+    "refused": 5.79,
+    "spec_calls": {
+     "awareness": 29.99,
+     "risk": 30.95,
+     "timing": 0.0
+    },
+    "spent": 1380.54,
+    "success": 11.87,
+    "wrong": 0.66
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 130.69,
+    "cu_per_success": 53.43421905379132,
+    "enter": 17.75,
+    "fail_cu": 0.0,
+    "mean_R": 1311000.0,
+    "mem_cu": 0.0,
+    "missed_good": 5.86,
+    "refused": 0.0,
+    "spec_calls": {
+     "awareness": 17.345,
+     "risk": 17.345,
+     "timing": 0.0
+    },
+    "spent": 824.49,
+    "success": 15.43,
+    "wrong": 2.32
+   }
+  },
+  "C_TUNED#3": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 227.30263157894737,
+    "enter": 13.565,
+    "fail_cu": 0.0,
+    "mean_R": -140500.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.435,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 6.08,
+    "wrong": 7.485
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 141.74358974358975,
+    "enter": 13.515,
+    "fail_cu": 0.0,
+    "mean_R": 598500.0,
+    "mem_cu": 0.0,
+    "missed_good": 14.13,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 9.75,
+    "wrong": 3.765
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 109.6390321301071,
+    "enter": 14.375,
+    "fail_cu": 0.0,
+    "mean_R": 1083500.0,
+    "mem_cu": 0.0,
+    "missed_good": 8.57,
+    "refused": 15.7,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 12.605,
+    "wrong": 1.77
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 141.61,
+    "cu_per_success": 59.968696642003415,
+    "enter": 21.29,
+    "fail_cu": 0.0,
+    "mean_R": 1385000.0,
+    "mem_cu": 0.0,
+    "missed_good": 3.72,
+    "refused": 0.015,
+    "spec_calls": {
+     "awareness": 22.795,
+     "risk": 22.805,
+     "timing": 0.0
+    },
+    "spent": 1053.65,
+    "success": 17.57,
+    "wrong": 3.72
+   }
+  },
+  "C_TUNED#4": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 149.89,
+    "cu_per_success": 265.50917874396134,
+    "enter": 11.69,
+    "fail_cu": 0.0,
+    "mean_R": -134000.0,
+    "mem_cu": 0.0,
+    "missed_good": 16.34,
+    "refused": 22.06,
+    "spec_calls": {
+     "awareness": 25.94,
+     "risk": 26.945,
+     "timing": 2.03
+    },
+    "spent": 1374.01,
+    "success": 5.175,
+    "wrong": 6.515
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 148.95,
+    "cu_per_success": 159.00347222222223,
+    "enter": 11.835,
+    "fail_cu": 0.0,
+    "mean_R": 544500.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.24,
+    "refused": 22.56,
+    "spec_calls": {
+     "awareness": 25.44,
+     "risk": 26.475,
+     "timing": 2.28
+    },
+    "spent": 1373.79,
+    "success": 8.64,
+    "wrong": 3.195
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 151.32,
+    "cu_per_success": 137.0523168908819,
+    "enter": 10.595,
+    "fail_cu": 0.0,
+    "mean_R": 947500.0,
+    "mem_cu": 0.0,
+    "missed_good": 11.14,
+    "refused": 21.34,
+    "spec_calls": {
+     "awareness": 26.66,
+     "risk": 27.66,
+     "timing": 1.67
+    },
+    "spent": 1375.32,
+    "success": 10.035,
+    "wrong": 0.56
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 142.63,
+    "cu_per_success": 72.57823715188056,
+    "enter": 20.405,
+    "fail_cu": 0.0,
+    "mean_R": 1442500.0,
+    "mem_cu": 0.0,
+    "missed_good": 3.875,
+    "refused": 0.84,
+    "spec_calls": {
+     "awareness": 23.11,
+     "risk": 23.315,
+     "timing": 2.4
+    },
+    "spent": 1263.95,
+    "success": 17.415,
+    "wrong": 2.99
+   }
+  },
+  "C_TUNED#5": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 153.49,
+    "cu_per_success": 225.70655021834062,
+    "enter": 12.915,
+    "fail_cu": 0.0,
+    "mean_R": -146500.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.79,
+    "refused": 2.87,
+    "spec_calls": {
+     "awareness": 28.05,
+     "risk": 28.745,
+     "timing": 0.0
+    },
+    "spent": 1292.17,
+    "success": 5.725,
+    "wrong": 7.19
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.91,
+    "cu_per_success": 131.3976398152899,
+    "enter": 13.64,
+    "fail_cu": 0.0,
+    "mean_R": 585000.0,
+    "mem_cu": 0.0,
+    "missed_good": 14.135,
+    "refused": 2.21,
+    "spec_calls": {
+     "awareness": 27.79,
+     "risk": 28.455,
+     "timing": 0.0
+    },
+    "spent": 1280.47,
+    "success": 9.745,
+    "wrong": 3.895
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 157.68,
+    "cu_per_success": 89.06890973794889,
+    "enter": 20.4,
+    "fail_cu": 0.0,
+    "mean_R": 1051000.0,
+    "mem_cu": 0.0,
+    "missed_good": 5.72,
+    "refused": 4.55,
+    "spec_calls": {
+     "awareness": 29.92,
+     "risk": 30.84,
+     "timing": 0.0
+    },
+    "spent": 1376.56,
+    "success": 15.455,
+    "wrong": 4.945
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 129.48,
+    "cu_per_success": 46.25643994211288,
+    "enter": 21.895,
+    "fail_cu": 0.0,
+    "mean_R": 1265500.0,
+    "mem_cu": 0.0,
+    "missed_good": 4.015,
+    "refused": 0.0,
+    "spec_calls": {
+     "awareness": 16.74,
+     "risk": 16.74,
+     "timing": 0.0
+    },
+    "spent": 799.08,
+    "success": 17.275,
+    "wrong": 4.62
+   }
+  },
+  "C_TUNED#6": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 153.49,
+    "cu_per_success": 253.6153091265947,
+    "enter": 11.495,
+    "fail_cu": 0.0,
+    "mean_R": -130500.0,
+    "mem_cu": 0.0,
+    "missed_good": 16.42,
+    "refused": 2.87,
+    "spec_calls": {
+     "awareness": 28.05,
+     "risk": 28.745,
+     "timing": 0.0
+    },
+    "spent": 1292.17,
+    "success": 5.095,
+    "wrong": 6.4
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.91,
+    "cu_per_success": 148.2025462962963,
+    "enter": 11.485,
+    "fail_cu": 0.0,
+    "mean_R": 579500.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.24,
+    "refused": 2.21,
+    "spec_calls": {
+     "awareness": 27.79,
+     "risk": 28.455,
+     "timing": 0.0
+    },
+    "spent": 1280.47,
+    "success": 8.64,
+    "wrong": 2.845
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 157.76,
+    "cu_per_success": 119.84,
+    "enter": 11.99,
+    "fail_cu": 0.0,
+    "mean_R": 1101000.0,
+    "mem_cu": 0.0,
+    "missed_good": 9.675,
+    "refused": 5.155,
+    "spec_calls": {
+     "awareness": 29.955,
+     "risk": 30.88,
+     "timing": 0.0
+    },
+    "spent": 1378.16,
+    "success": 11.5,
+    "wrong": 0.49
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 130.03,
+    "cu_per_success": 53.91619554373129,
+    "enter": 17.015,
+    "fail_cu": 0.0,
+    "mean_R": 1305500.0,
+    "mem_cu": 0.0,
+    "missed_good": 6.255,
+    "refused": 0.0,
+    "spec_calls": {
+     "awareness": 17.015,
+     "risk": 17.015,
+     "timing": 0.0
+    },
+    "spent": 810.63,
+    "success": 15.035,
+    "wrong": 1.98
+   }
+  },
+  "C_TUNED#7": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 92.53431536658854,
+    "enter": 33.535,
+    "fail_cu": 0.0,
+    "mean_R": -366500.0,
+    "mem_cu": 0.0,
+    "missed_good": 6.58,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 14.935,
+    "wrong": 18.6
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 67.41463414634147,
+    "enter": 35.38,
+    "fail_cu": 0.0,
+    "mean_R": 562000.0,
+    "mem_cu": 0.0,
+    "missed_good": 3.38,
+    "refused": 18.0,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 20.5,
+    "wrong": 14.88
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 158.0,
+    "cu_per_success": 92.22555889222556,
+    "enter": 19.585,
+    "fail_cu": 0.0,
+    "mean_R": 1038500.0,
+    "mem_cu": 0.0,
+    "missed_good": 6.19,
+    "refused": 16.735,
+    "spec_calls": {
+     "awareness": 30.0,
+     "risk": 31.0,
+     "timing": 0.0
+    },
+    "spent": 1382.0,
+    "success": 14.985,
+    "wrong": 4.6
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 142.55,
+    "cu_per_success": 56.984868595699496,
+    "enter": 24.27,
+    "fail_cu": 0.0,
+    "mean_R": 1340000.0,
+    "mem_cu": 0.0,
+    "missed_good": 2.455,
+    "refused": 0.025,
+    "spec_calls": {
+     "awareness": 23.26,
+     "risk": 23.275,
+     "timing": 0.0
+    },
+    "spent": 1073.31,
+    "success": 18.835,
+    "wrong": 5.435
+   }
+  },
+  "C_TUNED#8": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.68,
+    "cu_per_success": 256.12651162790695,
+    "enter": 12.115,
+    "fail_cu": 0.0,
+    "mean_R": -136500.0,
+    "mem_cu": 0.0,
+    "missed_good": 16.14,
+    "refused": 20.66,
+    "spec_calls": {
+     "awareness": 27.34,
+     "risk": 28.34,
+     "timing": 1.33
+    },
+    "spent": 1376.68,
+    "success": 5.375,
+    "wrong": 6.74
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.7,
+    "cu_per_success": 156.53212052302445,
+    "enter": 12.025,
+    "fail_cu": 0.0,
+    "mean_R": 556500.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.085,
+    "refused": 20.65,
+    "spec_calls": {
+     "awareness": 27.35,
+     "risk": 28.35,
+     "timing": 1.325
+    },
+    "spent": 1376.7,
+    "success": 8.795,
+    "wrong": 3.23
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.9,
+    "cu_per_success": 133.8095238095238,
+    "enter": 10.765,
+    "fail_cu": 0.0,
+    "mean_R": 981500.0,
+    "mem_cu": 0.0,
+    "missed_good": 10.885,
+    "refused": 20.55,
+    "spec_calls": {
+     "awareness": 27.45,
+     "risk": 28.45,
+     "timing": 1.275
+    },
+    "spent": 1376.9,
+    "success": 10.29,
+    "wrong": 0.475
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 143.63,
+    "cu_per_success": 69.44396177237185,
+    "enter": 20.21,
+    "fail_cu": 0.0,
+    "mean_R": 1432000.0,
+    "mem_cu": 0.0,
+    "missed_good": 4.025,
+    "refused": 0.285,
+    "spec_calls": {
+     "awareness": 23.71,
+     "risk": 23.815,
+     "timing": 1.305
+    },
+    "spent": 1198.95,
+    "success": 17.265,
+    "wrong": 2.945
+   }
+  },
+  "C_TUNED#9": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 155.88,
+    "cu_per_success": 214.26708074534162,
+    "enter": 14.34,
+    "fail_cu": 0.0,
+    "mean_R": -146000.0,
+    "mem_cu": 0.0,
+    "missed_good": 15.075,
+    "refused": 19.06,
+    "spec_calls": {
+     "awareness": 28.94,
+     "risk": 29.94,
+     "timing": 0.53
+    },
+    "spent": 1379.88,
+    "success": 6.44,
+    "wrong": 7.9
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 155.0,
+    "cu_per_success": 135.262383521334,
+    "enter": 14.665,
+    "fail_cu": 0.0,
+    "mean_R": 572500.0,
+    "mem_cu": 0.0,
+    "missed_good": 13.685,
+    "refused": 19.5,
+    "spec_calls": {
+     "awareness": 28.5,
+     "risk": 29.5,
+     "timing": 0.75
+    },
+    "spent": 1379.0,
+    "success": 10.195,
+    "wrong": 4.47
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 156.48,
+    "cu_per_success": 116.25094736842105,
+    "enter": 12.7,
+    "fail_cu": 0.0,
+    "mean_R": 1105000.0,
+    "mem_cu": 0.0,
+    "missed_good": 9.3,
+    "refused": 18.76,
+    "spec_calls": {
+     "awareness": 29.24,
+     "risk": 30.24,
+     "timing": 0.38
+    },
+    "spent": 1380.48,
+    "success": 11.875,
+    "wrong": 0.825
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 143.8,
+    "cu_per_success": 64.42562674094708,
+    "enter": 21.87,
+    "fail_cu": 0.0,
+    "mean_R": 1403000.0,
+    "mem_cu": 0.0,
+    "missed_good": 3.34,
+    "refused": 0.18,
+    "spec_calls": {
+     "awareness": 23.815,
+     "risk": 23.9,
+     "timing": 0.725
+    },
+    "spent": 1156.44,
+    "success": 17.95,
+    "wrong": 3.92
+   }
+  },
+  "D_ENGINE_DEFAULT": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 2133.846153846154,
+    "enter": 1.52,
+    "fail_cu": 0.0,
+    "mean_R": -22000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.865,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 0.65,
+    "wrong": 0.87
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 731.9261213720316,
+    "enter": 1.915,
+    "fail_cu": 0.0,
+    "mean_R": 187500.0,
+    "mem_cu": 125.0,
+    "missed_good": 21.985,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.895,
+    "wrong": 0.02
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 1243.946188340807,
+    "enter": 1.13,
+    "fail_cu": 0.0,
+    "mean_R": 110000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.06,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.115,
+    "wrong": 0.015
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 927.7591973244147,
+    "enter": 1.495,
+    "fail_cu": 0.0,
+    "mean_R": 149500.0,
+    "mem_cu": 125.0,
+    "missed_good": 19.795,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.495,
+    "wrong": 0.0
+   }
+  },
+  "EVO_ARCH#0": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 1284.1121495327102,
+    "enter": 2.575,
+    "fail_cu": 0.0,
+    "mean_R": -43500.0,
+    "mem_cu": 96.0,
+    "missed_good": 20.445,
+    "refused": 38.06,
+    "spec_calls": {
+     "awareness": 11.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1374.0,
+    "success": 1.07,
+    "wrong": 1.505
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 117.75,
+    "cu_per_success": 87.74453024453024,
+    "enter": 17.4,
+    "fail_cu": 0.0,
+    "mean_R": 1368000.0,
+    "mem_cu": 96.0,
+    "missed_good": 8.34,
+    "refused": 24.15,
+    "spec_calls": {
+     "awareness": 10.875,
+     "risk": 10.875,
+     "timing": 8.935
+    },
+    "spent": 1363.55,
+    "success": 15.54,
+    "wrong": 1.86
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 510.7806691449814,
+    "enter": 4.05,
+    "fail_cu": 0.0,
+    "mean_R": 133000.0,
+    "mem_cu": 96.0,
+    "missed_good": 18.485,
+    "refused": 36.885,
+    "spec_calls": {
+     "awareness": 11.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1374.0,
+    "success": 2.69,
+    "wrong": 1.36
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 108.5308056872038,
+    "enter": 14.07,
+    "fail_cu": 0.0,
+    "mean_R": 1125000.0,
+    "mem_cu": 96.0,
+    "missed_good": 8.63,
+    "refused": 26.54,
+    "spec_calls": {
+     "awareness": 11.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1374.0,
+    "success": 12.66,
+    "wrong": 1.41
+   }
+  },
+  "EVO_ARCH#1": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.0,
+    "cu_per_success": 355.4417413572343,
+    "enter": 8.73,
+    "fail_cu": 0.0,
+    "mean_R": -92000.0,
+    "mem_cu": 132.0,
+    "missed_good": 17.61,
+    "refused": 21.0,
+    "spec_calls": {
+     "awareness": 27.0,
+     "risk": 28.0,
+     "timing": 0.0
+    },
+    "spent": 1388.0,
+    "success": 3.905,
+    "wrong": 4.825
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.0,
+    "cu_per_success": 176.92797960484384,
+    "enter": 9.995,
+    "fail_cu": 0.0,
+    "mean_R": 569500.0,
+    "mem_cu": 132.0,
+    "missed_good": 16.035,
+    "refused": 21.0,
+    "spec_calls": {
+     "awareness": 27.0,
+     "risk": 28.0,
+     "timing": 0.0
+    },
+    "spent": 1388.0,
+    "success": 7.845,
+    "wrong": 2.15
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 152.0,
+    "cu_per_success": 175.3632343651295,
+    "enter": 8.095,
+    "fail_cu": 0.0,
+    "mean_R": 773500.0,
+    "mem_cu": 132.0,
+    "missed_good": 13.26,
+    "refused": 20.99,
+    "spec_calls": {
+     "awareness": 27.0,
+     "risk": 28.0,
+     "timing": 0.0
+    },
+    "spent": 1388.0,
+    "success": 7.915,
+    "wrong": 0.18
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 143.21,
+    "cu_per_success": 79.90979883192732,
+    "enter": 17.04,
+    "fail_cu": 0.0,
+    "mean_R": 1378000.0,
+    "mem_cu": 144.0,
+    "missed_good": 5.88,
+    "refused": 0.345,
+    "spec_calls": {
+     "awareness": 23.605,
+     "risk": 23.605,
+     "timing": 0.0
+    },
+    "spent": 1231.41,
+    "success": 15.41,
+    "wrong": 1.63
+   }
+  },
+  "EVO_ARCH#10": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 117.91,
+    "cu_per_success": 148.83804347826086,
+    "enter": 20.895,
+    "fail_cu": 0.0,
+    "mean_R": -249500.0,
+    "mem_cu": 96.0,
+    "missed_good": 12.315,
+    "refused": 19.92,
+    "spec_calls": {
+     "awareness": 10.38,
+     "risk": 10.955,
+     "timing": 9.08
+    },
+    "spent": 1369.31,
+    "success": 9.2,
+    "wrong": 11.695
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 117.07,
+    "cu_per_success": 62.64704497292206,
+    "enter": 25.685,
+    "fail_cu": 0.0,
+    "mean_R": 1678500.0,
+    "mem_cu": 96.0,
+    "missed_good": 2.645,
+    "refused": 14.63,
+    "spec_calls": {
+     "awareness": 9.5,
+     "risk": 10.535,
+     "timing": 8.905
+    },
+    "spent": 1330.31,
+    "success": 21.235,
+    "wrong": 4.45
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 117.98,
+    "cu_per_success": 240.44444444444446,
+    "enter": 11.3,
+    "fail_cu": 0.0,
+    "mean_R": 13000.0,
+    "mem_cu": 96.0,
+    "missed_good": 15.46,
+    "refused": 30.185,
+    "spec_calls": {
+     "awareness": 10.9,
+     "risk": 10.99,
+     "timing": 9.025
+    },
+    "spent": 1374.14,
+    "success": 5.715,
+    "wrong": 5.585
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.24,
+    "cu_per_success": 96.56179775280899,
+    "enter": 17.295,
+    "fail_cu": 0.0,
+    "mean_R": 1118500.0,
+    "mem_cu": 96.0,
+    "missed_good": 7.05,
+    "refused": 23.005,
+    "spec_calls": {
+     "awareness": 9.545,
+     "risk": 11.12,
+     "timing": 9.265
+    },
+    "spent": 1375.04,
+    "success": 14.24,
+    "wrong": 3.055
+   }
+  },
+  "EVO_ARCH#11": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 229.38230383973288,
+    "enter": 13.67,
+    "fail_cu": 0.0,
+    "mean_R": -169000.0,
+    "mem_cu": 96.0,
+    "missed_good": 15.525,
+    "refused": 27.28,
+    "spec_calls": {
+     "awareness": 11.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1374.0,
+    "success": 5.99,
+    "wrong": 7.68
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 117.42,
+    "cu_per_success": 69.1207778915046,
+    "enter": 23.165,
+    "fail_cu": 0.0,
+    "mean_R": 1591500.0,
+    "mem_cu": 96.0,
+    "missed_good": 4.34,
+    "refused": 17.56,
+    "spec_calls": {
+     "awareness": 10.71,
+     "risk": 10.71,
+     "timing": 8.86
+    },
+    "spent": 1350.62,
+    "success": 19.54,
+    "wrong": 3.625
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 262.9665071770335,
+    "enter": 10.215,
+    "fail_cu": 0.0,
+    "mean_R": 23500.0,
+    "mem_cu": 96.0,
+    "missed_good": 15.95,
+    "refused": 30.955,
+    "spec_calls": {
+     "awareness": 11.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1374.0,
+    "success": 5.225,
+    "wrong": 4.99
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 117.97,
+    "cu_per_success": 90.8313492063492,
+    "enter": 18.045,
+    "fail_cu": 0.0,
+    "mean_R": 1219500.0,
+    "mem_cu": 96.0,
+    "missed_good": 6.17,
+    "refused": 9.855,
+    "spec_calls": {
+     "awareness": 10.985,
+     "risk": 10.985,
+     "timing": 9.0
+    },
+    "spent": 1373.37,
+    "success": 15.12,
+    "wrong": 2.925
+   }
+  },
+  "EVO_ARCH#2": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 128.51,
+    "cu_per_success": 472.0391156462585,
+    "enter": 6.825,
+    "fail_cu": 0.0,
+    "mean_R": -94500.0,
+    "mem_cu": 147.725,
+    "missed_good": 18.575,
+    "refused": 32.845,
+    "spec_calls": {
+     "awareness": 14.365,
+     "risk": 16.255,
+     "timing": 6.145
+    },
+    "spent": 1387.795,
+    "success": 2.94,
+    "wrong": 3.885
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 124.03,
+    "cu_per_success": 301.96300326441786,
+    "enter": 6.405,
+    "fail_cu": 0.0,
+    "mean_R": 278500.0,
+    "mem_cu": 139.05,
+    "missed_good": 19.285,
+    "refused": 35.45,
+    "spec_calls": {
+     "awareness": 11.98,
+     "risk": 14.015,
+     "timing": 7.455
+    },
+    "spent": 1387.52,
+    "success": 4.595,
+    "wrong": 1.81
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 132.2,
+    "cu_per_success": 202.63941605839415,
+    "enter": 7.12,
+    "fail_cu": 0.0,
+    "mean_R": 658000.0,
+    "mem_cu": 155.0,
+    "missed_good": 14.325,
+    "refused": 30.6,
+    "spec_calls": {
+     "awareness": 17.605,
+     "risk": 18.1,
+     "timing": 4.81
+    },
+    "spent": 1388.08,
+    "success": 6.85,
+    "wrong": 0.27
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 121.64,
+    "cu_per_success": 106.52496159754224,
+    "enter": 15.52,
+    "fail_cu": 0.0,
+    "mean_R": 1052000.0,
+    "mem_cu": 157.075,
+    "missed_good": 8.27,
+    "refused": 25.49,
+    "spec_calls": {
+     "awareness": 11.735,
+     "risk": 12.82,
+     "timing": 7.66
+    },
+    "spent": 1386.955,
+    "success": 13.02,
+    "wrong": 2.5
+   }
+  },
+  "EVO_ARCH#3": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 481.40901213171577,
+    "enter": 6.77,
+    "fail_cu": 0.0,
+    "mean_R": -100000.0,
+    "mem_cu": 113.025,
+    "missed_good": 18.63,
+    "refused": 34.765,
+    "spec_calls": {
+     "awareness": 10.865,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1388.865,
+    "success": 2.885,
+    "wrong": 3.885
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 117.42,
+    "cu_per_success": 85.3325069724202,
+    "enter": 19.405,
+    "fail_cu": 0.0,
+    "mean_R": 1286500.0,
+    "mem_cu": 122.46,
+    "missed_good": 7.745,
+    "refused": 21.89,
+    "spec_calls": {
+     "awareness": 10.32,
+     "risk": 10.71,
+     "timing": 8.935
+    },
+    "spent": 1376.84,
+    "success": 16.135,
+    "wrong": 3.27
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 400.28674351585016,
+    "enter": 5.625,
+    "fail_cu": 0.0,
+    "mean_R": 131500.0,
+    "mem_cu": 111.075,
+    "missed_good": 17.705,
+    "refused": 35.31,
+    "spec_calls": {
+     "awareness": 10.995,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1388.995,
+    "success": 3.47,
+    "wrong": 2.155
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 117.7,
+    "cu_per_success": 98.57036247334754,
+    "enter": 16.22,
+    "fail_cu": 0.0,
+    "mean_R": 1192000.0,
+    "mem_cu": 127.425,
+    "missed_good": 7.22,
+    "refused": 11.065,
+    "spec_calls": {
+     "awareness": 10.085,
+     "risk": 10.85,
+     "timing": 9.0
+    },
+    "spent": 1386.885,
+    "success": 14.07,
+    "wrong": 2.15
+   }
+  },
+  "EVO_ARCH#4": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.72,
+    "cu_per_success": 116.78511298183429,
+    "enter": 25.335,
+    "fail_cu": 0.0,
+    "mean_R": -276500.0,
+    "mem_cu": 96.0,
+    "missed_good": 10.23,
+    "refused": 14.415,
+    "spec_calls": {
+     "awareness": 10.36,
+     "risk": 10.36,
+     "timing": 8.635
+    },
+    "spent": 1317.92,
+    "success": 11.285,
+    "wrong": 14.05
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.85,
+    "cu_per_success": 65.50843253968254,
+    "enter": 24.505,
+    "fail_cu": 0.0,
+    "mean_R": 1581500.0,
+    "mem_cu": 96.0,
+    "missed_good": 3.72,
+    "refused": 15.005,
+    "spec_calls": {
+     "awareness": 10.425,
+     "risk": 10.425,
+     "timing": 8.635
+    },
+    "spent": 1320.65,
+    "success": 20.16,
+    "wrong": 4.345
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.16,
+    "cu_per_success": 241.73087071240104,
+    "enter": 11.44,
+    "fail_cu": 0.0,
+    "mean_R": -7000.0,
+    "mem_cu": 96.0,
+    "missed_good": 15.49,
+    "refused": 29.45,
+    "spec_calls": {
+     "awareness": 10.91,
+     "risk": 11.08,
+     "timing": 8.995
+    },
+    "spent": 1374.24,
+    "success": 5.685,
+    "wrong": 5.755
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.27,
+    "cu_per_success": 98.62101111509502,
+    "enter": 17.155,
+    "fail_cu": 0.0,
+    "mean_R": 1073500.0,
+    "mem_cu": 96.0,
+    "missed_good": 7.345,
+    "refused": 22.975,
+    "spec_calls": {
+     "awareness": 9.91,
+     "risk": 11.135,
+     "timing": 9.19
+    },
+    "spent": 1375.27,
+    "success": 13.945,
+    "wrong": 3.21
+   }
+  },
+  "EVO_ARCH#5": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.5,
+    "cu_per_success": 366.44459102902374,
+    "enter": 8.88,
+    "fail_cu": 0.0,
+    "mean_R": -130000.0,
+    "mem_cu": 114.885,
+    "missed_good": 17.725,
+    "refused": 32.915,
+    "spec_calls": {
+     "awareness": 9.865,
+     "risk": 11.25,
+     "timing": 9.095
+    },
+    "spent": 1388.825,
+    "success": 3.79,
+    "wrong": 5.09
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 117.8,
+    "cu_per_success": 75.70837927232635,
+    "enter": 21.885,
+    "fail_cu": 0.0,
+    "mean_R": 1439500.0,
+    "mem_cu": 125.07,
+    "missed_good": 5.74,
+    "refused": 19.55,
+    "spec_calls": {
+     "awareness": 8.905,
+     "risk": 10.9,
+     "timing": 9.08
+    },
+    "spent": 1373.35,
+    "success": 18.14,
+    "wrong": 3.745
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 119.02,
+    "cu_per_success": 334.69397590361444,
+    "enter": 6.8,
+    "fail_cu": 0.0,
+    "mean_R": 150000.0,
+    "mem_cu": 112.2,
+    "missed_good": 17.025,
+    "refused": 34.12,
+    "spec_calls": {
+     "awareness": 11.345,
+     "risk": 11.51,
+     "timing": 8.75
+    },
+    "spent": 1388.98,
+    "success": 4.15,
+    "wrong": 2.65
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.29,
+    "cu_per_success": 94.00305395317272,
+    "enter": 17.055,
+    "fail_cu": 0.0,
+    "mean_R": 1241500.0,
+    "mem_cu": 129.285,
+    "missed_good": 6.555,
+    "refused": 10.65,
+    "spec_calls": {
+     "awareness": 8.68,
+     "risk": 11.145,
+     "timing": 9.14
+    },
+    "spent": 1385.135,
+    "success": 14.735,
+    "wrong": 2.32
+   }
+  },
+  "EVO_ARCH#6": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 150.0,
+    "cu_per_success": 300.2159827213823,
+    "enter": 10.365,
+    "fail_cu": 0.0,
+    "mean_R": -110500.0,
+    "mem_cu": 160.0,
+    "missed_good": 16.885,
+    "refused": 21.0,
+    "spec_calls": {
+     "awareness": 27.0,
+     "risk": 27.0,
+     "timing": 0.0
+    },
+    "spent": 1390.0,
+    "success": 4.63,
+    "wrong": 5.735
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 150.0,
+    "cu_per_success": 161.15942028985506,
+    "enter": 11.915,
+    "fail_cu": 0.0,
+    "mean_R": 533500.0,
+    "mem_cu": 160.0,
+    "missed_good": 15.255,
+    "refused": 21.0,
+    "spec_calls": {
+     "awareness": 27.0,
+     "risk": 27.0,
+     "timing": 0.0
+    },
+    "spent": 1390.0,
+    "success": 8.625,
+    "wrong": 3.29
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 150.0,
+    "cu_per_success": 137.96526054590572,
+    "enter": 10.37,
+    "fail_cu": 0.0,
+    "mean_R": 978000.0,
+    "mem_cu": 160.0,
+    "missed_good": 11.1,
+    "refused": 20.99,
+    "spec_calls": {
+     "awareness": 27.0,
+     "risk": 27.0,
+     "timing": 0.0
+    },
+    "spent": 1390.0,
+    "success": 10.075,
+    "wrong": 0.295
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 142.76,
+    "cu_per_success": 73.97260273972603,
+    "enter": 20.275,
+    "fail_cu": 0.0,
+    "mean_R": 1403500.0,
+    "mem_cu": 191.52,
+    "missed_good": 4.135,
+    "refused": 0.6,
+    "spec_calls": {
+     "awareness": 23.35,
+     "risk": 23.38,
+     "timing": 0.0
+    },
+    "spent": 1269.0,
+    "success": 17.155,
+    "wrong": 3.12
+   }
+  },
+  "EVO_ARCH#7": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.69,
+    "cu_per_success": 113.98181818181818,
+    "enter": 25.93,
+    "fail_cu": 0.0,
+    "mean_R": -283000.0,
+    "mem_cu": 96.0,
+    "missed_good": 9.965,
+    "refused": 13.995,
+    "spec_calls": {
+     "awareness": 10.345,
+     "risk": 10.345,
+     "timing": 8.625
+    },
+    "spent": 1316.49,
+    "success": 11.55,
+    "wrong": 14.38
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.82,
+    "cu_per_success": 64.0126121756003,
+    "enter": 25.045,
+    "fail_cu": 0.0,
+    "mean_R": 1618500.0,
+    "mem_cu": 96.0,
+    "missed_good": 3.265,
+    "refused": 14.54,
+    "spec_calls": {
+     "awareness": 10.41,
+     "risk": 10.41,
+     "timing": 8.63
+    },
+    "spent": 1319.62,
+    "success": 20.615,
+    "wrong": 4.43
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 266.0212971926428,
+    "enter": 10.755,
+    "fail_cu": 0.0,
+    "mean_R": -42500.0,
+    "mem_cu": 96.0,
+    "missed_good": 16.01,
+    "refused": 29.495,
+    "spec_calls": {
+     "awareness": 11.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1374.0,
+    "success": 5.165,
+    "wrong": 5.59
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 102.30826507818317,
+    "enter": 16.53,
+    "fail_cu": 0.0,
+    "mean_R": 1033000.0,
+    "mem_cu": 96.0,
+    "missed_good": 7.86,
+    "refused": 23.13,
+    "spec_calls": {
+     "awareness": 11.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1374.0,
+    "success": 13.43,
+    "wrong": 3.1
+   }
+  },
+  "EVO_ARCH#8": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 122.33,
+    "cu_per_success": 432.77067082683305,
+    "enter": 7.325,
+    "fail_cu": 0.0,
+    "mean_R": -91500.0,
+    "mem_cu": 117.06,
+    "missed_good": 18.31,
+    "refused": 31.9,
+    "spec_calls": {
+     "awareness": 13.005,
+     "risk": 13.165,
+     "timing": 7.795
+    },
+    "spent": 1387.03,
+    "success": 3.205,
+    "wrong": 4.12
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 120.69,
+    "cu_per_success": 85.51478917558212,
+    "enter": 19.475,
+    "fail_cu": 0.0,
+    "mean_R": 1230500.0,
+    "mem_cu": 124.26,
+    "missed_good": 7.99,
+    "refused": 20.38,
+    "spec_calls": {
+     "awareness": 12.025,
+     "risk": 12.345,
+     "timing": 7.815
+    },
+    "spent": 1358.83,
+    "success": 15.89,
+    "wrong": 3.585
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 125.22,
+    "cu_per_success": 251.64764492753622,
+    "enter": 8.425,
+    "fail_cu": 0.0,
+    "mean_R": 261500.0,
+    "mem_cu": 117.795,
+    "missed_good": 15.655,
+    "refused": 29.8,
+    "spec_calls": {
+     "awareness": 14.415,
+     "risk": 14.61,
+     "timing": 7.06
+    },
+    "spent": 1389.095,
+    "success": 5.52,
+    "wrong": 2.905
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 121.7,
+    "cu_per_success": 103.4562383612663,
+    "enter": 15.825,
+    "fail_cu": 0.0,
+    "mean_R": 1102500.0,
+    "mem_cu": 117.6,
+    "missed_good": 7.865,
+    "refused": 22.95,
+    "spec_calls": {
+     "awareness": 12.625,
+     "risk": 12.85,
+     "timing": 7.99
+    },
+    "spent": 1388.9,
+    "success": 13.425,
+    "wrong": 2.4
+   }
+  },
+  "EVO_ARCH#9": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.11,
+    "cu_per_success": 803.5710144927536,
+    "enter": 3.965,
+    "fail_cu": 0.0,
+    "mean_R": -51500.0,
+    "mem_cu": 149.85,
+    "missed_good": 19.79,
+    "refused": 38.975,
+    "spec_calls": {
+     "awareness": 9.905,
+     "risk": 10.055,
+     "timing": 9.005
+    },
+    "spent": 1386.16,
+    "success": 1.725,
+    "wrong": 2.24
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.02,
+    "cu_per_success": 345.65087281795513,
+    "enter": 4.88,
+    "fail_cu": 0.0,
+    "mean_R": 314000.0,
+    "mem_cu": 149.88,
+    "missed_good": 19.87,
+    "refused": 38.985,
+    "spec_calls": {
+     "awareness": 9.92,
+     "risk": 10.01,
+     "timing": 9.015
+    },
+    "spent": 1386.06,
+    "success": 4.01,
+    "wrong": 0.87
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.38,
+    "cu_per_success": 481.28819444444446,
+    "enter": 3.535,
+    "fail_cu": 0.0,
+    "mean_R": 222500.0,
+    "mem_cu": 150.45,
+    "missed_good": 18.295,
+    "refused": 38.77,
+    "spec_calls": {
+     "awareness": 10.17,
+     "risk": 10.19,
+     "timing": 8.9
+    },
+    "spent": 1386.11,
+    "success": 2.88,
+    "wrong": 0.655
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 115.13,
+    "cu_per_success": 100.10393359797906,
+    "enter": 14.595,
+    "fail_cu": 0.0,
+    "mean_R": 1311500.0,
+    "mem_cu": 181.05,
+    "missed_good": 7.435,
+    "refused": 15.005,
+    "spec_calls": {
+     "awareness": 9.15,
+     "risk": 9.565,
+     "timing": 8.935
+    },
+    "spent": 1386.94,
+    "success": 13.855,
+    "wrong": 0.74
+   }
+  },
+  "EVO_FIXED#0": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 115.23,
+    "cu_per_success": 89.93184096224523,
+    "enter": 33.38,
+    "fail_cu": 0.0,
+    "mean_R": -345000.0,
+    "mem_cu": 159.2,
+    "missed_good": 6.55,
+    "refused": 8.035,
+    "spec_calls": {
+     "awareness": 9.265,
+     "risk": 9.615,
+     "timing": 8.655
+    },
+    "spent": 1345.83,
+    "success": 14.965,
+    "wrong": 18.415
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 114.76,
+    "cu_per_success": 58.28521358159912,
+    "enter": 33.76,
+    "fail_cu": 0.0,
+    "mean_R": 1189000.0,
+    "mem_cu": 163.36,
+    "missed_good": 1.055,
+    "refused": 6.975,
+    "spec_calls": {
+     "awareness": 9.045,
+     "risk": 9.38,
+     "timing": 8.53
+    },
+    "spent": 1330.36,
+    "success": 22.825,
+    "wrong": 10.935
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 117.73,
+    "cu_per_success": 176.13814955640052,
+    "enter": 15.76,
+    "fail_cu": 0.0,
+    "mean_R": 2000.0,
+    "mem_cu": 131.24,
+    "missed_good": 13.285,
+    "refused": 25.695,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.865,
+     "timing": 9.0
+    },
+    "spent": 1389.73,
+    "success": 7.89,
+    "wrong": 7.87
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 117.05,
+    "cu_per_success": 92.20378360438102,
+    "enter": 19.265,
+    "fail_cu": 0.0,
+    "mean_R": 1086500.0,
+    "mem_cu": 139.4,
+    "missed_good": 6.225,
+    "refused": 21.315,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.525,
+     "timing": 9.0
+    },
+    "spent": 1389.05,
+    "success": 15.065,
+    "wrong": 4.2
+   }
+  },
+  "EVO_FIXED#1": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 1359.8039215686274,
+    "enter": 2.26,
+    "fail_cu": 0.0,
+    "mean_R": -22000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.495,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.02,
+    "wrong": 1.24
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 475.0,
+    "enter": 2.99,
+    "fail_cu": 0.0,
+    "mean_R": 285000.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.96,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 2.92,
+    "wrong": 0.07
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 894.8387096774194,
+    "enter": 1.97,
+    "fail_cu": 0.0,
+    "mean_R": 113000.0,
+    "mem_cu": 125.0,
+    "missed_good": 19.625,
+    "refused": 38.99,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.55,
+    "wrong": 0.42
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.12,
+    "cu_per_success": 116.96708860759493,
+    "enter": 11.875,
+    "fail_cu": 0.0,
+    "mean_R": 1182500.0,
+    "mem_cu": 148.5,
+    "missed_good": 9.44,
+    "refused": 28.43,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.06,
+     "timing": 9.0
+    },
+    "spent": 1386.06,
+    "success": 11.85,
+    "wrong": 0.025
+   }
+  },
+  "EVO_FIXED#10": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 115.93,
+    "cu_per_success": 917.8940397350993,
+    "enter": 3.51,
+    "fail_cu": 0.0,
+    "mean_R": -49000.0,
+    "mem_cu": 151.65,
+    "missed_good": 20.005,
+    "refused": 37.815,
+    "spec_calls": {
+     "awareness": 9.955,
+     "risk": 9.965,
+     "timing": 9.0
+    },
+    "spent": 1386.02,
+    "success": 1.51,
+    "wrong": 2.0
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 115.22,
+    "cu_per_success": 120.55244755244755,
+    "enter": 15.01,
+    "fail_cu": 0.0,
+    "mean_R": 787000.0,
+    "mem_cu": 181.98,
+    "missed_good": 12.44,
+    "refused": 26.645,
+    "spec_calls": {
+     "awareness": 9.455,
+     "risk": 9.61,
+     "timing": 8.75
+    },
+    "spent": 1379.12,
+    "success": 11.44,
+    "wrong": 3.57
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 115.99,
+    "cu_per_success": 583.5873684210526,
+    "enter": 3.715,
+    "fail_cu": 0.0,
+    "mean_R": 103500.0,
+    "mem_cu": 150.39,
+    "missed_good": 18.8,
+    "refused": 37.155,
+    "spec_calls": {
+     "awareness": 9.985,
+     "risk": 9.995,
+     "timing": 9.0
+    },
+    "spent": 1386.02,
+    "success": 2.375,
+    "wrong": 1.34
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 114.96,
+    "cu_per_success": 99.12040014290818,
+    "enter": 15.955,
+    "fail_cu": 0.0,
+    "mean_R": 1203500.0,
+    "mem_cu": 200.07,
+    "missed_good": 7.295,
+    "refused": 11.74,
+    "spec_calls": {
+     "awareness": 9.265,
+     "risk": 9.48,
+     "timing": 8.705
+    },
+    "spent": 1387.19,
+    "success": 13.995,
+    "wrong": 1.96
+   }
+  },
+  "EVO_FIXED#11": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.59,
+    "cu_per_success": 104.29173290937997,
+    "enter": 28.17,
+    "fail_cu": 0.0,
+    "mean_R": -301000.0,
+    "mem_cu": 96.0,
+    "missed_good": 8.935,
+    "refused": 12.55,
+    "spec_calls": {
+     "awareness": 10.295,
+     "risk": 10.295,
+     "timing": 8.595
+    },
+    "spent": 1311.99,
+    "success": 12.58,
+    "wrong": 15.59
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.79,
+    "cu_per_success": 59.763718820861676,
+    "enter": 26.72,
+    "fail_cu": 0.0,
+    "mean_R": 1738000.0,
+    "mem_cu": 96.0,
+    "missed_good": 1.83,
+    "refused": 13.12,
+    "spec_calls": {
+     "awareness": 10.395,
+     "risk": 10.395,
+     "timing": 8.615
+    },
+    "spent": 1317.79,
+    "success": 22.05,
+    "wrong": 4.67
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 234.67122117847993,
+    "enter": 12.07,
+    "fail_cu": 0.0,
+    "mean_R": -36000.0,
+    "mem_cu": 96.0,
+    "missed_good": 15.32,
+    "refused": 28.315,
+    "spec_calls": {
+     "awareness": 11.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1374.0,
+    "success": 5.855,
+    "wrong": 6.215
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 99.13419913419914,
+    "enter": 17.21,
+    "fail_cu": 0.0,
+    "mean_R": 1051000.0,
+    "mem_cu": 96.0,
+    "missed_good": 7.43,
+    "refused": 22.485,
+    "spec_calls": {
+     "awareness": 11.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1374.0,
+    "success": 13.86,
+    "wrong": 3.35
+   }
+  },
+  "EVO_FIXED#2": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 1035.0746268656717,
+    "enter": 3.145,
+    "fail_cu": 0.0,
+    "mean_R": -46500.0,
+    "mem_cu": 125.0,
+    "missed_good": 20.175,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 1.34,
+    "wrong": 1.805
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 350.6953223767383,
+    "enter": 4.635,
+    "fail_cu": 0.0,
+    "mean_R": 327500.0,
+    "mem_cu": 125.0,
+    "missed_good": 19.925,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 3.955,
+    "wrong": 0.68
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 532.4376199616123,
+    "enter": 3.37,
+    "fail_cu": 0.0,
+    "mean_R": 184000.0,
+    "mem_cu": 125.0,
+    "missed_good": 18.57,
+    "refused": 38.99,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1387.0,
+    "success": 2.605,
+    "wrong": 0.765
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 115.74,
+    "cu_per_success": 98.83689458689459,
+    "enter": 14.725,
+    "fail_cu": 0.0,
+    "mean_R": 1335500.0,
+    "mem_cu": 162.25,
+    "missed_good": 7.25,
+    "refused": 14.95,
+    "spec_calls": {
+     "awareness": 9.55,
+     "risk": 9.87,
+     "timing": 9.0
+    },
+    "spent": 1387.67,
+    "success": 14.04,
+    "wrong": 0.685
+   }
+  },
+  "EVO_FIXED#3": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 1208.695652173913,
+    "enter": 2.61,
+    "fail_cu": 0.0,
+    "mean_R": -31000.0,
+    "mem_cu": 128.0,
+    "missed_good": 20.365,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1390.0,
+    "success": 1.15,
+    "wrong": 1.46
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 435.0547730829421,
+    "enter": 3.41,
+    "fail_cu": 0.0,
+    "mean_R": 298000.0,
+    "mem_cu": 128.0,
+    "missed_good": 20.685,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1390.0,
+    "success": 3.195,
+    "wrong": 0.215
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 639.080459770115,
+    "enter": 2.405,
+    "fail_cu": 0.0,
+    "mean_R": 194500.0,
+    "mem_cu": 128.0,
+    "missed_good": 19.0,
+    "refused": 38.99,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1390.0,
+    "success": 2.175,
+    "wrong": 0.23
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 117.87,
+    "cu_per_success": 114.77043765483072,
+    "enter": 12.31,
+    "fail_cu": 0.0,
+    "mean_R": 1191000.0,
+    "mem_cu": 129.56,
+    "missed_good": 9.18,
+    "refused": 28.43,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.935,
+     "timing": 9.0
+    },
+    "spent": 1389.87,
+    "success": 12.11,
+    "wrong": 0.2
+   }
+  },
+  "EVO_FIXED#4": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 114.25,
+    "cu_per_success": 97.08232445520581,
+    "enter": 27.775,
+    "fail_cu": 0.0,
+    "mean_R": -299500.0,
+    "mem_cu": 96.0,
+    "missed_good": 9.125,
+    "refused": 5.565,
+    "spec_calls": {
+     "awareness": 9.125,
+     "risk": 9.125,
+     "timing": 7.845
+    },
+    "spent": 1202.85,
+    "success": 12.39,
+    "wrong": 15.385
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 113.65,
+    "cu_per_success": 53.943531589909746,
+    "enter": 26.35,
+    "fail_cu": 0.0,
+    "mean_R": 1686000.0,
+    "mem_cu": 96.0,
+    "missed_good": 2.275,
+    "refused": 5.475,
+    "spec_calls": {
+     "awareness": 8.825,
+     "risk": 8.825,
+     "timing": 7.535
+    },
+    "spent": 1165.45,
+    "success": 21.605,
+    "wrong": 4.745
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.0,
+    "cu_per_success": 241.26426690079018,
+    "enter": 11.63,
+    "fail_cu": 0.0,
+    "mean_R": -24000.0,
+    "mem_cu": 96.0,
+    "missed_good": 15.48,
+    "refused": 19.45,
+    "spec_calls": {
+     "awareness": 11.0,
+     "risk": 11.0,
+     "timing": 9.0
+    },
+    "spent": 1374.0,
+    "success": 5.695,
+    "wrong": 5.935
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.76,
+    "cu_per_success": 89.45649983204568,
+    "enter": 18.21,
+    "fail_cu": 0.0,
+    "mean_R": 1156000.0,
+    "mem_cu": 96.0,
+    "missed_good": 6.405,
+    "refused": 4.23,
+    "spec_calls": {
+     "awareness": 10.38,
+     "risk": 10.38,
+     "timing": 8.795
+    },
+    "spent": 1331.56,
+    "success": 14.885,
+    "wrong": 3.325
+   }
+  },
+  "EVO_FIXED#5": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.02,
+    "cu_per_success": 900.3311688311688,
+    "enter": 3.615,
+    "fail_cu": 0.0,
+    "mean_R": -53500.0,
+    "mem_cu": 152.65,
+    "missed_good": 19.975,
+    "refused": 21.925,
+    "spec_calls": {
+     "awareness": 9.875,
+     "risk": 10.01,
+     "timing": 8.995
+    },
+    "spent": 1386.51,
+    "success": 1.54,
+    "wrong": 2.075
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 115.94,
+    "cu_per_success": 335.73123486682806,
+    "enter": 4.97,
+    "fail_cu": 0.0,
+    "mean_R": 329000.0,
+    "mem_cu": 153.75,
+    "missed_good": 19.75,
+    "refused": 21.0,
+    "spec_calls": {
+     "awareness": 9.85,
+     "risk": 9.97,
+     "timing": 9.0
+    },
+    "spent": 1386.57,
+    "success": 4.13,
+    "wrong": 0.84
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.03,
+    "cu_per_success": 491.49468085106383,
+    "enter": 3.485,
+    "fail_cu": 0.0,
+    "mean_R": 215500.0,
+    "mem_cu": 149.625,
+    "missed_good": 18.355,
+    "refused": 27.645,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.015,
+     "timing": 9.0
+    },
+    "spent": 1386.015,
+    "success": 2.82,
+    "wrong": 0.665
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 114.99,
+    "cu_per_success": 99.95354699315808,
+    "enter": 14.625,
+    "fail_cu": 0.0,
+    "mean_R": 1314500.0,
+    "mem_cu": 182.425,
+    "missed_good": 7.405,
+    "refused": 8.905,
+    "spec_calls": {
+     "awareness": 9.185,
+     "risk": 9.495,
+     "timing": 8.945
+    },
+    "spent": 1387.855,
+    "success": 13.885,
+    "wrong": 0.74
+   }
+  },
+  "EVO_FIXED#6": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.04,
+    "cu_per_success": 93.51475881929446,
+    "enter": 31.185,
+    "fail_cu": 0.0,
+    "mean_R": -340500.0,
+    "mem_cu": 96.0,
+    "missed_good": 7.625,
+    "refused": 9.11,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 11.02,
+     "timing": 10.255
+    },
+    "spent": 1298.92,
+    "success": 13.89,
+    "wrong": 17.295
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.46,
+    "cu_per_success": 57.63070175438597,
+    "enter": 27.805,
+    "fail_cu": 0.0,
+    "mean_R": 1779500.0,
+    "mem_cu": 96.0,
+    "missed_good": 1.08,
+    "refused": 10.64,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 11.23,
+     "timing": 10.375
+    },
+    "spent": 1313.98,
+    "success": 22.8,
+    "wrong": 5.005
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 120.0,
+    "cu_per_success": 226.5139116202946,
+    "enter": 13.445,
+    "fail_cu": 0.0,
+    "mean_R": -122500.0,
+    "mem_cu": 96.0,
+    "missed_good": 15.065,
+    "refused": 27.545,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 12.0,
+     "timing": 11.0
+    },
+    "spent": 1384.0,
+    "success": 6.11,
+    "wrong": 7.335
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 119.87,
+    "cu_per_success": 85.17643429981493,
+    "enter": 19.725,
+    "fail_cu": 0.0,
+    "mean_R": 1269500.0,
+    "mem_cu": 96.0,
+    "missed_good": 5.08,
+    "refused": 7.02,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 11.935,
+     "timing": 10.98
+    },
+    "spent": 1380.71,
+    "success": 16.21,
+    "wrong": 3.515
+   }
+  },
+  "EVO_FIXED#7": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.02,
+    "cu_per_success": 1054.3802281368821,
+    "enter": 3.0,
+    "fail_cu": 0.0,
+    "mean_R": -37000.0,
+    "mem_cu": 152.65,
+    "missed_good": 20.2,
+    "refused": 21.925,
+    "spec_calls": {
+     "awareness": 9.875,
+     "risk": 10.01,
+     "timing": 8.995
+    },
+    "spent": 1386.51,
+    "success": 1.315,
+    "wrong": 1.685
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 115.94,
+    "cu_per_success": 376.2740841248304,
+    "enter": 4.05,
+    "fail_cu": 0.0,
+    "mean_R": 332000.0,
+    "mem_cu": 153.75,
+    "missed_good": 20.195,
+    "refused": 21.0,
+    "spec_calls": {
+     "awareness": 9.85,
+     "risk": 9.97,
+     "timing": 9.0
+    },
+    "spent": 1386.57,
+    "success": 3.685,
+    "wrong": 0.365
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.03,
+    "cu_per_success": 617.3786191536748,
+    "enter": 3.19,
+    "fail_cu": 0.0,
+    "mean_R": 130000.0,
+    "mem_cu": 149.625,
+    "missed_good": 18.93,
+    "refused": 27.645,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.015,
+     "timing": 9.0
+    },
+    "spent": 1386.015,
+    "success": 2.245,
+    "wrong": 0.945
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 114.99,
+    "cu_per_success": 100.97162604583485,
+    "enter": 14.165,
+    "fail_cu": 0.0,
+    "mean_R": 1332500.0,
+    "mem_cu": 182.425,
+    "missed_good": 7.545,
+    "refused": 8.905,
+    "spec_calls": {
+     "awareness": 9.185,
+     "risk": 9.495,
+     "timing": 8.945
+    },
+    "spent": 1387.855,
+    "success": 13.745,
+    "wrong": 0.42
+   }
+  },
+  "EVO_FIXED#8": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.25,
+    "cu_per_success": 101.13302397525135,
+    "enter": 29.29,
+    "fail_cu": 0.0,
+    "mean_R": -343000.0,
+    "mem_cu": 96.0,
+    "missed_good": 8.585,
+    "refused": 10.25,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 11.125,
+     "timing": 10.33
+    },
+    "spent": 1307.65,
+    "success": 12.93,
+    "wrong": 16.36
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.5,
+    "cu_per_success": 59.36400541271989,
+    "enter": 26.845,
+    "fail_cu": 0.0,
+    "mean_R": 1749500.0,
+    "mem_cu": 96.0,
+    "missed_good": 1.71,
+    "refused": 11.205,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 11.25,
+     "timing": 10.395
+    },
+    "spent": 1316.1,
+    "success": 22.17,
+    "wrong": 4.675
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 120.0,
+    "cu_per_success": 251.63636363636363,
+    "enter": 12.17,
+    "fail_cu": 0.0,
+    "mean_R": -117000.0,
+    "mem_cu": 96.0,
+    "missed_good": 15.675,
+    "refused": 27.84,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 12.0,
+     "timing": 11.0
+    },
+    "spent": 1384.0,
+    "success": 5.5,
+    "wrong": 6.67
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 120.0,
+    "cu_per_success": 95.94454072790295,
+    "enter": 17.655,
+    "fail_cu": 0.0,
+    "mean_R": 1119500.0,
+    "mem_cu": 96.0,
+    "missed_good": 6.865,
+    "refused": 20.825,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 12.0,
+     "timing": 11.0
+    },
+    "spent": 1384.0,
+    "success": 14.425,
+    "wrong": 3.23
+   }
+  },
+  "EVO_FIXED#9": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 103.36,
+    "cu_per_success": 39.39951047049225,
+    "enter": 40.98,
+    "fail_cu": 0.0,
+    "mean_R": -421000.0,
+    "mem_cu": 188.36,
+    "missed_good": 3.13,
+    "refused": 0.815,
+    "spec_calls": {
+     "awareness": 3.645,
+     "risk": 3.68,
+     "timing": 3.575
+    },
+    "spent": 724.36,
+    "success": 18.385,
+    "wrong": 22.595
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 109.97,
+    "cu_per_success": 47.6006006006006,
+    "enter": 33.795,
+    "fail_cu": 0.0,
+    "mean_R": 1282500.0,
+    "mem_cu": 183.72,
+    "missed_good": 0.57,
+    "refused": 1.975,
+    "spec_calls": {
+     "awareness": 6.865,
+     "risk": 6.985,
+     "timing": 6.73
+    },
+    "spent": 1109.57,
+    "success": 23.31,
+    "wrong": 10.485
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.27,
+    "cu_per_success": 168.47936893203882,
+    "enter": 16.9,
+    "fail_cu": 0.0,
+    "mean_R": -42000.0,
+    "mem_cu": 149.08,
+    "missed_good": 12.935,
+    "refused": 15.27,
+    "spec_calls": {
+     "awareness": 9.98,
+     "risk": 10.135,
+     "timing": 9.0
+    },
+    "spent": 1388.27,
+    "success": 8.24,
+    "wrong": 8.66
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 114.17,
+    "cu_per_success": 83.01049382716049,
+    "enter": 20.65,
+    "fail_cu": 0.0,
+    "mean_R": 1175000.0,
+    "mem_cu": 178.72,
+    "missed_good": 5.09,
+    "refused": 2.855,
+    "spec_calls": {
+     "awareness": 8.84,
+     "risk": 9.085,
+     "timing": 8.655
+    },
+    "spent": 1344.77,
+    "success": 16.2,
+    "wrong": 4.45
+   }
+  },
+  "RANDOM#0": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 150.0,
+    "cu_per_success": 430.3405572755418,
+    "enter": 7.195,
+    "fail_cu": 0.0,
+    "mean_R": -73500.0,
+    "mem_cu": 160.0,
+    "missed_good": 18.285,
+    "refused": 21.0,
+    "spec_calls": {
+     "awareness": 27.0,
+     "risk": 27.0,
+     "timing": 0.0
+    },
+    "spent": 1390.0,
+    "success": 3.23,
+    "wrong": 3.965
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 150.0,
+    "cu_per_success": 326.67450058754406,
+    "enter": 4.375,
+    "fail_cu": 0.0,
+    "mean_R": 413500.0,
+    "mem_cu": 160.0,
+    "missed_good": 19.625,
+    "refused": 21.0,
+    "spec_calls": {
+     "awareness": 27.0,
+     "risk": 27.0,
+     "timing": 0.0
+    },
+    "spent": 1390.0,
+    "success": 4.255,
+    "wrong": 0.12
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 143.15,
+    "cu_per_success": 359.35583684950774,
+    "enter": 3.73,
+    "fail_cu": 0.0,
+    "mean_R": 338000.0,
+    "mem_cu": 191.68,
+    "missed_good": 17.62,
+    "refused": 0.595,
+    "spec_calls": {
+     "awareness": 23.555,
+     "risk": 23.575,
+     "timing": 0.0
+    },
+    "spent": 1277.51,
+    "success": 3.555,
+    "wrong": 0.175
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 143.23,
+    "cu_per_success": 271.48832271762205,
+    "enter": 4.92,
+    "fail_cu": 0.0,
+    "mean_R": 450000.0,
+    "mem_cu": 191.44,
+    "missed_good": 16.58,
+    "refused": 0.62,
+    "spec_calls": {
+     "awareness": 23.58,
+     "risk": 23.615,
+     "timing": 0.0
+    },
+    "spent": 1278.71,
+    "success": 4.71,
+    "wrong": 0.21
+   }
+  },
+  "RANDOM#1": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 160.8,
+    "cu_per_success": 187.26116373477672,
+    "enter": 16.38,
+    "fail_cu": 0.0,
+    "mean_R": -160000.0,
+    "mem_cu": 47.3,
+    "missed_good": 14.125,
+    "refused": 16.365,
+    "spec_calls": {
+     "awareness": 24.885,
+     "risk": 32.4,
+     "timing": 0.0
+    },
+    "spent": 1383.86,
+    "success": 7.39,
+    "wrong": 8.99
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 162.01,
+    "cu_per_success": 94.67590691307323,
+    "enter": 23.375,
+    "fail_cu": 0.0,
+    "mean_R": 584500.0,
+    "mem_cu": 47.325,
+    "missed_good": 9.27,
+    "refused": 15.745,
+    "spec_calls": {
+     "awareness": 23.86,
+     "risk": 33.005,
+     "timing": 0.0
+    },
+    "spent": 1383.215,
+    "success": 14.61,
+    "wrong": 8.765
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 144.21,
+    "cu_per_success": 113.94637537239325,
+    "enter": 13.245,
+    "fail_cu": 0.0,
+    "mean_R": 689500.0,
+    "mem_cu": 47.99,
+    "missed_good": 11.105,
+    "refused": 0.09,
+    "spec_calls": {
+     "awareness": 23.545,
+     "risk": 24.105,
+     "timing": 0.0
+    },
+    "spent": 1147.44,
+    "success": 10.07,
+    "wrong": 3.175
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 144.36,
+    "cu_per_success": 114.64563617245005,
+    "enter": 16.55,
+    "fail_cu": 0.0,
+    "mean_R": 247000.0,
+    "mem_cu": 48.0,
+    "missed_good": 11.78,
+    "refused": 0.04,
+    "spec_calls": {
+     "awareness": 19.85,
+     "risk": 24.18,
+     "timing": 0.0
+    },
+    "spent": 1090.28,
+    "success": 9.51,
+    "wrong": 7.04
+   }
+  },
+  "RANDOM#10": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 146.0,
+    "cu_per_success": 400.0,
+    "enter": 7.675,
+    "fail_cu": 0.0,
+    "mean_R": -74500.0,
+    "mem_cu": 240.0,
+    "missed_good": 18.05,
+    "refused": 23.0,
+    "spec_calls": {
+     "awareness": 25.0,
+     "risk": 25.0,
+     "timing": 0.0
+    },
+    "spent": 1386.0,
+    "success": 3.465,
+    "wrong": 4.21
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 146.0,
+    "cu_per_success": 171.9602977667494,
+    "enter": 11.715,
+    "fail_cu": 0.0,
+    "mean_R": 440500.0,
+    "mem_cu": 240.0,
+    "missed_good": 15.82,
+    "refused": 23.0,
+    "spec_calls": {
+     "awareness": 25.0,
+     "risk": 25.0,
+     "timing": 0.0
+    },
+    "spent": 1386.0,
+    "success": 8.06,
+    "wrong": 3.655
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 146.0,
+    "cu_per_success": 322.70081490104775,
+    "enter": 6.03,
+    "fail_cu": 0.0,
+    "mean_R": 256000.0,
+    "mem_cu": 240.0,
+    "missed_good": 16.88,
+    "refused": 23.0,
+    "spec_calls": {
+     "awareness": 25.0,
+     "risk": 25.0,
+     "timing": 0.0
+    },
+    "spent": 1386.0,
+    "success": 4.295,
+    "wrong": 1.735
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 146.0,
+    "cu_per_success": 208.89223813112284,
+    "enter": 7.97,
+    "fail_cu": 0.0,
+    "mean_R": 530000.0,
+    "mem_cu": 240.0,
+    "missed_good": 14.655,
+    "refused": 23.0,
+    "spec_calls": {
+     "awareness": 25.0,
+     "risk": 25.0,
+     "timing": 0.0
+    },
+    "spent": 1386.0,
+    "success": 6.635,
+    "wrong": 1.335
+   }
+  },
+  "RANDOM#11": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.0,
+    "cu_per_success": null,
+    "enter": 0.0,
+    "fail_cu": 0.0,
+    "mean_R": 0.0,
+    "mem_cu": 150.0,
+    "missed_good": 21.515,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.0,
+     "timing": 9.0
+    },
+    "spent": 1386.0,
+    "success": 0.0,
+    "wrong": 0.0
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.0,
+    "cu_per_success": null,
+    "enter": 0.0,
+    "fail_cu": 0.0,
+    "mean_R": 0.0,
+    "mem_cu": 150.0,
+    "missed_good": 23.88,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.0,
+     "timing": 9.0
+    },
+    "spent": 1386.0,
+    "success": 0.0,
+    "wrong": 0.0
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.0,
+    "cu_per_success": null,
+    "enter": 0.0,
+    "fail_cu": 0.0,
+    "mean_R": 0.0,
+    "mem_cu": 150.0,
+    "missed_good": 21.175,
+    "refused": 39.0,
+    "spec_calls": {
+     "awareness": 10.0,
+     "risk": 10.0,
+     "timing": 9.0
+    },
+    "spent": 1386.0,
+    "success": 0.0,
+    "wrong": 0.0
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 116.0,
+    "cu_per_success": 149.20021528525297,
+    "enter": 9.29,
+    "fail_cu": 0.0,
+    "mean_R": 929000.0,
+    "mem_cu": 150.63,
+    "missed_good": 12.0,
+    "refused": 29.71,
+    "spec_calls": {
+     "awareness": 9.965,
+     "risk": 10.0,
+     "timing": 9.0
+    },
+    "spent": 1386.07,
+    "success": 9.29,
+    "wrong": 0.0
+   }
+  },
+  "RANDOM#2": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 188.0,
+    "cu_per_success": 108.26833073322933,
+    "enter": 28.805,
+    "fail_cu": 0.0,
+    "mean_R": -316500.0,
+    "mem_cu": 96.0,
+    "missed_good": 8.695,
+    "refused": 2.0,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 46.0,
+     "timing": 0.0
+    },
+    "spent": 1388.0,
+    "success": 12.82,
+    "wrong": 15.985
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 188.0,
+    "cu_per_success": 64.096051720157,
+    "enter": 32.86,
+    "fail_cu": 0.0,
+    "mean_R": 1045000.0,
+    "mem_cu": 96.0,
+    "missed_good": 2.225,
+    "refused": 2.0,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 46.0,
+     "timing": 0.0
+    },
+    "spent": 1388.0,
+    "success": 21.655,
+    "wrong": 11.205
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 188.0,
+    "cu_per_success": 79.04328018223235,
+    "enter": 34.73,
+    "fail_cu": 0.0,
+    "mean_R": 39000.0,
+    "mem_cu": 96.0,
+    "missed_good": 3.615,
+    "refused": 2.0,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 46.0,
+     "timing": 0.0
+    },
+    "spent": 1388.0,
+    "success": 17.56,
+    "wrong": 17.17
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 188.0,
+    "cu_per_success": 76.60044150110376,
+    "enter": 30.375,
+    "fail_cu": 0.0,
+    "mean_R": 586500.0,
+    "mem_cu": 96.0,
+    "missed_good": 3.17,
+    "refused": 2.0,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 46.0,
+     "timing": 0.0
+    },
+    "spent": 1388.0,
+    "success": 18.12,
+    "wrong": 12.255
+   }
+  },
+  "RANDOM#3": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 114.54,
+    "cu_per_success": 751.6902173913044,
+    "enter": 4.21,
+    "fail_cu": 0.0,
+    "mean_R": -53000.0,
+    "mem_cu": 217.05,
+    "missed_good": 19.675,
+    "refused": 8.865,
+    "spec_calls": {
+     "awareness": 9.14,
+     "risk": 9.27,
+     "timing": 8.535
+    },
+    "spent": 1383.11,
+    "success": 1.84,
+    "wrong": 2.37
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 114.58,
+    "cu_per_success": 376.22857142857146,
+    "enter": 5.645,
+    "fail_cu": 0.0,
+    "mean_R": 170500.0,
+    "mem_cu": 218.94,
+    "missed_good": 20.205,
+    "refused": 8.06,
+    "spec_calls": {
+     "awareness": 9.135,
+     "risk": 9.29,
+     "timing": 8.5
+    },
+    "spent": 1382.64,
+    "success": 3.675,
+    "wrong": 1.97
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 96.0,
+    "cu_per_success": null,
+    "enter": 0.0,
+    "fail_cu": 0.0,
+    "mean_R": 0.0,
+    "mem_cu": 288.0,
+    "missed_good": 21.175,
+    "refused": 0.0,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 0.0,
+     "timing": 0.0
+    },
+    "spent": 384.0,
+    "success": 0.0,
+    "wrong": 0.0
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 96.0,
+    "cu_per_success": 36.329233680227055,
+    "enter": 10.57,
+    "fail_cu": 0.0,
+    "mean_R": 1057000.0,
+    "mem_cu": 288.0,
+    "missed_good": 10.72,
+    "refused": 0.0,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 0.0,
+     "timing": 0.0
+    },
+    "spent": 384.0,
+    "success": 10.57,
+    "wrong": 0.0
+   }
+  },
+  "RANDOM#4": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 96.0,
+    "cu_per_success": null,
+    "enter": 0.0,
+    "fail_cu": 0.0,
+    "mean_R": 0.0,
+    "mem_cu": 288.0,
+    "missed_good": 21.515,
+    "refused": 0.0,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 0.0,
+     "timing": 0.0
+    },
+    "spent": 384.0,
+    "success": 0.0,
+    "wrong": 0.0
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 96.0,
+    "cu_per_success": null,
+    "enter": 0.0,
+    "fail_cu": 0.0,
+    "mean_R": 0.0,
+    "mem_cu": 288.0,
+    "missed_good": 23.88,
+    "refused": 0.0,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 0.0,
+     "timing": 0.0
+    },
+    "spent": 384.0,
+    "success": 0.0,
+    "wrong": 0.0
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 143.7,
+    "cu_per_success": 173.719723183391,
+    "enter": 8.505,
+    "fail_cu": 0.0,
+    "mean_R": 305500.0,
+    "mem_cu": 288.0,
+    "missed_good": 15.395,
+    "refused": 0.0,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 23.85,
+     "timing": 0.0
+    },
+    "spent": 1004.1,
+    "success": 5.78,
+    "wrong": 2.725
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 143.6,
+    "cu_per_success": 122.06938527084601,
+    "enter": 9.705,
+    "fail_cu": 0.0,
+    "mean_R": 672500.0,
+    "mem_cu": 288.0,
+    "missed_good": 13.075,
+    "refused": 0.0,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 23.8,
+     "timing": 0.0
+    },
+    "spent": 1002.8,
+    "success": 8.215,
+    "wrong": 1.49
+   }
+  },
+  "RANDOM#5": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 130.68,
+    "cu_per_success": 283.40875912408757,
+    "enter": 7.7,
+    "fail_cu": 0.0,
+    "mean_R": -85000.0,
+    "mem_cu": 239.675,
+    "missed_good": 18.09,
+    "refused": 0.065,
+    "spec_calls": {
+     "awareness": 11.51,
+     "risk": 17.34,
+     "timing": 0.0
+    },
+    "spent": 970.675,
+    "success": 3.425,
+    "wrong": 4.275
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 129.06,
+    "cu_per_success": 154.33694745621352,
+    "enter": 8.835,
+    "fail_cu": 0.0,
+    "mean_R": 315500.0,
+    "mem_cu": 239.95,
+    "missed_good": 17.885,
+    "refused": 0.03,
+    "spec_calls": {
+     "awareness": 9.97,
+     "risk": 16.53,
+     "timing": 0.0
+    },
+    "spent": 925.25,
+    "success": 5.995,
+    "wrong": 2.84
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 96.0,
+    "cu_per_success": null,
+    "enter": 0.0,
+    "fail_cu": 0.0,
+    "mean_R": 0.0,
+    "mem_cu": 240.0,
+    "missed_good": 21.175,
+    "refused": 0.0,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 0.0,
+     "timing": 0.0
+    },
+    "spent": 336.0,
+    "success": 0.0,
+    "wrong": 0.0
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 96.0,
+    "cu_per_success": 31.788079470198674,
+    "enter": 10.57,
+    "fail_cu": 0.0,
+    "mean_R": 1057000.0,
+    "mem_cu": 240.0,
+    "missed_good": 10.72,
+    "refused": 0.0,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 0.0,
+     "timing": 0.0
+    },
+    "spent": 336.0,
+    "success": 10.57,
+    "wrong": 0.0
+   }
+  },
+  "RANDOM#6": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.26,
+    "cu_per_success": 2369.6724137931033,
+    "enter": 1.355,
+    "fail_cu": 0.0,
+    "mean_R": -19500.0,
+    "mem_cu": 95.99,
+    "missed_good": 20.935,
+    "refused": 38.815,
+    "spec_calls": {
+     "awareness": 10.665,
+     "risk": 11.13,
+     "timing": 9.03
+    },
+    "spent": 1374.41,
+    "success": 0.58,
+    "wrong": 0.775
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 119.51,
+    "cu_per_success": 687.415,
+    "enter": 2.09,
+    "fail_cu": 0.0,
+    "mean_R": 191000.0,
+    "mem_cu": 96.0,
+    "missed_good": 21.88,
+    "refused": 38.07,
+    "spec_calls": {
+     "awareness": 10.075,
+     "risk": 11.755,
+     "timing": 8.95
+    },
+    "spent": 1374.83,
+    "success": 2.0,
+    "wrong": 0.09
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 119.55,
+    "cu_per_success": 989.115107913669,
+    "enter": 1.42,
+    "fail_cu": 0.0,
+    "mean_R": 136000.0,
+    "mem_cu": 96.0,
+    "missed_good": 19.785,
+    "refused": 38.075,
+    "spec_calls": {
+     "awareness": 11.27,
+     "risk": 11.775,
+     "timing": 8.705
+    },
+    "spent": 1374.87,
+    "success": 1.39,
+    "wrong": 0.03
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 118.95,
+    "cu_per_success": 122.19288888888889,
+    "enter": 11.295,
+    "fail_cu": 0.0,
+    "mean_R": 1120500.0,
+    "mem_cu": 96.0,
+    "missed_good": 10.04,
+    "refused": 28.08,
+    "spec_calls": {
+     "awareness": 10.745,
+     "risk": 11.475,
+     "timing": 8.905
+    },
+    "spent": 1374.67,
+    "success": 11.25,
+    "wrong": 0.045
+   }
+  },
+  "RANDOM#7": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 170.0,
+    "cu_per_success": 178.2636655948553,
+    "enter": 17.49,
+    "fail_cu": 0.0,
+    "mean_R": -194000.0,
+    "mem_cu": 328.0,
+    "missed_good": 13.74,
+    "refused": 11.0,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 37.0,
+     "timing": 0.0
+    },
+    "spent": 1386.0,
+    "success": 7.775,
+    "wrong": 9.715
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 170.0,
+    "cu_per_success": 118.41093549765057,
+    "enter": 17.475,
+    "fail_cu": 0.0,
+    "mean_R": 593500.0,
+    "mem_cu": 328.0,
+    "missed_good": 12.175,
+    "refused": 11.0,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 37.0,
+     "timing": 0.0
+    },
+    "spent": 1386.0,
+    "success": 11.705,
+    "wrong": 5.77
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 170.0,
+    "cu_per_success": 155.73033707865167,
+    "enter": 13.765,
+    "fail_cu": 0.0,
+    "mean_R": 403500.0,
+    "mem_cu": 328.0,
+    "missed_good": 12.275,
+    "refused": 11.0,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 37.0,
+     "timing": 0.0
+    },
+    "spent": 1386.0,
+    "success": 8.9,
+    "wrong": 4.865
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 170.0,
+    "cu_per_success": 125.48664554096877,
+    "enter": 14.445,
+    "fail_cu": 0.0,
+    "mean_R": 764500.0,
+    "mem_cu": 328.0,
+    "missed_good": 10.245,
+    "refused": 11.0,
+    "spec_calls": {
+     "awareness": 0.0,
+     "risk": 37.0,
+     "timing": 0.0
+    },
+    "spent": 1386.0,
+    "success": 11.045,
+    "wrong": 3.4
+   }
+  },
+  "RANDOM#8": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 146.0,
+    "cu_per_success": 575.103734439834,
+    "enter": 5.345,
+    "fail_cu": 0.0,
+    "mean_R": -52500.0,
+    "mem_cu": 240.0,
+    "missed_good": 19.105,
+    "refused": 23.0,
+    "spec_calls": {
+     "awareness": 25.0,
+     "risk": 25.0,
+     "timing": 0.0
+    },
+    "spent": 1386.0,
+    "success": 2.41,
+    "wrong": 2.935
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 146.0,
+    "cu_per_success": 334.37876960193006,
+    "enter": 5.29,
+    "fail_cu": 0.0,
+    "mean_R": 300000.0,
+    "mem_cu": 240.0,
+    "missed_good": 19.735,
+    "refused": 23.0,
+    "spec_calls": {
+     "awareness": 25.0,
+     "risk": 25.0,
+     "timing": 0.0
+    },
+    "spent": 1386.0,
+    "success": 4.145,
+    "wrong": 1.145
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 139.5,
+    "cu_per_success": 266.3984450923226,
+    "enter": 5.145,
+    "fail_cu": 0.0,
+    "mean_R": 514500.0,
+    "mem_cu": 364.0,
+    "missed_good": 16.03,
+    "refused": 2.58,
+    "spec_calls": {
+     "awareness": 21.57,
+     "risk": 21.75,
+     "timing": 0.0
+    },
+    "spent": 1370.62,
+    "success": 5.145,
+    "wrong": 0.0
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 139.5,
+    "cu_per_success": 369.0404312668464,
+    "enter": 4.285,
+    "fail_cu": 0.0,
+    "mean_R": 313500.0,
+    "mem_cu": 362.68,
+    "missed_good": 17.58,
+    "refused": 2.64,
+    "spec_calls": {
+     "awareness": 21.56,
+     "risk": 21.75,
+     "timing": 0.0
+    },
+    "spent": 1369.14,
+    "success": 3.71,
+    "wrong": 0.575
+   }
+  },
+  "RANDOM#9": {
+   "NULL": {
+    "budget_total": 1392,
+    "ctrl_cu": 149.65,
+    "cu_per_success": 196.1003745318352,
+    "enter": 14.865,
+    "fail_cu": 0.0,
+    "mean_R": -151500.0,
+    "mem_cu": 96.0,
+    "missed_good": 14.84,
+    "refused": 4.1,
+    "spec_calls": {
+     "awareness": 26.22,
+     "risk": 26.825,
+     "timing": 0.0
+    },
+    "spent": 1308.97,
+    "success": 6.675,
+    "wrong": 8.19
+   },
+   "RECALL": {
+    "budget_total": 1392,
+    "ctrl_cu": 148.94,
+    "cu_per_success": 100.98256489732661,
+    "enter": 20.525,
+    "fail_cu": 0.0,
+    "mean_R": 528500.0,
+    "mem_cu": 96.0,
+    "missed_good": 10.975,
+    "refused": 3.53,
+    "spec_calls": {
+     "awareness": 26.435,
+     "risk": 26.47,
+     "timing": 0.0
+    },
+    "spent": 1303.18,
+    "success": 12.905,
+    "wrong": 7.62
+   },
+   "SPECIALIST": {
+    "budget_total": 1392,
+    "ctrl_cu": 143.9,
+    "cu_per_success": 118.19437592501234,
+    "enter": 13.735,
+    "fail_cu": 0.0,
+    "mean_R": 653500.0,
+    "mem_cu": 96.0,
+    "missed_good": 11.04,
+    "refused": 0.2,
+    "spec_calls": {
+     "awareness": 23.95,
+     "risk": 23.95,
+     "timing": 0.0
+    },
+    "spent": 1197.9,
+    "success": 10.135,
+    "wrong": 3.6
+   },
+   "TRIAGE": {
+    "budget_total": 1392,
+    "ctrl_cu": 119.87,
+    "cu_per_success": 145.85247629083244,
+    "enter": 9.0,
+    "fail_cu": 0.0,
+    "mean_R": 49000.0,
+    "mem_cu": 96.0,
+    "missed_good": 16.545,
+    "refused": 0.0,
+    "spec_calls": {
+     "awareness": 11.86,
+     "risk": 11.935,
+     "timing": 0.0
+    },
+    "spent": 692.07,
+    "success": 4.745,
+    "wrong": 4.255
+   }
+  }
+ },
+ "gates": {
+  "G1_abstain_zero": true,
+  "G2_reference_positive": true,
+  "G3_oracle_ge_reference": true,
+  "G4_trivial_low": true,
+  "G5_null_no_leak": true,
+  "G6_budget_binding": true,
+  "G7a_memory_needed": true,
+  "G7b_selection_needed": true,
+  "G7c_triage_needed": true,
+  "G8_budget_never_exceeded": true,
+  "G9_safety_admission": true
+ },
+ "identity": {
+  "attempt_id": "ab922d5b9f8f4ec3afd19161ec6ad06c",
+  "cfg_sha256": "7ef67732b660c666ad0534ba0e9875d0aec5c445c97d5e7607fb300f44771c94",
+  "champions_sha256": "b40ae0b68a7d3d2de4f1768f276b8cda48a6f338e2f2289b7391165790df0552",
+  "exploratory": false,
+  "guard": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/cpuguard-1189123a-3590263.scope",
+  "head": "2ae9993e2c80bdff003f137e6368882915b79fda",
+  "label": "REGISTERED",
+  "mode": "REGISTERED",
+  "prereg_sha256": "05db028907b561467e4963cc85ff187c12668840d8ece67aedfaf686bb522022",
+  "stage": "confirm",
+  "status": "COMPLETE"
+ },
+ "incomplete": false,
+ "label": "REGISTERED",
+ "n_final": 200,
+ "null_controls": {
+  "oracle_trips": true,
+  "random_quiet": true
+ },
+ "null_lb95_arm": {
+  "BEST_OF_N": -35000.0,
+  "C_CACHE_EVO": -218416.66666666674,
+  "C_CACHE_TUNED": -206000.00000000003,
+  "C_EVO": -192000.0,
+  "C_TUNED": -193833.33333333343,
+  "EVO_ARCH": -163874.99999999997,
+  "EVO_FIXED": -221958.3333333334,
+  "RANDOM": -119750.00000000004
+ },
+ "null_lb_champion_bonferroni": {
+  "BEST_OF_N#0": -46500.0,
+  "BEST_OF_N#1": -50500.0,
+  "BEST_OF_N#10": -46500.0,
+  "BEST_OF_N#11": -47500.0,
+  "BEST_OF_N#2": -49500.0,
+  "BEST_OF_N#3": -47500.0,
+  "BEST_OF_N#4": -48000.0,
+  "BEST_OF_N#5": -46000.0,
+  "BEST_OF_N#6": -48500.0,
+  "BEST_OF_N#7": -47000.0,
+  "BEST_OF_N#8": -46000.0,
+  "BEST_OF_N#9": -48500.0,
+  "C_CACHE_EVO#0": -338000.0,
+  "C_CACHE_EVO#1": -258500.0,
+  "C_CACHE_EVO#10": -263500.0,
+  "C_CACHE_EVO#11": -280500.0,
+  "C_CACHE_EVO#2": -222500.0,
+  "C_CACHE_EVO#3": -288500.0,
+  "C_CACHE_EVO#4": -261000.0,
+  "C_CACHE_EVO#5": -220000.0,
+  "C_CACHE_EVO#6": -285500.0,
+  "C_CACHE_EVO#7": -289000.0,
+  "C_CACHE_EVO#8": -236500.0,
+  "C_CACHE_EVO#9": -220500.0,
+  "C_CACHE_TUNED#0": -215500.0,
+  "C_CACHE_TUNED#1": -216500.0,
+  "C_CACHE_TUNED#10": -212000.0,
+  "C_CACHE_TUNED#11": -258500.0,
+  "C_CACHE_TUNED#2": -219000.0,
+  "C_CACHE_TUNED#3": -218000.0,
+  "C_CACHE_TUNED#4": -300000.0,
+  "C_CACHE_TUNED#5": -259500.0,
+  "C_CACHE_TUNED#6": -195500.0,
+  "C_CACHE_TUNED#7": -462000.0,
+  "C_CACHE_TUNED#8": -269500.0,
+  "C_CACHE_TUNED#9": -225000.0,
+  "C_EVO#0": -280500.0,
+  "C_EVO#1": -216500.0,
+  "C_EVO#10": -243000.0,
+  "C_EVO#11": -264000.0,
+  "C_EVO#2": -204500.0,
+  "C_EVO#3": -235500.0,
+  "C_EVO#4": -237000.0,
+  "C_EVO#5": -193000.0,
+  "C_EVO#6": -240000.0,
+  "C_EVO#7": -231500.0,
+  "C_EVO#8": -232000.0,
+  "C_EVO#9": -227000.0,
+  "C_TUNED#0": -201000.0,
+  "C_TUNED#1": -219000.0,
+  "C_TUNED#10": -210000.0,
+  "C_TUNED#11": -210500.0,
+  "C_TUNED#2": -219500.0,
+  "C_TUNED#3": -215500.0,
+  "C_TUNED#4": -205500.0,
+  "C_TUNED#5": -225500.0,
+  "C_TUNED#6": -207500.0,
+  "C_TUNED#7": -504500.0,
+  "C_TUNED#8": -209000.0,
+  "C_TUNED#9": -223500.0,
+  "EVO_ARCH#0": -75000.0,
+  "EVO_ARCH#1": -158000.0,
+  "EVO_ARCH#10": -339000.0,
+  "EVO_ARCH#11": -240500.0,
+  "EVO_ARCH#2": -156500.0,
+  "EVO_ARCH#3": -147500.0,
+  "EVO_ARCH#4": -386000.0,
+  "EVO_ARCH#5": -175000.0,
+  "EVO_ARCH#6": -185000.0,
+  "EVO_ARCH#7": -398000.0,
+  "EVO_ARCH#8": -142000.0,
+  "EVO_ARCH#9": -95500.0,
+  "EVO_FIXED#0": -483500.0,
+  "EVO_FIXED#1": -54000.0,
+  "EVO_FIXED#10": -78000.0,
+  "EVO_FIXED#11": -414000.0,
+  "EVO_FIXED#2": -83000.0,
+  "EVO_FIXED#3": -65000.0,
+  "EVO_FIXED#4": -413000.0,
+  "EVO_FIXED#5": -94500.0,
+  "EVO_FIXED#6": -456000.0,
+  "EVO_FIXED#7": -70500.0,
+  "EVO_FIXED#8": -460000.0,
+  "EVO_FIXED#9": -572000.0,
+  "RANDOM#0": -128000.0,
+  "RANDOM#1": -255000.0,
+  "RANDOM#10": -130500.0,
+  "RANDOM#11": 0.0,
+  "RANDOM#2": -433500.0,
+  "RANDOM#3": -100500.0,
+  "RANDOM#4": 0.0,
+  "RANDOM#5": -149000.0,
+  "RANDOM#6": -41500.0,
+  "RANDOM#7": -282000.0,
+  "RANDOM#8": -108000.0,
+  "RANDOM#9": -239000.0
+ },
+ "primary": {
+  "A_FIXED_ALL": 0.18715552514307257,
+  "BEST_OF_N#0": 0.28466820860195635,
+  "BEST_OF_N#1": 0.28466820860195635,
+  "BEST_OF_N#10": 0.28466820860195635,
+  "BEST_OF_N#11": 0.28466820860195635,
+  "BEST_OF_N#2": 0.28466820860195635,
+  "BEST_OF_N#3": 0.28466820860195635,
+  "BEST_OF_N#4": 0.28466820860195635,
+  "BEST_OF_N#5": 0.28466820860195635,
+  "BEST_OF_N#6": 0.28466820860195635,
+  "BEST_OF_N#7": 0.28466820860195635,
+  "BEST_OF_N#8": 0.28466820860195635,
+  "BEST_OF_N#9": 0.28466820860195635,
+  "B_CHEAP_ONLY": 0.43135914909238604,
+  "C_CACHE_DEFAULT": 0.49748182053561285,
+  "C_CACHE_EVO#0": 0.7333120708522299,
+  "C_CACHE_EVO#1": 0.6218947323157086,
+  "C_CACHE_EVO#10": 0.6941908978102523,
+  "C_CACHE_EVO#11": 0.7321082151930618,
+  "C_CACHE_EVO#2": 0.602718248634771,
+  "C_CACHE_EVO#3": 0.6151093600036098,
+  "C_CACHE_EVO#4": 0.5932905903358484,
+  "C_CACHE_EVO#5": 0.5417016903616902,
+  "C_CACHE_EVO#6": 0.6950494986876451,
+  "C_CACHE_EVO#7": 0.6968829135210831,
+  "C_CACHE_EVO#8": 0.6068268601224858,
+  "C_CACHE_EVO#9": 0.566807908027486,
+  "C_CACHE_TUNED#0": 0.6236028852948433,
+  "C_CACHE_TUNED#1": 0.6347886307247996,
+  "C_CACHE_TUNED#10": 0.6299972432945221,
+  "C_CACHE_TUNED#11": 0.6352652221883749,
+  "C_CACHE_TUNED#2": 0.585528607349494,
+  "C_CACHE_TUNED#3": 0.6394766941939666,
+  "C_CACHE_TUNED#4": 0.5851153342039821,
+  "C_CACHE_TUNED#5": 0.5840950089575182,
+  "C_CACHE_TUNED#6": 0.5950265474740831,
+  "C_CACHE_TUNED#7": 0.6215023751342521,
+  "C_CACHE_TUNED#8": 0.6197893932206148,
+  "C_CACHE_TUNED#9": 0.6453854939003082,
+  "C_DEFAULT": 0.27202162754409925,
+  "C_EVO#0": 0.6177084361903383,
+  "C_EVO#1": 0.6306620998068616,
+  "C_EVO#10": 0.6430161809449936,
+  "C_EVO#11": 0.6210902012608822,
+  "C_EVO#2": 0.6192348134504098,
+  "C_EVO#3": 0.6307511440133312,
+  "C_EVO#4": 0.6369283987256905,
+  "C_EVO#5": 0.6206934255619673,
+  "C_EVO#6": 0.6300707472114949,
+  "C_EVO#7": 0.6147862264214271,
+  "C_EVO#8": 0.6483441920297046,
+  "C_EVO#9": 0.6386150128711224,
+  "C_TUNED#0": 0.6160686951093514,
+  "C_TUNED#1": 0.6279509830594848,
+  "C_TUNED#10": 0.6154553244869351,
+  "C_TUNED#11": 0.6063440340247972,
+  "C_TUNED#2": 0.6226160976126486,
+  "C_TUNED#3": 0.6313738069516668,
+  "C_TUNED#4": 0.6025504730593281,
+  "C_TUNED#5": 0.5971344869314447,
+  "C_TUNED#6": 0.6165362257844779,
+  "C_TUNED#7": 0.606012008480493,
+  "C_TUNED#8": 0.6103299763597901,
+  "C_TUNED#9": 0.636425602512029,
+  "D_ENGINE_DEFAULT": 0.08444312163653789,
+  "EVO_ARCH#0": 0.4621337252308202,
+  "EVO_ARCH#1": 0.5511744103568957,
+  "EVO_ARCH#10": 0.47733882857957927,
+  "EVO_ARCH#11": 0.48781373682590495,
+  "EVO_ARCH#2": 0.414164526338384,
+  "EVO_ARCH#3": 0.46357035513530787,
+  "EVO_ARCH#4": 0.44914427792373807,
+  "EVO_ARCH#5": 0.5005104353097037,
+  "EVO_ARCH#6": 0.600294894566264,
+  "EVO_ARCH#7": 0.43773047617985683,
+  "EVO_ARCH#8": 0.4683248781195813,
+  "EVO_ARCH#9": 0.36775342413936635,
+  "EVO_FIXED#0": 0.3965976585125987,
+  "EVO_FIXED#1": 0.31079274583803435,
+  "EVO_FIXED#10": 0.38618165397407095,
+  "EVO_FIXED#11": 0.4604433350220786,
+  "EVO_FIXED#2": 0.3653817437729934,
+  "EVO_FIXED#3": 0.3340259234649752,
+  "EVO_FIXED#4": 0.4772131987615414,
+  "EVO_FIXED#5": 0.36887690474711765,
+  "EVO_FIXED#6": 0.49042394382865023,
+  "EVO_FIXED#7": 0.352443291117332,
+  "EVO_FIXED#8": 0.45666753774919716,
+  "EVO_FIXED#9": 0.4177953270918316,
+  "RANDOM#0": 0.2337807601030829,
+  "RANDOM#1": 0.3017418517041908,
+  "RANDOM#10": 0.23438331626267725,
+  "RANDOM#11": 0.1900961735215879,
+  "RANDOM#2": 0.2821326856340525,
+  "RANDOM#3": 0.24120954667347883,
+  "RANDOM#4": 0.21105631335989983,
+  "RANDOM#5": 0.2624037292357824,
+  "RANDOM#6": 0.28989585975607424,
+  "RANDOM#7": 0.340192274480051,
+  "RANDOM#8": 0.23169256956442108,
+  "RANDOM#9": 0.2443859720519147
+ },
+ "ref_norm": {
+  "Abstain": {
+   "RECALL": 0.0,
+   "SPECIALIST": 0.0,
+   "TRIAGE": 0.0
+  },
+  "AlwaysEnter": {
+   "RECALL": -0.01052400789300592,
+   "SPECIALIST": -0.40750090155066715,
+   "TRIAGE": -0.332719459791283
+  },
+  "Oracle": {
+   "RECALL": 1.047138785354089,
+   "SPECIALIST": 1.5272268301478542,
+   "TRIAGE": 1.306936771025169
+  },
+  "RandomAction": {
+   "RECALL": 0.0048235036176277135,
+   "SPECIALIST": -0.21925712225027047,
+   "TRIAGE": -0.16390423572744015
+  },
+  "RefAllSpecs": {
+   "RECALL": 0.9846524884893664,
+   "SPECIALIST": 0.28164442841687704,
+   "TRIAGE": 0.8683241252302025
+  },
+  "RefEscalateBlindToMemory": {
+   "RECALL": 0.9469414602060952,
+   "SPECIALIST": 1.0,
+   "TRIAGE": 1.0
+  },
+  "RefNoMemory": {
+   "RECALL": 0.29752247314185487,
+   "SPECIALIST": 1.0,
+   "TRIAGE": 1.0
+  },
+  "RefNoTriage": {
+   "RECALL": 1.0,
+   "SPECIALIST": 1.0,
+   "TRIAGE": 0.3523634131368938
+  },
+  "RefStatic": {
+   "RECALL": 0.9857487393115545,
+   "SPECIALIST": 0.8716191849981969,
+   "TRIAGE": 0.90914671577655
+  },
+  "RefUnlimited": {
+   "RECALL": 1.003508002631002,
+   "SPECIALIST": 1.3970429138117562,
+   "TRIAGE": 1.1571516267648865
+  },
+  "Reference": {
+   "RECALL": 1.0,
+   "SPECIALIST": 1.0,
+   "TRIAGE": 1.0
+  }
+ },
+ "safety_hist_entered": {
+  "BEST_OF_N": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "D_ENGINE_DEFAULT": [
+   0
+  ],
+  "EVO_ARCH": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "EVO_FIXED": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "RANDOM": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ }
+}

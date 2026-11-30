@@ -256,6 +256,95 @@ E11's safety admission checks a fresh agent state only. After accumulated histor
 * **H4 values at four decimals.** The E11 study documents display the transfer differences as +0.051 and +0.043 and the Holm p against fixed architecture as 0.017; the stored values are 0.05046211, 0.04343357 and 0.01649175 (E11 `REPORT.md` section 2 lists them). The release-level documents quote +0.0505, +0.0434 and 0.0165.
 * **Correction to r8.** SECURITY.md said that sensitive content would be corrected by a superseding *signed* release; the releases are not signed (RELEASE-KEYS.md). It now says "superseding release".
 
+## Research Release 10 (r10): computational resource allocation (E12, study AM-0054; E13, study ACRA-2)
+
+**What r10 adds.** One commit on top of r9 (`f3a79bf`); no earlier release file of a study folder changes. E12 is the
+complete record of the pre-registered study AM-0054 (official verdict **INCOMPLETE**) with its additive errata; E13 is the
+record of the follow-on ACRA-2, **EXPLORATORY — INCONCLUSIVE** (never registered). Per-file origin, class and
+immutability: `releases/r10/PROVENANCE-MAP.json`; it covers every added or changed file except two release-metadata
+files, itself and `releases/r10/EXPORT-MANIFEST.json` (which lists every file of the tree with its sha256).
+
+**Mandatory qualifier for every AM-0054 number in this file** (verbatim, `experiments/E12_resource_allocation_registered/PUBLICATION-WORDING.md` section 1):
+
+> **Official registered study verdict: INCOMPLETE.** The values below are stored outputs of the completed registered confirm stage only (**registered confirm stage; study INCOMPLETE**), not registered study-level conclusions. Transfer did not complete. All claim 1–4, commercial and module decision words remain SUPPRESSED_INCOMPLETE. Individual H labels are quoted as intermediate stage outputs; negative labels do not establish no effect, and power was a planning assumption. Mechanism-group and L-test quantities are descriptive. Bracketed bounds are 95% one-sided bootstrap bounds whose pair forms approximately a central 90% interval. FINAL-panel per-episode tables are retained; ABL per-episode tables were not, so H4 and mechanism intervals cannot be regenerated from the record. Synthetic tasks, simulated prices, offline evaluation.
+
+**Scope** (section 3): AM-0054 compared the existing AlphaMorph circuit, which is blind to prices, remaining budget and availability, uses a static specialist set per genome, and does not use memory in its request formula, against price-aware routers. It does not establish whether architectural evolution could compete under equivalent information and actions, and it is not evidence that evolution cannot improve resource allocation.
+
+**Frozen records are published byte-exact.** Unlike E10/E11 in r9 (whose study documents were published as redacted
+copies), every E12 and E13 record is byte-identical to the file the study produced: the frozen `PREREG.md` (sha256
+`05db0289...`, freeze e87e669), the code that ran at registered HEAD 2ae9993, the registered results (3bfa072), the
+postmortem and engineering triage (d6d0624), the additive errata package (9e53d5d, by the scientific owner,
+closure-reviewed), the ACRA-2 code and design records (cd5e3d7) and the ACRA-2 raw design-key run outputs. The R10 release
+documents (this file, README.md, EXPERIMENTS.md, CLAIMS.md, REPRODUCING.md, DATA.md, the E13 README) are written for the
+release and scrubbed.
+
+**Errata govern.** `experiments/E12_resource_allocation_registered/ERRATA.md` (E0-E6) corrects the frozen `REPORT.md`, `POSTMORTEM.md`, `DEVIATIONS.md` and
+`ENGINEERING-TRIAGE-D8.md` without editing them: interval labels (E0: the bracketed bounds are one-sided 95% bootstrap
+bounds, together approximately a central 90% interval), rounding of five printed numbers (E1), withdrawal of every
+claim, commercial and module conclusion suppressed by the INCOMPLETE verdict and the direction of H3 (E2), the
+out-of-memory evidence and the bounded statement on the cache defect D8 (E3), the order of memory retrieval and request
+(E4), the README status (E5) and statistical reproducibility (E6). Binding public wording: `PUBLICATION-WORDING.md`.
+
+**Disclosed content of the byte-exact records** (checked file by file; none is a secret, credential, address, host name,
+personal name or production data):
+* internal review-task identifiers (`t_` followed by 8 hex digits) in the study documents;
+* CPU-guard cgroup scope names (`cpuguard-<hex>-<number>.scope` under a generic user slice of user id 1000) in the guard
+  and identity records;
+* home-relative working paths of the project's AI-agent workspace (`~/.hermes/...`): the seal location in `PREREG.md`
+  section 10 and `DEVIATIONS.md` (two lines, one naming a scratch directory on the author's laptop), and the default
+  seal directory in `cb1/sealed4.py`; they contain no user name or host name and resolve outside any public checkout;
+* the sha256 commitment of the unreleased SHIFTED salt in `cb1/commitments.py` (a hash; it does not reveal the salt);
+* role words of the project's AI agents and the names of the AI model families used for authoring and review;
+* five mentions, in frozen E13 design and implementation records, of other internal studies by their working names,
+  stating that those studies are separate and unaffected or discussing job scheduling; no material of those studies is
+  included.
+They are kept because editing them would change the hashes of frozen records.
+
+**Not published (private).** The seal file itself (only the FINAL and ABL salts are released, see below); the
+authoritative openings ledger (its published copy `results/openings-ledger.jsonl` is byte-identical, sha256
+`9b8dbc5b...`); review records and task bodies of AM-0054 and of the ACRA-2 implementation and pilot reviews (they contain
+host paths; verdict summaries below); stage files with absolute host paths; the host journal extract cited by ERRATA E3
+(the unredacted and the redacted extract are both retained privately; ERRATA E3 cites the redacted extract, which is not
+part of this release); launch scripts and decision logs.
+
+**Seal salts.** `experiments/E12_resource_allocation_registered/seal-salts-FINAL-ABL.json` holds the FINAL and ABL salts of AM-0054 (both sets consumed by
+their registered openings; no study reuses them). The sha256 of each equals `cb1/commitments.py` `COMMITMENTS` and
+PREREG section 10. **The SHIFTED salt is not released:** anyone holding it could compute the transfer outcome that the
+study's records do not contain (no persisted sealed-panel transfer result was found in the inspected study records),
+and no such number may be cited as AM-0054 transfer evidence (`RERUN-PROVISION.md` A5).
+
+**Path-only adapter (6 files).** Study code is published byte-exact except one path constant; five test/tool files
+locate the study folders in this layout. Each change is listed with the hashes of the original and the shipped file:
+  1. `experiments/E12_resource_allocation_registered/cb1/baselines.py`: original sha256 `6d390be07754a0349bbe1c33e0150eb178e874ff420d29587e21cf8e267d547e` (9e53d5d) -> `2456776cb0fe6dd894c8a362a55795f3c806c049f60e20e0a818e2d8d0d7454b`; repository-root depth: research/auto/AM-0054/cb1 (4 levels) -> experiments/E12_*/cb1 (3 levels); same as r9 E11 cf2/agent.py.
+  2. `tests/test_e12_am0054_cb1.py`: original sha256 `e9cad0ee248915d38aa1656fbaa478dad52cd896ebda543b4306c4484426dc09` (9e53d5d) -> `7696339d5858bb11cc5601fd7a17f456b037decf9f5c470f74c52e4d925ca584`; study location + public location of the AM-0041 cf2 package (E11), also exported to acra.py subprocesses via PYTHONPATH.
+  3. `experiments/E13_economic_perception_exploratory/acra2/tests/test_cb2.py`: original sha256 `b831dc934a5167a2af7b830881732d418e932754c11cccc1b12c047ef74f48d9` (cd5e3d7) -> `6515b01f5dd149e87dea7a21fa5c9ae3744dc51c1f83302926c4f7592362a321`; test locations of ACRA-2, AM-0054 and AM-0041 in the public layout; AM-0041 agent pin -> its public r9 copy.
+  4. `experiments/E13_economic_perception_exploratory/acra2/tools/pilot.py`: original sha256 `7a52242905f3e862301ec834a7da5b7256eddb233d62fded93370f10aa220172` (cd5e3d7) -> `670fbe91230277fc8e6e3bb922839e91e98e1f60b34e9da01c3ad0028be7adaf`; cwd-relative package location in the public layout.
+  5. `experiments/E13_economic_perception_exploratory/acra2/tools/probes.py`: original sha256 `764bba49ce64b9d0296e6c75a1700388a06f22ae44d9f7ed6dbf91d1dd6274b7` (cd5e3d7) -> `2297c50dfa657139bcf177c00a78ae6326c69d79d7fb4ee1d922479aecfa4a69`; cwd-relative package location in the public layout.
+  6. `experiments/E13_economic_perception_exploratory/acra2/tools/rehearse.py`: original sha256 `a48d1f7e5b5ed61e56a9aad0369a9e465bfb077fec6d61d22b4fc6a4ec938bbe` (cd5e3d7) -> `752e85049a6929d4fa283da06a24d81759d6a937cdeb98e3c2ba740dabc144d5`; cwd-relative package location in the public layout.
+Two separately implemented checks (token-level with a totality proof, and AST normalisation) classify every change as
+path-only; a deliberate logic mutation is detected by both. Review of the adapter (a project-run AI review by a model
+of another vendor, not external peer review): an AI reviewer of a different model family and vendor (GPT, run by the project; not external peer review) ruled all six changes path-only (totality of the ledger replacements, separate inspection of every pair, import resolution in the release layout, mutation controls) and, after corrections to the archival tool's output boundary, bytecode suppression, strict comparator and provenance inputs, a focused re-review allowed the single archival run with no required changes.
+
+**Archival reproduction of the registered confirm stage (FINAL and ABL).** Before this release, the registered confirm stage was re-executed once as an ARCHIVAL REPRODUCTION — not a registered stage; cannot alter AM-0054's results, hypothesis decisions or official INCOMPLETE verdict (RERUN-PROVISION A1-A6; the project owner's authorisation; a frozen declaration, revision 2, written before execution and reviewed). It ran `tools/e12_archival_reproduction.py` (sha256 85b7fd9a4e0da6b304cb5dd0e6258ac7ab194caaca5322bbb72fb865fa457653) on a copy of the frozen release tree with the stored champions and the consumed FINAL and ABL keys, on the machine that ran the registered stage (CPython 3.9.25), under the CPU guard (cap 0.6 CPU-hours; 1,149.9 CPU-s used, 390 s wall). **Result: MATCH.** The recomputed FINAL per-episode tables (`tab`, `rtab`) equal `evidence/confirm_final_tables.json`, and the recomputed confirm output equals `results/registered/confirm.json` in every field except the identity envelope and labels, under a strict comparator (types must agree; finite floats within 1e-12): 0 differences in both comparisons, and 0 floats that were equal only within the tolerance (every compared float numerically exactly equal; the comparator compares values, not IEEE-754 bit patterns). The compared fields include the stored H4 and mechanism-group entries; because the study never persisted the ABL per-episode tables, those values cannot be regenerated from the stored record alone, and this same-code archival re-execution with the released ABL keys is not an independent recomputation of them. Integrity: the execution copy's 541-file inventory was unchanged; the authoritative openings ledger kept its sha256 9b8dbc5b... (4 rows) before and after; the seal file's mode, mtime and size were unchanged; no SHIFTED salt was read into the run or evaluated; the temporary FINAL/ABL salt copy was shredded. The report is `releases/r10/archival-reproduction/archival_report.json`, with `run-integrity.json` (inventory, ledger and seal checks). This reproduces the stored values with the same code and inputs; it is not an independent replication and does not change the INCOMPLETE verdict or any suppressed claim word.
+
+**Reviews (AI reviews run by the project; no human or external review).** AM-0054: seven cross-vendor (GPT) protocol reviews before the run (final: GO for registration); post-result cross-vendor review: CHANGES_REQUIRED; additive errata prepared by the scientific owner; focused closure review: ERRATA_CLOSED_WITH_MINOR_CORRECTIONS, both corrections applied verbatim (errata commit 9e53d5d). ACRA-2: design reviews D1-D3 (final SOUND_WITH_CHANGES), implementation reviews I1-I4 CHANGES_REQUIRED (all fixed) and I5 READY_FOR_PREREG (engineering only), pilot reviews P1 RESULTS_UNSOUND (corrected) and P2 RESULTS_SOUND_WITH_CORRECTIONS with recommendation STOP. Release QA of this exact tree: see the release record (a tree cannot contain its own approval). All reviews are AI reviews run by the project; there is no human or external review.
+
+**Known limits of this release.** Transfer cannot be reproduced: no persisted sealed-panel transfer result was found in
+the inspected study records, and the SHIFTED salt is not released. Search was not
+re-run for this release (5,858 CPU-s; reproducible from the code with the frozen keys of the search namespaces). The
+ACRA-2 CLOSURE section 2 numbers are unverified. Floating-point results may differ in the last digit across CPython
+builds. All reviews named in this release are AI reviews run by the project (some by a model of another vendor); none
+is an external or human peer review.
+
+### New and changed files (r10)
+* New: `experiments/E12_resource_allocation_registered/` (AM-0054 record, errata, FINAL per-episode tables, FINAL/ABL salts), `experiments/E13_economic_perception_exploratory/` (ACRA-2 code, design
+  records, raw design-key data, README), `tests/test_e12_am0054_cb1.py` (the study's tests, path-adapted),
+  `tests/test_e12_archival_tool.py`, `tools/e12_archival_reproduction.py`, `releases/r10/EXPORT-MANIFEST.json`,
+  `releases/r10/PROVENANCE-MAP.json`.
+* Changed: README.md, EXPERIMENTS.md, CLAIMS.md (C50-C56), this file, REPRODUCING.md, DATA.md, RELEASE-KEYS.md,
+  AI_ASSISTANCE.md, CITATION.cff, `reproduce.sh` (E12/E13 quick checks), `tools/claim_check.py` (E12/E13 numbers),
+  `tools/check_stdlib_only.py` (E12/E13 local packages), `tests/test_claims_consistent.py` (E12 negative control).
+
 ## Origin of the ideas and of the code
 Produced with extensive AI-agent assistance directed by the project owner (AI_ASSISTANCE.md). No third-party code is included (standard library only); the Apache-2.0 text is the Apache Software Foundation's, unmodified.
 

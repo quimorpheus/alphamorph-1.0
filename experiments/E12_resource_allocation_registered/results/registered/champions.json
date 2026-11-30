@@ -1,0 +1,7760 @@
+{
+ "BEST_OF_N": [
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 333334,
+      "risk": 333333,
+      "timing": 333333
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 5,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 300000,
+     "sens_enter_ppm": 400000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "7438edc1cea50bc3",
+   "run": 0,
+   "select_score": 0.27637685872071704
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 333334,
+      "risk": 333333,
+      "timing": 333333
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 5,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 300000,
+     "sens_enter_ppm": 400000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "7438edc1cea50bc3",
+   "run": 1,
+   "select_score": 0.27637685872071704
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 333334,
+      "risk": 333333,
+      "timing": 333333
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 5,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 300000,
+     "sens_enter_ppm": 400000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "7438edc1cea50bc3",
+   "run": 2,
+   "select_score": 0.27637685872071704
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 333334,
+      "risk": 333333,
+      "timing": 333333
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 5,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 300000,
+     "sens_enter_ppm": 400000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "7438edc1cea50bc3",
+   "run": 3,
+   "select_score": 0.27637685872071704
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 333334,
+      "risk": 333333,
+      "timing": 333333
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 5,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 300000,
+     "sens_enter_ppm": 400000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "7438edc1cea50bc3",
+   "run": 4,
+   "select_score": 0.27637685872071704
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 333334,
+      "risk": 333333,
+      "timing": 333333
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 5,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 300000,
+     "sens_enter_ppm": 400000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "7438edc1cea50bc3",
+   "run": 5,
+   "select_score": 0.27637685872071704
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 333334,
+      "risk": 333333,
+      "timing": 333333
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 5,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 300000,
+     "sens_enter_ppm": 400000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "7438edc1cea50bc3",
+   "run": 6,
+   "select_score": 0.27637685872071704
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 333334,
+      "risk": 333333,
+      "timing": 333333
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 5,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 300000,
+     "sens_enter_ppm": 400000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "7438edc1cea50bc3",
+   "run": 7,
+   "select_score": 0.27637685872071704
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 333334,
+      "risk": 333333,
+      "timing": 333333
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 5,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 300000,
+     "sens_enter_ppm": 400000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "7438edc1cea50bc3",
+   "run": 8,
+   "select_score": 0.27637685872071704
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 333334,
+      "risk": 333333,
+      "timing": 333333
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 5,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 300000,
+     "sens_enter_ppm": 400000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "7438edc1cea50bc3",
+   "run": 9,
+   "select_score": 0.27637685872071704
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 333334,
+      "risk": 333333,
+      "timing": 333333
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 5,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 300000,
+     "sens_enter_ppm": 400000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "7438edc1cea50bc3",
+   "run": 10,
+   "select_score": 0.27637685872071704
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 333334,
+      "risk": 333333,
+      "timing": 333333
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 5,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 300000,
+     "sens_enter_ppm": 400000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "7438edc1cea50bc3",
+   "run": 11,
+   "select_score": 0.27637685872071704
+  }
+ ],
+ "C_CACHE_EVO": [
+  {
+   "genome": {
+    "att_lo": 279426,
+    "cache_on": 1,
+    "d_max": 200,
+    "p_cap": 79,
+    "reserve": 247,
+    "s_hi": 600000,
+    "s_thr": 406320,
+    "theta": 55,
+    "u_hi": 59,
+    "u_lo": 45,
+    "use_aw1": 1,
+    "w_t": 500
+   },
+   "hash": "e718714e328efa5f",
+   "run": 0,
+   "select_score": 0.7134119070209554
+  },
+  {
+   "genome": {
+    "att_lo": 200000,
+    "cache_on": 1,
+    "d_max": 564,
+    "p_cap": 200,
+    "reserve": 0,
+    "s_hi": 393362,
+    "s_thr": 450000,
+    "theta": 62,
+    "u_hi": 66,
+    "u_lo": 52,
+    "use_aw1": 1,
+    "w_t": 451
+   },
+   "hash": "ff6da94d16952ca1",
+   "run": 1,
+   "select_score": 0.6359526300271839
+  },
+  {
+   "genome": {
+    "att_lo": 242589,
+    "cache_on": 1,
+    "d_max": 676,
+    "p_cap": 200,
+    "reserve": 146,
+    "s_hi": 600579,
+    "s_thr": 405866,
+    "theta": 61,
+    "u_hi": 67,
+    "u_lo": 38,
+    "use_aw1": 1,
+    "w_t": 399
+   },
+   "hash": "2efcae9af11f750b",
+   "run": 2,
+   "select_score": 0.5966868381054328
+  },
+  {
+   "genome": {
+    "att_lo": 230377,
+    "cache_on": 1,
+    "d_max": 316,
+    "p_cap": 150,
+    "reserve": 0,
+    "s_hi": 591116,
+    "s_thr": 450000,
+    "theta": 53,
+    "u_hi": 62,
+    "u_lo": 44,
+    "use_aw1": 1,
+    "w_t": 333
+   },
+   "hash": "ac80127e314e0a23",
+   "run": 3,
+   "select_score": 0.6125441600936984
+  },
+  {
+   "genome": {
+    "att_lo": 217426,
+    "cache_on": 1,
+    "d_max": 582,
+    "p_cap": 265,
+    "reserve": 0,
+    "s_hi": 434457,
+    "s_thr": 394460,
+    "theta": 60,
+    "u_hi": 66,
+    "u_lo": 44,
+    "use_aw1": 1,
+    "w_t": 500
+   },
+   "hash": "a5a37d7623ba51ac",
+   "run": 4,
+   "select_score": 0.5996686038025034
+  },
+  {
+   "genome": {
+    "att_lo": 244386,
+    "cache_on": 1,
+    "d_max": 765,
+    "p_cap": 200,
+    "reserve": 0,
+    "s_hi": 529678,
+    "s_thr": 418195,
+    "theta": 66,
+    "u_hi": 66,
+    "u_lo": 33,
+    "use_aw1": 1,
+    "w_t": 570
+   },
+   "hash": "301924ceda94c758",
+   "run": 5,
+   "select_score": 0.5405778875734264
+  },
+  {
+   "genome": {
+    "att_lo": 185098,
+    "cache_on": 1,
+    "d_max": 342,
+    "p_cap": 200,
+    "reserve": 91,
+    "s_hi": 507420,
+    "s_thr": 450000,
+    "theta": 51,
+    "u_hi": 57,
+    "u_lo": 56,
+    "use_aw1": 1,
+    "w_t": 641
+   },
+   "hash": "baadd2f25ef42152",
+   "run": 6,
+   "select_score": 0.6777251534851066
+  },
+  {
+   "genome": {
+    "att_lo": 200000,
+    "cache_on": 1,
+    "d_max": 314,
+    "p_cap": 74,
+    "reserve": 417,
+    "s_hi": 600000,
+    "s_thr": 493231,
+    "theta": 55,
+    "u_hi": 74,
+    "u_lo": 56,
+    "use_aw1": 1,
+    "w_t": 500
+   },
+   "hash": "baf39ac7787c1feb",
+   "run": 7,
+   "select_score": 0.6819337211949335
+  },
+  {
+   "genome": {
+    "att_lo": 200000,
+    "cache_on": 1,
+    "d_max": 612,
+    "p_cap": 200,
+    "reserve": 91,
+    "s_hi": 700000,
+    "s_thr": 399479,
+    "theta": 60,
+    "u_hi": 66,
+    "u_lo": 52,
+    "use_aw1": 1,
+    "w_t": 298
+   },
+   "hash": "bd77b989a990419b",
+   "run": 8,
+   "select_score": 0.6056608077611708
+  },
+  {
+   "genome": {
+    "att_lo": 280723,
+    "cache_on": 1,
+    "d_max": 200,
+    "p_cap": 200,
+    "reserve": 0,
+    "s_hi": 533570,
+    "s_thr": 429814,
+    "theta": 56,
+    "u_hi": 64,
+    "u_lo": 36,
+    "use_aw1": 1,
+    "w_t": 308
+   },
+   "hash": "7d85faf0d12906ef",
+   "run": 9,
+   "select_score": 0.5522441458732649
+  },
+  {
+   "genome": {
+    "att_lo": 254285,
+    "cache_on": 1,
+    "d_max": 490,
+    "p_cap": 200,
+    "reserve": 0,
+    "s_hi": 583525,
+    "s_thr": 383685,
+    "theta": 59,
+    "u_hi": 63,
+    "u_lo": 56,
+    "use_aw1": 1,
+    "w_t": 179
+   },
+   "hash": "6f63d54d58dcd9ff",
+   "run": 10,
+   "select_score": 0.6731972414675952
+  },
+  {
+   "genome": {
+    "att_lo": 241201,
+    "cache_on": 1,
+    "d_max": 361,
+    "p_cap": 72,
+    "reserve": 327,
+    "s_hi": 502443,
+    "s_thr": 414184,
+    "theta": 64,
+    "u_hi": 57,
+    "u_lo": 45,
+    "use_aw1": 1,
+    "w_t": 386
+   },
+   "hash": "e4122232dda09a0a",
+   "run": 11,
+   "select_score": 0.7038420222788723
+  }
+ ],
+ "C_CACHE_TUNED": [
+  {
+   "genome": {
+    "att_lo": 312770,
+    "cache_on": 0,
+    "d_max": 14441,
+    "p_cap": 46,
+    "reserve": 268,
+    "s_hi": 635857,
+    "s_thr": 328601,
+    "theta": 62,
+    "u_hi": 58,
+    "u_lo": 56,
+    "use_aw1": 1,
+    "w_t": 181
+   },
+   "hash": "41c8026119da68a6",
+   "run": 0,
+   "select_score": 0.6079409825943053
+  },
+  {
+   "genome": {
+    "att_lo": 272858,
+    "cache_on": 0,
+    "d_max": 13970,
+    "p_cap": 26,
+    "reserve": 586,
+    "s_hi": 643436,
+    "s_thr": 337717,
+    "theta": 54,
+    "u_hi": 82,
+    "u_lo": 58,
+    "use_aw1": 1,
+    "w_t": 180
+   },
+   "hash": "885e54d6992480af",
+   "run": 1,
+   "select_score": 0.6255414661759314
+  },
+  {
+   "genome": {
+    "att_lo": 311327,
+    "cache_on": 0,
+    "d_max": 8259,
+    "p_cap": 140,
+    "reserve": 83,
+    "s_hi": 572111,
+    "s_thr": 363913,
+    "theta": 40,
+    "u_hi": 60,
+    "u_lo": 53,
+    "use_aw1": 1,
+    "w_t": 791
+   },
+   "hash": "fadadd460709d602",
+   "run": 2,
+   "select_score": 0.563849981811747
+  },
+  {
+   "genome": {
+    "att_lo": 261325,
+    "cache_on": 0,
+    "d_max": 15894,
+    "p_cap": 45,
+    "reserve": 314,
+    "s_hi": 390365,
+    "s_thr": 642951,
+    "theta": 49,
+    "u_hi": 77,
+    "u_lo": 58,
+    "use_aw1": 1,
+    "w_t": 820
+   },
+   "hash": "86b71d4a11039551",
+   "run": 3,
+   "select_score": 0.6286061904356434
+  },
+  {
+   "genome": {
+    "att_lo": 195636,
+    "cache_on": 1,
+    "d_max": 228,
+    "p_cap": 153,
+    "reserve": 375,
+    "s_hi": 629941,
+    "s_thr": 599866,
+    "theta": 48,
+    "u_hi": 87,
+    "u_lo": 53,
+    "use_aw1": 1,
+    "w_t": 391
+   },
+   "hash": "df54f40d043ec6a3",
+   "run": 4,
+   "select_score": 0.5706141004431794
+  },
+  {
+   "genome": {
+    "att_lo": 245212,
+    "cache_on": 0,
+    "d_max": 478,
+    "p_cap": 318,
+    "reserve": 460,
+    "s_hi": 655066,
+    "s_thr": 340214,
+    "theta": 63,
+    "u_hi": 53,
+    "u_lo": 48,
+    "use_aw1": 1,
+    "w_t": 739
+   },
+   "hash": "25957b4992fb5098",
+   "run": 5,
+   "select_score": 0.5855430395467071
+  },
+  {
+   "genome": {
+    "att_lo": 264618,
+    "cache_on": 0,
+    "d_max": 17541,
+    "p_cap": 354,
+    "reserve": 607,
+    "s_hi": 411398,
+    "s_thr": 683685,
+    "theta": 59,
+    "u_hi": 67,
+    "u_lo": 59,
+    "use_aw1": 1,
+    "w_t": 924
+   },
+   "hash": "7031f709bbe6254e",
+   "run": 6,
+   "select_score": 0.5812135547087012
+  },
+  {
+   "genome": {
+    "att_lo": 269170,
+    "cache_on": 0,
+    "d_max": 9492,
+    "p_cap": 22,
+    "reserve": 798,
+    "s_hi": 609912,
+    "s_thr": 307978,
+    "theta": 51,
+    "u_hi": 60,
+    "u_lo": 59,
+    "use_aw1": 1,
+    "w_t": 3
+   },
+   "hash": "2d3a18b3d45322fd",
+   "run": 7,
+   "select_score": 0.6052772760078985
+  },
+  {
+   "genome": {
+    "att_lo": 288651,
+    "cache_on": 0,
+    "d_max": 9779,
+    "p_cap": 57,
+    "reserve": 737,
+    "s_hi": 392297,
+    "s_thr": 356760,
+    "theta": 45,
+    "u_hi": 59,
+    "u_lo": 53,
+    "use_aw1": 1,
+    "w_t": 763
+   },
+   "hash": "52a25e26582d4cbc",
+   "run": 8,
+   "select_score": 0.6089182391685767
+  },
+  {
+   "genome": {
+    "att_lo": 291677,
+    "cache_on": 0,
+    "d_max": 17578,
+    "p_cap": 160,
+    "reserve": 893,
+    "s_hi": 399824,
+    "s_thr": 397531,
+    "theta": 62,
+    "u_hi": 56,
+    "u_lo": 56,
+    "use_aw1": 1,
+    "w_t": 685
+   },
+   "hash": "0f5263b5a7c73823",
+   "run": 9,
+   "select_score": 0.6283631071849971
+  },
+  {
+   "genome": {
+    "att_lo": 247285,
+    "cache_on": 0,
+    "d_max": 11856,
+    "p_cap": 42,
+    "reserve": 879,
+    "s_hi": 571418,
+    "s_thr": 411531,
+    "theta": 62,
+    "u_hi": 59,
+    "u_lo": 46,
+    "use_aw1": 1,
+    "w_t": 483
+   },
+   "hash": "4adc8c0f7a1f2eb0",
+   "run": 10,
+   "select_score": 0.6140506825228845
+  },
+  {
+   "genome": {
+    "att_lo": 172582,
+    "cache_on": 1,
+    "d_max": 441,
+    "p_cap": 280,
+    "reserve": 392,
+    "s_hi": 537097,
+    "s_thr": 512517,
+    "theta": 56,
+    "u_hi": 63,
+    "u_lo": 62,
+    "use_aw1": 1,
+    "w_t": 258
+   },
+   "hash": "f8864b6ea306633d",
+   "run": 11,
+   "select_score": 0.6172876593861522
+  }
+ ],
+ "C_EVO": [
+  {
+   "genome": {
+    "att_lo": 317103,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 321,
+    "reserve": 112,
+    "s_hi": 585221,
+    "s_thr": 359240,
+    "theta": 55,
+    "u_hi": 53,
+    "u_lo": 53,
+    "use_aw1": 1,
+    "w_t": 327
+   },
+   "hash": "ad2cddf51eb26196",
+   "run": 0,
+   "select_score": 0.594518837440461
+  },
+  {
+   "genome": {
+    "att_lo": 320609,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 248,
+    "reserve": 0,
+    "s_hi": 577005,
+    "s_thr": 361515,
+    "theta": 57,
+    "u_hi": 56,
+    "u_lo": 56,
+    "use_aw1": 1,
+    "w_t": 500
+   },
+   "hash": "d6cfac53933c4f7f",
+   "run": 1,
+   "select_score": 0.6125314529344198
+  },
+  {
+   "genome": {
+    "att_lo": 317500,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 186,
+    "reserve": 256,
+    "s_hi": 600000,
+    "s_thr": 381560,
+    "theta": 56,
+    "u_hi": 60,
+    "u_lo": 56,
+    "use_aw1": 1,
+    "w_t": 763
+   },
+   "hash": "23c88ae373bdd807",
+   "run": 2,
+   "select_score": 0.5968401023755364
+  },
+  {
+   "genome": {
+    "att_lo": 321661,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 25,
+    "reserve": 0,
+    "s_hi": 600000,
+    "s_thr": 367736,
+    "theta": 55,
+    "u_hi": 65,
+    "u_lo": 56,
+    "use_aw1": 1,
+    "w_t": 240
+   },
+   "hash": "1c8ca41251bba7e4",
+   "run": 3,
+   "select_score": 0.6128254372276468
+  },
+  {
+   "genome": {
+    "att_lo": 317651,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 200,
+    "reserve": 512,
+    "s_hi": 615317,
+    "s_thr": 401267,
+    "theta": 50,
+    "u_hi": 56,
+    "u_lo": 56,
+    "use_aw1": 1,
+    "w_t": 500
+   },
+   "hash": "13774853ec0720c6",
+   "run": 4,
+   "select_score": 0.6104674265185888
+  },
+  {
+   "genome": {
+    "att_lo": 316024,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 282,
+    "reserve": 0,
+    "s_hi": 600000,
+    "s_thr": 406419,
+    "theta": 58,
+    "u_hi": 59,
+    "u_lo": 57,
+    "use_aw1": 1,
+    "w_t": 135
+   },
+   "hash": "3b25142ca8c76532",
+   "run": 5,
+   "select_score": 0.6055163407551832
+  },
+  {
+   "genome": {
+    "att_lo": 322009,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 79,
+    "reserve": 0,
+    "s_hi": 560024,
+    "s_thr": 375657,
+    "theta": 56,
+    "u_hi": 71,
+    "u_lo": 45,
+    "use_aw1": 1,
+    "w_t": 500
+   },
+   "hash": "15ac7d3523d321da",
+   "run": 6,
+   "select_score": 0.6094417487889462
+  },
+  {
+   "genome": {
+    "att_lo": 324568,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 225,
+    "reserve": 504,
+    "s_hi": 538945,
+    "s_thr": 426516,
+    "theta": 52,
+    "u_hi": 59,
+    "u_lo": 55,
+    "use_aw1": 1,
+    "w_t": 500
+   },
+   "hash": "e88db6671d6c2fbb",
+   "run": 7,
+   "select_score": 0.5955278619129293
+  },
+  {
+   "genome": {
+    "att_lo": 285994,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 200,
+    "reserve": 518,
+    "s_hi": 600000,
+    "s_thr": 422141,
+    "theta": 51,
+    "u_hi": 56,
+    "u_lo": 56,
+    "use_aw1": 1,
+    "w_t": 500
+   },
+   "hash": "fbe4c19e31830e26",
+   "run": 8,
+   "select_score": 0.6286746679050897
+  },
+  {
+   "genome": {
+    "att_lo": 315899,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 200,
+    "reserve": 106,
+    "s_hi": 600000,
+    "s_thr": 422188,
+    "theta": 57,
+    "u_hi": 56,
+    "u_lo": 56,
+    "use_aw1": 1,
+    "w_t": 133
+   },
+   "hash": "dd046637981e25d1",
+   "run": 9,
+   "select_score": 0.6179708230589976
+  },
+  {
+   "genome": {
+    "att_lo": 288805,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 68,
+    "reserve": 0,
+    "s_hi": 671737,
+    "s_thr": 422688,
+    "theta": 56,
+    "u_hi": 65,
+    "u_lo": 41,
+    "use_aw1": 1,
+    "w_t": 587
+   },
+   "hash": "c03ddc7938209733",
+   "run": 10,
+   "select_score": 0.6277257942734806
+  },
+  {
+   "genome": {
+    "att_lo": 314468,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 200,
+    "reserve": 109,
+    "s_hi": 598791,
+    "s_thr": 428148,
+    "theta": 59,
+    "u_hi": 54,
+    "u_lo": 53,
+    "use_aw1": 1,
+    "w_t": 489
+   },
+   "hash": "a255ff125abd8e87",
+   "run": 11,
+   "select_score": 0.5985182257590845
+  }
+ ],
+ "C_TUNED": [
+  {
+   "genome": {
+    "att_lo": 280125,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 269,
+    "reserve": 931,
+    "s_hi": 385845,
+    "s_thr": 551374,
+    "theta": 57,
+    "u_hi": 83,
+    "u_lo": 48,
+    "use_aw1": 1,
+    "w_t": 387
+   },
+   "hash": "a3fb451e2faaac59",
+   "run": 0,
+   "select_score": 0.6120048479803798
+  },
+  {
+   "genome": {
+    "att_lo": 322240,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 384,
+    "reserve": 899,
+    "s_hi": 630940,
+    "s_thr": 365190,
+    "theta": 57,
+    "u_hi": 57,
+    "u_lo": 52,
+    "use_aw1": 1,
+    "w_t": 258
+   },
+   "hash": "75420bf044450297",
+   "run": 1,
+   "select_score": 0.6102823400461889
+  },
+  {
+   "genome": {
+    "att_lo": 323291,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 37,
+    "reserve": 771,
+    "s_hi": 682134,
+    "s_thr": 365462,
+    "theta": 56,
+    "u_hi": 88,
+    "u_lo": 58,
+    "use_aw1": 1,
+    "w_t": 28
+   },
+   "hash": "5146ee39c371f697",
+   "run": 2,
+   "select_score": 0.6132989508737602
+  },
+  {
+   "genome": {
+    "att_lo": 275196,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 25,
+    "reserve": 832,
+    "s_hi": 365778,
+    "s_thr": 549898,
+    "theta": 46,
+    "u_hi": 88,
+    "u_lo": 58,
+    "use_aw1": 1,
+    "w_t": 640
+   },
+   "hash": "7959f0ddfeebde0c",
+   "run": 3,
+   "select_score": 0.6167365994859791
+  },
+  {
+   "genome": {
+    "att_lo": 260627,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 194,
+    "reserve": 694,
+    "s_hi": 406328,
+    "s_thr": 507466,
+    "theta": 49,
+    "u_hi": 70,
+    "u_lo": 57,
+    "use_aw1": 1,
+    "w_t": 974
+   },
+   "hash": "4f24a52fa2f4cae1",
+   "run": 4,
+   "select_score": 0.5878498233885874
+  },
+  {
+   "genome": {
+    "att_lo": 316987,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 58,
+    "reserve": 136,
+    "s_hi": 338578,
+    "s_thr": 534704,
+    "theta": 51,
+    "u_hi": 87,
+    "u_lo": 57,
+    "use_aw1": 1,
+    "w_t": 611
+   },
+   "hash": "cb5eb5ef97ddb15a",
+   "run": 5,
+   "select_score": 0.5739310672449837
+  },
+  {
+   "genome": {
+    "att_lo": 323993,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 59,
+    "reserve": 830,
+    "s_hi": 430296,
+    "s_thr": 364858,
+    "theta": 58,
+    "u_hi": 62,
+    "u_lo": 59,
+    "use_aw1": 1,
+    "w_t": 735
+   },
+   "hash": "3da6457240a6bfe5",
+   "run": 6,
+   "select_score": 0.6018726442881644
+  },
+  {
+   "genome": {
+    "att_lo": 268757,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 26,
+    "reserve": 621,
+    "s_hi": 375166,
+    "s_thr": 314507,
+    "theta": 54,
+    "u_hi": 71,
+    "u_lo": 44,
+    "use_aw1": 1,
+    "w_t": 338
+   },
+   "hash": "411ffec58cebe02b",
+   "run": 7,
+   "select_score": 0.608284618935825
+  },
+  {
+   "genome": {
+    "att_lo": 253525,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 374,
+    "reserve": 910,
+    "s_hi": 561733,
+    "s_thr": 406226,
+    "theta": 45,
+    "u_hi": 87,
+    "u_lo": 58,
+    "use_aw1": 1,
+    "w_t": 803
+   },
+   "hash": "4baee272c967c7ce",
+   "run": 8,
+   "select_score": 0.6041167793006096
+  },
+  {
+   "genome": {
+    "att_lo": 260583,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 385,
+    "reserve": 549,
+    "s_hi": 509090,
+    "s_thr": 417786,
+    "theta": 70,
+    "u_hi": 56,
+    "u_lo": 55,
+    "use_aw1": 1,
+    "w_t": 840
+   },
+   "hash": "a7117addd831b0f1",
+   "run": 9,
+   "select_score": 0.6230998633564045
+  },
+  {
+   "genome": {
+    "att_lo": 243489,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 54,
+    "reserve": 284,
+    "s_hi": 371032,
+    "s_thr": 358258,
+    "theta": 60,
+    "u_hi": 83,
+    "u_lo": 33,
+    "use_aw1": 1,
+    "w_t": 311
+   },
+   "hash": "4168f7a06977ff51",
+   "run": 10,
+   "select_score": 0.600910158428952
+  },
+  {
+   "genome": {
+    "att_lo": 254844,
+    "cache_on": 0,
+    "d_max": 2000,
+    "p_cap": 115,
+    "reserve": 900,
+    "s_hi": 386147,
+    "s_thr": 392718,
+    "theta": 57,
+    "u_hi": 80,
+    "u_lo": 53,
+    "use_aw1": 1,
+    "w_t": 729
+   },
+   "hash": "13bcda378e9ed6a6",
+   "run": 11,
+   "select_score": 0.5970193240051923
+  }
+ ],
+ "EVO_ARCH": [
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 333334,
+      "risk": 231272,
+      "timing": 435394
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 100000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 361921
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 139322
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 317045
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 280000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 470000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 2,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 300000,
+     "sens_enter_ppm": 300000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "e0478a47cdba0fe3",
+   "run": 0,
+   "select_score": 0.4323933329915795
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 12,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 3
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 393160,
+      "risk": 592278,
+      "timing": 14562
+     },
+     "attn_request_ppm": 280000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "amygdala",
+       "sign": -1,
+       "src": "acc",
+       "w": 247947
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 350555
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 787467
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 330728
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "hippocampus",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 210073
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 213587
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 682409
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 55748
+      }
+     ],
+     "enter_ppm": 510000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 50000,
+     "mem_base_w_ppm": 350000,
+     "mem_k": 3,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 300000,
+     "sens_enter_ppm": 400000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "7a642d3d97d1d3c7",
+   "run": 1,
+   "select_score": 0.5461628107859816
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 4,
+     "surprise_reset": 0,
+     "trust": 1,
+     "trust_gamma": 4
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 518863,
+      "risk": 428965,
+      "timing": 52172
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 265964
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 641876
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 283027
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 96270
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 272271
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 642909
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 0,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 5,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 20000,
+     "sens_enter_ppm": 400000,
+     "top_k": 3,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "5035adb7d234dcf2",
+   "run": 2,
+   "select_score": 0.41711941804541147
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 333334,
+      "risk": 333333,
+      "timing": 333333
+     },
+     "attn_request_ppm": 280000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 41,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 817714
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 208513
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 200227
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "thalamus",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 252206
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 320345
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 563293
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 0,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 300000,
+     "mem_k": 3,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 230000,
+     "sens_enter_ppm": 300000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "d1d3b4cf1714f0b3",
+   "run": 3,
+   "select_score": 0.39796632595550596
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 1,
+     "trust_gamma": 3
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 166779,
+      "risk": 456287,
+      "timing": 376934
+     },
+     "attn_request_ppm": 100000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 143114
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 442993
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 109658
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 241932
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 134874
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 329015
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 300000,
+     "mem_k": 2,
+     "nogo_bias_ppm": 50000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 160000,
+     "sens_enter_ppm": 300000,
+     "top_k": 5,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "8fcee09d958a6da0",
+   "run": 4,
+   "select_score": 0.44708583204596414
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 1,
+     "trust_gamma": 3
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 261769,
+      "risk": 332817,
+      "timing": 405414
+     },
+     "attn_request_ppm": 280000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 288519
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 19761
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 177956
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 490670
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      }
+     ],
+     "enter_ppm": 510000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 3,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 40000,
+     "sens_blend_ppm": 300000,
+     "sens_enter_ppm": 300000,
+     "top_k": 5,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "497c953fef617e4f",
+   "run": 5,
+   "select_score": 0.4491470346486221
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 16,
+     "surprise_reset": 1,
+     "trust": 1,
+     "trust_gamma": 1
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 461995,
+      "risk": 515352,
+      "timing": 22653
+     },
+     "attn_request_ppm": 280000,
+     "carry_ppm": 410000,
+     "decay_ppm": 20000,
+     "default_size_pct": 59,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 237739
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 248275
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 604359
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 0,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 200000,
+     "mem_k": 4,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 90000,
+     "sens_enter_ppm": 400000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "91b419e9cf26d4ca",
+   "run": 6,
+   "select_score": 0.5941359935391154
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 1
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 333334,
+      "risk": 161330,
+      "timing": 505336
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 654754
+      },
+      {
+       "decay": 100000,
+       "dst": "cerebellum",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 172324
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 115714
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 109310
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 313343
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 295917
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 2,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 300000,
+     "sens_enter_ppm": 300000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "8835d92b96dff2c6",
+   "run": 7,
+   "select_score": 0.43878378511447885
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 1,
+     "trust_gamma": 1
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 333334,
+      "risk": 615361,
+      "timing": 51305
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 610647
+      },
+      {
+       "decay": 100000,
+       "dst": "hippocampus",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 243441
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 269663
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 282586
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 264978
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": -1,
+       "src": "thalamus",
+       "w": 346186
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 10653
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 200000,
+     "mem_base_w_ppm": 200000,
+     "mem_k": 3,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 160000,
+     "sens_enter_ppm": 300000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "3a787c3f9b937afe",
+   "run": 8,
+   "select_score": 0.4357930773423602
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 1,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 333334,
+      "risk": 264476,
+      "timing": 402190
+     },
+     "attn_request_ppm": 280000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 304688
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 311686
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 267340
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 192637
+      }
+     ],
+     "enter_ppm": 470000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 10000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 6,
+     "nogo_bias_ppm": 50000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 300000,
+     "sens_enter_ppm": 400000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 700000
+    }
+   },
+   "hash": "4326c70264977c0c",
+   "run": 9,
+   "select_score": 0.3696819633350305
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 1,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 169357,
+      "risk": 301257,
+      "timing": 529386
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 980418
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 79996
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 221057
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 152126
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 380328
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 302675
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 0
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 231693
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 776944
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 300000,
+     "mem_k": 2,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 160000,
+     "sens_enter_ppm": 300000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "d832ae6042ee5681",
+   "run": 10,
+   "select_score": 0.48656105677804945
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 133723,
+      "risk": 532944,
+      "timing": 333333
+     },
+     "attn_request_ppm": 280000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "acc",
+       "w": 368958
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 290759
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 595781
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 148110
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 181868
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 170865
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 349930
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 127768
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 2,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 160000,
+     "sens_enter_ppm": 300000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "5f6d445dba42d11d",
+   "run": 11,
+   "select_score": 0.4875586411868935
+  }
+ ],
+ "EVO_FIXED": [
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 333334,
+      "risk": 298885,
+      "timing": 367781
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 334632
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 87628
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 243750
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 825010
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 4,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 160000,
+     "sens_enter_ppm": 300000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "2609a0ebcfa09020",
+   "run": 0,
+   "select_score": 0.38187891749773656
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 143769,
+      "risk": 333333,
+      "timing": 522898
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 312672
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 75584
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 0
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 188256
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 224510
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 254072
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 150000,
+     "mem_base_w_ppm": 150000,
+     "mem_k": 5,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 200000,
+     "sens_blend_ppm": 230000,
+     "sens_enter_ppm": 400000,
+     "top_k": 3,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "2012dc9f32e0a174",
+   "run": 1,
+   "select_score": 0.31395987520773133
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 206599,
+      "risk": 469828,
+      "timing": 323573
+     },
+     "attn_request_ppm": 280000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 303848
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 334146
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 626409
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 510000,
+     "go_floor_ppm": 0,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 5,
+     "nogo_bias_ppm": 0,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 160000,
+     "sens_enter_ppm": 400000,
+     "top_k": 5,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "ed7b185a1a3cfac4",
+   "run": 2,
+   "select_score": 0.3637089106221136
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 263620,
+      "risk": 429623,
+      "timing": 306757
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 239446
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 487664
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 293251
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 150000,
+     "mem_k": 4,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 160000,
+     "sens_enter_ppm": 400000,
+     "top_k": 2,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "215d6ea6a5e1ced8",
+   "run": 3,
+   "select_score": 0.33835827267203394
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 310760,
+      "risk": 109360,
+      "timing": 579880
+     },
+     "attn_request_ppm": 360000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 253215
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 290886
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 114611
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 399377
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 147019
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 189545
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 268855
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 82602
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 393190
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 284447
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 100000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 350000,
+     "mem_k": 2,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 0,
+     "sens_blend_ppm": 230000,
+     "sens_enter_ppm": 300000,
+     "top_k": 3,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "4ddfa23c7a05a5c2",
+   "run": 4,
+   "select_score": 0.4811990880965993
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 333334,
+      "risk": 333333,
+      "timing": 333333
+     },
+     "attn_request_ppm": 360000,
+     "carry_ppm": 170000,
+     "decay_ppm": 20000,
+     "default_size_pct": 32,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 362160
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 385144
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 639252
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 413530
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 232118
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 251653
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 522485
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 117927
+      }
+     ],
+     "enter_ppm": 470000,
+     "go_floor_ppm": 180000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 5,
+     "nogo_bias_ppm": 0,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 40000,
+     "sens_blend_ppm": 300000,
+     "sens_enter_ppm": 400000,
+     "top_k": 3,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "fc1e27fc177f139b",
+   "run": 5,
+   "select_score": 0.360066101122053
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 22041,
+      "risk": 333333,
+      "timing": 644626
+     },
+     "attn_request_ppm": 280000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 238667
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 370595
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 407275
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 371013
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 400485
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 400000,
+     "mem_k": 2,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 160000,
+     "sens_enter_ppm": 300000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "6179bb962b6981df",
+   "run": 6,
+   "select_score": 0.4859702643784223
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 182937,
+      "risk": 277678,
+      "timing": 539385
+     },
+     "attn_request_ppm": 360000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 195921
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 329179
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 313971
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 395067
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 172207
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 370767
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 5,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 90000,
+     "sens_enter_ppm": 400000,
+     "top_k": 3,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "03a3d5d2dadac2f9",
+   "run": 7,
+   "select_score": 0.34142603796131693
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 22302,
+      "risk": 286913,
+      "timing": 690785
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 396289
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 205073
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 300000
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 438430
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 151780
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 10000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 0,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 2,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 230000,
+     "sens_enter_ppm": 300000,
+     "top_k": 3,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "9eee444888a5f62b",
+   "run": 8,
+   "select_score": 0.4616931460696286
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 225970,
+      "risk": 469227,
+      "timing": 304803
+     },
+     "attn_request_ppm": 360000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 400000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 579116
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 243241
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 250000
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 200000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 350000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 600000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 150000
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 300000,
+     "mem_k": 4,
+     "nogo_bias_ppm": 50000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 160000,
+     "sens_enter_ppm": 300000,
+     "top_k": 3,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "b49c8c08a3ee0b82",
+   "run": 9,
+   "select_score": 0.4048092579366527
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 182575,
+      "risk": 333333,
+      "timing": 484092
+     },
+     "attn_request_ppm": 280000,
+     "carry_ppm": 170000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 163174
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 198495
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 300000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 700000
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 194434
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 367982
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 100000
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 150000
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 391027
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 157757
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 256004
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 304245
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 546920
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 61497
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 0,
+     "mem_base_w_ppm": 250000,
+     "mem_k": 6,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 230000,
+     "sens_enter_ppm": 300000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "9fab8080640663a0",
+   "run": 10,
+   "select_score": 0.36035210271265633
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 850000,
+     "alloc": {
+      "awareness": 353568,
+      "risk": 168720,
+      "timing": 477712
+     },
+     "attn_request_ppm": 200000,
+     "carry_ppm": 250000,
+     "decay_ppm": 20000,
+     "default_size_pct": 50,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 321080
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 252761
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 56177
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 432802
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 235973
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 382701
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 199482
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 3795
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 228240
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 192375
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 331882
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 147779
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 657339
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 283331
+      }
+     ],
+     "enter_ppm": 550000,
+     "go_floor_ppm": 80000,
+     "go_margin_ppm": 40000,
+     "iters": 4,
+     "leak_ppm": 500000,
+     "lr_ppm": 100000,
+     "mem_base_w_ppm": 150000,
+     "mem_k": 2,
+     "nogo_bias_ppm": 100000,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 120000,
+     "sens_blend_ppm": 300000,
+     "sens_enter_ppm": 300000,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 800000
+    }
+   },
+   "hash": "ddeb15ca12c4e843",
+   "run": 11,
+   "select_score": 0.4531020746193355
+  }
+ ],
+ "RANDOM": [
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 4,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 1
+    },
+    "engine": {
+     "acc_abstain_ppm": 817451,
+     "alloc": {
+      "awareness": 57282,
+      "risk": 942718,
+      "timing": 0
+     },
+     "attn_request_ppm": 118044,
+     "carry_ppm": 133967,
+     "decay_ppm": 110335,
+     "default_size_pct": 53,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 623947
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 627920
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 875074
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 611341
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 495310
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 287624
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 770006
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 696572
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 420588
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 438560
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 121140
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 776171
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 640518
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 848352
+      }
+     ],
+     "enter_ppm": 524071,
+     "go_floor_ppm": 75520,
+     "go_margin_ppm": 71589,
+     "iters": 1,
+     "leak_ppm": 473602,
+     "lr_ppm": 112575,
+     "mem_base_w_ppm": 197058,
+     "mem_k": 4,
+     "nogo_bias_ppm": 28665,
+     "prompt_ref": null,
+     "regime": "hot_up",
+     "req_floor_ppm": 342808,
+     "sens_blend_ppm": 411183,
+     "sens_enter_ppm": 419853,
+     "top_k": 3,
+     "v": 3,
+     "veto_ppm": 636243
+    }
+   },
+   "hash": "ed85fb16cfc0c2e3",
+   "run": 0,
+   "select_score": 0.22830829986752696
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 12,
+     "surprise_reset": 0,
+     "trust": 1,
+     "trust_gamma": 3
+    },
+    "engine": {
+     "acc_abstain_ppm": 754214,
+     "alloc": {
+      "awareness": 245339,
+      "risk": 754661,
+      "timing": 0
+     },
+     "attn_request_ppm": 202141,
+     "carry_ppm": 363695,
+     "decay_ppm": 32715,
+     "default_size_pct": 34,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 30014
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 560220
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 887167
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 560741
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 366658
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 954788
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 629038
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 185379
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 554057
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 186942
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 249867
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 767859
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 709901
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 491098
+      }
+     ],
+     "enter_ppm": 491860,
+     "go_floor_ppm": 413628,
+     "go_margin_ppm": 288996,
+     "iters": 4,
+     "leak_ppm": 440505,
+     "lr_ppm": 478448,
+     "mem_base_w_ppm": 63645,
+     "mem_k": 1,
+     "nogo_bias_ppm": 79681,
+     "prompt_ref": null,
+     "regime": "hot_up",
+     "req_floor_ppm": 698283,
+     "sens_blend_ppm": 10375,
+     "sens_enter_ppm": 700698,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 524361
+    }
+   },
+   "hash": "217826bea6ca658b",
+   "run": 1,
+   "select_score": 0.2860658504543298
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 0,
+     "surprise_reset": 1,
+     "trust": 1,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 505010,
+     "alloc": {
+      "awareness": 0,
+      "risk": 1000000,
+      "timing": 0
+     },
+     "attn_request_ppm": 325630,
+     "carry_ppm": 538337,
+     "decay_ppm": 187445,
+     "default_size_pct": 94,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 843658
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 50377
+      },
+      {
+       "decay": 100000,
+       "dst": "cerebellum",
+       "sign": -1,
+       "src": "acc",
+       "w": 202662
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 691218
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 710111
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 500424
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 636791
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 738519
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 444596
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 133474
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 723507
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 224271
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 106284
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 828081
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 321979
+      }
+     ],
+     "enter_ppm": 400979,
+     "go_floor_ppm": 195502,
+     "go_margin_ppm": 63953,
+     "iters": 4,
+     "leak_ppm": 245836,
+     "lr_ppm": 93993,
+     "mem_base_w_ppm": 360909,
+     "mem_k": 2,
+     "nogo_bias_ppm": 428966,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 292291,
+     "sens_blend_ppm": 77518,
+     "sens_enter_ppm": 709468,
+     "top_k": 2,
+     "v": 3,
+     "veto_ppm": 500418
+    }
+   },
+   "hash": "3df30098c9666b7b",
+   "run": 2,
+   "select_score": 0.248525879016838
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 12,
+     "surprise_reset": 1,
+     "trust": 0,
+     "trust_gamma": 1
+    },
+    "engine": {
+     "acc_abstain_ppm": 704486,
+     "alloc": {
+      "awareness": 788394,
+      "risk": 110583,
+      "timing": 101023
+     },
+     "attn_request_ppm": 375363,
+     "carry_ppm": 535838,
+     "decay_ppm": 199103,
+     "default_size_pct": 93,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 99228
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 762742
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 973144
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 787599
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 570391
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 708310
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 805109
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 292379
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 670101
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 304148
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 412607
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 806530
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 576227
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 911819
+      }
+     ],
+     "enter_ppm": 437125,
+     "go_floor_ppm": 70704,
+     "go_margin_ppm": 131834,
+     "iters": 1,
+     "leak_ppm": 241081,
+     "lr_ppm": 445751,
+     "mem_base_w_ppm": 152631,
+     "mem_k": 6,
+     "nogo_bias_ppm": 39730,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 85487,
+     "sens_blend_ppm": 135465,
+     "sens_enter_ppm": 412952,
+     "top_k": 5,
+     "v": 3,
+     "veto_ppm": 671950
+    }
+   },
+   "hash": "62d32fbac1c816dd",
+   "run": 3,
+   "select_score": 0.23851251079565497
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 4,
+     "surprise_reset": 0,
+     "trust": 1,
+     "trust_gamma": 3
+    },
+    "engine": {
+     "acc_abstain_ppm": 748466,
+     "alloc": {
+      "awareness": 0,
+      "risk": 1000000,
+      "timing": 0
+     },
+     "attn_request_ppm": 276187,
+     "carry_ppm": 447074,
+     "decay_ppm": 174626,
+     "default_size_pct": 45,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 504539
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 679638
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 288731
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 252201
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 474157
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 496829
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 448509
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 688137
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 772295
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 291413
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 554502
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 200514
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 786658
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 937426
+      }
+     ],
+     "enter_ppm": 411832,
+     "go_floor_ppm": 335968,
+     "go_margin_ppm": 98964,
+     "iters": 1,
+     "leak_ppm": 434001,
+     "lr_ppm": 23634,
+     "mem_base_w_ppm": 473578,
+     "mem_k": 6,
+     "nogo_bias_ppm": 242348,
+     "prompt_ref": null,
+     "regime": "hot_down",
+     "req_floor_ppm": 17734,
+     "sens_blend_ppm": 476130,
+     "sens_enter_ppm": 503999,
+     "top_k": 2,
+     "v": 3,
+     "veto_ppm": 766237
+    }
+   },
+   "hash": "3391aeef63ab61e7",
+   "run": 4,
+   "select_score": 0.19266891760779292
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 12,
+     "surprise_reset": 1,
+     "trust": 1,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 641569,
+     "alloc": {
+      "awareness": 59227,
+      "risk": 940773,
+      "timing": 0
+     },
+     "attn_request_ppm": 500568,
+     "carry_ppm": 302422,
+     "decay_ppm": 178301,
+     "default_size_pct": 68,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 318623
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 995814
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 985945
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 499130
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 498431
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 646582
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 216924
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 169463
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 396070
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 652688
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 427980
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 583405
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 482006
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 940035
+      }
+     ],
+     "enter_ppm": 520798,
+     "go_floor_ppm": 424396,
+     "go_margin_ppm": 71305,
+     "iters": 3,
+     "leak_ppm": 196364,
+     "lr_ppm": 23220,
+     "mem_base_w_ppm": 146222,
+     "mem_k": 5,
+     "nogo_bias_ppm": 128041,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 286465,
+     "sens_blend_ppm": 154350,
+     "sens_enter_ppm": 411891,
+     "top_k": 2,
+     "v": 3,
+     "veto_ppm": 569110
+    }
+   },
+   "hash": "409ba12678be32cd",
+   "run": 5,
+   "select_score": 0.2696070381588391
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 16,
+     "surprise_reset": 0,
+     "trust": 1,
+     "trust_gamma": 3
+    },
+    "engine": {
+     "acc_abstain_ppm": 744271,
+     "alloc": {
+      "awareness": 94133,
+      "risk": 639404,
+      "timing": 266463
+     },
+     "attn_request_ppm": 134874,
+     "carry_ppm": 795957,
+     "decay_ppm": 2820,
+     "default_size_pct": 42,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 797052
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 975087
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 839171
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 855353
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 167976
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 524771
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 934882
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 42399
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 31819
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 319446
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 869447
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 580949
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 923091
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 403134
+      }
+     ],
+     "enter_ppm": 610835,
+     "go_floor_ppm": 163926,
+     "go_margin_ppm": 112486,
+     "iters": 4,
+     "leak_ppm": 274875,
+     "lr_ppm": 309699,
+     "mem_base_w_ppm": 148222,
+     "mem_k": 2,
+     "nogo_bias_ppm": 476741,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 146925,
+     "sens_blend_ppm": 88065,
+     "sens_enter_ppm": 404373,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 750400
+    }
+   },
+   "hash": "93021c0834acfac8",
+   "run": 6,
+   "select_score": 0.2794634856338867
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 16,
+     "surprise_reset": 1,
+     "trust": 0,
+     "trust_gamma": 3
+    },
+    "engine": {
+     "acc_abstain_ppm": 760600,
+     "alloc": {
+      "awareness": 0,
+      "risk": 1000000,
+      "timing": 0
+     },
+     "attn_request_ppm": 226985,
+     "carry_ppm": 742809,
+     "decay_ppm": 81460,
+     "default_size_pct": 100,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 271454
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 993428
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 948081
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 285351
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 798056
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 749695
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 476880
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 112530
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 191629
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 836355
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 754266
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 247459
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 777636
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 649320
+      }
+     ],
+     "enter_ppm": 500783,
+     "go_floor_ppm": 241893,
+     "go_margin_ppm": 256421,
+     "iters": 1,
+     "leak_ppm": 638594,
+     "lr_ppm": 59332,
+     "mem_base_w_ppm": 469278,
+     "mem_k": 8,
+     "nogo_bias_ppm": 12153,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 781026,
+     "sens_blend_ppm": 292732,
+     "sens_enter_ppm": 393377,
+     "top_k": 3,
+     "v": 3,
+     "veto_ppm": 753863
+    }
+   },
+   "hash": "22304a35796b922d",
+   "run": 7,
+   "select_score": 0.30315933286182895
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 32,
+     "surprise_reset": 1,
+     "trust": 0,
+     "trust_gamma": 3
+    },
+    "engine": {
+     "acc_abstain_ppm": 663030,
+     "alloc": {
+      "awareness": 823324,
+      "risk": 176676,
+      "timing": 0
+     },
+     "attn_request_ppm": 157762,
+     "carry_ppm": 488091,
+     "decay_ppm": 116842,
+     "default_size_pct": 19,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 41397
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 994955
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 488656
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 117653
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 328424
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 280423
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 154864
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 886889
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 217973
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 338909
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 189287
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 278488
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 510547
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 357790
+      }
+     ],
+     "enter_ppm": 574984,
+     "go_floor_ppm": 77860,
+     "go_margin_ppm": 52057,
+     "iters": 4,
+     "leak_ppm": 647098,
+     "lr_ppm": 49233,
+     "mem_base_w_ppm": 235316,
+     "mem_k": 8,
+     "nogo_bias_ppm": 21853,
+     "prompt_ref": null,
+     "regime": "hot_up",
+     "req_floor_ppm": 38241,
+     "sens_blend_ppm": 282039,
+     "sens_enter_ppm": 659060,
+     "top_k": 2,
+     "v": 3,
+     "veto_ppm": 504512
+    }
+   },
+   "hash": "d0e6ff2bc983009f",
+   "run": 8,
+   "select_score": 0.2329679174276481
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 24,
+     "surprise_reset": 1,
+     "trust": 1,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 688848,
+     "alloc": {
+      "awareness": 401965,
+      "risk": 598035,
+      "timing": 0
+     },
+     "attn_request_ppm": 342425,
+     "carry_ppm": 400919,
+     "decay_ppm": 128871,
+     "default_size_pct": 30,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 162009
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 502536
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 327736
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 134673
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 173713
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 714040
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 623637
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 89241
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 85063
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 152810
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 237610
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 280799
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 566390
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 883073
+      }
+     ],
+     "enter_ppm": 431251,
+     "go_floor_ppm": 453778,
+     "go_margin_ppm": 93975,
+     "iters": 2,
+     "leak_ppm": 240091,
+     "lr_ppm": 116488,
+     "mem_base_w_ppm": 482812,
+     "mem_k": 2,
+     "nogo_bias_ppm": 203390,
+     "prompt_ref": null,
+     "regime": "hot_up",
+     "req_floor_ppm": 505882,
+     "sens_blend_ppm": 276197,
+     "sens_enter_ppm": 386783,
+     "top_k": 3,
+     "v": 3,
+     "veto_ppm": 509141
+    }
+   },
+   "hash": "3f56f2103d2b17f4",
+   "run": 9,
+   "select_score": 0.22912067109440573
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 12,
+     "surprise_reset": 0,
+     "trust": 0,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 683688,
+     "alloc": {
+      "awareness": 68861,
+      "risk": 931139,
+      "timing": 0
+     },
+     "attn_request_ppm": 195028,
+     "carry_ppm": 554298,
+     "decay_ppm": 91129,
+     "default_size_pct": 96,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 196665
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 505384
+      },
+      {
+       "decay": 100000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "acc",
+       "w": 339739
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 154432
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 117267
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 926238
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 245798
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 263504
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 571126
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 41005
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 659113
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 80546
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 786506
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 752106
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 611723
+      }
+     ],
+     "enter_ppm": 411383,
+     "go_floor_ppm": 420746,
+     "go_margin_ppm": 52782,
+     "iters": 2,
+     "leak_ppm": 713065,
+     "lr_ppm": 456037,
+     "mem_base_w_ppm": 276215,
+     "mem_k": 8,
+     "nogo_bias_ppm": 198530,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 31199,
+     "sens_blend_ppm": 550702,
+     "sens_enter_ppm": 470205,
+     "top_k": 4,
+     "v": 3,
+     "veto_ppm": 713754
+    }
+   },
+   "hash": "a7eb18d6052a1801",
+   "run": 10,
+   "select_score": 0.2173866231770476
+  },
+  {
+   "genome": {
+    "arch": {
+     "mem_window": 32,
+     "surprise_reset": 0,
+     "trust": 1,
+     "trust_gamma": 2
+    },
+    "engine": {
+     "acc_abstain_ppm": 743739,
+     "alloc": {
+      "awareness": 691557,
+      "risk": 167426,
+      "timing": 141017
+     },
+     "attn_request_ppm": 261277,
+     "carry_ppm": 603506,
+     "decay_ppm": 9073,
+     "default_size_pct": 7,
+     "edges": [
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "acc",
+       "w": 113509
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "acc",
+       "w": 143088
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "amygdala",
+       "w": 581465
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": 1,
+       "src": "amygdala",
+       "w": 467676
+      },
+      {
+       "decay": 200000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 989240
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_nogo",
+       "sign": -1,
+       "src": "basal_ganglia_go",
+       "w": 355815
+      },
+      {
+       "decay": 200000,
+       "dst": "prefrontal",
+       "sign": 1,
+       "src": "basal_ganglia_go",
+       "w": 256736
+      },
+      {
+       "decay": 200000,
+       "dst": "amygdala",
+       "sign": 1,
+       "src": "basal_ganglia_nogo",
+       "w": 74322
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "basal_ganglia_nogo",
+       "w": 361753
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": -1,
+       "src": "cerebellum",
+       "w": 442458
+      },
+      {
+       "decay": 100000,
+       "dst": "acc",
+       "sign": 1,
+       "src": "dopamine",
+       "w": 963490
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "hippocampus",
+       "w": 568785
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "prefrontal",
+       "w": 206401
+      },
+      {
+       "decay": 100000,
+       "dst": "basal_ganglia_go",
+       "sign": 1,
+       "src": "thalamus",
+       "w": 797082
+      }
+     ],
+     "enter_ppm": 675061,
+     "go_floor_ppm": 292334,
+     "go_margin_ppm": 64535,
+     "iters": 2,
+     "leak_ppm": 390037,
+     "lr_ppm": 155250,
+     "mem_base_w_ppm": 470195,
+     "mem_k": 6,
+     "nogo_bias_ppm": 210790,
+     "prompt_ref": null,
+     "regime": "any",
+     "req_floor_ppm": 203805,
+     "sens_blend_ppm": 591072,
+     "sens_enter_ppm": 432239,
+     "top_k": 3,
+     "v": 3,
+     "veto_ppm": 597389
+    }
+   },
+   "hash": "0ef5f54ec1197eb5",
+   "run": 11,
+   "select_score": 0.19070904645476772
+  }
+ ]
+}

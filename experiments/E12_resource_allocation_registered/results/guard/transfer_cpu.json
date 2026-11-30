@@ -1,0 +1,9 @@
+{
+ "limit_cpu_s": 7200.0,
+ "cpu_s": 1035.402,
+ "status": "FAILED_rc-15",
+ "terminated": false,
+ "started": 1795836516.475805,
+ "unit": "cpuguard-31ab472d-3593054.scope",
+ "ended": 1795836841.8875828
+}

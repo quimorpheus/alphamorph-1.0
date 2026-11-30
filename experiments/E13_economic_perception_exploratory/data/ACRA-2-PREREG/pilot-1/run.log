@@ -1,0 +1,72 @@
+HEAD 358bf1505a24068ee9997f69647cf81a5dee88b8 dirty=0 decl=d989fe36fec4fb4a start Sun Nov 29 10:50:04 PM CET 2026
+== tests (inside guard, pipefail)
+----------------------------------------------------------------------
+Ran 60 tests in 15.986s
+
+OK
+tests rc=0
+== search (cap 2.6 CPU-h)
+search ('E3', 'HARD', 0, 226.07)
+search ('E2', 'HARD', 0, 235.75)
+search ('E1', 'HARD', 0, 272.67)
+search ('D_BLIND', 'HARD', 0, 234.0)
+search ('E1', 'CARRY', 0, 278.18)
+search ('E3', 'CARRY', 0, 244.31)
+search ('D_BLIND', 'CARRY', 0, 214.78)
+search ('E1', 'HARD', 1, 230.26)
+search ('E2', 'CARRY', 0, 295.03)
+search ('D_BLIND', 'HARD', 1, 221.37)
+search ('E2', 'HARD', 1, 229.38)
+search ('E3', 'HARD', 1, 259.02)
+search ('E3', 'CARRY', 1, 226.36)
+search ('E1', 'CARRY', 1, 267.81)
+search ('E2', 'CARRY', 1, 293.84)
+search ('D_BLIND', 'CARRY', 1, 212.5)
+search ('E3', 'HARD', 2, 227.24)
+search ('E1', 'HARD', 2, 299.98)
+search ('E2', 'HARD', 2, 231.43)
+search ('D_BLIND', 'HARD', 2, 217.86)
+search ('E3', 'CARRY', 2, 237.7)
+search ('E1', 'CARRY', 2, 344.15)
+search ('C2', 'HARD', 0, 47.49)
+search ('E2', 'CARRY', 2, 248.8)
+search ('C2', 'CARRY', 0, 87.99)
+search ('D_BLIND', 'CARRY', 2, 229.1)
+search ('C4', 'HARD', 0, 221.0)
+search ('C2', 'HARD', 1, 46.45)
+search ('C2', 'CARRY', 1, 83.12)
+search ('C4', 'CARRY', 0, 237.89)
+search ('C2', 'HARD', 2, 47.03)
+search ('C4', 'HARD', 1, 224.73)
+search ('C2', 'CARRY', 2, 85.37)
+search ('C4', 'CARRY', 1, 235.05)
+search ('C4', 'HARD', 2, 230.15)
+search ('C4', 'CARRY', 2, 251.4)
+COMPLETE exit peak_tree_rss_mb 167.1 child_cpu_s 7817.08
+search rc=0 Sun Nov 29 11:35:48 PM CET 2026
+== confirm (cap 0.3 CPU-h)
+confirm 36 227
+COMPLETE exit peak_tree_rss_mb 190.9 child_cpu_s 229.23
+confirm rc=0 Sun Nov 29 11:37:09 PM CET 2026
+== adequacy (cap 0.4 CPU-h)
+adequacy 45 36
+COMPLETE exit peak_tree_rss_mb 125.8 child_cpu_s 36.19
+adequacy rc=0 Sun Nov 29 11:37:24 PM CET 2026
+== use (cap 0.4 CPU-h)
+use 108 342
+COMPLETE exit peak_tree_rss_mb 133.4 child_cpu_s 345.68
+use rc=0 Sun Nov 29 11:39:25 PM CET 2026
+{
+ "power_decision": {
+  "worst_n_ucb80": 400,
+  "feasibility": "NOT_FEASIBLE"
+ },
+ "adequacy_decision": {
+  "environment": "UNDETERMINED",
+  "relevant_cells": [
+   "S2_inversion/HARD"
+  ]
+ },
+ "use_decision": "NOT_INTERPRETED (environment not RELEVANT)"
+}
+DONE Sun Nov 29 11:39:29 PM CET 2026

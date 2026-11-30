@@ -1,0 +1,142 @@
+{
+ "attn280": {
+  "NULL_meanR": -15000.0,
+  "norm": {
+   "RECALL": 0.094,
+   "SPECIALIST": 0.084,
+   "TRIAGE": 0.064,
+   "primary": 0.08
+  },
+  "spent": {
+   "RECALL": 1388.0,
+   "SPECIALIST": 1388.0,
+   "TRIAGE": 1388.8
+  }
+ },
+ "attn280_sens420": {
+  "NULL_meanR": -15000.0,
+  "norm": {
+   "RECALL": 0.094,
+   "SPECIALIST": 0.084,
+   "TRIAGE": 0.766,
+   "primary": 0.315
+  },
+  "spent": {
+   "RECALL": 1388.0,
+   "SPECIALIST": 1388.0,
+   "TRIAGE": 1388.8
+  }
+ },
+ "attn280_sens420_enter500": {
+  "NULL_meanR": -32500.0,
+  "norm": {
+   "RECALL": 0.132,
+   "SPECIALIST": 0.125,
+   "TRIAGE": 0.805,
+   "primary": 0.354
+  },
+  "spent": {
+   "RECALL": 1388.0,
+   "SPECIALIST": 1388.0,
+   "TRIAGE": 1388.8
+  }
+ },
+ "attn280_sens420_mk1": {
+  "NULL_meanR": -12500.0,
+  "norm": {
+   "RECALL": 0.092,
+   "SPECIALIST": 0.082,
+   "TRIAGE": 0.761,
+   "primary": 0.312
+  },
+  "spent": {
+   "RECALL": 1370.0,
+   "SPECIALIST": 1370.0,
+   "TRIAGE": 1383.7
+  }
+ },
+ "attn280_sens420_trust": {
+  "NULL_meanR": -17500.0,
+  "norm": {
+   "RECALL": 0.094,
+   "SPECIALIST": 0.084,
+   "TRIAGE": 0.769,
+   "primary": 0.316
+  },
+  "spent": {
+   "RECALL": 1388.0,
+   "SPECIALIST": 1388.0,
+   "TRIAGE": 1388.8
+  }
+ },
+ "default": {
+  "NULL_meanR": -15000.0,
+  "norm": {
+   "RECALL": 0.094,
+   "SPECIALIST": 0.084,
+   "TRIAGE": 0.116,
+   "primary": 0.098
+  },
+  "spent": {
+   "RECALL": 1388.0,
+   "SPECIALIST": 1388.0,
+   "TRIAGE": 1388.0
+  }
+ },
+ "risk_aw_attn280_sens420": {
+  "NULL_meanR": -47500.0,
+  "norm": {
+   "RECALL": 0.179,
+   "SPECIALIST": 0.403,
+   "TRIAGE": 0.815,
+   "primary": 0.465
+  },
+  "spent": {
+   "RECALL": 1387.0,
+   "SPECIALIST": 1387.0,
+   "TRIAGE": 1291.6
+  }
+ },
+ "risk_timing_attn280_sens420": {
+  "NULL_meanR": -40000.0,
+  "norm": {
+   "RECALL": 0.133,
+   "SPECIALIST": 0.039,
+   "TRIAGE": 0.809,
+   "primary": 0.327
+  },
+  "spent": {
+   "RECALL": 1387.0,
+   "SPECIALIST": 1387.0,
+   "TRIAGE": 1388.8
+  }
+ },
+ "riskonly_attn280_sens420": {
+  "NULL_meanR": -197500.0,
+  "norm": {
+   "RECALL": 0.325,
+   "SPECIALIST": 0.353,
+   "TRIAGE": 0.848,
+   "primary": 0.509
+  },
+  "spent": {
+   "RECALL": 1387.0,
+   "SPECIALIST": 1387.0,
+   "TRIAGE": 947.0
+  }
+ },
+ "sens420": {
+  "NULL_meanR": -15000.0,
+  "norm": {
+   "RECALL": 0.094,
+   "SPECIALIST": 0.084,
+   "TRIAGE": 0.672,
+   "primary": 0.283
+  },
+  "spent": {
+   "RECALL": 1388.0,
+   "SPECIALIST": 1388.0,
+   "TRIAGE": 1388.0
+  }
+ }
+}

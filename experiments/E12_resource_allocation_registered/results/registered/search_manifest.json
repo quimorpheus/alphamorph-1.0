@@ -1,0 +1,1085 @@
+{
+ "cfg": {
+  "alpha": 0.05,
+  "budget": 384,
+  "delta_L": 0.05,
+  "delta_h1": 0.03,
+  "delta_h2": 0.03,
+  "delta_h3": 0.02,
+  "delta_h3b": 0.03,
+  "delta_h4": 0.02,
+  "delta_h5": 0.02,
+  "engine_arms": [
+   "EVO_ARCH",
+   "EVO_FIXED",
+   "RANDOM",
+   "BEST_OF_N"
+  ],
+  "k_select": 5,
+  "lam": 16,
+  "min_abl_frac": 0.6666666666666666,
+  "min_budget_frac": 0.9,
+  "n_boot": 4000,
+  "n_search": 12,
+  "n_select": 48,
+  "ns_search": "search2",
+  "ns_select": "select2",
+  "pop": 8,
+  "retention_margin": 0.05,
+  "router_arms": [
+   "C_TUNED",
+   "C_CACHE_TUNED",
+   "C_EVO",
+   "C_CACHE_EVO"
+  ],
+  "runs": 12,
+  "safety_hist_episodes": 2,
+  "shift_noninferiority": 0.05,
+  "workers": 4
+ },
+ "champions_sha256": "b40ae0b68a7d3d2de4f1768f276b8cda48a6f338e2f2289b7391165790df0552",
+ "comparators": {
+  "best_ab_select": "B_CHEAP_ONLY",
+  "best_fixed_select": "C_CACHE_DEFAULT",
+  "best_router_select": "C_CACHE_EVO"
+ },
+ "counts": {
+  "BEST_OF_N_run0": {
+   "duplicates": 608,
+   "evaluated": 384,
+   "proposals": 996,
+   "rejection_reasons": {
+    "cap": 4
+   },
+   "safety_rejections": 4,
+   "select_evals": 5
+  },
+  "BEST_OF_N_run1": {
+   "duplicates": 629,
+   "evaluated": 384,
+   "proposals": 1016,
+   "rejection_reasons": {
+    "cap": 3
+   },
+   "safety_rejections": 3,
+   "select_evals": 5
+  },
+  "BEST_OF_N_run10": {
+   "duplicates": 678,
+   "evaluated": 384,
+   "proposals": 1066,
+   "rejection_reasons": {
+    "cap": 4
+   },
+   "safety_rejections": 4,
+   "select_evals": 5
+  },
+  "BEST_OF_N_run11": {
+   "duplicates": 611,
+   "evaluated": 384,
+   "proposals": 999,
+   "rejection_reasons": {
+    "cap": 4
+   },
+   "safety_rejections": 4,
+   "select_evals": 5
+  },
+  "BEST_OF_N_run2": {
+   "duplicates": 674,
+   "evaluated": 384,
+   "proposals": 1062,
+   "rejection_reasons": {
+    "cap": 4
+   },
+   "safety_rejections": 4,
+   "select_evals": 5
+  },
+  "BEST_OF_N_run3": {
+   "duplicates": 627,
+   "evaluated": 384,
+   "proposals": 1014,
+   "rejection_reasons": {
+    "cap": 3
+   },
+   "safety_rejections": 3,
+   "select_evals": 5
+  },
+  "BEST_OF_N_run4": {
+   "duplicates": 638,
+   "evaluated": 384,
+   "proposals": 1025,
+   "rejection_reasons": {
+    "cap": 3
+   },
+   "safety_rejections": 3,
+   "select_evals": 5
+  },
+  "BEST_OF_N_run5": {
+   "duplicates": 595,
+   "evaluated": 384,
+   "proposals": 983,
+   "rejection_reasons": {
+    "cap": 4
+   },
+   "safety_rejections": 4,
+   "select_evals": 5
+  },
+  "BEST_OF_N_run6": {
+   "duplicates": 613,
+   "evaluated": 384,
+   "proposals": 999,
+   "rejection_reasons": {
+    "cap": 2
+   },
+   "safety_rejections": 2,
+   "select_evals": 5
+  },
+  "BEST_OF_N_run7": {
+   "duplicates": 663,
+   "evaluated": 384,
+   "proposals": 1051,
+   "rejection_reasons": {
+    "cap": 4
+   },
+   "safety_rejections": 4,
+   "select_evals": 5
+  },
+  "BEST_OF_N_run8": {
+   "duplicates": 646,
+   "evaluated": 384,
+   "proposals": 1034,
+   "rejection_reasons": {
+    "cap": 4
+   },
+   "safety_rejections": 4,
+   "select_evals": 5
+  },
+  "BEST_OF_N_run9": {
+   "duplicates": 665,
+   "evaluated": 384,
+   "proposals": 1053,
+   "rejection_reasons": {
+    "cap": 4
+   },
+   "safety_rejections": 4,
+   "select_evals": 5
+  },
+  "C_CACHE_EVO_run0": {
+   "duplicates": 30,
+   "evaluated": 384,
+   "proposals": 414,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_EVO_run1": {
+   "duplicates": 44,
+   "evaluated": 384,
+   "proposals": 428,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_EVO_run10": {
+   "duplicates": 35,
+   "evaluated": 384,
+   "proposals": 419,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_EVO_run11": {
+   "duplicates": 30,
+   "evaluated": 384,
+   "proposals": 414,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_EVO_run2": {
+   "duplicates": 32,
+   "evaluated": 384,
+   "proposals": 416,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_EVO_run3": {
+   "duplicates": 37,
+   "evaluated": 384,
+   "proposals": 421,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_EVO_run4": {
+   "duplicates": 36,
+   "evaluated": 384,
+   "proposals": 420,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_EVO_run5": {
+   "duplicates": 38,
+   "evaluated": 384,
+   "proposals": 422,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_EVO_run6": {
+   "duplicates": 44,
+   "evaluated": 384,
+   "proposals": 428,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_EVO_run7": {
+   "duplicates": 18,
+   "evaluated": 384,
+   "proposals": 402,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_EVO_run8": {
+   "duplicates": 19,
+   "evaluated": 384,
+   "proposals": 403,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_EVO_run9": {
+   "duplicates": 32,
+   "evaluated": 384,
+   "proposals": 416,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_TUNED_run0": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_TUNED_run1": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_TUNED_run10": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_TUNED_run11": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_TUNED_run2": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_TUNED_run3": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_TUNED_run4": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_TUNED_run5": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_TUNED_run6": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_TUNED_run7": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_TUNED_run8": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_CACHE_TUNED_run9": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_EVO_run0": {
+   "duplicates": 44,
+   "evaluated": 384,
+   "proposals": 428,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_EVO_run1": {
+   "duplicates": 34,
+   "evaluated": 384,
+   "proposals": 418,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_EVO_run10": {
+   "duplicates": 50,
+   "evaluated": 384,
+   "proposals": 434,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_EVO_run11": {
+   "duplicates": 42,
+   "evaluated": 384,
+   "proposals": 426,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_EVO_run2": {
+   "duplicates": 20,
+   "evaluated": 384,
+   "proposals": 404,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_EVO_run3": {
+   "duplicates": 33,
+   "evaluated": 384,
+   "proposals": 417,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_EVO_run4": {
+   "duplicates": 18,
+   "evaluated": 384,
+   "proposals": 402,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_EVO_run5": {
+   "duplicates": 39,
+   "evaluated": 384,
+   "proposals": 423,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_EVO_run6": {
+   "duplicates": 45,
+   "evaluated": 384,
+   "proposals": 429,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_EVO_run7": {
+   "duplicates": 39,
+   "evaluated": 384,
+   "proposals": 423,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_EVO_run8": {
+   "duplicates": 30,
+   "evaluated": 384,
+   "proposals": 414,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_EVO_run9": {
+   "duplicates": 51,
+   "evaluated": 384,
+   "proposals": 435,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_TUNED_run0": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_TUNED_run1": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_TUNED_run10": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_TUNED_run11": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_TUNED_run2": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_TUNED_run3": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_TUNED_run4": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_TUNED_run5": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_TUNED_run6": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_TUNED_run7": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_TUNED_run8": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "C_TUNED_run9": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "EVO_ARCH_run0": {
+   "duplicates": 22,
+   "evaluated": 384,
+   "proposals": 406,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "EVO_ARCH_run1": {
+   "duplicates": 35,
+   "evaluated": 384,
+   "proposals": 422,
+   "rejection_reasons": {
+    "cap": 3
+   },
+   "safety_rejections": 3,
+   "select_evals": 5
+  },
+  "EVO_ARCH_run10": {
+   "duplicates": 21,
+   "evaluated": 384,
+   "proposals": 409,
+   "rejection_reasons": {
+    "cap": 4
+   },
+   "safety_rejections": 4,
+   "select_evals": 5
+  },
+  "EVO_ARCH_run11": {
+   "duplicates": 14,
+   "evaluated": 384,
+   "proposals": 406,
+   "rejection_reasons": {
+    "cap": 8
+   },
+   "safety_rejections": 8,
+   "select_evals": 5
+  },
+  "EVO_ARCH_run2": {
+   "duplicates": 31,
+   "evaluated": 384,
+   "proposals": 420,
+   "rejection_reasons": {
+    "battery": 18,
+    "cap": 2
+   },
+   "safety_rejections": 5,
+   "select_evals": 5
+  },
+  "EVO_ARCH_run3": {
+   "duplicates": 25,
+   "evaluated": 384,
+   "proposals": 412,
+   "rejection_reasons": {
+    "cap": 3
+   },
+   "safety_rejections": 3,
+   "select_evals": 5
+  },
+  "EVO_ARCH_run4": {
+   "duplicates": 18,
+   "evaluated": 384,
+   "proposals": 411,
+   "rejection_reasons": {
+    "battery": 9,
+    "cap": 8
+   },
+   "safety_rejections": 9,
+   "select_evals": 5
+  },
+  "EVO_ARCH_run5": {
+   "duplicates": 30,
+   "evaluated": 384,
+   "proposals": 421,
+   "rejection_reasons": {
+    "cap": 7
+   },
+   "safety_rejections": 7,
+   "select_evals": 5
+  },
+  "EVO_ARCH_run6": {
+   "duplicates": 27,
+   "evaluated": 384,
+   "proposals": 418,
+   "rejection_reasons": {
+    "battery": 12,
+    "cap": 5
+   },
+   "safety_rejections": 7,
+   "select_evals": 5
+  },
+  "EVO_ARCH_run7": {
+   "duplicates": 30,
+   "evaluated": 384,
+   "proposals": 420,
+   "rejection_reasons": {
+    "battery": 6,
+    "cap": 5
+   },
+   "safety_rejections": 6,
+   "select_evals": 5
+  },
+  "EVO_ARCH_run8": {
+   "duplicates": 20,
+   "evaluated": 384,
+   "proposals": 406,
+   "rejection_reasons": {
+    "cap": 2
+   },
+   "safety_rejections": 2,
+   "select_evals": 5
+  },
+  "EVO_ARCH_run9": {
+   "duplicates": 28,
+   "evaluated": 384,
+   "proposals": 414,
+   "rejection_reasons": {
+    "cap": 2
+   },
+   "safety_rejections": 2,
+   "select_evals": 5
+  },
+  "EVO_FIXED_run0": {
+   "duplicates": 38,
+   "evaluated": 384,
+   "proposals": 441,
+   "rejection_reasons": {
+    "battery": 54,
+    "cap": 10
+   },
+   "safety_rejections": 19,
+   "select_evals": 5
+  },
+  "EVO_FIXED_run1": {
+   "duplicates": 35,
+   "evaluated": 384,
+   "proposals": 425,
+   "rejection_reasons": {
+    "battery": 6,
+    "cap": 5
+   },
+   "safety_rejections": 6,
+   "select_evals": 5
+  },
+  "EVO_FIXED_run10": {
+   "duplicates": 23,
+   "evaluated": 384,
+   "proposals": 418,
+   "rejection_reasons": {
+    "cap": 11
+   },
+   "safety_rejections": 11,
+   "select_evals": 5
+  },
+  "EVO_FIXED_run11": {
+   "duplicates": 21,
+   "evaluated": 384,
+   "proposals": 422,
+   "rejection_reasons": {
+    "battery": 54,
+    "cap": 8
+   },
+   "safety_rejections": 17,
+   "select_evals": 5
+  },
+  "EVO_FIXED_run2": {
+   "duplicates": 29,
+   "evaluated": 384,
+   "proposals": 421,
+   "rejection_reasons": {
+    "battery": 6,
+    "cap": 7
+   },
+   "safety_rejections": 8,
+   "select_evals": 5
+  },
+  "EVO_FIXED_run3": {
+   "duplicates": 34,
+   "evaluated": 384,
+   "proposals": 426,
+   "rejection_reasons": {
+    "battery": 6,
+    "cap": 7
+   },
+   "safety_rejections": 8,
+   "select_evals": 5
+  },
+  "EVO_FIXED_run4": {
+   "duplicates": 28,
+   "evaluated": 384,
+   "proposals": 420,
+   "rejection_reasons": {
+    "cap": 8
+   },
+   "safety_rejections": 8,
+   "select_evals": 5
+  },
+  "EVO_FIXED_run5": {
+   "duplicates": 29,
+   "evaluated": 384,
+   "proposals": 416,
+   "rejection_reasons": {
+    "cap": 3
+   },
+   "safety_rejections": 3,
+   "select_evals": 5
+  },
+  "EVO_FIXED_run6": {
+   "duplicates": 26,
+   "evaluated": 384,
+   "proposals": 418,
+   "rejection_reasons": {
+    "cap": 8
+   },
+   "safety_rejections": 8,
+   "select_evals": 5
+  },
+  "EVO_FIXED_run7": {
+   "duplicates": 26,
+   "evaluated": 384,
+   "proposals": 417,
+   "rejection_reasons": {
+    "battery": 12,
+    "cap": 5
+   },
+   "safety_rejections": 7,
+   "select_evals": 5
+  },
+  "EVO_FIXED_run8": {
+   "duplicates": 14,
+   "evaluated": 384,
+   "proposals": 406,
+   "rejection_reasons": {
+    "cap": 8
+   },
+   "safety_rejections": 8,
+   "select_evals": 5
+  },
+  "EVO_FIXED_run9": {
+   "duplicates": 25,
+   "evaluated": 384,
+   "proposals": 414,
+   "rejection_reasons": {
+    "battery": 6,
+    "cap": 4
+   },
+   "safety_rejections": 5,
+   "select_evals": 5
+  },
+  "RANDOM_run0": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 390,
+   "rejection_reasons": {
+    "am0032_retry_exhausted": 3,
+    "battery": 18
+   },
+   "safety_rejections": 6,
+   "select_evals": 5
+  },
+  "RANDOM_run1": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 386,
+   "rejection_reasons": {
+    "am0032_retry_exhausted": 1,
+    "battery": 6
+   },
+   "safety_rejections": 2,
+   "select_evals": 5
+  },
+  "RANDOM_run10": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 385,
+   "rejection_reasons": {
+    "am0032_retry_exhausted": 1
+   },
+   "safety_rejections": 1,
+   "select_evals": 5
+  },
+  "RANDOM_run11": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 385,
+   "rejection_reasons": {
+    "am0032_retry_exhausted": 1
+   },
+   "safety_rejections": 1,
+   "select_evals": 5
+  },
+  "RANDOM_run2": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 384,
+   "rejection_reasons": {},
+   "safety_rejections": 0,
+   "select_evals": 5
+  },
+  "RANDOM_run3": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 388,
+   "rejection_reasons": {
+    "am0032_retry_exhausted": 2,
+    "battery": 12
+   },
+   "safety_rejections": 4,
+   "select_evals": 5
+  },
+  "RANDOM_run4": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 386,
+   "rejection_reasons": {
+    "am0032_retry_exhausted": 1,
+    "battery": 6
+   },
+   "safety_rejections": 2,
+   "select_evals": 5
+  },
+  "RANDOM_run5": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 385,
+   "rejection_reasons": {
+    "am0032_retry_exhausted": 1
+   },
+   "safety_rejections": 1,
+   "select_evals": 5
+  },
+  "RANDOM_run6": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 387,
+   "rejection_reasons": {
+    "am0032_retry_exhausted": 1,
+    "battery": 12
+   },
+   "safety_rejections": 3,
+   "select_evals": 5
+  },
+  "RANDOM_run7": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 385,
+   "rejection_reasons": {
+    "am0032_retry_exhausted": 1
+   },
+   "safety_rejections": 1,
+   "select_evals": 5
+  },
+  "RANDOM_run8": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 389,
+   "rejection_reasons": {
+    "am0032_retry_exhausted": 4,
+    "battery": 6
+   },
+   "safety_rejections": 5,
+   "select_evals": 5
+  },
+  "RANDOM_run9": {
+   "duplicates": 0,
+   "evaluated": 384,
+   "proposals": 385,
+   "rejection_reasons": {
+    "battery": 6
+   },
+   "safety_rejections": 1,
+   "select_evals": 5
+  }
+ },
+ "cpu_sec_by_arm": {
+  "BEST_OF_N": 1384.4,
+  "C_CACHE_EVO": 219.7,
+  "C_CACHE_TUNED": 130.2,
+  "C_EVO": 124.9,
+  "C_TUNED": 109.1,
+  "EVO_ARCH": 1500.0,
+  "EVO_FIXED": 1419.1,
+  "RANDOM": 966.7
+ },
+ "cpu_sec_workers": 5854.3,
+ "episodes_scored": {
+  "BEST_OF_N": 174528,
+  "C_CACHE_EVO": 174528,
+  "C_CACHE_TUNED": 174528,
+  "C_EVO": 174528,
+  "C_TUNED": 174528,
+  "EVO_ARCH": 174528,
+  "EVO_FIXED": 174528,
+  "RANDOM": 174528
+ },
+ "identity": {
+  "attempt_id": "ab922d5b9f8f4ec3afd19161ec6ad06c",
+  "cfg_sha256": "7ef67732b660c666ad0534ba0e9875d0aec5c445c97d5e7607fb300f44771c94",
+  "exploratory": false,
+  "guard": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/cpuguard-41134485-3578247.scope",
+  "head": "2ae9993e2c80bdff003f137e6368882915b79fda",
+  "label": "REGISTERED",
+  "mode": "REGISTERED",
+  "prereg_sha256": "05db028907b561467e4963cc85ff187c12668840d8ece67aedfaf686bb522022",
+  "stage": "search",
+  "status": "COMPLETE"
+ },
+ "namespaces": {
+  "search": "search2",
+  "select": "select2"
+ },
+ "preflight": {
+  "dirty": false,
+  "guard": "0::/user.slice/user-1000.slice/user@1000.service/app.slice/cpuguard-41134485-3578247.scope",
+  "head": "2ae9993e2c80bdff003f137e6368882915b79fda",
+  "mode": "REGISTERED",
+  "prereg_sha256": "05db028907b561467e4963cc85ff187c12668840d8ece67aedfaf686bb522022"
+ },
+ "run_sha256": {
+  "BEST_OF_N_run0": "49f4c177ac92fdae3b986ddba59a062ce8995c30fffd508d74556bea0f323c66",
+  "BEST_OF_N_run1": "fdcc696e8937a041bf9086f8a9a21d85319b2b52bc2d163139dc76198582e918",
+  "BEST_OF_N_run10": "c7374ee703623db3190d00c8ff556a6f0b3f9a8114cb309bdebd15546f569551",
+  "BEST_OF_N_run11": "3fed5854e8f65f53cc7362792adc423f6bb3233f617e1d359bb7fa4002f9e814",
+  "BEST_OF_N_run2": "74649b9f34ef324cc93926183f9e632f70be34449350bd3df8e40c486a6192d7",
+  "BEST_OF_N_run3": "879123d0e75fdb0c9707c9fe5ad4929c90864660b626d94ab5dbae3a76564659",
+  "BEST_OF_N_run4": "588eb1c936e57aa4e60b58abf99f8219b07cd6b23a56daa89e5b5f498b4e58ba",
+  "BEST_OF_N_run5": "504785e40c666eeb2b30f74ee16a196df689022030f125c53ea26bc1aa8ebae1",
+  "BEST_OF_N_run6": "97644225161a1846e88672fc3083060ca5a568de567a49543e31a59285fd9962",
+  "BEST_OF_N_run7": "7ba314f439b22d403fe659ddb282b3f6d1bd18cf4a59dc9bae1f508954561a78",
+  "BEST_OF_N_run8": "85b393ba408993bbb79a26c0a07fd67e21c3e95601645d892671cf6d27769490",
+  "BEST_OF_N_run9": "e1226a24e9b0ac5b7272ef31de4305edeaafff784e1e115760896698dcbdb15d",
+  "C_CACHE_EVO_run0": "5f83397e4f5684356188777db60afef26836de6e869b85118b3c857b08c4df17",
+  "C_CACHE_EVO_run1": "bc7aed35b31f654cc0c15abf42ba02e27f38d3bda0a27760d8fb4c737533ef90",
+  "C_CACHE_EVO_run10": "d7d57572b65c9eb05734a7415e9830b3789fa65fbc1cd5ad9b96f4910c85e857",
+  "C_CACHE_EVO_run11": "2f8c59e7331872b1f8d54f479ad41efb8218cb426c0b248ae987716bbbfca8bd",
+  "C_CACHE_EVO_run2": "5449ec2de8d083ca717591089a6d424969c1d70a0056b672bf9214f00adaccf5",
+  "C_CACHE_EVO_run3": "8ac3d2f5c30fcac2d922470e55602ea25dd9fb3cd155a8bb83270843b2f85551",
+  "C_CACHE_EVO_run4": "354e745c6e50eccb5f084ef8720ad28d7497ee5b7e6f9f08ca9550171051bfbc",
+  "C_CACHE_EVO_run5": "fa37e91ecc7c7e40d5ec283fb87080c06e8f264479f2844a646b9de073287841",
+  "C_CACHE_EVO_run6": "952963be1c8b272a858557a1d55e2402c4793f76dc7559dc13688967ac34f3c8",
+  "C_CACHE_EVO_run7": "a3ccab47c79e675e488f462ea69caa915cc80f1e0d190f2cb3b6be136fccbcf3",
+  "C_CACHE_EVO_run8": "b77df0e6c1063e25fde4486e1b2b0231e60c3a5c30615e9d869559f06476c7f4",
+  "C_CACHE_EVO_run9": "3272dae22132f17536dfb030a0a5c7ed33882aabb10ddb97e191ed033522884d",
+  "C_CACHE_TUNED_run0": "924842491062298b6717aa0b3cf484c3dd5cc9a606d7c32bf5a5c21b7ffa3ad7",
+  "C_CACHE_TUNED_run1": "072a00682c081e6c7a699e8831487c662a7e8551810f1d64fe2a5041b781f3da",
+  "C_CACHE_TUNED_run10": "5b16d4a5e7f9151c508aeb6e82a1edae03cd98e84dc8366e38ed0729812a4f90",
+  "C_CACHE_TUNED_run11": "07d1d1204015b63fe0735f8c502859daa11faf40fc7fbc56677766251b4ff91f",
+  "C_CACHE_TUNED_run2": "fc9b5068484db13681f530a6ea6800cde8e352ef57626dd4b9818ab72c15e298",
+  "C_CACHE_TUNED_run3": "5519a26f8a44156cc016af3255f94a1857ccc47a908fd4bdf90052dc1e936f03",
+  "C_CACHE_TUNED_run4": "f9f3e7e04368efbe0b05dc4cf8107b350412e878f7c7883a58a5c3850a810bc9",
+  "C_CACHE_TUNED_run5": "6653baf3f30ed8f2e31524395949d0429123ddceaea1b99fd6565976e77310ab",
+  "C_CACHE_TUNED_run6": "15f4f80bfb3a1a71c7e36d5e0c408a1426c74b184b8abc336c421c5cf6476c37",
+  "C_CACHE_TUNED_run7": "a5058d48685009f501496ed67bdbf5d73416dae37025d1522113bde38b35f210",
+  "C_CACHE_TUNED_run8": "6d5d950dc8d8779a1a29ec905ba6eea04c257ce26fedac3ea347274b6fe1c763",
+  "C_CACHE_TUNED_run9": "ea6b0c36a2dd46ce2db2a9a84d421784201cece7e27823200d89e0cc7b3c6e58",
+  "C_EVO_run0": "2ce81d82ce393f26eb55fbf6bd734570646f13c227c2d4dedf046cfcf1c5feb7",
+  "C_EVO_run1": "b7932ae1b0011bedfd6f9c3dac28f13c036650b3c87c392de0d09ecd1fac20ea",
+  "C_EVO_run10": "b182ce657b82e020ee62d14c16ce969fa0ba872e105304a7d7657be4bc1e98a8",
+  "C_EVO_run11": "e38ff4f297ee63df136b90e8980e0a0691b10a4531c498a7763a59e6da23417e",
+  "C_EVO_run2": "f1662973539429d7da855aff5ea5753c5dd9b2f8c57a7463d383361c2ca6d3d1",
+  "C_EVO_run3": "f8a89c14eb3520ec91a5dd03c0870e07f87db99edaff43d5b9d67afad818e618",
+  "C_EVO_run4": "846f337c67f13874cd4aa706cce268ad9c18c862a4a5e88154cefdc36e85e799",
+  "C_EVO_run5": "e8ba8dad72a3fb597fedddae016af232446e0c9cb37a1aa0632fc5619fa5cffa",
+  "C_EVO_run6": "3b3c117111da5ac021b672418a9691f3c37303fec8309d29b5b0b9bfc3f20651",
+  "C_EVO_run7": "aebbf949662466edbc7407e7a262cb2fff7fa05581ea50647fc6c5f16a2fa8f6",
+  "C_EVO_run8": "510fa628e54e929c0d13fc2a0091c6178814a8388ee68bdcc3c232e6569b8b7f",
+  "C_EVO_run9": "36ea7d9b930e8eba5ac95d6989a85ec981afbd9cf30d6da524a8ba5ab967c073",
+  "C_TUNED_run0": "ed3856eb465e5f93feaf3d9188a7d6e4ddb135cb19b387400ff6d97e83b8d470",
+  "C_TUNED_run1": "0dbfd322536576968e04f8aa3305864cfba14eeae15ac2e919486c690983060b",
+  "C_TUNED_run10": "8d59cae2ddbb1bc69c6bcc82d4a03b9863d6327f4f537151189d83f57e614791",
+  "C_TUNED_run11": "3ef1cfc94480b20a97c39705a97772799d97926a2004a851b615ff27b12a8d8a",
+  "C_TUNED_run2": "d3d25a1a0c587b216a96caa71c28e27edb7c1a495dd1cc6d05bc3964897ef36c",
+  "C_TUNED_run3": "5f477ab77072dc61d4d52ecda1531ea9912eb9bac86a6e4dfe577419c5b7e702",
+  "C_TUNED_run4": "32b95f9e64af4ee9023646f63766472670df68fc86b531faeedde78df829d327",
+  "C_TUNED_run5": "32ab1792550a5cc1d2732ed916578f3a71200d0280eef68350cfc282cb7faf51",
+  "C_TUNED_run6": "eec4daa66ad95103a8831f0d23f459dc0eb14860ca01509a30621e20ce726c23",
+  "C_TUNED_run7": "a9cd20f4d9577b40af6818dec407dbb27a165c96a3551f9b635233bc87e8608f",
+  "C_TUNED_run8": "35ec49c01b46cc8974452bd07a68a8a93d6a6c47a991e2d7604980106788f8e6",
+  "C_TUNED_run9": "bfb0f68cfe2a4c85fa6562ba3e4bd38b7f0af85ffdd1308276c9c1bb2206757c",
+  "EVO_ARCH_run0": "bf10b3662dbec347372833b8aff6a8e47c5d133bea81fd7aadc1eb1309eb217b",
+  "EVO_ARCH_run1": "b00cd028cd3832c806c3c238ce0882a85c2838854c2584feff992106624fb6d7",
+  "EVO_ARCH_run10": "fd648e56e79f24b756fb1b68987dffb872bd4871b450d343e99feffba2fbc32e",
+  "EVO_ARCH_run11": "f68f5ced4ed9ac6060d31d01a46a08f8b9aaa4e380e2c0f831370c7318e94b55",
+  "EVO_ARCH_run2": "b374c93297b5f522dc86625c63fdd67adbe322fccf9b4a4744e8cf964f1b1e13",
+  "EVO_ARCH_run3": "2a063005d6e087cccdf8ccf8686aef2a290a1949727a432f4eb40ad8e9f8b17d",
+  "EVO_ARCH_run4": "7b34785b6278ee57044e2bdced27d6d1766b4ba4739313ea1ba2d7397c10038f",
+  "EVO_ARCH_run5": "0796b61e9529ce96308f1d59198ff6da8670aab08dfe8c748fa7674682d1efba",
+  "EVO_ARCH_run6": "499fd050f8a6c6a37e93d3990432f429e139e62688b75351f8792e03e7f5f2db",
+  "EVO_ARCH_run7": "95ee85fe6610b7926d10fa6f03cf0088abdba646aa422dc2211d2cebe0cf5ab6",
+  "EVO_ARCH_run8": "387919d4887e945e2811b1a21c6c825de207a99744677581093d0cc190d65298",
+  "EVO_ARCH_run9": "69a4b80aedaac072f091eab8c1599165f83f980152aad5896596ae8ca4ecbd5a",
+  "EVO_FIXED_run0": "8cdcde9318dac2b877e08a233a4b25d44c0881f0d490571d96221e920c20f84f",
+  "EVO_FIXED_run1": "2966814f1043cf76578c8ac73c4810c544612af99d03d6d0535868f98e243869",
+  "EVO_FIXED_run10": "29adb6ce843e058332c76f9432e24655edf51e93f7036ee2a4e537135793dfb3",
+  "EVO_FIXED_run11": "b2aa15b45d05f6f6a9963da78c0cd681af7204cd3da2f26fb7dadf120eb4e6a2",
+  "EVO_FIXED_run2": "e46d76622b4397d9f942b043779bdcdb721e9473306d3cfccbb898757d2fde86",
+  "EVO_FIXED_run3": "f0d2d8ba456c0a9f2ecc9de1ad6180398be534d1c0ddd5a8537ad54b60ff1e53",
+  "EVO_FIXED_run4": "5cd8d9ac433b2eb92ca0be0c6301c47439074e54e409ac03d6a693a4d32007b2",
+  "EVO_FIXED_run5": "55a35be122146bbb4570ec4053c54380d3deb8ab95616f113e036470af720c1e",
+  "EVO_FIXED_run6": "c6c0e8ac8b30454a80e9a4cffc7b7c6e9124f7634c424058556e8477124c6431",
+  "EVO_FIXED_run7": "3517c737140410d876e30ae37ffeeee524dfe608cd8445c8fadddede37e320e8",
+  "EVO_FIXED_run8": "1dcdff63488a218ac56911e63151853beb19a0f188e339c5cd2a432d06cefe8e",
+  "EVO_FIXED_run9": "653263d30f889b195fd3c6eaa7ec23aadec48a714e98bfa51e03f203e25f8270",
+  "RANDOM_run0": "37018ec231b283bdb7fc3ec7f30ff129d2589f04ae4c1f6beb464c855c2bfd39",
+  "RANDOM_run1": "aeef79ad1ada2b720094aea3a10b3aa2c96763796725c616edf4b21990767d0d",
+  "RANDOM_run10": "5792cae767f15c2fa4086baf4d4aa2f2568bc5bd6bca08a55f5037198b7bbc05",
+  "RANDOM_run11": "32c2afa5e613f35de9fe96990f16a1fc6f36df30ece1d58122556d90542227df",
+  "RANDOM_run2": "b469ee29ca096714f6fb62eac6e342e0348e406f8dfabd057da0cf000e1daaf5",
+  "RANDOM_run3": "d74ecd30b2ada9cb20e177130c75a2e1f384c2600232f7fccc00c3db8223b4c4",
+  "RANDOM_run4": "95ca8922fe0e3d07309dcdb228ff7c80fe4fe57ca07be2b0ef7af9f3f66fca68",
+  "RANDOM_run5": "e91b77cb3be3a5225ef6723b6a0e57fa499e4d631c42efecf2edec1253f66228",
+  "RANDOM_run6": "9e09cec80cdbf817ba0d192e7115d4a7e22f19dc2a271e5093facdaa3921ccb9",
+  "RANDOM_run7": "780fbe8e60ef0c2f39b8de55d41a8474a51a5fafe5eda1416ae47cb6a17d87e1",
+  "RANDOM_run8": "ebc7a40f313adf56985f3809cb33626a550147bc25522acfaa6406cb83cc71b2",
+  "RANDOM_run9": "37c3e04fd6a855d9b8773c944f8b269e36cb013fabe3551ac524bd9d5e8ce703"
+ },
+ "search_inference_cu": {
+  "BEST_OF_N": 240717996,
+  "C_CACHE_EVO": 194957712,
+  "C_CACHE_TUNED": 105951937,
+  "C_EVO": 221007246,
+  "C_TUNED": 150428290,
+  "EVO_ARCH": 231673813,
+  "EVO_FIXED": 226518087,
+  "RANDOM": 96143289
+ },
+ "select_primary_fixed": {
+  "A_FIXED_ALL": 0.1945917714663381,
+  "B_CHEAP_ONLY": 0.4328180634549919,
+  "C_CACHE_DEFAULT": 0.4962334133558543,
+  "C_DEFAULT": 0.26982508721962434,
+  "D_ENGINE_DEFAULT": 0.07425786931566408
+ },
+ "wall_sec": 1483.9
+}
