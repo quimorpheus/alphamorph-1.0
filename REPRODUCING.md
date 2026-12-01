@@ -1,6 +1,6 @@
-# Reproducing the AlphaMorph Research releases (this tree: r9)
+# Reproducing the AlphaMorph Research releases (this tree: r10.1)
 
-Requirements: CPython >= 3.9, standard library only. No network, no credentials, no database, no GPU. The only filesystem writes are temporary files created by the tests and E0, and the output or scratch directories you pass to E8, E9, E10, E11 and `tools/e11_heldout_recompute.py`.
+Requirements: CPython >= 3.9, standard library only. No network, no credentials, no database, no GPU. The unit tests, E0 and `reproduce.sh` write only temporary files. The commands documented below for E8, E9, E10, E11, `tools/e11_heldout_recompute.py` and `tools/e12_archival_reproduction.py` write to the output or scratch directories you pass. Other scripts in the tree have other defaults ("Where other scripts write", below). This is a description of the code, not a security boundary.
 
 ```bash
 # Full suite PREREQUISITE (r10): a git checkout outside /tmp and /var/folders; see "E12 and E13 (r10)" below.
@@ -14,6 +14,26 @@ python3 tools/check_stdlib_only.py && python3 tools/claim_check.py
 python3 experiments/E9_evaluator_contract/run_study.py --registered --out-dir /tmp/e9 && cmp /tmp/e9/report.json experiments/E9_evaluator_contract/report.json
 ```
 `reproduce.sh` accepts `PYTHON=/path/to/python`. Use a fresh interpreter (`python -I` is not required; the scripts add the checkout to `sys.path` themselves).
+
+**Optional install.** `python3 -m pip install .` (in a virtual environment) installs the `degenbrain` package with version `0.10.1`. The package has no runtime dependencies; pip fetches only the build backend (`setuptools>=61`). The tests, `reproduce.sh` and the experiments do not need the install: they always run from the checkout.
+
+## Research Release 10.1 (maintenance; no result changed)
+r10.1 changes documentation, metadata, one default path, the release verifier and the claims checker (PROVENANCE.md, Research Release 10.1). The commands above and below are unchanged, with one exception:
+- **E11 seal directory.** `cf2/sealed.py` no longer has a default seal directory, because the registered default pointed five directories above the file, outside the checkout. To open a sealed set by hand, set `AM0041_SEAL_DIR` to a directory that holds `seal.json` (a copy of `seal-salts.json`) before importing `cf2.sealed`. Without the variable, the module holds no seal path (`SEAL_DIR`, `SEAL_PATH` and `LEDGER_PATH` are `None`). The functions that need the seal raise `RuntimeError`, and `openings()` returns an empty list without touching the filesystem.
+- `tools/e11_heldout_recompute.py` already sets the variable to its scratch directory, so its use and output are unchanged.
+
+**E12 seal directory (unchanged registered code; limitation).** E12 `cb1/sealed4.py` still defaults its seal directory to `audit/si-v4-seal` five directories above the file, i.e. two levels above the repository root, outside the checkout (`SEAL_DIR = os.environ.get("AM0054_SEAL_DIR", ...)`). It is registered code and is not changed. Importing the module writes nothing. `create_seal` would create that directory and `seal.json` there, and `open_set` would append to `openings.jsonl` there. The unit tests, `reproduce.sh` and `tools/e12_archival_reproduction.py` do not call these functions (the archival tool removes `AM0054_SEAL_DIR` from its environment and imports the module for its set definitions only); the r10.1 validation runs confirmed that nothing was created at that location. The registered driver `acra.py` calls them in its `seal` command and its registered stages. Before calling them by hand or through `acra.py seal`, set `AM0054_SEAL_DIR` to a scratch directory. Two further limitations:
+- **Registered stages refuse the override.** In registered mode `acra.py` stops with "AM0054_SEAL_DIR override refused in registered mode" when the variable is set (`acra.py`, `preflight`), so the registered stages always use the default location outside the checkout. They also require the private CPU-guard scope and are not meant to be re-run from a public tree.
+- **The earlier-seal check is an `assert`.** The import-time check that the seal path does not contain `si-v2-seal` or `si-v3-seal` (`cb1/sealed4.py`) is a plain `assert` on the whole path. Python skips it under `-O` or `PYTHONOPTIMIZE`.
+
+**How the r10.1 archival reproduction was run.** The project ran `tools/e12_archival_reproduction.py` on a disposable clone of the release, under the macOS sandbox (`sandbox-exec`) with a profile that lets the operating system refuse every file write except to the run's output and temporary directories. This restriction is enforced outside Python, by the operating system; it does not depend on any Python-level guard. The run checks that the sandbox refused no write attempt, that the clone (`git status --porcelain --ignored` and a content hash), the run's HOME and the directories beside and above the clone are unchanged, and that the E12 default seal location does not exist afterwards. A control run with a deliberately added write two directories above the clone was refused by the sandbox and failed. The records are kept with the release record, outside the tree.
+
+**Where other scripts write.** Not exhaustive, and not a security boundary.
+- E12 `acra.py`: `--out` defaults to `run/` inside the E12 directory of the checkout (a repository-local write). Its `seal` command and registered stages write to the seal directory, by default outside the checkout (above).
+- E12 `probe/p0_validity.py`: writes `p0_<key namespace>.json` next to itself, inside the checkout (repository-local).
+- E13 `acra2/tools/pilot.py`: writes to the output directory given as its required `out` argument.
+
+**Run records.** A tree cannot contain the results of runs on itself without changing its own hashes. The project's runs of r10.1 are kept with the release record, outside the tree, and each record names the commit it covers. The runs are: the full unit suite and `reproduce.sh` from a clean clone on several interpreters, an install into an empty virtual environment, the default E11 held-out re-computation and the E12 archival reproduction. The r9 and r10 measurements below remain valid for the unchanged scientific code and outputs.
 
 ## E10 and E11 (r9)
 ```bash
@@ -99,4 +119,4 @@ All of these runs were made by the project's own tooling; none is an independent
 The full pre-registered E7 run (`run_e7_engine.py --full`, 20 units) was reproduced byte for byte on CPython 3.14.0 and 3.9.6 (EXPERIMENTS.md). r1 and r2 were additionally run in a Linux virtual machine (Alpine 3.24, aarch64, CPython 3.14).
 
 ## If a check fails
-E0/E2 hash difference: report interpreter, OS and the first differing line. E3 hash mismatch: the files were altered; fetch them again and compare with the release manifest (`releases/r9/EXPORT-MANIFEST.json`).
+E0/E2 hash difference: report interpreter, OS and the first differing line. E3 hash mismatch: the files were altered; fetch them again and compare with the release manifest (`releases/r10.1/EXPORT-MANIFEST.json`).

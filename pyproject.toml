@@ -4,12 +4,22 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "degenbrain"
-version = "0.0.0.dev0"
-description = "Deterministic evaluation apparatus for rule-based paper trading (Research Release 9)"
+version = "0.10.1"
+description = "AlphaMorph Research: evaluation-integrity tooling and reproducible synthetic studies of an evolving circuit decision engine (Research Release 10.1)"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = []
 license = {file = "LICENSE"}
+authors = [{name = "AlphaMorph Research"}]
+keywords = ["reproducibility", "pre-registration", "negative results", "evaluation integrity", "synthetic benchmarks", "evolutionary search"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering",
+]
 
 [tool.setuptools]
 packages = ["degenbrain", "degenbrain.lab", "degenbrain.circuits", "degenbrain.braincore", "degenbrain.league"]

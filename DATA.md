@@ -25,7 +25,7 @@ Recorded observations of tokens that graduate carry, in the graduation block, an
 ## Licences (per path); grants are limited to the rights held or controlled by AlphaMorph Research
 | Paths | Licence |
 |---|---|
-| `degenbrain/`, `tools/`, `experiments/` (scripts), `tests/`, `reproduce.sh`, `pyproject.toml`, `risk.json`, `risk.sha256` | Apache License 2.0 (`LICENSE`) |
+| `degenbrain/`, `tools/`, `experiments/` (scripts), `tests/`, `reproduce.sh`, `pyproject.toml`, `risk.json`, `risk.sha256`, `.github/workflows/` | Apache License 2.0 (`LICENSE`) |
 | Markdown and text documents, `results/`, `hf/` cards, `experiments/*/expected_*`, `experiments/E5_benchmark_tables/tables.json`, `experiments/E6_brain_core/sample_traces.txt`, `experiments/E6_brain_core/acceptance_private_vs_public.json`, `CITATION.cff` | CC-BY-4.0, attribution to "AlphaMorph Research" |
 | r10 additions: `experiments/E12_resource_allocation_registered/` and `experiments/E13_economic_perception_exploratory/` scripts and packages (`*.py`), `tools/e12_archival_reproduction.py`, `tests/test_e12_*.py` | Apache License 2.0 (`LICENSE`) |
 | r10 additions: Markdown documents and JSON/JSONL records in `experiments/E12_resource_allocation_registered/` (including `results/`, `evidence/`, `seal-salts-FINAL-ABL.json`) and in `experiments/E13_economic_perception_exploratory/` (including `data/`), and `releases/r10/` | CC-BY-4.0, attribution to "AlphaMorph Research" |

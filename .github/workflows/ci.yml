@@ -1,0 +1,48 @@
+# Minimal CI for the AlphaMorph Research releases.
+# - read-only repository token; no secrets, no environments, no deployment, no publication step
+# - third-party actions pinned to full commit SHAs (tag in the comment)
+# - standard library only: nothing is installed except the interpreter
+# - runs on pushes and pull requests; pull_request (not pull_request_target), so forks get no token with write access
+name: ci
+
+on:
+  push:
+    branches: [main]
+    tags: ["r*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: checks (CPython ${{ matrix.python }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.9", "3.12", "3.14"]
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: release manifest, stdlib-only imports, claims
+        run: |
+          python tools/verify_release.py
+          python tools/check_stdlib_only.py
+          python tools/claim_check.py
+      - name: experiments against stored outputs (quick configuration)
+        run: PYTHON=python bash reproduce.sh
+      - name: unit tests
+        run: python -m unittest discover -s tests -t . -p 'test_*.py'

@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Checks that CLAIMS.md is consistent with the repository: (1) every claim row has a known status; (2) every backticked path or test name in its evidence
 column exists; (3) 'Supported' and 'Negative' rows cite an experiment (E0-E11) or a test; (4) 'Attributed' rows say they are not reproducible;
-(5) numbers quoted in EXPERIMENTS.md / README.md equal the stored experiment outputs. Exit 0 when everything holds. usage: python tools/claim_check.py"""
+(5) numbers quoted in EXPERIMENTS.md / README.md equal the stored experiment outputs; (6) since r10.1, each string checked in README.md occurs there exactly once
+as a whole token sequence (not as part of a longer number or word, so "0/50" -> "10/50" or "0.439" -> "0.4391" fails). It checks text, not meaning: a contradicting
+or retracting sentence added elsewhere in a document is not detected. Exit 0 when everything holds. usage: python tools/claim_check.py"""
 import hashlib
 import json
 import os
@@ -9,6 +11,9 @@ import re
 import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+# Claim rows whose evidence is not part of this repository; their backticked paths (if any) are not checked for existence.
+# Every other row's evidence paths must exist (r10.1: replaces a test for the word "private" anywhere in the evidence cell).
+EVIDENCE_OUTSIDE_REPOSITORY = {"C5": "private internal report (not part of this release)"}
 STATUS = ("Supported", "Negative/Limitation", "Negative", "Inconclusive", "Attributed", "Not claimed", "Not published")
 
 
@@ -20,6 +25,23 @@ def read(p):
 def js(p):
     with open(os.path.join(ROOT, p)) as f:
         return json.load(f)
+
+
+def occurrences(doc, s):
+    """Occurrences of s in doc as a whole token sequence.
+    - Where s starts (ends) with a letter or digit, the neighbouring character must not be a letter, digit or underscore
+      (Unicode-aware, so superscript and other-script digits count), and a number must not continue across a decimal
+      point or comma ("0.439" does not occur in "0.4391", "0/50" does not occur in "10/50").
+    - Where s starts with a digit, it must not be preceded by a sign (+ - \u2212 \u00b1): "1,626,380" does not occur in
+      "-1,626,380". Where the document prints a sign, the checked string includes it.
+    - Where s ends with a digit, it must not be followed by a percent or per-mille sign or a multiplication sign
+      ("0.439" does not occur in "0.439%")."""
+    pat = re.escape(s)
+    if s[:1].isalnum():
+        pat = r"(?<![\w])(?<![0-9][.,])" + (r"(?<![+\-\u2212\u00b1])" if s[0].isdigit() else "") + pat
+    if s[-1:].isalnum():
+        pat = pat + r"(?![\w])(?![.,][0-9])" + (r"(?!\s?[%\u2030\u00d7])" if s[-1].isdigit() else "")
+    return len(re.findall(pat, doc))
 
 
 def problems():
@@ -37,7 +59,7 @@ def problems():
         for tok in re.findall(r"`([^`]+)`", ev):
             if "/" in tok and not tok.startswith(("python", "bash")):
                 path = tok.split(" ")[0]
-                if not os.path.exists(os.path.join(ROOT, path)) and "private" not in ev:
+                if not os.path.exists(os.path.join(ROOT, path)) and cid not in EVIDENCE_OUTSIDE_REPOSITORY:
                     bad.append("%s: evidence path missing: %s" % (cid, path))
         if st in ("Supported", "Negative", "Negative/Limitation") and not re.search(r"\bE[0-9]{1,2}\b|tests/|tools/", ev):
             bad.append("%s: %s claim without an experiment, test or tool reference" % (cid, st))
@@ -49,7 +71,7 @@ def problems():
     ex, rd = read("EXPERIMENTS.md"), read("README.md")
     leg, v1 = e1["close_on_phantom_state"]["legacy_v0_quote_floor_none"], e1["close_on_phantom_state"]["quality_v1_quote_floor_set"]
     want = [(ex, e0["head"][:16]), (ex, "{:,}".format(leg["sell_quote_micro"])), (ex, "+{:,}".format(leg["pnl_micro"])), (ex, "{:,}".format(leg["cost_micro"])),
-            (ex, "{:,}".format(v1["pnl_micro"])), (ex, "{:,}".format(e1["close_on_last_valid_state"]["pnl_micro"])), (rd, "{:,}".format(leg["pnl_micro"])),
+            (ex, "{:,}".format(v1["pnl_micro"])), (ex, "{:,}".format(e1["close_on_last_valid_state"]["pnl_micro"])), (rd, "+{:,}".format(leg["pnl_micro"])),
             (ex, "ids {}-{}".format(e1["rows_flagged_by_validator"][0]["orig_id"], e1["rows_flagged_by_validator"][-1]["orig_id"]))]
     pl = e2["planted"]
     h = pl["holdout_value_per_opp_micro_eth"]
@@ -461,6 +483,12 @@ def problems():
     for doc, s in want:
         if s not in doc:
             bad.append("number %r not found where expected" % s)
+    # r10.1: every string checked in README.md, and the E11 headline there, must occur exactly once as a whole token
+    # sequence, so that a repeated claim cannot hide an edited copy and a number cannot be extended (0/50 -> 10/50)
+    for s in sorted({s for doc, s in want if doc is rd} | {head}):
+        n = occurrences(rd, s)
+        if n != 1:
+            bad.append("README.md: checked string %r occurs %d times as a whole token sequence; it must occur exactly once" % (s, n))
     return bad
 
 

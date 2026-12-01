@@ -18,10 +18,19 @@ import sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
 
+def release_key(name):
+    """'r10' -> (10,), 'r10.1' -> (10, 1); None for any other directory name. Maintenance releases sort after their base
+    release and before the next numbered one (r10 < r10.1 < r11)."""
+    parts = name[1:].split(".") if name.startswith("r") else []
+    if not parts or not all(p.isdigit() for p in parts):
+        return None
+    return tuple(int(p) for p in parts)
+
+
 def newest_release():
-    rels = [d for d in os.listdir(os.path.join(ROOT, "releases")) if d.startswith("r") and d[1:].isdigit()
+    rels = [d for d in os.listdir(os.path.join(ROOT, "releases")) if release_key(d) is not None
             and os.path.exists(os.path.join(ROOT, "releases", d, "EXPORT-MANIFEST.json"))]
-    return max(rels, key=lambda d: int(d[1:]))
+    return max(rels, key=release_key)
 
 
 def main():
@@ -30,7 +39,7 @@ def main():
     ap.add_argument("--sig")
     ap.add_argument("--identity", default="alphamorph-release")
     ap.add_argument("--namespace", default="alphamorph-release")
-    ap.add_argument("--release", help="release directory under releases/ (default: the newest, e.g. r1)")
+    ap.add_argument("--release", help="release directory under releases/ (default: the newest, e.g. r10.1)")
     a = ap.parse_args()
     rel_dir = a.release or newest_release()
     man_rel = "releases/%s/EXPORT-MANIFEST.json" % rel_dir
