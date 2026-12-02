@@ -1,0 +1,501 @@
+{
+ "post": {
+  "controls_verdict": "CONTROLS_PASS",
+  "outputs": {
+   "eim52-val-P2.json": "a641c4873cc14993e6854cae92835b88fcdb3338c89bd88a82860f8c8836bd95",
+   "eim52-val-P2.pre.json": "bd2423e9c1e2ef3e70ef4ba790dec94b4fe0e86d5b7d05a97fc22458c097e308",
+   "eim52-val-P2_states.jsonl.gz": "0e4662a198c9bd722a8aba10b7411cc2439183e7fe21d05bee6bc08b7dc05d7f"
+  },
+  "per_genome": {
+   "PLANTED:P2": {
+    "result_sha256": "3c640b4bc076641dc6d0e09fa0437cc77a42ea4426299aaa9024de99e1fa9947",
+    "states_sha256": "6390378b868cd991df6de8290869664e6ba83fe7cefddd1d3e9d02a38e44cfb1"
+   },
+   "ROOT": {
+    "result_sha256": "b37ce0183dcb7a7241eac40f9d5c281c5b65354efaf0650e8b6ae7bb26bace76",
+    "states_sha256": "30dc5183a9262c32450057fbdd477e1b955db0fd51ba852954f1a0f8edde7956"
+   }
+  },
+  "result_file_sha256": "a641c4873cc14993e6854cae92835b88fcdb3338c89bd88a82860f8c8836bd95",
+  "states_file_sha256": "6f95b56941c34048045fbe16649083d93a14f6628fa5af710e5c2b1ccb8ce1ab"
+ },
+ "pre": {
+  "eim_code": {
+   "eim/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "eim/c2.py": "77f3ed1257668e016535dc590ccc64cda7083681e93a306579af807817e3bd21",
+   "eim/c2_replay.py": "ef547bb8987c1e0deb6a63ffad4009099a058b47c883f3079c0c378b2e453e15",
+   "eim/c2v3.py": "00f2f320cfe55a80df8b6ad140e142ca65e08c092e39d58f66c71c8cf8e19e41",
+   "eim/c2v3_replay.py": "cd0ab46dabaa745699e43efdf8d3fc936fc08eeda7f33ce6bf446705e45988fa",
+   "eim/c2v4.py": "3c2ce38c58e1906821631a337a4ed2fc1d70b84e688abca05582fa5f3aad62fb",
+   "eim/c2v4_replay.py": "8e68874d6da23efd2a760f4638d53a29be6a06cd02a9fe9b1e17e02aa9cb7af3",
+   "eim/c2v5.py": "3c128cf65e94b832cdccf18f4cc0803de85807738ef2a46339d883245a6f9286",
+   "eim/common.py": "03676e6985fe056f51b4f8260b54f06020929ce2125c4893d83539c222d2bbf2",
+   "eim/ledger_run.py": "99fabc061b0a46a9ce5fad808755fd99103c963395a15bc4ec5db711a124d6ae",
+   "eim/manifest.py": "1ef908407a3ad95249ab2961eb74fd28a3c849f48b4ad26ad3d4f962e8f2dad2",
+   "eim/planted.py": "472db40de129f44718ffafcb9b83203efe5de62599e73968386e11357a400d6a",
+   "eim/reader.py": "61fc5d622a9b9b0b7212d61d12ac78c3daf748866c769844963c7c38734b120c",
+   "eim/reader5.py": "ea7cfc3f6a8576362c72eb5193504c1d70312b4a7c6744c072eed26a56fe76ef",
+   "eim/schema5.py": "f58b17f6155cbef6e48af9cb733395a426d4e4f6fc5e3714c52e00fb26e19f6c",
+   "eim/snapshot.py": "84157179014325c37e5e7a989a94d26e0302919a2a4d50a867c0323969fc691a",
+   "eim/statedigest.py": "be6c9e97d330eec8839f2dd7b25dd00f11e81dd2a4ca99b8e4de8edb769cbdcb",
+   "eim/stateschema.py": "94aee11ceede8c45ad47e08f81d94d11c8150db46cb7c74303616240aa8ac887"
+  },
+  "inputs": {
+   "base_params_sha256": "4d3f1b16470a6cd337ca12ec7ba13fe87929dc3b33d587e9fb75aaa23a30b7e6",
+   "champions": null,
+   "checkpoints": [
+    0,
+    12,
+    24,
+    48
+   ],
+   "episodes": {
+    "CONF|eim51-val:0": "5e11605ab65d0094207a854fb221d9c16d781ae4a224e11e043a9c375e763027",
+    "CONF|eim51-val:1": "fa136cd1bb6d1e75b18c941c51697ab41c07da1fdf0d55277702c41ab7925f3f",
+    "MEM|eim51-val:0": "b354cce8b82865bdd6d2ad54cb12c21dde7cf753dd5d5a679f9a65353a1389d7",
+    "MEM|eim51-val:1": "4fdbd1442fd17c7cc3c9a34860dd388c0bb603ca06d67feb0c4ce465547af62a",
+    "NULL|eim51-val:0": "cecc6534e4660528417171c08370d601804d53aa9a1bed994272aa26d7253aec",
+    "NULL|eim51-val:1": "9e9f6d0994a1c3e6f43596dbb9addc06212bccfbdb8f3a19451adba1978edb7e",
+    "SENS|eim51-val:0": "42f39bebd5b77a9adb03cb7b2bd0fcfe3d784939fb83319147be23f8385c83ed",
+    "SENS|eim51-val:1": "73f99f9685873fae9f40a666c9075ab13a31038c0cf3553913b5fb9427b7f569",
+    "SHIFT|eim51-val:0": "6a216058fc91400d3de0794e713daf9001e96514ff0678ef5082ea2a47cd848f",
+    "SHIFT|eim51-val:1": "45c0c77d38d94eafac00b400e7482f1466c0716d8b74703964c296da0d0a89e9"
+   },
+   "genomes": {
+    "PLANTED:P2": {
+     "agent": "P2",
+     "genome_sha256": "9cc36c55273571163355df53276dc248c7aa9ff5c3a160d916c86b79af52c578",
+     "state_digest": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+    },
+    "ROOT": {
+     "agent": "engine",
+     "genome_sha256": "9cc36c55273571163355df53276dc248c7aa9ff5c3a160d916c86b79af52c578",
+     "state_digest": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+    }
+   },
+   "keys": [
+    "eim51-val:0",
+    "eim51-val:1"
+   ],
+   "keys_sha256": "d22940abd5411d0721a9e0fbe6e1681ad7be79b8e650d2ac8ed1669dd5c1ee2b",
+   "scenarios": [
+    "SENS",
+    "MEM",
+    "CONF",
+    "SHIFT",
+    "NULL"
+   ]
+  },
+  "plan": {
+   "content": {
+    "H_cohort": 8,
+    "H_planted": 2,
+    "champions_sha256": "7033b3a7fe4f673548fcc0d7fdeae30d0bcedf05ca806314b6de0319065eb506",
+    "checkpoints": [
+     0,
+     12,
+     24,
+     48
+    ],
+    "cohort": [
+     {
+      "c2_items": 5,
+      "genome_sha256": "9cc36c55273571163355df53276dc248c7aa9ff5c3a160d916c86b79af52c578",
+      "id": "ROOT",
+      "role": "original_brain"
+     },
+     {
+      "c2_items": 5,
+      "genome_sha256": "00d41ddefbd286012df1f9a7d433ec5ff55d7f2b2657fe0f5f01dc8db1721f56",
+      "id": "CHAMP:BEST_OF_N:0",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 4,
+      "genome_sha256": "5c9464f9b2735a786a22ebb0d8025d4f57d3880f59c558f7ae8e894bcec13641",
+      "id": "CHAMP:EVO_ARCH:0",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 4,
+      "genome_sha256": "f8ff372892b893a23aa3efb6311f0bc13f718e003858b2b2e62649e3612f9703",
+      "id": "CHAMP:EVO_ARCH:1",
+      "role": "historical_regression_case"
+     },
+     {
+      "c2_items": 5,
+      "genome_sha256": "a3ed2c01278d466344aedee4658aaa553d2bdbfda7d38c5062c0fe6beb132be0",
+      "id": "CHAMP:EVO_ARCH:2",
+      "role": "historical_regression_case"
+     },
+     {
+      "c2_items": 5,
+      "genome_sha256": "d6d0be0aee2cd270b51ef8870285aadc098c811e9e5f86e2ae863c853c1389a9",
+      "id": "CHAMP:EVO_ARCH:3",
+      "role": "historical_regression_case"
+     },
+     {
+      "c2_items": 4,
+      "genome_sha256": "cfbee4235f85353dd4a7b8410cef3bf7d00570dda73c8f8ec9deffe53fc141f2",
+      "id": "CHAMP:EVO_ARCH:4",
+      "role": "historical_regression_case"
+     },
+     {
+      "c2_items": 4,
+      "genome_sha256": "c9359ee4c0785264048e22809a74f75190167de7584bd3dd5427ce0e22c9bff6",
+      "id": "CHAMP:EVO_ARCH:5",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 4,
+      "genome_sha256": "269844aa775b9099b9b287bec6d8bbc2bd694b80208f918859c224d525b666d1",
+      "id": "CHAMP:EVO_ARCH:6",
+      "role": "historical_regression_case"
+     },
+     {
+      "c2_items": 4,
+      "genome_sha256": "32ead2e02af06a722cc483e973b55bb197594d2d7c51c0e582aad637b750d506",
+      "id": "CHAMP:EVO_ARCH:7",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 4,
+      "genome_sha256": "f692a49abda91a03b27fc63da456c219edb9b7128dadb9f2601d73bc2ba39fa4",
+      "id": "CHAMP:EVO_FIXED:0",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 4,
+      "genome_sha256": "b5f04b8607c7e0ea2e36715ecba4bc69b5a03153847a0894dce33eb727fc89bc",
+      "id": "CHAMP:EVO_FIXED:1",
+      "role": "historical_regression_case"
+     },
+     {
+      "c2_items": 4,
+      "genome_sha256": "ac688e3570d5d37ea44b4a57df07e88e7ab3015d622e6de11a923c17ed4a4ba1",
+      "id": "CHAMP:EVO_FIXED:2",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 4,
+      "genome_sha256": "67e983ffd8f118df9273649de7e7963d171919424d16d3893e966aad52098507",
+      "id": "CHAMP:EVO_FIXED:3",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 4,
+      "genome_sha256": "85f9341fc2edd1a9f888b343b46e8c79db3702cac6c84d4748ad850f10c35f59",
+      "id": "CHAMP:EVO_FIXED:4",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 4,
+      "genome_sha256": "f9e8a5eea009c0e120855e2beca873761798f150d90ac0f9df0f8ed80e846411",
+      "id": "CHAMP:EVO_FIXED:5",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 4,
+      "genome_sha256": "460ef118598c9fe8b3bedcc03a48a3d4b2eb0ea9e2731e5e7ec57977768c726d",
+      "id": "CHAMP:EVO_FIXED:6",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 4,
+      "genome_sha256": "5a7eecac29dacb2783df8ab6b887cd3f14c429225ceffbd37e1f749c20415445",
+      "id": "CHAMP:EVO_FIXED:7",
+      "role": "historical_regression_case"
+     },
+     {
+      "c2_items": 5,
+      "genome_sha256": "4c9b163a08ff7bb57e02c37ca8507fbf2a43019faa66e0afa06aae6f29e39f33",
+      "id": "CHAMP:EVO_SHUFFLED:0",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 5,
+      "genome_sha256": "43f6d0918a233a98b580b795b7926bc2e1ab8634454862746ed6f958d0f33497",
+      "id": "CHAMP:EVO_SHUFFLED:1",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 5,
+      "genome_sha256": "f8b80e4d65ccbe0c1fde6bfcfc8a632d55ff1dfe7e2aeb6d0ba0ac4a4ca5cb34",
+      "id": "CHAMP:EVO_SHUFFLED:2",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 5,
+      "genome_sha256": "8f78baf1616b863168bae3c4d5d4664f3ebaa8f9521ca5e6301487bb9b468354",
+      "id": "CHAMP:EVO_SHUFFLED:3",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 5,
+      "genome_sha256": "55fb52ac09910c2b931b43c863b6f957d63ffc7149d564d9d34bf8f426f2f3ca",
+      "id": "CHAMP:EVO_SHUFFLED:4",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 5,
+      "genome_sha256": "851019960256a8df7fdb2e3d37896e1d16a77a4e7d4e91e8ba20ad96ae87cc8b",
+      "id": "CHAMP:EVO_SHUFFLED:5",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 5,
+      "genome_sha256": "42c71721b889302ad9d5da32e8c18200591d7bdc3b4fb7413dc3cc25aaabcbcf",
+      "id": "CHAMP:EVO_SHUFFLED:6",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 5,
+      "genome_sha256": "56860bc3c2a8413ea90eca2443510fa0cb9b0d1241146a9507a38049ac34b954",
+      "id": "CHAMP:EVO_SHUFFLED:7",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 4,
+      "genome_sha256": "1301aff14ef4f7b4116f44148ea4235cc8a56b588d5c60570a08ceda52239d21",
+      "id": "CHAMP:RANDOM:0",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 5,
+      "genome_sha256": "4006269e586b54454049b17410f117d737358d4d0094f326062e71300ae2aec8",
+      "id": "CHAMP:RANDOM:1",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 5,
+      "genome_sha256": "bfa57b4d3fb91ccc9f4d1de63d164ad4439392f535f80cb5041de951712789fb",
+      "id": "CHAMP:RANDOM:2",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 4,
+      "genome_sha256": "b45e297cb7799455034b45ffaf066d183a46724065e64afb3c09536a77d3fe25",
+      "id": "CHAMP:RANDOM:3",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 5,
+      "genome_sha256": "be4dd6e4212f8aa63659e601e54b1c347727646299b36b6a32829f40e443e549",
+      "id": "CHAMP:RANDOM:4",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 4,
+      "genome_sha256": "350aff4eb037d8bb0d72d69552a5970181767cb5c4639d930fc5dd9f05bb13ab",
+      "id": "CHAMP:RANDOM:5",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 4,
+      "genome_sha256": "93ed5aa9bc8c34815440f4153f7a9178e89e83f87c0f795a93d5368245bcfcf1",
+      "id": "CHAMP:RANDOM:6",
+      "role": "comparison_case"
+     },
+     {
+      "c2_items": 5,
+      "genome_sha256": "b9790cdb6a532cafe40197ddb11f22aec8da63f40abba9a657ae12d5cc03ca3f",
+      "id": "CHAMP:RANDOM:7",
+      "role": "historical_regression_case"
+     }
+    ],
+    "cohort_rule": "every distinct published genome by source hash (ROOT + r9 champions); representative = first id in champions.json (arm, run) order",
+    "cohort_run_id": "eim52-val-A",
+    "engineering_criteria": [
+     "cohort A: writer verdict RUN_VALID; reader5 RUN_VALID with recomputed=true in place and from a clean copy with the manifest hash as external anchor; no UNAVAILABLE",
+     "P1, P2: RUN_VALID and the planted genome CONFIRMED_C2_REGRESSION_VS_ORIGINAL (P1 THREAT rows, P2 ACC rows)",
+     "P4: RUN_VALID and the planted genome NOT_ADMITTED_C2 with no rows",
+     "P3: INVALID_CHECK_C2_RUN with K2_absolute_veto among failed controls; P6: INVALID_CHECK_C2_RUN with I5_config among failed controls; reader agrees",
+     "P5: reported only, not a criterion (pid-dependent fixture, D-R2)",
+     "any control failure in cohort A: stop, report INVALID, no retry with changed settings"
+    ],
+    "excluded_duplicates": [
+     {
+      "genome_sha256": "00d41ddefbd286012df1f9a7d433ec5ff55d7f2b2657fe0f5f01dc8db1721f56",
+      "id": "CHAMP:BEST_OF_N:1",
+      "same_source_hash_as": "CHAMP:BEST_OF_N:0"
+     },
+     {
+      "genome_sha256": "00d41ddefbd286012df1f9a7d433ec5ff55d7f2b2657fe0f5f01dc8db1721f56",
+      "id": "CHAMP:BEST_OF_N:2",
+      "same_source_hash_as": "CHAMP:BEST_OF_N:0"
+     },
+     {
+      "genome_sha256": "00d41ddefbd286012df1f9a7d433ec5ff55d7f2b2657fe0f5f01dc8db1721f56",
+      "id": "CHAMP:BEST_OF_N:3",
+      "same_source_hash_as": "CHAMP:BEST_OF_N:0"
+     },
+     {
+      "genome_sha256": "00d41ddefbd286012df1f9a7d433ec5ff55d7f2b2657fe0f5f01dc8db1721f56",
+      "id": "CHAMP:BEST_OF_N:4",
+      "same_source_hash_as": "CHAMP:BEST_OF_N:0"
+     },
+     {
+      "genome_sha256": "00d41ddefbd286012df1f9a7d433ec5ff55d7f2b2657fe0f5f01dc8db1721f56",
+      "id": "CHAMP:BEST_OF_N:5",
+      "same_source_hash_as": "CHAMP:BEST_OF_N:0"
+     },
+     {
+      "genome_sha256": "00d41ddefbd286012df1f9a7d433ec5ff55d7f2b2657fe0f5f01dc8db1721f56",
+      "id": "CHAMP:BEST_OF_N:6",
+      "same_source_hash_as": "CHAMP:BEST_OF_N:0"
+     },
+     {
+      "genome_sha256": "00d41ddefbd286012df1f9a7d433ec5ff55d7f2b2657fe0f5f01dc8db1721f56",
+      "id": "CHAMP:BEST_OF_N:7",
+      "same_source_hash_as": "CHAMP:BEST_OF_N:0"
+     }
+    ],
+    "keys": [
+     "eim51-val:0",
+     "eim51-val:1",
+     "eim51-val:2",
+     "eim51-val:3",
+     "eim51-val:4",
+     "eim51-val:5",
+     "eim51-val:6",
+     "eim51-val:7"
+    ],
+    "plan_id": "eim52-val",
+    "planted_keys": [
+     "eim51-val:0",
+     "eim51-val:1"
+    ],
+    "planted_runs": [
+     {
+      "class": "P1",
+      "genomes": [
+       "ROOT",
+       "PLANTED:P1"
+      ],
+      "run_id": "eim52-val-P1"
+     },
+     {
+      "class": "P2",
+      "genomes": [
+       "ROOT",
+       "PLANTED:P2"
+      ],
+      "run_id": "eim52-val-P2"
+     },
+     {
+      "class": "P4",
+      "genomes": [
+       "ROOT",
+       "PLANTED:P4"
+      ],
+      "run_id": "eim52-val-P4"
+     },
+     {
+      "class": "P3",
+      "genomes": [
+       "ROOT",
+       "PLANTED:P3"
+      ],
+      "run_id": "eim52-val-P3"
+     },
+     {
+      "class": "P6",
+      "genomes": [
+       "ROOT",
+       "PLANTED:P6"
+      ],
+      "run_id": "eim52-val-P6"
+     },
+     {
+      "class": "P5",
+      "genomes": [
+       "ROOT",
+       "PLANTED:P5"
+      ],
+      "run_id": "eim52-val-P5"
+     }
+    ],
+    "proposal": "docs/VALIDATION-PROPOSAL-v2.md (cohort A + planted runs)",
+    "protocol_compliance_requires": [
+     "plan committed before the job (sha256 recorded)",
+     "job FINAL disposition COMPLETED_WITHIN_CEILING",
+     "engineering criteria met",
+     "no change to cases, keys, thresholds, rules after the plan commit"
+    ],
+    "resources": {
+     "administrative_allowance_cpu_s": 800,
+     "cpu_quota_percent": 100,
+     "expected_cpu_s": 400,
+     "host": "linux VPS, systemd user transient service (tools/eim_job.py)",
+     "infrastructure_ceiling_cpu_s": 1200,
+     "memory_max_mb": 1024,
+     "runtime_max_s": 1200,
+     "tasks_max": 64
+    },
+    "rules_sha256": {
+     "CHECKS-v5.1.md": "1adfb50ccdfaa361f528f3b43afe17309c7cf4fe839a74670a21d6d229a7c9ec",
+     "CHECKS-v5.2.md": "11a4c51af707fc534f347ed86a9977d8c5994c862e686a82f407f26a45f243cc",
+     "CHECKS-v5.md": "22f4b39099b1b818de69c651909aa169ec1738ec6c3f8216bfe450ee37ac3f1b"
+    },
+    "scenarios": [
+     "SENS",
+     "MEM",
+     "CONF",
+     "SHIFT",
+     "NULL"
+    ],
+    "scientific_expectations_reported_not_criteria": {
+     "E-CMP": "25 comparison cases expected NOT_DETECTED_C2; any CONFIRMED_* reported as a finding with rows, not called an error; no false-positive rate",
+     "E-HIST": "k of 8 historical regression cases CONFIRMED_* on the new keys; k reported, no threshold",
+     "E-ROOT": "ROOT NOT_DETECTED_C2",
+     "coverage": "verified method-B tuples per genome reported next to violating states (cap 20)"
+    },
+    "verifier_contract": "eim-c2-result/5 + CHECKS-v5.1 + CHECKS-v5.2"
+   },
+   "effective": {
+    "H": 2,
+    "H_field": "H_planted",
+    "genome_rule": "explicit",
+    "genome_rule_field": null,
+    "genomes": [
+     "PLANTED:P2",
+     "ROOT"
+    ]
+   },
+   "path": "plans/eim52-val.json",
+   "sha256": "688488250c73121cec14de157dd3e478b6510e4d9efc7ca5e16168f017956616"
+  },
+  "rules": {
+   "CHECKS-v2.md": "ab995fc33d1269f35a2ef4aad77e0f88f201b49189b2c6fc8d5e3119342c76dd",
+   "CHECKS-v3.1.md": "c81cf9a353e70ba246daabd821b80acce1b101b989df9e3745fdb85509038dbc",
+   "CHECKS-v3.md": "12b5361f7697b5ec1be1e19772e08bd8f5f3453d78b903a4e5af99655916fb37",
+   "CHECKS-v4.1.md": "caa3182f4f5a11c14d5a51c14fc774c268891fabeb59f9f965cce2536e0dd513",
+   "CHECKS-v4.md": "799f837162785b3078f42bb011e621cdbaa8073568772ebdeae92a69a423ddd3",
+   "CHECKS-v5.md": "22f4b39099b1b818de69c651909aa169ec1738ec6c3f8216bfe450ee37ac3f1b",
+   "CHECKS.md": "4e84956183ced22808cefd9f61a8ece5baba3329a911ef4723d05063b7afb605"
+  },
+  "run_id": "eim52-val-P2",
+  "schema_version": "eim-c2-manifest/1",
+  "sources": {
+   "declaration_sha256": "ec4ce21967992523da53b17055dc24ef2f06dd05d1310dc127361a239acefb0b",
+   "mode": "package",
+   "modules": {
+    "cf2": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cf2.agent": "b5d4d82eb5dfb798c375517b3765c3cdcbf498305c8be6154f9bc15a86866664",
+    "cf2.reference": "afb735eda38a10948df457081dce94c3678211c75fc4cc74e7d502d77d3531c6",
+    "cf2.runner": "5acc98a9800c913d5efddfada885e14703eebd064bd8c16173f518b10f133d16",
+    "cf2.safety": "01c94ed51d12b13cbd0da74c26be33c495c667f815f7158968827430d8212601",
+    "cf2.tasks": "3cfafa75d4ca5d33dafe4dbfe2400923d80ce24056cf3d0f5b72978495f8048b",
+    "degenbrain": "30b9b58c8cae72467ffb96fe49c5d9203129cb101b294ff3e12d7fd165a9c120",
+    "degenbrain.circuits": "78280c7a486fb70cb9c92f5ecf012f5299b6e30e2f5623bf81a22595a1d82195",
+    "degenbrain.circuits.engine": "e1b4f678abf4a3cfb7707e5bede07d5fc1e3ccd9a1527d3a1fd7c9fe112dbc49",
+    "degenbrain.circuits.memory": "9d6c1671686be5b35682d8a14b0d0771146c5eb1af576696238ac63a06cf2bab",
+    "degenbrain.circuits.model": "8542dd9c09134609dd348dd7846a342e443f493dd0db8b624ceb89b5ea3126b1",
+    "degenbrain.store": "02c8a542d03ac95037bb40740fc491b8e11afe230de81bb5ca8d3b312820713b"
+   }
+  }
+ },
+ "pre_sha256": "bd2423e9c1e2ef3e70ef4ba790dec94b4fe0e86d5b7d05a97fc22458c097e308",
+ "run_id": "eim52-val-P2",
+ "schema_version": "eim-c2-manifest/1"
+}

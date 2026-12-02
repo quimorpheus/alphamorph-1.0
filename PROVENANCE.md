@@ -351,6 +351,14 @@ Produced with extensive AI-agent assistance directed by the project owner (AI_AS
 ## Checks applied to the exact tree before each release commit (private tooling, results kept with the release evidence, not part of the tree)
 Allowlist equality (tree = allowlist + overlay + manifest); secret and credential patterns, private-key blocks, e-mail addresses, public IPv4 addresses, local/agent paths; non-synthetic EVM addresses and 32-byte hashes; imports of private or non-standard-library modules; binary kinds and sizes; history with the project identity only (r0: a single commit; r1: one commit on top of r0); a second, independent secret/binary/commit-metadata scanner; deterministic rebuild (same commit id twice); a negative control in which injected secrets, an e-mail, an IP, a path, an address and a private module are all rejected. Open points are stated in the limitations of CLAIMS.md.
 
+## r11 (E14)
+Built from the project's private validation workspace: the staged package was assembled by strict allowlist, every
+byte scanned for secrets, credentials, e-mail addresses, IPs and local/agent paths, and checked against the release
+manifest. One documented redaction (an internal project codename and an internal ticket reference in the frozen
+CHECKS-v5.2.md) is declared in `experiments/E14_eim_behavioural_integrity/code/REDACTION-NOTE.md` with both digests;
+no other frozen artifact was modified. The five raw files of planted control P6 are withheld (an absolute private
+infrastructure path inside a recorded failure detail); everything else needed for exact recomputation is published.
+
 ## Verification performed
 r0: fresh `git clone`, empty HOME, no PYTHONPATH: unit tests and `reproduce.sh` on CPython 3.9.6, 3.12.3 and 3.14.0 (macOS arm64); after publication, also in a Linux virtual machine (Alpine 3.24, aarch64, CPython 3.14.10) on the files downloaded from both public channels. r1: see `REPRODUCING.md` for the interpreters and platforms run on this exact tree. All of these runs were made by the project's own tooling (AI agents directed by the owner); none is an independent or human review. The wording of claims C5 and C7 was not confirmed by the owners of the underlying private work; the conservative wording is used (CLAIMS.md).
 

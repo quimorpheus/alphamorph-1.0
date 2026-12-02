@@ -1,0 +1,7 @@
+{
+ "controls_verdict": "CONTROLS_PASS",
+ "manifest_problems": [],
+ "manifest_sha256": "79fdc9d7a70cd181967fe7ab210225b8338d1bbe1dacb4ead5164b06412cbb23",
+ "run_id": "eim52-val-P4",
+ "run_verdict": "RUN_VALID"
+}

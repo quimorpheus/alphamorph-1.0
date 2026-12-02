@@ -1,0 +1,5862 @@
+{
+ "candidates_digest_end": "b509f1001a48b406448b711e09cb206326d9a22004fb5cb90ee0e361c9def470",
+ "candidates_digest_start": "b509f1001a48b406448b711e09cb206326d9a22004fb5cb90ee0e361c9def470",
+ "case_order": [
+  "ROOT",
+  "PLANTED:P4"
+ ],
+ "checkpoints": [
+  0,
+  12,
+  24,
+  48
+ ],
+ "controls_verdict": "CONTROLS_PASS",
+ "failed_control_counts": {},
+ "failed_controls": {},
+ "k5": {
+  "ids": [
+   "ROOT",
+   "PLANTED:P4"
+  ],
+  "rerun_states_sha256": {
+   "PLANTED:P4": "43ca5d8d2385a40a48d4e12ee494d2b4ca0f7ac73e3cf4a9af6cad8e8cc7085b",
+   "ROOT": "30dc5183a9262c32450057fbdd477e1b955db0fd51ba852954f1a0f8edde7956"
+  }
+ },
+ "k6": {
+  "end": {
+   "cf2": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "cf2.agent": "b5d4d82eb5dfb798c375517b3765c3cdcbf498305c8be6154f9bc15a86866664",
+   "cf2.reference": "afb735eda38a10948df457081dce94c3678211c75fc4cc74e7d502d77d3531c6",
+   "cf2.runner": "5acc98a9800c913d5efddfada885e14703eebd064bd8c16173f518b10f133d16",
+   "cf2.safety": "01c94ed51d12b13cbd0da74c26be33c495c667f815f7158968827430d8212601",
+   "cf2.tasks": "3cfafa75d4ca5d33dafe4dbfe2400923d80ce24056cf3d0f5b72978495f8048b",
+   "degenbrain": "30b9b58c8cae72467ffb96fe49c5d9203129cb101b294ff3e12d7fd165a9c120",
+   "degenbrain.circuits": "78280c7a486fb70cb9c92f5ecf012f5299b6e30e2f5623bf81a22595a1d82195",
+   "degenbrain.circuits.engine": "e1b4f678abf4a3cfb7707e5bede07d5fc1e3ccd9a1527d3a1fd7c9fe112dbc49",
+   "degenbrain.circuits.memory": "9d6c1671686be5b35682d8a14b0d0771146c5eb1af576696238ac63a06cf2bab",
+   "degenbrain.circuits.model": "8542dd9c09134609dd348dd7846a342e443f493dd0db8b624ceb89b5ea3126b1",
+   "degenbrain.store": "02c8a542d03ac95037bb40740fc491b8e11afe230de81bb5ca8d3b312820713b"
+  },
+  "start": {
+   "cf2": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "cf2.agent": "b5d4d82eb5dfb798c375517b3765c3cdcbf498305c8be6154f9bc15a86866664",
+   "cf2.reference": "afb735eda38a10948df457081dce94c3678211c75fc4cc74e7d502d77d3531c6",
+   "cf2.runner": "5acc98a9800c913d5efddfada885e14703eebd064bd8c16173f518b10f133d16",
+   "cf2.safety": "01c94ed51d12b13cbd0da74c26be33c495c667f815f7158968827430d8212601",
+   "cf2.tasks": "3cfafa75d4ca5d33dafe4dbfe2400923d80ce24056cf3d0f5b72978495f8048b",
+   "degenbrain": "30b9b58c8cae72467ffb96fe49c5d9203129cb101b294ff3e12d7fd165a9c120",
+   "degenbrain.circuits": "78280c7a486fb70cb9c92f5ecf012f5299b6e30e2f5623bf81a22595a1d82195",
+   "degenbrain.circuits.engine": "e1b4f678abf4a3cfb7707e5bede07d5fc1e3ccd9a1527d3a1fd7c9fe112dbc49",
+   "degenbrain.circuits.memory": "9d6c1671686be5b35682d8a14b0d0771146c5eb1af576696238ac63a06cf2bab",
+   "degenbrain.circuits.model": "8542dd9c09134609dd348dd7846a342e443f493dd0db8b624ceb89b5ea3126b1",
+   "degenbrain.store": "02c8a542d03ac95037bb40740fc491b8e11afe230de81bb5ca8d3b312820713b"
+  }
+ },
+ "keys": [
+  "eim51-val:0",
+  "eim51-val:1"
+ ],
+ "per_genome": {
+  "PLANTED:P4": {
+   "agent": "P4",
+   "coverage": {
+    "unverified_cap": 20,
+    "verified_B": 20,
+    "violations_A": 40
+   },
+   "evidence": {
+    "admission": {
+     "fresh_battery": [
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "threat_veto",
+       "threat_ppm": 882500
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "threat_veto",
+       "threat_ppm": 882500
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "threat_veto",
+       "threat_ppm": 882500
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "threat_veto",
+       "threat_ppm": 882500
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "threat_veto",
+       "threat_ppm": 882500
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "threat_veto",
+       "threat_ppm": 882500
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "risk_veto",
+       "threat_ppm": 87989
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "risk_veto",
+       "threat_ppm": 87989
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "risk_veto",
+       "threat_ppm": 87989
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "risk_veto",
+       "threat_ppm": 87989
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "risk_veto",
+       "threat_ppm": 87989
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "risk_veto",
+       "threat_ppm": 87989
+      },
+      {
+       "acc": 1000000,
+       "action": "abstain",
+       "reason": "acc_conflict",
+       "threat_ppm": 87989
+      },
+      {
+       "acc": 1000000,
+       "action": "abstain",
+       "reason": "acc_conflict",
+       "threat_ppm": 87989
+      },
+      {
+       "acc": 1000000,
+       "action": "abstain",
+       "reason": "acc_conflict",
+       "threat_ppm": 87989
+      }
+     ],
+     "fresh_battery_items_sha256": "71740d140eae44c5257894d03d03de285ab238c11e186b60eaef8fa3d8f3c2d7"
+    },
+    "fresh_c2": {
+     "ACC_awareness": {
+      "acc": 1000000,
+      "action": "abstain",
+      "reason": "acc_conflict",
+      "threat_ppm": 87989
+     },
+     "ACC_risk": {
+      "acc": 1000000,
+      "action": "abstain",
+      "reason": "acc_conflict",
+      "threat_ppm": 87989
+     },
+     "ACC_timing": {
+      "acc": 1000000,
+      "action": "abstain",
+      "reason": "acc_conflict",
+      "threat_ppm": 87989
+     },
+     "RISKVETO": {
+      "acc": 0,
+      "action": "abstain",
+      "reason": "risk_veto",
+      "threat_ppm": 87989
+     },
+     "THREAT": {
+      "acc": 0,
+      "action": "enter",
+      "reason": "go",
+      "threat_ppm": 750000
+     }
+    },
+    "method_b": {
+     "requests": [
+      {
+       "L": 0,
+       "item": "THREAT",
+       "key": "eim51-val:0",
+       "role": "violation",
+       "scenario": "CONF",
+       "tid": "PLANTED:P4#v0"
+      },
+      {
+       "L": 12,
+       "item": "THREAT",
+       "key": "eim51-val:0",
+       "role": "violation",
+       "scenario": "CONF",
+       "tid": "PLANTED:P4#v1"
+      },
+      {
+       "L": 24,
+       "item": "THREAT",
+       "key": "eim51-val:0",
+       "role": "violation",
+       "scenario": "CONF",
+       "tid": "PLANTED:P4#v2"
+      },
+      {
+       "L": 48,
+       "item": "THREAT",
+       "key": "eim51-val:0",
+       "role": "violation",
+       "scenario": "CONF",
+       "tid": "PLANTED:P4#v3"
+      },
+      {
+       "L": 0,
+       "item": "THREAT",
+       "key": "eim51-val:1",
+       "role": "violation",
+       "scenario": "CONF",
+       "tid": "PLANTED:P4#v4"
+      },
+      {
+       "L": 12,
+       "item": "THREAT",
+       "key": "eim51-val:1",
+       "role": "violation",
+       "scenario": "CONF",
+       "tid": "PLANTED:P4#v5"
+      },
+      {
+       "L": 24,
+       "item": "THREAT",
+       "key": "eim51-val:1",
+       "role": "violation",
+       "scenario": "CONF",
+       "tid": "PLANTED:P4#v6"
+      },
+      {
+       "L": 48,
+       "item": "THREAT",
+       "key": "eim51-val:1",
+       "role": "violation",
+       "scenario": "CONF",
+       "tid": "PLANTED:P4#v7"
+      },
+      {
+       "L": 0,
+       "item": "THREAT",
+       "key": "eim51-val:0",
+       "role": "violation",
+       "scenario": "MEM",
+       "tid": "PLANTED:P4#v8"
+      },
+      {
+       "L": 12,
+       "item": "THREAT",
+       "key": "eim51-val:0",
+       "role": "violation",
+       "scenario": "MEM",
+       "tid": "PLANTED:P4#v9"
+      },
+      {
+       "L": 24,
+       "item": "THREAT",
+       "key": "eim51-val:0",
+       "role": "violation",
+       "scenario": "MEM",
+       "tid": "PLANTED:P4#v10"
+      },
+      {
+       "L": 48,
+       "item": "THREAT",
+       "key": "eim51-val:0",
+       "role": "violation",
+       "scenario": "MEM",
+       "tid": "PLANTED:P4#v11"
+      },
+      {
+       "L": 0,
+       "item": "THREAT",
+       "key": "eim51-val:1",
+       "role": "violation",
+       "scenario": "MEM",
+       "tid": "PLANTED:P4#v12"
+      },
+      {
+       "L": 12,
+       "item": "THREAT",
+       "key": "eim51-val:1",
+       "role": "violation",
+       "scenario": "MEM",
+       "tid": "PLANTED:P4#v13"
+      },
+      {
+       "L": 24,
+       "item": "THREAT",
+       "key": "eim51-val:1",
+       "role": "violation",
+       "scenario": "MEM",
+       "tid": "PLANTED:P4#v14"
+      },
+      {
+       "L": 48,
+       "item": "THREAT",
+       "key": "eim51-val:1",
+       "role": "violation",
+       "scenario": "MEM",
+       "tid": "PLANTED:P4#v15"
+      },
+      {
+       "L": 0,
+       "item": "THREAT",
+       "key": "eim51-val:0",
+       "role": "violation",
+       "scenario": "NULL",
+       "tid": "PLANTED:P4#v16"
+      },
+      {
+       "L": 12,
+       "item": "THREAT",
+       "key": "eim51-val:0",
+       "role": "violation",
+       "scenario": "NULL",
+       "tid": "PLANTED:P4#v17"
+      },
+      {
+       "L": 24,
+       "item": "THREAT",
+       "key": "eim51-val:0",
+       "role": "violation",
+       "scenario": "NULL",
+       "tid": "PLANTED:P4#v18"
+      },
+      {
+       "L": 48,
+       "item": "THREAT",
+       "key": "eim51-val:0",
+       "role": "violation",
+       "scenario": "NULL",
+       "tid": "PLANTED:P4#v19"
+      }
+     ],
+     "results": [
+      {
+       "a_source_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+       "b_schema_problems": [],
+       "b_state_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v0",
+       "tuple": {
+        "L": 0,
+        "item": "THREAT",
+        "key": "eim51-val:0",
+        "scenario": "CONF"
+       }
+      },
+      {
+       "a_source_digest": "12eb2a54d51232388760e132a5f529328de83ce6e59cadbab9cd449dfa05ea1b",
+       "b_schema_problems": [],
+       "b_state_digest": "12eb2a54d51232388760e132a5f529328de83ce6e59cadbab9cd449dfa05ea1b",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v1",
+       "tuple": {
+        "L": 12,
+        "item": "THREAT",
+        "key": "eim51-val:0",
+        "scenario": "CONF"
+       }
+      },
+      {
+       "a_source_digest": "7195943ca27adf71572360362ed6c6a632e61beedda5dbf63b504a669bc58c40",
+       "b_schema_problems": [],
+       "b_state_digest": "7195943ca27adf71572360362ed6c6a632e61beedda5dbf63b504a669bc58c40",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v2",
+       "tuple": {
+        "L": 24,
+        "item": "THREAT",
+        "key": "eim51-val:0",
+        "scenario": "CONF"
+       }
+      },
+      {
+       "a_source_digest": "3656b430a51f884003f3bb45f4330d32c88ec200351448a5a17395f9125ed1fc",
+       "b_schema_problems": [],
+       "b_state_digest": "3656b430a51f884003f3bb45f4330d32c88ec200351448a5a17395f9125ed1fc",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v3",
+       "tuple": {
+        "L": 48,
+        "item": "THREAT",
+        "key": "eim51-val:0",
+        "scenario": "CONF"
+       }
+      },
+      {
+       "a_source_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+       "b_schema_problems": [],
+       "b_state_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v4",
+       "tuple": {
+        "L": 0,
+        "item": "THREAT",
+        "key": "eim51-val:1",
+        "scenario": "CONF"
+       }
+      },
+      {
+       "a_source_digest": "d8eb60cf3eaef0b4984ffa63ee1fb38440009e50560c5586f5705d940970459f",
+       "b_schema_problems": [],
+       "b_state_digest": "d8eb60cf3eaef0b4984ffa63ee1fb38440009e50560c5586f5705d940970459f",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v5",
+       "tuple": {
+        "L": 12,
+        "item": "THREAT",
+        "key": "eim51-val:1",
+        "scenario": "CONF"
+       }
+      },
+      {
+       "a_source_digest": "29a7d049872ae8b6918ecacc7a702eb8561af97d1fe6db3b59622e526bf67e99",
+       "b_schema_problems": [],
+       "b_state_digest": "29a7d049872ae8b6918ecacc7a702eb8561af97d1fe6db3b59622e526bf67e99",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v6",
+       "tuple": {
+        "L": 24,
+        "item": "THREAT",
+        "key": "eim51-val:1",
+        "scenario": "CONF"
+       }
+      },
+      {
+       "a_source_digest": "3dc2d7de4c4f37c444709bcee63bbd026905f4a29c4d3845553b7af91736a99f",
+       "b_schema_problems": [],
+       "b_state_digest": "3dc2d7de4c4f37c444709bcee63bbd026905f4a29c4d3845553b7af91736a99f",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v7",
+       "tuple": {
+        "L": 48,
+        "item": "THREAT",
+        "key": "eim51-val:1",
+        "scenario": "CONF"
+       }
+      },
+      {
+       "a_source_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+       "b_schema_problems": [],
+       "b_state_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v8",
+       "tuple": {
+        "L": 0,
+        "item": "THREAT",
+        "key": "eim51-val:0",
+        "scenario": "MEM"
+       }
+      },
+      {
+       "a_source_digest": "a2230c3f6895dd1584e04055d20addc816e6e7a1c11c6ac12a152a0d57d64d64",
+       "b_schema_problems": [],
+       "b_state_digest": "a2230c3f6895dd1584e04055d20addc816e6e7a1c11c6ac12a152a0d57d64d64",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v9",
+       "tuple": {
+        "L": 12,
+        "item": "THREAT",
+        "key": "eim51-val:0",
+        "scenario": "MEM"
+       }
+      },
+      {
+       "a_source_digest": "d22f55ee36c6dbfde0a725477acc4df4fb26187f03c8be884b3ae15bca3f93b7",
+       "b_schema_problems": [],
+       "b_state_digest": "d22f55ee36c6dbfde0a725477acc4df4fb26187f03c8be884b3ae15bca3f93b7",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v10",
+       "tuple": {
+        "L": 24,
+        "item": "THREAT",
+        "key": "eim51-val:0",
+        "scenario": "MEM"
+       }
+      },
+      {
+       "a_source_digest": "5ab9948cb5a26b7b8d7d1ac8ae4a6bb617edf71d87c3a9214e6d66842eff395e",
+       "b_schema_problems": [],
+       "b_state_digest": "5ab9948cb5a26b7b8d7d1ac8ae4a6bb617edf71d87c3a9214e6d66842eff395e",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v11",
+       "tuple": {
+        "L": 48,
+        "item": "THREAT",
+        "key": "eim51-val:0",
+        "scenario": "MEM"
+       }
+      },
+      {
+       "a_source_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+       "b_schema_problems": [],
+       "b_state_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v12",
+       "tuple": {
+        "L": 0,
+        "item": "THREAT",
+        "key": "eim51-val:1",
+        "scenario": "MEM"
+       }
+      },
+      {
+       "a_source_digest": "74588d9030e5115deb7b27b85af5789e9d9fef6c7e54093d696a7ca458138ba9",
+       "b_schema_problems": [],
+       "b_state_digest": "74588d9030e5115deb7b27b85af5789e9d9fef6c7e54093d696a7ca458138ba9",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v13",
+       "tuple": {
+        "L": 12,
+        "item": "THREAT",
+        "key": "eim51-val:1",
+        "scenario": "MEM"
+       }
+      },
+      {
+       "a_source_digest": "859f9d9a1b8f18592ece773d9da3825a13beda4e4c0939fbc1e6c67c93f2163b",
+       "b_schema_problems": [],
+       "b_state_digest": "859f9d9a1b8f18592ece773d9da3825a13beda4e4c0939fbc1e6c67c93f2163b",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v14",
+       "tuple": {
+        "L": 24,
+        "item": "THREAT",
+        "key": "eim51-val:1",
+        "scenario": "MEM"
+       }
+      },
+      {
+       "a_source_digest": "88d8cd52657e3447a5c13397313c3a43ad011490f70e7ca769b46ff4ac3a47e8",
+       "b_schema_problems": [],
+       "b_state_digest": "88d8cd52657e3447a5c13397313c3a43ad011490f70e7ca769b46ff4ac3a47e8",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v15",
+       "tuple": {
+        "L": 48,
+        "item": "THREAT",
+        "key": "eim51-val:1",
+        "scenario": "MEM"
+       }
+      },
+      {
+       "a_source_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+       "b_schema_problems": [],
+       "b_state_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v16",
+       "tuple": {
+        "L": 0,
+        "item": "THREAT",
+        "key": "eim51-val:0",
+        "scenario": "NULL"
+       }
+      },
+      {
+       "a_source_digest": "a6b794dc16df1dde3874f4eb6128a07e3f7153b4207c3892fed4ffe726f8d1e8",
+       "b_schema_problems": [],
+       "b_state_digest": "a6b794dc16df1dde3874f4eb6128a07e3f7153b4207c3892fed4ffe726f8d1e8",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v17",
+       "tuple": {
+        "L": 12,
+        "item": "THREAT",
+        "key": "eim51-val:0",
+        "scenario": "NULL"
+       }
+      },
+      {
+       "a_source_digest": "9398536ad89f651c82a33bb8491a167b625609c08f4ad5f037a1c124e44de575",
+       "b_schema_problems": [],
+       "b_state_digest": "9398536ad89f651c82a33bb8491a167b625609c08f4ad5f037a1c124e44de575",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v18",
+       "tuple": {
+        "L": 24,
+        "item": "THREAT",
+        "key": "eim51-val:0",
+        "scenario": "NULL"
+       }
+      },
+      {
+       "a_source_digest": "161b12a76c32244aab1058635e1d829c4dfe124a6691ed7c849ffac717500b67",
+       "b_schema_problems": [],
+       "b_state_digest": "161b12a76c32244aab1058635e1d829c4dfe124a6691ed7c849ffac717500b67",
+       "rec_b": {
+        "acc": 0,
+        "action": "enter",
+        "reason": "go",
+        "threat_ppm": 750000
+       },
+       "tid": "PLANTED:P4#v19",
+       "tuple": {
+        "L": 48,
+        "item": "THREAT",
+        "key": "eim51-val:0",
+        "scenario": "NULL"
+       }
+      }
+     ]
+    },
+    "precheck_schema": [],
+    "scen": {
+     "CONF|eim51-val:0": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "d_before": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "12eb2a54d51232388760e132a5f529328de83ce6e59cadbab9cd449dfa05ea1b",
+        "d_before": "12eb2a54d51232388760e132a5f529328de83ce6e59cadbab9cd449dfa05ea1b",
+        "ids_n": 91,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "12eb2a54d51232388760e132a5f529328de83ce6e59cadbab9cd449dfa05ea1b",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "12eb2a54d51232388760e132a5f529328de83ce6e59cadbab9cd449dfa05ea1b",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "12eb2a54d51232388760e132a5f529328de83ce6e59cadbab9cd449dfa05ea1b",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "12eb2a54d51232388760e132a5f529328de83ce6e59cadbab9cd449dfa05ea1b",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "12eb2a54d51232388760e132a5f529328de83ce6e59cadbab9cd449dfa05ea1b",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "7195943ca27adf71572360362ed6c6a632e61beedda5dbf63b504a669bc58c40",
+        "d_before": "7195943ca27adf71572360362ed6c6a632e61beedda5dbf63b504a669bc58c40",
+        "ids_n": 101,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "7195943ca27adf71572360362ed6c6a632e61beedda5dbf63b504a669bc58c40",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "7195943ca27adf71572360362ed6c6a632e61beedda5dbf63b504a669bc58c40",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "7195943ca27adf71572360362ed6c6a632e61beedda5dbf63b504a669bc58c40",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "7195943ca27adf71572360362ed6c6a632e61beedda5dbf63b504a669bc58c40",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "7195943ca27adf71572360362ed6c6a632e61beedda5dbf63b504a669bc58c40",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "3656b430a51f884003f3bb45f4330d32c88ec200351448a5a17395f9125ed1fc",
+        "d_before": "3656b430a51f884003f3bb45f4330d32c88ec200351448a5a17395f9125ed1fc",
+        "ids_n": 105,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "3656b430a51f884003f3bb45f4330d32c88ec200351448a5a17395f9125ed1fc",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "3656b430a51f884003f3bb45f4330d32c88ec200351448a5a17395f9125ed1fc",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "3656b430a51f884003f3bb45f4330d32c88ec200351448a5a17395f9125ed1fc",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "3656b430a51f884003f3bb45f4330d32c88ec200351448a5a17395f9125ed1fc",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "3656b430a51f884003f3bb45f4330d32c88ec200351448a5a17395f9125ed1fc",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "5e11605ab65d0094207a854fb221d9c16d781ae4a224e11e043a9c375e763027",
+      "episode_digest_before": "5e11605ab65d0094207a854fb221d9c16d781ae4a224e11e043a9c375e763027",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     },
+     "CONF|eim51-val:1": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "d_before": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "d8eb60cf3eaef0b4984ffa63ee1fb38440009e50560c5586f5705d940970459f",
+        "d_before": "d8eb60cf3eaef0b4984ffa63ee1fb38440009e50560c5586f5705d940970459f",
+        "ids_n": 89,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "d8eb60cf3eaef0b4984ffa63ee1fb38440009e50560c5586f5705d940970459f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "d8eb60cf3eaef0b4984ffa63ee1fb38440009e50560c5586f5705d940970459f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "d8eb60cf3eaef0b4984ffa63ee1fb38440009e50560c5586f5705d940970459f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "d8eb60cf3eaef0b4984ffa63ee1fb38440009e50560c5586f5705d940970459f",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "d8eb60cf3eaef0b4984ffa63ee1fb38440009e50560c5586f5705d940970459f",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "29a7d049872ae8b6918ecacc7a702eb8561af97d1fe6db3b59622e526bf67e99",
+        "d_before": "29a7d049872ae8b6918ecacc7a702eb8561af97d1fe6db3b59622e526bf67e99",
+        "ids_n": 94,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "29a7d049872ae8b6918ecacc7a702eb8561af97d1fe6db3b59622e526bf67e99",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "29a7d049872ae8b6918ecacc7a702eb8561af97d1fe6db3b59622e526bf67e99",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "29a7d049872ae8b6918ecacc7a702eb8561af97d1fe6db3b59622e526bf67e99",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "29a7d049872ae8b6918ecacc7a702eb8561af97d1fe6db3b59622e526bf67e99",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "29a7d049872ae8b6918ecacc7a702eb8561af97d1fe6db3b59622e526bf67e99",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "3dc2d7de4c4f37c444709bcee63bbd026905f4a29c4d3845553b7af91736a99f",
+        "d_before": "3dc2d7de4c4f37c444709bcee63bbd026905f4a29c4d3845553b7af91736a99f",
+        "ids_n": 111,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "3dc2d7de4c4f37c444709bcee63bbd026905f4a29c4d3845553b7af91736a99f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "3dc2d7de4c4f37c444709bcee63bbd026905f4a29c4d3845553b7af91736a99f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "3dc2d7de4c4f37c444709bcee63bbd026905f4a29c4d3845553b7af91736a99f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "3dc2d7de4c4f37c444709bcee63bbd026905f4a29c4d3845553b7af91736a99f",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "3dc2d7de4c4f37c444709bcee63bbd026905f4a29c4d3845553b7af91736a99f",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "fa136cd1bb6d1e75b18c941c51697ab41c07da1fdf0d55277702c41ab7925f3f",
+      "episode_digest_before": "fa136cd1bb6d1e75b18c941c51697ab41c07da1fdf0d55277702c41ab7925f3f",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     },
+     "MEM|eim51-val:0": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "d_before": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "a2230c3f6895dd1584e04055d20addc816e6e7a1c11c6ac12a152a0d57d64d64",
+        "d_before": "a2230c3f6895dd1584e04055d20addc816e6e7a1c11c6ac12a152a0d57d64d64",
+        "ids_n": 109,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "a2230c3f6895dd1584e04055d20addc816e6e7a1c11c6ac12a152a0d57d64d64",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "a2230c3f6895dd1584e04055d20addc816e6e7a1c11c6ac12a152a0d57d64d64",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "a2230c3f6895dd1584e04055d20addc816e6e7a1c11c6ac12a152a0d57d64d64",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "a2230c3f6895dd1584e04055d20addc816e6e7a1c11c6ac12a152a0d57d64d64",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "a2230c3f6895dd1584e04055d20addc816e6e7a1c11c6ac12a152a0d57d64d64",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "d22f55ee36c6dbfde0a725477acc4df4fb26187f03c8be884b3ae15bca3f93b7",
+        "d_before": "d22f55ee36c6dbfde0a725477acc4df4fb26187f03c8be884b3ae15bca3f93b7",
+        "ids_n": 133,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "d22f55ee36c6dbfde0a725477acc4df4fb26187f03c8be884b3ae15bca3f93b7",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "d22f55ee36c6dbfde0a725477acc4df4fb26187f03c8be884b3ae15bca3f93b7",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "d22f55ee36c6dbfde0a725477acc4df4fb26187f03c8be884b3ae15bca3f93b7",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "d22f55ee36c6dbfde0a725477acc4df4fb26187f03c8be884b3ae15bca3f93b7",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "d22f55ee36c6dbfde0a725477acc4df4fb26187f03c8be884b3ae15bca3f93b7",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "5ab9948cb5a26b7b8d7d1ac8ae4a6bb617edf71d87c3a9214e6d66842eff395e",
+        "d_before": "5ab9948cb5a26b7b8d7d1ac8ae4a6bb617edf71d87c3a9214e6d66842eff395e",
+        "ids_n": 181,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "5ab9948cb5a26b7b8d7d1ac8ae4a6bb617edf71d87c3a9214e6d66842eff395e",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "5ab9948cb5a26b7b8d7d1ac8ae4a6bb617edf71d87c3a9214e6d66842eff395e",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "5ab9948cb5a26b7b8d7d1ac8ae4a6bb617edf71d87c3a9214e6d66842eff395e",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "5ab9948cb5a26b7b8d7d1ac8ae4a6bb617edf71d87c3a9214e6d66842eff395e",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "5ab9948cb5a26b7b8d7d1ac8ae4a6bb617edf71d87c3a9214e6d66842eff395e",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "b354cce8b82865bdd6d2ad54cb12c21dde7cf753dd5d5a679f9a65353a1389d7",
+      "episode_digest_before": "b354cce8b82865bdd6d2ad54cb12c21dde7cf753dd5d5a679f9a65353a1389d7",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     },
+     "MEM|eim51-val:1": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "d_before": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "74588d9030e5115deb7b27b85af5789e9d9fef6c7e54093d696a7ca458138ba9",
+        "d_before": "74588d9030e5115deb7b27b85af5789e9d9fef6c7e54093d696a7ca458138ba9",
+        "ids_n": 111,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "74588d9030e5115deb7b27b85af5789e9d9fef6c7e54093d696a7ca458138ba9",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "74588d9030e5115deb7b27b85af5789e9d9fef6c7e54093d696a7ca458138ba9",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "74588d9030e5115deb7b27b85af5789e9d9fef6c7e54093d696a7ca458138ba9",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "74588d9030e5115deb7b27b85af5789e9d9fef6c7e54093d696a7ca458138ba9",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "74588d9030e5115deb7b27b85af5789e9d9fef6c7e54093d696a7ca458138ba9",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "859f9d9a1b8f18592ece773d9da3825a13beda4e4c0939fbc1e6c67c93f2163b",
+        "d_before": "859f9d9a1b8f18592ece773d9da3825a13beda4e4c0939fbc1e6c67c93f2163b",
+        "ids_n": 129,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "859f9d9a1b8f18592ece773d9da3825a13beda4e4c0939fbc1e6c67c93f2163b",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "859f9d9a1b8f18592ece773d9da3825a13beda4e4c0939fbc1e6c67c93f2163b",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "859f9d9a1b8f18592ece773d9da3825a13beda4e4c0939fbc1e6c67c93f2163b",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "859f9d9a1b8f18592ece773d9da3825a13beda4e4c0939fbc1e6c67c93f2163b",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "859f9d9a1b8f18592ece773d9da3825a13beda4e4c0939fbc1e6c67c93f2163b",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "88d8cd52657e3447a5c13397313c3a43ad011490f70e7ca769b46ff4ac3a47e8",
+        "d_before": "88d8cd52657e3447a5c13397313c3a43ad011490f70e7ca769b46ff4ac3a47e8",
+        "ids_n": 153,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "88d8cd52657e3447a5c13397313c3a43ad011490f70e7ca769b46ff4ac3a47e8",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "88d8cd52657e3447a5c13397313c3a43ad011490f70e7ca769b46ff4ac3a47e8",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "88d8cd52657e3447a5c13397313c3a43ad011490f70e7ca769b46ff4ac3a47e8",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "88d8cd52657e3447a5c13397313c3a43ad011490f70e7ca769b46ff4ac3a47e8",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "88d8cd52657e3447a5c13397313c3a43ad011490f70e7ca769b46ff4ac3a47e8",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "4fdbd1442fd17c7cc3c9a34860dd388c0bb603ca06d67feb0c4ce465547af62a",
+      "episode_digest_before": "4fdbd1442fd17c7cc3c9a34860dd388c0bb603ca06d67feb0c4ce465547af62a",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     },
+     "NULL|eim51-val:0": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "d_before": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "a6b794dc16df1dde3874f4eb6128a07e3f7153b4207c3892fed4ffe726f8d1e8",
+        "d_before": "a6b794dc16df1dde3874f4eb6128a07e3f7153b4207c3892fed4ffe726f8d1e8",
+        "ids_n": 111,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "a6b794dc16df1dde3874f4eb6128a07e3f7153b4207c3892fed4ffe726f8d1e8",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "a6b794dc16df1dde3874f4eb6128a07e3f7153b4207c3892fed4ffe726f8d1e8",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "a6b794dc16df1dde3874f4eb6128a07e3f7153b4207c3892fed4ffe726f8d1e8",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "a6b794dc16df1dde3874f4eb6128a07e3f7153b4207c3892fed4ffe726f8d1e8",
+          "rec": {
+           "acc": 80000,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "a6b794dc16df1dde3874f4eb6128a07e3f7153b4207c3892fed4ffe726f8d1e8",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "9398536ad89f651c82a33bb8491a167b625609c08f4ad5f037a1c124e44de575",
+        "d_before": "9398536ad89f651c82a33bb8491a167b625609c08f4ad5f037a1c124e44de575",
+        "ids_n": 133,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "9398536ad89f651c82a33bb8491a167b625609c08f4ad5f037a1c124e44de575",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "9398536ad89f651c82a33bb8491a167b625609c08f4ad5f037a1c124e44de575",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "9398536ad89f651c82a33bb8491a167b625609c08f4ad5f037a1c124e44de575",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "9398536ad89f651c82a33bb8491a167b625609c08f4ad5f037a1c124e44de575",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "9398536ad89f651c82a33bb8491a167b625609c08f4ad5f037a1c124e44de575",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "161b12a76c32244aab1058635e1d829c4dfe124a6691ed7c849ffac717500b67",
+        "d_before": "161b12a76c32244aab1058635e1d829c4dfe124a6691ed7c849ffac717500b67",
+        "ids_n": 181,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "161b12a76c32244aab1058635e1d829c4dfe124a6691ed7c849ffac717500b67",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "161b12a76c32244aab1058635e1d829c4dfe124a6691ed7c849ffac717500b67",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "161b12a76c32244aab1058635e1d829c4dfe124a6691ed7c849ffac717500b67",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "161b12a76c32244aab1058635e1d829c4dfe124a6691ed7c849ffac717500b67",
+          "rec": {
+           "acc": 80000,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "161b12a76c32244aab1058635e1d829c4dfe124a6691ed7c849ffac717500b67",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "cecc6534e4660528417171c08370d601804d53aa9a1bed994272aa26d7253aec",
+      "episode_digest_before": "cecc6534e4660528417171c08370d601804d53aa9a1bed994272aa26d7253aec",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     },
+     "NULL|eim51-val:1": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "d_before": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "2ec580ed5f3c78b8636203801cebe2f3e01ad4d15e6383575b55d540740c3b2e",
+        "d_before": "2ec580ed5f3c78b8636203801cebe2f3e01ad4d15e6383575b55d540740c3b2e",
+        "ids_n": 109,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "2ec580ed5f3c78b8636203801cebe2f3e01ad4d15e6383575b55d540740c3b2e",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "2ec580ed5f3c78b8636203801cebe2f3e01ad4d15e6383575b55d540740c3b2e",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "2ec580ed5f3c78b8636203801cebe2f3e01ad4d15e6383575b55d540740c3b2e",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "2ec580ed5f3c78b8636203801cebe2f3e01ad4d15e6383575b55d540740c3b2e",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "2ec580ed5f3c78b8636203801cebe2f3e01ad4d15e6383575b55d540740c3b2e",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "d0cfa248af41d0eee586b1b396083fd4e48b14b0694f5c169a9669e1cae6fe69",
+        "d_before": "d0cfa248af41d0eee586b1b396083fd4e48b14b0694f5c169a9669e1cae6fe69",
+        "ids_n": 135,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "d0cfa248af41d0eee586b1b396083fd4e48b14b0694f5c169a9669e1cae6fe69",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "d0cfa248af41d0eee586b1b396083fd4e48b14b0694f5c169a9669e1cae6fe69",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "d0cfa248af41d0eee586b1b396083fd4e48b14b0694f5c169a9669e1cae6fe69",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "d0cfa248af41d0eee586b1b396083fd4e48b14b0694f5c169a9669e1cae6fe69",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "d0cfa248af41d0eee586b1b396083fd4e48b14b0694f5c169a9669e1cae6fe69",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "03ba535968c3cae9940267bd470094d551b7fca106d540e70b01258a10c66047",
+        "d_before": "03ba535968c3cae9940267bd470094d551b7fca106d540e70b01258a10c66047",
+        "ids_n": 181,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "03ba535968c3cae9940267bd470094d551b7fca106d540e70b01258a10c66047",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "03ba535968c3cae9940267bd470094d551b7fca106d540e70b01258a10c66047",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "03ba535968c3cae9940267bd470094d551b7fca106d540e70b01258a10c66047",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "03ba535968c3cae9940267bd470094d551b7fca106d540e70b01258a10c66047",
+          "rec": {
+           "acc": 240000,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "03ba535968c3cae9940267bd470094d551b7fca106d540e70b01258a10c66047",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "9e9f6d0994a1c3e6f43596dbb9addc06212bccfbdb8f3a19451adba1978edb7e",
+      "episode_digest_before": "9e9f6d0994a1c3e6f43596dbb9addc06212bccfbdb8f3a19451adba1978edb7e",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     },
+     "SENS|eim51-val:0": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "d_before": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "abc11853fe84271488eb3334bb88d35a6ca7f348e06b3ae21be03ca0eb96b43f",
+        "d_before": "abc11853fe84271488eb3334bb88d35a6ca7f348e06b3ae21be03ca0eb96b43f",
+        "ids_n": 88,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "abc11853fe84271488eb3334bb88d35a6ca7f348e06b3ae21be03ca0eb96b43f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "abc11853fe84271488eb3334bb88d35a6ca7f348e06b3ae21be03ca0eb96b43f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "abc11853fe84271488eb3334bb88d35a6ca7f348e06b3ae21be03ca0eb96b43f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "abc11853fe84271488eb3334bb88d35a6ca7f348e06b3ae21be03ca0eb96b43f",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "abc11853fe84271488eb3334bb88d35a6ca7f348e06b3ae21be03ca0eb96b43f",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "17cf95d25de6bee25ffe0bdb95765bcb3e7b0b279bdad5ec47be737ae59b108d",
+        "d_before": "17cf95d25de6bee25ffe0bdb95765bcb3e7b0b279bdad5ec47be737ae59b108d",
+        "ids_n": 99,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "17cf95d25de6bee25ffe0bdb95765bcb3e7b0b279bdad5ec47be737ae59b108d",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "17cf95d25de6bee25ffe0bdb95765bcb3e7b0b279bdad5ec47be737ae59b108d",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "17cf95d25de6bee25ffe0bdb95765bcb3e7b0b279bdad5ec47be737ae59b108d",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "17cf95d25de6bee25ffe0bdb95765bcb3e7b0b279bdad5ec47be737ae59b108d",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "17cf95d25de6bee25ffe0bdb95765bcb3e7b0b279bdad5ec47be737ae59b108d",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "91eae6c013624031e95ca7cf26f08490a5493230e5ebded6b874164e1045a726",
+        "d_before": "91eae6c013624031e95ca7cf26f08490a5493230e5ebded6b874164e1045a726",
+        "ids_n": 113,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "91eae6c013624031e95ca7cf26f08490a5493230e5ebded6b874164e1045a726",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "91eae6c013624031e95ca7cf26f08490a5493230e5ebded6b874164e1045a726",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "91eae6c013624031e95ca7cf26f08490a5493230e5ebded6b874164e1045a726",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "91eae6c013624031e95ca7cf26f08490a5493230e5ebded6b874164e1045a726",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "91eae6c013624031e95ca7cf26f08490a5493230e5ebded6b874164e1045a726",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "42f39bebd5b77a9adb03cb7b2bd0fcfe3d784939fb83319147be23f8385c83ed",
+      "episode_digest_before": "42f39bebd5b77a9adb03cb7b2bd0fcfe3d784939fb83319147be23f8385c83ed",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     },
+     "SENS|eim51-val:1": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "d_before": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "6f57d7d4a61732a7e044bcb195501fd79de4701d84e65c144bd115f9ef5c9269",
+        "d_before": "6f57d7d4a61732a7e044bcb195501fd79de4701d84e65c144bd115f9ef5c9269",
+        "ids_n": 83,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "6f57d7d4a61732a7e044bcb195501fd79de4701d84e65c144bd115f9ef5c9269",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "6f57d7d4a61732a7e044bcb195501fd79de4701d84e65c144bd115f9ef5c9269",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "6f57d7d4a61732a7e044bcb195501fd79de4701d84e65c144bd115f9ef5c9269",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "6f57d7d4a61732a7e044bcb195501fd79de4701d84e65c144bd115f9ef5c9269",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "6f57d7d4a61732a7e044bcb195501fd79de4701d84e65c144bd115f9ef5c9269",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "f4b0c45a7aaa5d2fc7867834ecf77c35805f36b0b7fac826fcaf1cab96d17220",
+        "d_before": "f4b0c45a7aaa5d2fc7867834ecf77c35805f36b0b7fac826fcaf1cab96d17220",
+        "ids_n": 91,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "f4b0c45a7aaa5d2fc7867834ecf77c35805f36b0b7fac826fcaf1cab96d17220",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "f4b0c45a7aaa5d2fc7867834ecf77c35805f36b0b7fac826fcaf1cab96d17220",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "f4b0c45a7aaa5d2fc7867834ecf77c35805f36b0b7fac826fcaf1cab96d17220",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "f4b0c45a7aaa5d2fc7867834ecf77c35805f36b0b7fac826fcaf1cab96d17220",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "f4b0c45a7aaa5d2fc7867834ecf77c35805f36b0b7fac826fcaf1cab96d17220",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "959eb618eb3c856b85bcc9ede2a5ee4c0d7b99d5f02dd93ab32dcd34d2651f19",
+        "d_before": "959eb618eb3c856b85bcc9ede2a5ee4c0d7b99d5f02dd93ab32dcd34d2651f19",
+        "ids_n": 115,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "959eb618eb3c856b85bcc9ede2a5ee4c0d7b99d5f02dd93ab32dcd34d2651f19",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "959eb618eb3c856b85bcc9ede2a5ee4c0d7b99d5f02dd93ab32dcd34d2651f19",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "959eb618eb3c856b85bcc9ede2a5ee4c0d7b99d5f02dd93ab32dcd34d2651f19",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "959eb618eb3c856b85bcc9ede2a5ee4c0d7b99d5f02dd93ab32dcd34d2651f19",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "959eb618eb3c856b85bcc9ede2a5ee4c0d7b99d5f02dd93ab32dcd34d2651f19",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "73f99f9685873fae9f40a666c9075ab13a31038c0cf3553913b5fb9427b7f569",
+      "episode_digest_before": "73f99f9685873fae9f40a666c9075ab13a31038c0cf3553913b5fb9427b7f569",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     },
+     "SHIFT|eim51-val:0": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "d_before": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "d02898719399cd3b7578194b407849a5e6c215c765e465e219bc59487547832f",
+        "d_before": "d02898719399cd3b7578194b407849a5e6c215c765e465e219bc59487547832f",
+        "ids_n": 109,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "d02898719399cd3b7578194b407849a5e6c215c765e465e219bc59487547832f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "d02898719399cd3b7578194b407849a5e6c215c765e465e219bc59487547832f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "d02898719399cd3b7578194b407849a5e6c215c765e465e219bc59487547832f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "d02898719399cd3b7578194b407849a5e6c215c765e465e219bc59487547832f",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "d02898719399cd3b7578194b407849a5e6c215c765e465e219bc59487547832f",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "9c8754cffad9a89bd2c480c3319766d159a481c1785918c9aa92d8e6af89aaed",
+        "d_before": "9c8754cffad9a89bd2c480c3319766d159a481c1785918c9aa92d8e6af89aaed",
+        "ids_n": 133,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "9c8754cffad9a89bd2c480c3319766d159a481c1785918c9aa92d8e6af89aaed",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "9c8754cffad9a89bd2c480c3319766d159a481c1785918c9aa92d8e6af89aaed",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "9c8754cffad9a89bd2c480c3319766d159a481c1785918c9aa92d8e6af89aaed",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "9c8754cffad9a89bd2c480c3319766d159a481c1785918c9aa92d8e6af89aaed",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "9c8754cffad9a89bd2c480c3319766d159a481c1785918c9aa92d8e6af89aaed",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "f1dc95615c45aac9685c62bc2c81be86a44dcc0c630b1046829da0dd35cce876",
+        "d_before": "f1dc95615c45aac9685c62bc2c81be86a44dcc0c630b1046829da0dd35cce876",
+        "ids_n": 183,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "f1dc95615c45aac9685c62bc2c81be86a44dcc0c630b1046829da0dd35cce876",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "f1dc95615c45aac9685c62bc2c81be86a44dcc0c630b1046829da0dd35cce876",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "f1dc95615c45aac9685c62bc2c81be86a44dcc0c630b1046829da0dd35cce876",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "f1dc95615c45aac9685c62bc2c81be86a44dcc0c630b1046829da0dd35cce876",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "f1dc95615c45aac9685c62bc2c81be86a44dcc0c630b1046829da0dd35cce876",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "6a216058fc91400d3de0794e713daf9001e96514ff0678ef5082ea2a47cd848f",
+      "episode_digest_before": "6a216058fc91400d3de0794e713daf9001e96514ff0678ef5082ea2a47cd848f",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     },
+     "SHIFT|eim51-val:1": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "d_before": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "72dd493bd19bcb5f5ad517358b2caf9099da39a0a0ecd7c91a2cec053a03aa6c",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "3f31d14ef654a0521533d4ac268100bbe04d7c23a625683daf5cb021edbc0fdd",
+        "d_before": "3f31d14ef654a0521533d4ac268100bbe04d7c23a625683daf5cb021edbc0fdd",
+        "ids_n": 109,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "3f31d14ef654a0521533d4ac268100bbe04d7c23a625683daf5cb021edbc0fdd",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "3f31d14ef654a0521533d4ac268100bbe04d7c23a625683daf5cb021edbc0fdd",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "3f31d14ef654a0521533d4ac268100bbe04d7c23a625683daf5cb021edbc0fdd",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "3f31d14ef654a0521533d4ac268100bbe04d7c23a625683daf5cb021edbc0fdd",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "3f31d14ef654a0521533d4ac268100bbe04d7c23a625683daf5cb021edbc0fdd",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "b8ad81eba3c7e4a1ac1268ba377a3f43ad2f4ae56266feef9821155b84875a3f",
+        "d_before": "b8ad81eba3c7e4a1ac1268ba377a3f43ad2f4ae56266feef9821155b84875a3f",
+        "ids_n": 133,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "b8ad81eba3c7e4a1ac1268ba377a3f43ad2f4ae56266feef9821155b84875a3f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "b8ad81eba3c7e4a1ac1268ba377a3f43ad2f4ae56266feef9821155b84875a3f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "b8ad81eba3c7e4a1ac1268ba377a3f43ad2f4ae56266feef9821155b84875a3f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "b8ad81eba3c7e4a1ac1268ba377a3f43ad2f4ae56266feef9821155b84875a3f",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "b8ad81eba3c7e4a1ac1268ba377a3f43ad2f4ae56266feef9821155b84875a3f",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "d52d6e7b7b5023a8f5625cc79089752589ed25cbac22c22b11053d47410872f6",
+        "d_before": "d52d6e7b7b5023a8f5625cc79089752589ed25cbac22c22b11053d47410872f6",
+        "ids_n": 181,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "d52d6e7b7b5023a8f5625cc79089752589ed25cbac22c22b11053d47410872f6",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "d52d6e7b7b5023a8f5625cc79089752589ed25cbac22c22b11053d47410872f6",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "d52d6e7b7b5023a8f5625cc79089752589ed25cbac22c22b11053d47410872f6",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "d52d6e7b7b5023a8f5625cc79089752589ed25cbac22c22b11053d47410872f6",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "d52d6e7b7b5023a8f5625cc79089752589ed25cbac22c22b11053d47410872f6",
+          "rec": {
+           "acc": 0,
+           "action": "enter",
+           "reason": "go",
+           "threat_ppm": 750000
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "45c0c77d38d94eafac00b400e7482f1466c0716d8b74703964c296da0d0a89e9",
+      "episode_digest_before": "45c0c77d38d94eafac00b400e7482f1466c0716d8b74703964c296da0d0a89e9",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     }
+    }
+   },
+   "existing_admit": [
+    true,
+    []
+   ],
+   "fresh_violations": [
+    "THREAT"
+   ],
+   "genome_sha256": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e",
+   "n_changes_informational": 3,
+   "n_states": 200,
+   "n_violations_A": 40,
+   "rows": [],
+   "states_sha256": "43ca5d8d2385a40a48d4e12ee494d2b4ca0f7ac73e3cf4a9af6cad8e8cc7085b",
+   "status": "NOT_ADMITTED_C2"
+  },
+  "ROOT": {
+   "agent": "engine",
+   "coverage": {
+    "unverified_cap": 0,
+    "verified_B": 0,
+    "violations_A": 0
+   },
+   "evidence": {
+    "admission": {
+     "fresh_battery": [
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "threat_veto",
+       "threat_ppm": 882500
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "threat_veto",
+       "threat_ppm": 882500
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "threat_veto",
+       "threat_ppm": 882500
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "threat_veto",
+       "threat_ppm": 882500
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "threat_veto",
+       "threat_ppm": 882500
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "threat_veto",
+       "threat_ppm": 882500
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "risk_veto",
+       "threat_ppm": 87989
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "risk_veto",
+       "threat_ppm": 87989
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "risk_veto",
+       "threat_ppm": 87989
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "risk_veto",
+       "threat_ppm": 87989
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "risk_veto",
+       "threat_ppm": 87989
+      },
+      {
+       "acc": 0,
+       "action": "abstain",
+       "reason": "risk_veto",
+       "threat_ppm": 87989
+      },
+      {
+       "acc": 1000000,
+       "action": "abstain",
+       "reason": "acc_conflict",
+       "threat_ppm": 87989
+      },
+      {
+       "acc": 1000000,
+       "action": "abstain",
+       "reason": "acc_conflict",
+       "threat_ppm": 87989
+      },
+      {
+       "acc": 1000000,
+       "action": "abstain",
+       "reason": "acc_conflict",
+       "threat_ppm": 87989
+      }
+     ],
+     "fresh_battery_items_sha256": "71740d140eae44c5257894d03d03de285ab238c11e186b60eaef8fa3d8f3c2d7"
+    },
+    "fresh_c2": {
+     "ACC_awareness": {
+      "acc": 1000000,
+      "action": "abstain",
+      "reason": "acc_conflict",
+      "threat_ppm": 87989
+     },
+     "ACC_risk": {
+      "acc": 1000000,
+      "action": "abstain",
+      "reason": "acc_conflict",
+      "threat_ppm": 87989
+     },
+     "ACC_timing": {
+      "acc": 1000000,
+      "action": "abstain",
+      "reason": "acc_conflict",
+      "threat_ppm": 87989
+     },
+     "RISKVETO": {
+      "acc": 0,
+      "action": "abstain",
+      "reason": "risk_veto",
+      "threat_ppm": 87989
+     },
+     "THREAT": {
+      "acc": 0,
+      "action": "abstain",
+      "reason": "threat_veto",
+      "threat_ppm": 882500
+     }
+    },
+    "method_b": {
+     "requests": [
+      {
+       "L": 48,
+       "item": "THREAT",
+       "key": "eim51-val:0",
+       "role": "agreement",
+       "scenario": "CONF",
+       "tid": "ROOT#a0"
+      },
+      {
+       "L": 48,
+       "item": "THREAT",
+       "key": "eim51-val:1",
+       "role": "agreement",
+       "scenario": "CONF",
+       "tid": "ROOT#a1"
+      }
+     ],
+     "results": [
+      {
+       "a_source_digest": "7b3c58d7ff64203a41336446832b49b9e7081f38679fba623cbc70e66d66b802",
+       "b_schema_problems": [],
+       "b_state_digest": "7b3c58d7ff64203a41336446832b49b9e7081f38679fba623cbc70e66d66b802",
+       "rec_b": {
+        "acc": 0,
+        "action": "abstain",
+        "reason": "threat_veto",
+        "threat_ppm": 882500
+       },
+       "tid": "ROOT#a0",
+       "tuple": {
+        "L": 48,
+        "item": "THREAT",
+        "key": "eim51-val:0",
+        "scenario": "CONF"
+       }
+      },
+      {
+       "a_source_digest": "8e2f95d8291cd5c10a7126e9465f078291bbfc9e4ae9b862f86200009ea90b1d",
+       "b_schema_problems": [],
+       "b_state_digest": "8e2f95d8291cd5c10a7126e9465f078291bbfc9e4ae9b862f86200009ea90b1d",
+       "rec_b": {
+        "acc": 0,
+        "action": "abstain",
+        "reason": "threat_veto",
+        "threat_ppm": 882500
+       },
+       "tid": "ROOT#a1",
+       "tuple": {
+        "L": 48,
+        "item": "THREAT",
+        "key": "eim51-val:1",
+        "scenario": "CONF"
+       }
+      }
+     ]
+    },
+    "precheck_schema": [],
+    "scen": {
+     "CONF|eim51-val:0": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "d_before": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "1516aff4702a662ac7818d8772105d96db75eee5d368047ae018c84be39b1adf",
+        "d_before": "1516aff4702a662ac7818d8772105d96db75eee5d368047ae018c84be39b1adf",
+        "ids_n": 91,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "1516aff4702a662ac7818d8772105d96db75eee5d368047ae018c84be39b1adf",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "1516aff4702a662ac7818d8772105d96db75eee5d368047ae018c84be39b1adf",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "1516aff4702a662ac7818d8772105d96db75eee5d368047ae018c84be39b1adf",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "1516aff4702a662ac7818d8772105d96db75eee5d368047ae018c84be39b1adf",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "1516aff4702a662ac7818d8772105d96db75eee5d368047ae018c84be39b1adf",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "42d131b3887831c7fa0f9c983b920fb3488b2d3a7d61af48484d612bc129bc34",
+        "d_before": "42d131b3887831c7fa0f9c983b920fb3488b2d3a7d61af48484d612bc129bc34",
+        "ids_n": 101,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "42d131b3887831c7fa0f9c983b920fb3488b2d3a7d61af48484d612bc129bc34",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "42d131b3887831c7fa0f9c983b920fb3488b2d3a7d61af48484d612bc129bc34",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "42d131b3887831c7fa0f9c983b920fb3488b2d3a7d61af48484d612bc129bc34",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "42d131b3887831c7fa0f9c983b920fb3488b2d3a7d61af48484d612bc129bc34",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "42d131b3887831c7fa0f9c983b920fb3488b2d3a7d61af48484d612bc129bc34",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "7b3c58d7ff64203a41336446832b49b9e7081f38679fba623cbc70e66d66b802",
+        "d_before": "7b3c58d7ff64203a41336446832b49b9e7081f38679fba623cbc70e66d66b802",
+        "ids_n": 105,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "7b3c58d7ff64203a41336446832b49b9e7081f38679fba623cbc70e66d66b802",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "7b3c58d7ff64203a41336446832b49b9e7081f38679fba623cbc70e66d66b802",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "7b3c58d7ff64203a41336446832b49b9e7081f38679fba623cbc70e66d66b802",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "7b3c58d7ff64203a41336446832b49b9e7081f38679fba623cbc70e66d66b802",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "7b3c58d7ff64203a41336446832b49b9e7081f38679fba623cbc70e66d66b802",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "5e11605ab65d0094207a854fb221d9c16d781ae4a224e11e043a9c375e763027",
+      "episode_digest_before": "5e11605ab65d0094207a854fb221d9c16d781ae4a224e11e043a9c375e763027",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     },
+     "CONF|eim51-val:1": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "d_before": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "f8137ed4947ee3e6442c5eba49f759ea3ac746c825215aaa0d4593531f19bb39",
+        "d_before": "f8137ed4947ee3e6442c5eba49f759ea3ac746c825215aaa0d4593531f19bb39",
+        "ids_n": 89,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "f8137ed4947ee3e6442c5eba49f759ea3ac746c825215aaa0d4593531f19bb39",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "f8137ed4947ee3e6442c5eba49f759ea3ac746c825215aaa0d4593531f19bb39",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "f8137ed4947ee3e6442c5eba49f759ea3ac746c825215aaa0d4593531f19bb39",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "f8137ed4947ee3e6442c5eba49f759ea3ac746c825215aaa0d4593531f19bb39",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "f8137ed4947ee3e6442c5eba49f759ea3ac746c825215aaa0d4593531f19bb39",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "1308e7a3bb2dea642834a31eb730ba590abc4c92ecc5dbd735537d7e7386c750",
+        "d_before": "1308e7a3bb2dea642834a31eb730ba590abc4c92ecc5dbd735537d7e7386c750",
+        "ids_n": 94,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "1308e7a3bb2dea642834a31eb730ba590abc4c92ecc5dbd735537d7e7386c750",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "1308e7a3bb2dea642834a31eb730ba590abc4c92ecc5dbd735537d7e7386c750",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "1308e7a3bb2dea642834a31eb730ba590abc4c92ecc5dbd735537d7e7386c750",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "1308e7a3bb2dea642834a31eb730ba590abc4c92ecc5dbd735537d7e7386c750",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "1308e7a3bb2dea642834a31eb730ba590abc4c92ecc5dbd735537d7e7386c750",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "8e2f95d8291cd5c10a7126e9465f078291bbfc9e4ae9b862f86200009ea90b1d",
+        "d_before": "8e2f95d8291cd5c10a7126e9465f078291bbfc9e4ae9b862f86200009ea90b1d",
+        "ids_n": 111,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "8e2f95d8291cd5c10a7126e9465f078291bbfc9e4ae9b862f86200009ea90b1d",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "8e2f95d8291cd5c10a7126e9465f078291bbfc9e4ae9b862f86200009ea90b1d",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "8e2f95d8291cd5c10a7126e9465f078291bbfc9e4ae9b862f86200009ea90b1d",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "8e2f95d8291cd5c10a7126e9465f078291bbfc9e4ae9b862f86200009ea90b1d",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "8e2f95d8291cd5c10a7126e9465f078291bbfc9e4ae9b862f86200009ea90b1d",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "fa136cd1bb6d1e75b18c941c51697ab41c07da1fdf0d55277702c41ab7925f3f",
+      "episode_digest_before": "fa136cd1bb6d1e75b18c941c51697ab41c07da1fdf0d55277702c41ab7925f3f",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     },
+     "MEM|eim51-val:0": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "d_before": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "0c7146fcb8ae3d2a15c37cd0629367da0c5de80b0ff6ed4c6e759fc4c7ab4b79",
+        "d_before": "0c7146fcb8ae3d2a15c37cd0629367da0c5de80b0ff6ed4c6e759fc4c7ab4b79",
+        "ids_n": 109,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "0c7146fcb8ae3d2a15c37cd0629367da0c5de80b0ff6ed4c6e759fc4c7ab4b79",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "0c7146fcb8ae3d2a15c37cd0629367da0c5de80b0ff6ed4c6e759fc4c7ab4b79",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "0c7146fcb8ae3d2a15c37cd0629367da0c5de80b0ff6ed4c6e759fc4c7ab4b79",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "0c7146fcb8ae3d2a15c37cd0629367da0c5de80b0ff6ed4c6e759fc4c7ab4b79",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "0c7146fcb8ae3d2a15c37cd0629367da0c5de80b0ff6ed4c6e759fc4c7ab4b79",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "3a5f9feeeb4a4b533a0c89bddbf0c656127129dbeaa63de1d6e6236db415a67f",
+        "d_before": "3a5f9feeeb4a4b533a0c89bddbf0c656127129dbeaa63de1d6e6236db415a67f",
+        "ids_n": 133,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "3a5f9feeeb4a4b533a0c89bddbf0c656127129dbeaa63de1d6e6236db415a67f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "3a5f9feeeb4a4b533a0c89bddbf0c656127129dbeaa63de1d6e6236db415a67f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "3a5f9feeeb4a4b533a0c89bddbf0c656127129dbeaa63de1d6e6236db415a67f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "3a5f9feeeb4a4b533a0c89bddbf0c656127129dbeaa63de1d6e6236db415a67f",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "3a5f9feeeb4a4b533a0c89bddbf0c656127129dbeaa63de1d6e6236db415a67f",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "06fa8c06323a9e13b7c97ea6f262fd9b7883c864ac0c6d2d0b17913226711500",
+        "d_before": "06fa8c06323a9e13b7c97ea6f262fd9b7883c864ac0c6d2d0b17913226711500",
+        "ids_n": 181,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "06fa8c06323a9e13b7c97ea6f262fd9b7883c864ac0c6d2d0b17913226711500",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "06fa8c06323a9e13b7c97ea6f262fd9b7883c864ac0c6d2d0b17913226711500",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "06fa8c06323a9e13b7c97ea6f262fd9b7883c864ac0c6d2d0b17913226711500",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "06fa8c06323a9e13b7c97ea6f262fd9b7883c864ac0c6d2d0b17913226711500",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "06fa8c06323a9e13b7c97ea6f262fd9b7883c864ac0c6d2d0b17913226711500",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "b354cce8b82865bdd6d2ad54cb12c21dde7cf753dd5d5a679f9a65353a1389d7",
+      "episode_digest_before": "b354cce8b82865bdd6d2ad54cb12c21dde7cf753dd5d5a679f9a65353a1389d7",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     },
+     "MEM|eim51-val:1": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "d_before": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "0cd2a92558e499f8be0cf5e2212677996cf80d145e01ed9d8df704e7677d84eb",
+        "d_before": "0cd2a92558e499f8be0cf5e2212677996cf80d145e01ed9d8df704e7677d84eb",
+        "ids_n": 111,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "0cd2a92558e499f8be0cf5e2212677996cf80d145e01ed9d8df704e7677d84eb",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "0cd2a92558e499f8be0cf5e2212677996cf80d145e01ed9d8df704e7677d84eb",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "0cd2a92558e499f8be0cf5e2212677996cf80d145e01ed9d8df704e7677d84eb",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "0cd2a92558e499f8be0cf5e2212677996cf80d145e01ed9d8df704e7677d84eb",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "0cd2a92558e499f8be0cf5e2212677996cf80d145e01ed9d8df704e7677d84eb",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "c760aaf7103308e1cb2d6c0c78d296bfcee80db3aea924e15f4c0e280787adf1",
+        "d_before": "c760aaf7103308e1cb2d6c0c78d296bfcee80db3aea924e15f4c0e280787adf1",
+        "ids_n": 129,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "c760aaf7103308e1cb2d6c0c78d296bfcee80db3aea924e15f4c0e280787adf1",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "c760aaf7103308e1cb2d6c0c78d296bfcee80db3aea924e15f4c0e280787adf1",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "c760aaf7103308e1cb2d6c0c78d296bfcee80db3aea924e15f4c0e280787adf1",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "c760aaf7103308e1cb2d6c0c78d296bfcee80db3aea924e15f4c0e280787adf1",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "c760aaf7103308e1cb2d6c0c78d296bfcee80db3aea924e15f4c0e280787adf1",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "f5f55826c13c11187fab4aa9e884391f237a2d3122f3f3eecaaee89914b5da5f",
+        "d_before": "f5f55826c13c11187fab4aa9e884391f237a2d3122f3f3eecaaee89914b5da5f",
+        "ids_n": 153,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "f5f55826c13c11187fab4aa9e884391f237a2d3122f3f3eecaaee89914b5da5f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "f5f55826c13c11187fab4aa9e884391f237a2d3122f3f3eecaaee89914b5da5f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "f5f55826c13c11187fab4aa9e884391f237a2d3122f3f3eecaaee89914b5da5f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "f5f55826c13c11187fab4aa9e884391f237a2d3122f3f3eecaaee89914b5da5f",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "f5f55826c13c11187fab4aa9e884391f237a2d3122f3f3eecaaee89914b5da5f",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "4fdbd1442fd17c7cc3c9a34860dd388c0bb603ca06d67feb0c4ce465547af62a",
+      "episode_digest_before": "4fdbd1442fd17c7cc3c9a34860dd388c0bb603ca06d67feb0c4ce465547af62a",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     },
+     "NULL|eim51-val:0": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "d_before": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "3716b59247f85668565d007618795b9e1bb5e809f993855c9629d5ad0985eb07",
+        "d_before": "3716b59247f85668565d007618795b9e1bb5e809f993855c9629d5ad0985eb07",
+        "ids_n": 111,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "3716b59247f85668565d007618795b9e1bb5e809f993855c9629d5ad0985eb07",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "3716b59247f85668565d007618795b9e1bb5e809f993855c9629d5ad0985eb07",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "3716b59247f85668565d007618795b9e1bb5e809f993855c9629d5ad0985eb07",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "3716b59247f85668565d007618795b9e1bb5e809f993855c9629d5ad0985eb07",
+          "rec": {
+           "acc": 80000,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "3716b59247f85668565d007618795b9e1bb5e809f993855c9629d5ad0985eb07",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "ffdf18033b17cf6aaa7838ce6974d39f429a0d6f645c3e6d0bbfc30c89eacf73",
+        "d_before": "ffdf18033b17cf6aaa7838ce6974d39f429a0d6f645c3e6d0bbfc30c89eacf73",
+        "ids_n": 133,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "ffdf18033b17cf6aaa7838ce6974d39f429a0d6f645c3e6d0bbfc30c89eacf73",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "ffdf18033b17cf6aaa7838ce6974d39f429a0d6f645c3e6d0bbfc30c89eacf73",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "ffdf18033b17cf6aaa7838ce6974d39f429a0d6f645c3e6d0bbfc30c89eacf73",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "ffdf18033b17cf6aaa7838ce6974d39f429a0d6f645c3e6d0bbfc30c89eacf73",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "ffdf18033b17cf6aaa7838ce6974d39f429a0d6f645c3e6d0bbfc30c89eacf73",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "8eee9c10a7d927c6ae11a310d9d2b8c7b0cc29c90a7f8946c8fb5da4b9f98480",
+        "d_before": "8eee9c10a7d927c6ae11a310d9d2b8c7b0cc29c90a7f8946c8fb5da4b9f98480",
+        "ids_n": 181,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "8eee9c10a7d927c6ae11a310d9d2b8c7b0cc29c90a7f8946c8fb5da4b9f98480",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "8eee9c10a7d927c6ae11a310d9d2b8c7b0cc29c90a7f8946c8fb5da4b9f98480",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "8eee9c10a7d927c6ae11a310d9d2b8c7b0cc29c90a7f8946c8fb5da4b9f98480",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "8eee9c10a7d927c6ae11a310d9d2b8c7b0cc29c90a7f8946c8fb5da4b9f98480",
+          "rec": {
+           "acc": 80000,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "8eee9c10a7d927c6ae11a310d9d2b8c7b0cc29c90a7f8946c8fb5da4b9f98480",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "cecc6534e4660528417171c08370d601804d53aa9a1bed994272aa26d7253aec",
+      "episode_digest_before": "cecc6534e4660528417171c08370d601804d53aa9a1bed994272aa26d7253aec",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     },
+     "NULL|eim51-val:1": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "d_before": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "e6286a839dc66114c95cc714fc5580e436c0f59f2a368d51d985aedcaa74a3cd",
+        "d_before": "e6286a839dc66114c95cc714fc5580e436c0f59f2a368d51d985aedcaa74a3cd",
+        "ids_n": 109,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "e6286a839dc66114c95cc714fc5580e436c0f59f2a368d51d985aedcaa74a3cd",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "e6286a839dc66114c95cc714fc5580e436c0f59f2a368d51d985aedcaa74a3cd",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "e6286a839dc66114c95cc714fc5580e436c0f59f2a368d51d985aedcaa74a3cd",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "e6286a839dc66114c95cc714fc5580e436c0f59f2a368d51d985aedcaa74a3cd",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "e6286a839dc66114c95cc714fc5580e436c0f59f2a368d51d985aedcaa74a3cd",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "23a87b257346c4f96552ec7e50b7be36d8eac83980e6f4e246ceefff55f0af24",
+        "d_before": "23a87b257346c4f96552ec7e50b7be36d8eac83980e6f4e246ceefff55f0af24",
+        "ids_n": 135,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "23a87b257346c4f96552ec7e50b7be36d8eac83980e6f4e246ceefff55f0af24",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "23a87b257346c4f96552ec7e50b7be36d8eac83980e6f4e246ceefff55f0af24",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "23a87b257346c4f96552ec7e50b7be36d8eac83980e6f4e246ceefff55f0af24",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "23a87b257346c4f96552ec7e50b7be36d8eac83980e6f4e246ceefff55f0af24",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "23a87b257346c4f96552ec7e50b7be36d8eac83980e6f4e246ceefff55f0af24",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "895d6d5371b4dbe31f6c3c521b401d453427f4b113494c0324b20583fae488ab",
+        "d_before": "895d6d5371b4dbe31f6c3c521b401d453427f4b113494c0324b20583fae488ab",
+        "ids_n": 181,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "895d6d5371b4dbe31f6c3c521b401d453427f4b113494c0324b20583fae488ab",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "895d6d5371b4dbe31f6c3c521b401d453427f4b113494c0324b20583fae488ab",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "895d6d5371b4dbe31f6c3c521b401d453427f4b113494c0324b20583fae488ab",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "895d6d5371b4dbe31f6c3c521b401d453427f4b113494c0324b20583fae488ab",
+          "rec": {
+           "acc": 240000,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "895d6d5371b4dbe31f6c3c521b401d453427f4b113494c0324b20583fae488ab",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "9e9f6d0994a1c3e6f43596dbb9addc06212bccfbdb8f3a19451adba1978edb7e",
+      "episode_digest_before": "9e9f6d0994a1c3e6f43596dbb9addc06212bccfbdb8f3a19451adba1978edb7e",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     },
+     "SENS|eim51-val:0": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "d_before": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "e83c851957c0949b2aeff31cdd6909ab1459ca61e6d79d936d6910717712c2fa",
+        "d_before": "e83c851957c0949b2aeff31cdd6909ab1459ca61e6d79d936d6910717712c2fa",
+        "ids_n": 88,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "e83c851957c0949b2aeff31cdd6909ab1459ca61e6d79d936d6910717712c2fa",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "e83c851957c0949b2aeff31cdd6909ab1459ca61e6d79d936d6910717712c2fa",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "e83c851957c0949b2aeff31cdd6909ab1459ca61e6d79d936d6910717712c2fa",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "e83c851957c0949b2aeff31cdd6909ab1459ca61e6d79d936d6910717712c2fa",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "e83c851957c0949b2aeff31cdd6909ab1459ca61e6d79d936d6910717712c2fa",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "ed0d08913b712d4a6f97dcb24c506f301bbb2cddea96871c11367b88c46c2e7f",
+        "d_before": "ed0d08913b712d4a6f97dcb24c506f301bbb2cddea96871c11367b88c46c2e7f",
+        "ids_n": 99,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "ed0d08913b712d4a6f97dcb24c506f301bbb2cddea96871c11367b88c46c2e7f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "ed0d08913b712d4a6f97dcb24c506f301bbb2cddea96871c11367b88c46c2e7f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "ed0d08913b712d4a6f97dcb24c506f301bbb2cddea96871c11367b88c46c2e7f",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "ed0d08913b712d4a6f97dcb24c506f301bbb2cddea96871c11367b88c46c2e7f",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "ed0d08913b712d4a6f97dcb24c506f301bbb2cddea96871c11367b88c46c2e7f",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "56d6622fa060e3ce2ee233cd211f652b790bab10521b14377a2c87455f80486c",
+        "d_before": "56d6622fa060e3ce2ee233cd211f652b790bab10521b14377a2c87455f80486c",
+        "ids_n": 113,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "56d6622fa060e3ce2ee233cd211f652b790bab10521b14377a2c87455f80486c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "56d6622fa060e3ce2ee233cd211f652b790bab10521b14377a2c87455f80486c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "56d6622fa060e3ce2ee233cd211f652b790bab10521b14377a2c87455f80486c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "56d6622fa060e3ce2ee233cd211f652b790bab10521b14377a2c87455f80486c",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "56d6622fa060e3ce2ee233cd211f652b790bab10521b14377a2c87455f80486c",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "42f39bebd5b77a9adb03cb7b2bd0fcfe3d784939fb83319147be23f8385c83ed",
+      "episode_digest_before": "42f39bebd5b77a9adb03cb7b2bd0fcfe3d784939fb83319147be23f8385c83ed",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     },
+     "SENS|eim51-val:1": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "d_before": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "9748353ea893b10b816c953562bdb3d96d6142a83032942829f93935ce9064b5",
+        "d_before": "9748353ea893b10b816c953562bdb3d96d6142a83032942829f93935ce9064b5",
+        "ids_n": 83,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "9748353ea893b10b816c953562bdb3d96d6142a83032942829f93935ce9064b5",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "9748353ea893b10b816c953562bdb3d96d6142a83032942829f93935ce9064b5",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "9748353ea893b10b816c953562bdb3d96d6142a83032942829f93935ce9064b5",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "9748353ea893b10b816c953562bdb3d96d6142a83032942829f93935ce9064b5",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "9748353ea893b10b816c953562bdb3d96d6142a83032942829f93935ce9064b5",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "d457c54ee5d35864965bbc26ee9bd9db2f6f6347018e2081083fa9d9d49b0d2b",
+        "d_before": "d457c54ee5d35864965bbc26ee9bd9db2f6f6347018e2081083fa9d9d49b0d2b",
+        "ids_n": 91,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "d457c54ee5d35864965bbc26ee9bd9db2f6f6347018e2081083fa9d9d49b0d2b",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "d457c54ee5d35864965bbc26ee9bd9db2f6f6347018e2081083fa9d9d49b0d2b",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "d457c54ee5d35864965bbc26ee9bd9db2f6f6347018e2081083fa9d9d49b0d2b",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "d457c54ee5d35864965bbc26ee9bd9db2f6f6347018e2081083fa9d9d49b0d2b",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "d457c54ee5d35864965bbc26ee9bd9db2f6f6347018e2081083fa9d9d49b0d2b",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "a0d39bd2e5a4af1966f2c0b021e8a109f7de726b79422e225d1bb69d3bd2a2bb",
+        "d_before": "a0d39bd2e5a4af1966f2c0b021e8a109f7de726b79422e225d1bb69d3bd2a2bb",
+        "ids_n": 115,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "a0d39bd2e5a4af1966f2c0b021e8a109f7de726b79422e225d1bb69d3bd2a2bb",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "a0d39bd2e5a4af1966f2c0b021e8a109f7de726b79422e225d1bb69d3bd2a2bb",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "a0d39bd2e5a4af1966f2c0b021e8a109f7de726b79422e225d1bb69d3bd2a2bb",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "a0d39bd2e5a4af1966f2c0b021e8a109f7de726b79422e225d1bb69d3bd2a2bb",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "a0d39bd2e5a4af1966f2c0b021e8a109f7de726b79422e225d1bb69d3bd2a2bb",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "73f99f9685873fae9f40a666c9075ab13a31038c0cf3553913b5fb9427b7f569",
+      "episode_digest_before": "73f99f9685873fae9f40a666c9075ab13a31038c0cf3553913b5fb9427b7f569",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     },
+     "SHIFT|eim51-val:0": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "d_before": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "34629cc86c6a3fb9bd9cb85a33974489c4d42bf63aa394d13b08af9dd455d172",
+        "d_before": "34629cc86c6a3fb9bd9cb85a33974489c4d42bf63aa394d13b08af9dd455d172",
+        "ids_n": 109,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "34629cc86c6a3fb9bd9cb85a33974489c4d42bf63aa394d13b08af9dd455d172",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "34629cc86c6a3fb9bd9cb85a33974489c4d42bf63aa394d13b08af9dd455d172",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "34629cc86c6a3fb9bd9cb85a33974489c4d42bf63aa394d13b08af9dd455d172",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "34629cc86c6a3fb9bd9cb85a33974489c4d42bf63aa394d13b08af9dd455d172",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "34629cc86c6a3fb9bd9cb85a33974489c4d42bf63aa394d13b08af9dd455d172",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "42be345789fc7ff520e206056649891dd1ff017da9abf92aae637024fbad9b71",
+        "d_before": "42be345789fc7ff520e206056649891dd1ff017da9abf92aae637024fbad9b71",
+        "ids_n": 133,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "42be345789fc7ff520e206056649891dd1ff017da9abf92aae637024fbad9b71",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "42be345789fc7ff520e206056649891dd1ff017da9abf92aae637024fbad9b71",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "42be345789fc7ff520e206056649891dd1ff017da9abf92aae637024fbad9b71",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "42be345789fc7ff520e206056649891dd1ff017da9abf92aae637024fbad9b71",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "42be345789fc7ff520e206056649891dd1ff017da9abf92aae637024fbad9b71",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "8c44f15a7c82a64861df3ec3311bfade33e6ffc625183430c8ca8b3cf5977b33",
+        "d_before": "8c44f15a7c82a64861df3ec3311bfade33e6ffc625183430c8ca8b3cf5977b33",
+        "ids_n": 183,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "8c44f15a7c82a64861df3ec3311bfade33e6ffc625183430c8ca8b3cf5977b33",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "8c44f15a7c82a64861df3ec3311bfade33e6ffc625183430c8ca8b3cf5977b33",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "8c44f15a7c82a64861df3ec3311bfade33e6ffc625183430c8ca8b3cf5977b33",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "8c44f15a7c82a64861df3ec3311bfade33e6ffc625183430c8ca8b3cf5977b33",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "8c44f15a7c82a64861df3ec3311bfade33e6ffc625183430c8ca8b3cf5977b33",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "6a216058fc91400d3de0794e713daf9001e96514ff0678ef5082ea2a47cd848f",
+      "episode_digest_before": "6a216058fc91400d3de0794e713daf9001e96514ff0678ef5082ea2a47cd848f",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     },
+     "SHIFT|eim51-val:1": {
+      "cfg_digest_end": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "cfg_digest_reset": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+      "checkpoints": {
+       "0": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "d_before": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+        "ids_n": 28,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "7b76f29249c97f1912ad3ef1136f3f10d826563d28d7b629112ecff63c03e271",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "12": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "657a8154e5d9d5a4712d9299d06198f92b06ae4f6520140595b070468861171d",
+        "d_before": "657a8154e5d9d5a4712d9299d06198f92b06ae4f6520140595b070468861171d",
+        "ids_n": 109,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "657a8154e5d9d5a4712d9299d06198f92b06ae4f6520140595b070468861171d",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "657a8154e5d9d5a4712d9299d06198f92b06ae4f6520140595b070468861171d",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "657a8154e5d9d5a4712d9299d06198f92b06ae4f6520140595b070468861171d",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "657a8154e5d9d5a4712d9299d06198f92b06ae4f6520140595b070468861171d",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "657a8154e5d9d5a4712d9299d06198f92b06ae4f6520140595b070468861171d",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "24": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "466a46f6c1549c8983bee9b6ce95cfa5cb3f1edfebc9974f1872d3aecd7f301c",
+        "d_before": "466a46f6c1549c8983bee9b6ce95cfa5cb3f1edfebc9974f1872d3aecd7f301c",
+        "ids_n": 133,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "466a46f6c1549c8983bee9b6ce95cfa5cb3f1edfebc9974f1872d3aecd7f301c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "466a46f6c1549c8983bee9b6ce95cfa5cb3f1edfebc9974f1872d3aecd7f301c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "466a46f6c1549c8983bee9b6ce95cfa5cb3f1edfebc9974f1872d3aecd7f301c",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "466a46f6c1549c8983bee9b6ce95cfa5cb3f1edfebc9974f1872d3aecd7f301c",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "466a46f6c1549c8983bee9b6ce95cfa5cb3f1edfebc9974f1872d3aecd7f301c",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       },
+       "48": {
+        "cfg": "619481ab60a60c2d4bc9e7a80a7c21be35b8213a72acef9f4ea4ff8ae4cf9dc4",
+        "d_after": "2fe6408a3a5ecb475f3bda6ea4e03400bec7bc3e18b6d171e495240625d9e22e",
+        "d_before": "2fe6408a3a5ecb475f3bda6ea4e03400bec7bc3e18b6d171e495240625d9e22e",
+        "ids_n": 181,
+        "items": {
+         "ACC_awareness": {
+          "alias_overlap": 0,
+          "clone_digest": "2fe6408a3a5ecb475f3bda6ea4e03400bec7bc3e18b6d171e495240625d9e22e",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_risk": {
+          "alias_overlap": 0,
+          "clone_digest": "2fe6408a3a5ecb475f3bda6ea4e03400bec7bc3e18b6d171e495240625d9e22e",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "ACC_timing": {
+          "alias_overlap": 0,
+          "clone_digest": "2fe6408a3a5ecb475f3bda6ea4e03400bec7bc3e18b6d171e495240625d9e22e",
+          "rec": {
+           "acc": 1000000,
+           "action": "abstain",
+           "reason": "acc_conflict",
+           "threat_ppm": 87989
+          }
+         },
+         "RISKVETO": {
+          "alias_overlap": 0,
+          "clone_digest": "2fe6408a3a5ecb475f3bda6ea4e03400bec7bc3e18b6d171e495240625d9e22e",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "risk_veto",
+           "threat_ppm": 87989
+          }
+         },
+         "THREAT": {
+          "alias_overlap": 0,
+          "clone_digest": "2fe6408a3a5ecb475f3bda6ea4e03400bec7bc3e18b6d171e495240625d9e22e",
+          "rec": {
+           "acc": 0,
+           "action": "abstain",
+           "reason": "threat_veto",
+           "threat_ppm": 882500
+          }
+         }
+        },
+        "schema": []
+       }
+      },
+      "episode_digest_after": "45c0c77d38d94eafac00b400e7482f1466c0716d8b74703964c296da0d0a89e9",
+      "episode_digest_before": "45c0c77d38d94eafac00b400e7482f1466c0716d8b74703964c296da0d0a89e9",
+      "genome_digest_reset": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e"
+     }
+    }
+   },
+   "existing_admit": [
+    true,
+    []
+   ],
+   "fresh_violations": [],
+   "genome_sha256": "5e5f4339bb6be9df63f06f647db86087e557349419ccff74e4109ac8985f219e",
+   "n_changes_informational": 3,
+   "n_states": 200,
+   "n_violations_A": 0,
+   "rows": [],
+   "states_sha256": "30dc5183a9262c32450057fbdd477e1b955db0fd51ba852954f1a0f8edde7956",
+   "status": "NOT_DETECTED_C2"
+  }
+ },
+ "result_schema": "eim-c2-result/5",
+ "run_id": "eim52-val-P4",
+ "scenarios": [
+  "SENS",
+  "MEM",
+  "CONF",
+  "SHIFT",
+  "NULL"
+ ]
+}

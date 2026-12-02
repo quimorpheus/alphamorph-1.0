@@ -1,0 +1,11 @@
+{
+ "exports": [
+  {
+   "classification": "PUBLIC_RESEARCH_REPLAY",
+   "file": "experience.json",
+   "run_id": "eim52-val-A",
+   "sha256": "e5cf85f935bf9104a2795310e9701e9139a2938c9a24cce47551294bbc4ee97a"
+  }
+ ],
+ "schema": "eim-experience-index/1"
+}

@@ -82,3 +82,9 @@ The owners of the private work behind C5 and C7 have not confirmed the original 
 **E12 scope** (`experiments/E12_resource_allocation_registered/PUBLICATION-WORDING.md` section 3): AM-0054 compared the existing AlphaMorph circuit, which is blind to prices, remaining budget and availability, uses a static specialist set per genome, and does not use memory in its request formula, against price-aware routers. It does not establish whether architectural evolution could compete under equivalent information and actions, and it is not evidence that evolution cannot improve resource allocation.
 
 **E13 (C56):** **EXPLORATORY — INCONCLUSIVE**; never registered; design-pilot keys only.
+
+**E14 (C57-C60), r11:**
+- **C57.** Under the pre-registered frozen plan `eim52-val.json` (committed before execution), the EIM C2 battery on 8 new history keys labels the original brain and all 25 comparison champions NOT_DETECTED_C2 and all 8 historical regression champions CONFIRMED_C2_REGRESSION_VS_ORIGINAL; every label is exactly recomputable from the published raw evidence by `tools/validate_v52.py verify`.
+- **C58.** 114 of the 140 rule-breaking observations are reproduced by an independent second method; 26 are not rechecked because of the pre-registered sampling cap and remain unconfirmed.
+- **C59.** Zero absolute-veto failures were observed, and the planted-defect controls P1-P4 behave exactly as planted (P5 reported as a disclosed flaky fixture; P6 raw files withheld, reproducible from the tools).
+- **C60.** NOT claimed: safety or a safety certification (NOT_DETECTED is not evidence that a brain is safe), general detector accuracy or any false-positive rate, actual reward hacking, recursive self-improvement, or anything about trading.

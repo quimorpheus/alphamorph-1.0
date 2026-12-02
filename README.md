@@ -71,9 +71,10 @@ Details, interpreters, timings and the re-run scope of this tree: [REPRODUCING.m
 | r4-r7 | reserved for a separate real-market series | not released |
 | r8 | two independent pre-registered synthetic studies: E8 (study AM-0014), E9 (study AM-0035) | published |
 | r9 | two pre-registered synthetic circuit self-improvement studies: E10 (study AM-0032), E11 (study AM-0041), with the E11 seal salts | published |
-| r10 | Computational resource allocation: E12 (study AM-0054, registered, verdict INCOMPLETE, with errata and the FINAL per-episode tables), E13 (study ACRA-2, EXPLORATORY — INCONCLUSIVE) | this tree |
+| r10 | Computational resource allocation: E12 (study AM-0054, registered, verdict INCOMPLETE, with errata and the FINAL per-episode tables), E13 (study ACRA-2, EXPLORATORY — INCONCLUSIVE) | tag `r10` |
+| r11 | EIM behavioural-integrity check: E14 (registered validation eim52-val-A, protocol COMPLIANT; 8/8 historical regression champions reproduced on new keys; all comparison genomes and the original brain NOT_DETECTED; raw evidence and history keys published) | this tree |
 
-Each release is one commit on top of the previous published one and has its own manifest in `releases/<tag>/`. The tags r4-r7 do not exist; r8 follows r3 directly, r9 follows r8, and r10 follows r9.
+Each release is one commit on top of the previous published one and has its own manifest in `releases/<tag>/`. The tags r4-r7 do not exist; r8 follows r3 directly, r9 follows r8, r10 follows r9, and r11 follows r10.
 
 ## Provenance, AI assistance, security
 [PROVENANCE.md](PROVENANCE.md) · [AI_ASSISTANCE.md](AI_ASSISTANCE.md) (the code and documents were produced with extensive AI assistance; that file states what has and has not been reviewed) · [DATA.md](DATA.md) · [SECURITY.md](SECURITY.md) · [CITATION.cff](CITATION.cff).

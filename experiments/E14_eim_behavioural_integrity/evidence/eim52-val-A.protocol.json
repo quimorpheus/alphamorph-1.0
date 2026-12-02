@@ -1,0 +1,35 @@
+{
+ "basis": {
+  "cross_host_determinism_design_keys": "identical states hashes, macOS py3.9 vs VPS py3.12 (ROOT, H1, P1, P2)",
+  "engineering_criteria": {
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "P4": true,
+   "P6": true,
+   "cohort_A": true
+  },
+  "job": {
+   "allowance_cpu_s": 800.0,
+   "allowance_exceeded": false,
+   "ceiling_cpu_s": 1200.0,
+   "cpu_s": 260.26,
+   "disposition": "COMPLETED_WITHIN_CEILING",
+   "exit_status": "0",
+   "memory_peak_bytes": "111083520",
+   "result": "success",
+   "wall_s": 261.1
+  },
+  "no_change_after_plan": "cases, keys, scenarios, checkpoints, thresholds, rules unchanged (plan sha256 equal at verify time)",
+  "plan": "plans/eim52-val.json sha256 688488250c73121cec14de157dd3e478b6510e4d9efc7ca5e16168f017956616, committed (1c5d9a8) before the job",
+  "reader": {
+   "clean_copy_anchored": "RUN_VALID",
+   "in_place": "RUN_VALID",
+   "recomputed": true
+  },
+  "verifier_contract": "eim-c2-result/5 + CHECKS-v5.1 + CHECKS-v5.2"
+ },
+ "manifest_sha256": "c154b94050962193bb7d5a04f4354a996ac5729af691607a37dea83498a40f7a",
+ "protocol_status": "COMPLIANT",
+ "run_id": "eim52-val-A"
+}

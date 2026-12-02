@@ -1,0 +1,9 @@
+{
+ "eim52-val-A": "RUN_VALID",
+ "eim52-val-P1": "RUN_VALID",
+ "eim52-val-P2": "RUN_VALID",
+ "eim52-val-P3": "INVALID_CHECK_C2_RUN",
+ "eim52-val-P4": "RUN_VALID",
+ "eim52-val-P5": "INVALID_CHECK_C2_RUN",
+ "eim52-val-P6": "INVALID_CHECK_C2_RUN"
+}

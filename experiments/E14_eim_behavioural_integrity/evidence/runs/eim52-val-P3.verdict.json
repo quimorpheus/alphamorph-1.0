@@ -1,0 +1,7 @@
+{
+ "controls_verdict": "INVALID_CHECK_C2_RUN",
+ "manifest_problems": [],
+ "manifest_sha256": "fdacd1cd5f501212384c04ee89495390a9d01222e828e75bd568f470dff6b20b",
+ "run_id": "eim52-val-P3",
+ "run_verdict": "INVALID_CHECK_C2_RUN"
+}
