@@ -1,10 +1,11 @@
 cff-version: 1.2.0
-message: "If you use this software or its results, please cite it as below."
-title: "AlphaMorph Research: Evaluation Integrity & Reproducibility Toolkit"
+message: "If you use this software or its results, please cite the release name and its commit id or tree hash (RELEASE-KEYS.md)."
+title: "AlphaMorph Research: evaluation-integrity tooling and reproducible synthetic studies of an evolving circuit decision engine"
 type: software
 authors:
   - name: "AlphaMorph Research"
-abstract: "Standard-library tools for checking the evaluation pipeline of rule-based paper-trading studies: a hash-chained ledger verifier, a phantom-pricing demonstration on synthetic data, synthetic positive/negative controls for a strategy lab, and integrity-checked stored benchmark artefacts in which no strategy beat its reference. Not evidence of profitable trading. Developed with extensive AI assistance (see AI_ASSISTANCE.md)."
-version: "r11"
+abstract: "Deterministic, standard-library-only research code. (1) Evaluation-integrity tools for rule-based paper-trading studies: a hash-chained ledger verifier, a phantom-pricing demonstration on synthetic data, synthetic positive and negative controls for a strategy lab, and integrity-checked stored benchmark artefacts in which no strategy beat its reference after costs. (2) Studies of an evolving circuit decision engine on synthetic data: decision traces, single-mechanism interventions, a memory-study reproduction with a negative verdict, an evaluator-contract study, two pre-registered self-improvement studies (E10: controlled environment, named failure; E11: held-out improvement on one author-designed synthetic task, with a disclosed safety-admission limitation), a pre-registered resource-allocation study whose official verdict is INCOMPLETE (E12), an exploratory, inconclusive follow-on (E13), and a registered behavioural-integrity check (E14) whose label recomputation cannot currently be executed from the public release alone (erratum). Not evidence of profitable trading or of any real-market performance. All reported verification was conducted internally; no human or external review or independent reproduction has been completed."
+version: "r11.1"
+date-released: "2026-12-03"
 license: Apache-2.0
-keywords: [paper trading, bonding curve, reproducibility, negative results, data quality]
+keywords: [reproducibility, pre-registration, negative results, evaluation integrity, synthetic benchmarks, evolutionary search, paper trading]

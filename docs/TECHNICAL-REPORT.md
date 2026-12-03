@@ -1,6 +1,6 @@
 # Evaluation integrity for rule-based paper-trading research: six reproducible checks and a negative result
 
-**AlphaMorph Research. Technical report accompanying Research Release 1 (r1).** Unsigned release; verify it with the hashes published on both distribution channels (`RELEASE-KEYS.md`). Developed with extensive AI assistance (`AI_ASSISTANCE.md`). This report has not been peer reviewed.
+**AlphaMorph Research. Technical report accompanying Research Release 1 (r1).** Unsigned release; verify it with the hashes published on both distribution channels (`RELEASE-KEYS.md`). This report has not been peer reviewed.
 
 ## Abstract
 Paper-trading studies can report gains that come from the evaluation pipeline rather than from the strategy. Examples are a ledger that can be edited after the fact, prices taken from market states that cannot be traded, and a strategy search that promotes whatever happens to pay on validation data. This release provides small, deterministic, standard-library-only tools and six experiments (E0–E5) that test each of these failure modes. They run on synthetic data or on already-published artefacts.

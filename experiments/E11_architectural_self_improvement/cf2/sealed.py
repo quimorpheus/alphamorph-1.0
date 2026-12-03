@@ -17,11 +17,20 @@ import time
 
 from . import tasks as T
 
-_HERE = os.path.dirname(os.path.abspath(__file__))
-_WS = os.path.abspath(os.path.join(_HERE, "..", "..", "..", "..", ".."))
-SEAL_DIR = os.environ.get("AM0041_SEAL_DIR", os.path.join(_WS, "audit", "si-v2-seal"))
-SEAL_PATH = os.path.join(SEAL_DIR, "seal.json")
-LEDGER_PATH = os.path.join(SEAL_DIR, "openings.jsonl")
+# r10.1 maintenance change (PROVENANCE.md, Research Release 10.1): the registered code defaulted SEAL_DIR to a directory
+# five levels above this file (the private workspace layout), i.e. outside any public checkout. There is now no default:
+# the seal directory must be named explicitly with AM0041_SEAL_DIR (tools/e11_heldout_recompute.py does this with a
+# scratch directory); without it create_seal, the salt loader and open_set raise RuntimeError, openings() returns an
+# empty list, and none of them reads or writes a seal path. COMMITMENTS, SETS and SHIFTED_PARAMS are unchanged.
+SEAL_DIR = os.environ.get("AM0041_SEAL_DIR") or None
+SEAL_PATH = os.path.join(SEAL_DIR, "seal.json") if SEAL_DIR else None
+LEDGER_PATH = os.path.join(SEAL_DIR, "openings.jsonl") if SEAL_DIR else None
+
+
+def _need(path):
+    if path is None:
+        raise RuntimeError("AM0041_SEAL_DIR is not set: name the seal directory explicitly (REPRODUCING.md, E10 and E11)")
+    return path
 SETS = {"FINAL": 200, "ABL": 200, "SHIFTED": 200}
 
 # filled in by `suite.py seal` BEFORE the PREREG freeze; None means "not sealed yet" (registered run refuses)
@@ -50,9 +59,9 @@ def _sha(s):
 
 def create_seal():
     """One-time: random salts outside the repo; returns the commitments to paste into COMMITMENTS / PREREG."""
-    if os.path.exists(SEAL_PATH):
+    if os.path.exists(_need(SEAL_PATH)):
         raise RuntimeError("seal already exists: %s" % SEAL_PATH)
-    os.makedirs(SEAL_DIR, exist_ok=True)
+    os.makedirs(_need(SEAL_DIR), exist_ok=True)
     salts = {k: os.urandom(32).hex() for k in SETS}
     with open(SEAL_PATH, "w") as f:
         json.dump(salts, f)
@@ -63,7 +72,7 @@ def create_seal():
 def _load_salt(name):
     if COMMITMENTS.get(name) is None:
         raise RuntimeError("set %s is not sealed (COMMITMENTS empty)" % name)
-    with open(SEAL_PATH) as f:
+    with open(_need(SEAL_PATH)) as f:
         salts = json.load(f)
     if _sha(salts[name]) != COMMITMENTS[name]:
         raise RuntimeError("seal mismatch for %s" % name)
@@ -71,7 +80,7 @@ def _load_salt(name):
 
 
 def openings(name=None):
-    if not os.path.exists(LEDGER_PATH):
+    if LEDGER_PATH is None or not os.path.exists(LEDGER_PATH):
         return []
     with open(LEDGER_PATH) as f:
         rows = [json.loads(x) for x in f if x.strip()]
@@ -87,7 +96,7 @@ def open_set(name, champions_sha256, purpose, exploratory=False):
     salt = _load_salt(name)
     row = {"set": name, "champions_sha256": champions_sha256, "purpose": purpose, "exploratory": bool(exploratory),
            "time": time.strftime("%Y-%m-%dT%H:%M:%S%z")}
-    with open(LEDGER_PATH, "a") as f:
+    with open(_need(LEDGER_PATH), "a") as f:
         f.write(json.dumps(row, sort_keys=True) + "\n")
     keys = ["%s:%s:%d" % (name.lower(), salt[:16], i) for i in range(SETS[name])]
     params = SHIFTED_PARAMS if name == "SHIFTED" else T.BASE_PARAMS

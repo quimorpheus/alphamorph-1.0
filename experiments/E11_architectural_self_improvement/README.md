@@ -83,8 +83,12 @@ folder), nothing else differs:
 * `tests/test_e11_am0041_cf2.py` line 17: `AM41 = os.path.join(ROOT, "experiments", "E11_architectural_self_improvement")` (registered: `AM41 = os.path.join(ROOT, "research", "auto", "AM-0041")`) -- study path in the public tree.
 
 Every other Python statement has the same abstract syntax tree as the registered run commit once docstrings are
-removed. `cf2/sealed.py` is unchanged: its default seal directory resolves outside the repository; set
-`AM0041_SEAL_DIR` explicitly (VERIFY).
+removed, with one exception since r10.1. **r10.1 maintenance change to `cf2/sealed.py`:** the registered default seal
+directory resolved outside the repository (five directories above the file). In r10.1 there is no default. The seal
+directory must be named with `AM0041_SEAL_DIR`; without it, `create_seal`, `open_set` and the salt loader raise
+`RuntimeError`, and `openings()` returns an empty list. The commitments, set sizes, shifted parameters, key
+derivation and opening rules are unchanged, and no registered output changes (PROVENANCE.md, Research Release 10.1;
+`tests/test_r10_1_maintenance.py`). The registered code is unchanged under the tags `r9` and `r10`.
 
 ## Provenance and redaction
 The published files differ from the files of the registered run commit only in comments, docstrings and documents,
@@ -103,8 +107,8 @@ run; estimated at most about 0.9 CPU-hours, REPRODUCING.md).
 Provenance notes on unchanged executable strings (kept so that the code stays identical to the registered source):
 * `suite.py` line 95: the private repository's run-directory path literal in the
   registered-mode git-dirty filter.
-* `cf2/sealed.py` line 22: the default seal directory name of the private
-  workspace.
+* `cf2/sealed.py` line 22 (r9 and r10): the default seal directory name of the private
+  workspace. Removed in r10.1 (see Layout above).
 
 ## Running
 From the repository root, CPython 3.9, standard library only:

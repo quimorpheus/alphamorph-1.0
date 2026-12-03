@@ -54,6 +54,12 @@ SIBLING_DIRS.update({
     "experiments/E12_resource_allocation_registered": ("experiments/E12_resource_allocation_registered/", "tests/test_e12_",
                                                        "tools/e12_archival_reproduction.py"),
     "experiments/E13_economic_perception_exploratory/acra2": ("experiments/E13_economic_perception_exploratory/",)})
+# r11.1: E14 imports its own package eim (under code/), the E11 package cf2 (eim/c2.py and eim/planted.py load it from
+# the E11 folder) and the test helper v51_cases (not shipped in r11; see the E14 ERRATA.md). Exactly these names count as
+# local, for exactly these paths; network and third-party modules stay forbidden there as everywhere else.
+E14 = "experiments/E14_eim_behavioural_integrity/code/"
+STUDY_LOCAL = {"eim": (E14,), "cf2": (E14 + "eim/c2.py", E14 + "eim/planted.py"),
+               "v51_cases": (E14 + "tests/test_eim_c2v52.py",)}
 
 
 def _siblings(rel):
@@ -76,7 +82,7 @@ def scan():
                 with open(p) as fh:
                     tree = ast.parse(fh.read())
                 rel = os.path.relpath(p, ROOT).replace(os.sep, "/")
-                local = LOCAL | _siblings(rel)
+                local = LOCAL | _siblings(rel) | {m for m, paths in STUDY_LOCAL.items() if rel.startswith(paths)}
                 for n in ast.walk(tree):
                     names = [a.name for a in n.names] if isinstance(n, ast.Import) else [n.module or ""] if isinstance(n, ast.ImportFrom) and not n.level else []
                     for x in names:
