@@ -8,7 +8,7 @@ A curated export assembled by a deterministic script from (a) **files taken verb
 | Source commit (private repository, not published) | `b31e19c` |
 | Its ancestry | the deployed release `9dbd613` -> remediation integration `87b3d3f` -> test and documentation commit `cdc24b6` -> `b31e19c` |
 | Changes made in the private source before pinning | `degenbrain/seeds.py` (new: seed constants copied verbatim from the engine so the lab no longer imports it); `degenbrain/lab/baselines.py` (one import line) |
-| Public history | Commit `r0` (one import commit) and, on top of it, one commit per later release (`r1`, `r2`, `r3`, `r8`, `r9`, `r10`, and the maintenance release `r10.1`; the names r4-r7 are reserved for a separate series that has not been released); all by `AlphaMorph Research <noreply@alphamorph-research.invalid>` (a non-deliverable identifier by design: `.invalid` is a reserved domain that cannot resolve); the private history is not published (it carries the owner's personal author metadata, AI-agent working notes, operational material and third-party content and cannot be cleaned by filtering) |
+| Public history | Commit `r0` (one import commit) and, on top of it, one commit per later release (`r1`, `r2`, `r3`, `r8`, `r9`, `r10`, and the maintenance releases `r10.1` and `r10.2`; the names r4-r7 are reserved for a separate series that has not been released); all by `AlphaMorph Research <noreply@alphamorph-research.invalid>` (a non-deliverable identifier by design: `.invalid` is a reserved domain that cannot resolve); the private history is not published (it carries the owner's personal author metadata, AI-agent working notes, operational material and third-party content and cannot be cleaned by filtering) |
 
 ## Files that differ from the private source (all in the manifest's `overlay_files`)
 * `degenbrain/config.py`: reduced to the risk-limit constants and `load_risk` (extracted by line range; network endpoints, provider and chain settings removed). A private test confirms `load_risk` returns identical values.
@@ -397,6 +397,29 @@ r10.1 is the r10 tree (commit `0365d89`, tag `r10`) plus one commit. **No file w
 Each candidate was reviewed by a separate AI agent session of the same model family as the authoring agents, run by the project; none of these reviews is independent, human or external.
 - The unpublished r9.1 candidates (on top of r9) went through four review rounds. The findings concerned overstated verification wording, the manifest change list, the isolation and stated guarantees of the seal-path test, the claims checker accepting repeated or extended numbers, and premature statements in this file. Its last candidate was approved with notes and no material finding. Two minor notes remained: sign and percent edits next to a checked README number passed the claims checker, and the description of the r9 default control in this file was inaccurate. Both are corrected in r10.1.
 - The review of this tree is kept with the release record. This file does not state its verdict.
+
+## Research Release 10.2 (r10.2): documentation only
+r10.2 is the r10.1 tree (commit `4960a14`, tag `r10.1`) plus one commit. **Only documentation and release metadata changed. No code, test, registered result, pre-registration, experiment input, fixture, stored output or benchmark artefact changed.** The `r0`-`r10.1` commits and tags are unchanged. The release sections above are unchanged; at the top of this file only the public-history row was extended, with the name `r10.2`.
+
+**Purpose.** The repository is presented as the open-source home of the AlphaMorph technology project; AlphaMorph Research remains the name of its scientific publication programme. The README therefore describes the technology before the studies.
+
+### Changed files
+* `README.md`: reorganised. Added: a new title and introduction, the r10.2 note, a contents line, and the sections "What AlphaMorph is building", "Architecture at a glance", "Implemented brain mechanisms", "What you can run today" (seven commands), "What is open source, and what is not", a two-sentence introduction to the AlphaMorph Research programme and a "Limitations" list that points to existing statements. The descriptions of the circuits and modules restate `degenbrain/circuits/model.py`, `docs/BRAIN-CORE.md` and ARCHITECTURE.md; they add no study result.
+  - Kept verbatim, under the new sections (some headings one level lower; two lines moved unchanged to earlier sections: the statement of what the releases do not demonstrate, now directly after the r10.2 note, and the requirements line, now at the start of "What you can run today"): every other line of the r10.1 README, including the r10 and r9 summaries, the fourteen questions, the statement of what the releases do not demonstrate, the table of what each experiment shows and does not show, the quick start, the table of what is verified and by whom, the entry-point table, the layout, the release history, versioning and names, citation, and the licence, provenance, AI-assistance and security notes.
+  - Changed lines: the old title; the r10.1 note at the top (removed; its content is in the release history and in the Research Release 10.1 section above); the newest manifest path and the package version in the quick start; the r10.1 row of the release history (now "tag `r10.1`; parent of this tree"), a new r10.2 row and the ancestry sentence below the table; the version example under "Versioning and names"; the heading "What you can run", now "All entry points".
+  - The claims checker and its README rules are unchanged. Each string it checks in README.md still occurs there exactly once.
+* `secret-sauce/README.md` (new): a four-sentence note that additional proprietary AlphaMorph components remain under private development and are not included in this repository. It contains no code, references or implementation details.
+* `pyproject.toml`: version `0.10.2`; the description names Research Release 10.2.
+* `CITATION.cff`: version `r10.2` and `date-released`.
+* `RELEASE-KEYS.md`, `AI_ASSISTANCE.md`, `REPRODUCING.md` and this file: release lists, file counts, ancestry, the newest manifest path, the package version, the review statement and a short r10.2 note in REPRODUCING.md.
+* `releases/r10.2/EXPORT-MANIFEST.json`: same format and fields as the r10.1 manifest, with `previous_release` r10.1. Its `status` field ("RELEASE CANDIDATE (unsigned)") is, as for r10.1, a historical build label written when the tree was built; it is not a publication-status indicator.
+
+### Deliberately unchanged
+* Every code, test and study file; ARCHITECTURE.md, CLAIMS.md, EXPERIMENTS.md, DATA.md, SECURITY.md, CONTRIBUTING.md, NOTICE, LICENSE, `docs/`, `hf/` and the CI workflow.
+* The package name `degenbrain` and `degenbrain/__init__.py` (byte-pinned; README "Versioning and names").
+
+### Review
+The r10.2 changes were reviewed by a separate AI agent session of the same model family as the authoring agents, run by the project; that is not an independent, human or external review. The review is kept with the release record; this file does not state its verdict.
 
 ## Origin of the ideas and of the code
 Produced with extensive AI-agent assistance directed by the project owner (AI_ASSISTANCE.md). No third-party code is included (standard library only); the Apache-2.0 text is the Apache Software Foundation's, unmodified.

@@ -1,4 +1,4 @@
-# Reproducing the AlphaMorph Research releases (this tree: r10.1)
+# Reproducing the AlphaMorph Research releases (this tree: r10.2)
 
 Requirements: CPython >= 3.9, standard library only. No network, no credentials, no database, no GPU. The unit tests, E0 and `reproduce.sh` write only temporary files. The commands documented below for E8, E9, E10, E11, `tools/e11_heldout_recompute.py` and `tools/e12_archival_reproduction.py` write to the output or scratch directories you pass. Other scripts in the tree have other defaults ("Where other scripts write", below). This is a description of the code, not a security boundary.
 
@@ -15,7 +15,10 @@ python3 experiments/E9_evaluator_contract/run_study.py --registered --out-dir /t
 ```
 `reproduce.sh` accepts `PYTHON=/path/to/python`. Use a fresh interpreter (`python -I` is not required; the scripts add the checkout to `sys.path` themselves).
 
-**Optional install.** `python3 -m pip install .` (in a virtual environment) installs the `degenbrain` package with version `0.10.1`. The package has no runtime dependencies; pip fetches only the build backend (`setuptools>=61`). The tests, `reproduce.sh` and the experiments do not need the install: they always run from the checkout.
+**Optional install.** `python3 -m pip install .` (in a virtual environment) installs the `degenbrain` package with version `0.10.2`. The package has no runtime dependencies; pip fetches only the build backend (`setuptools>=61`). The tests, `reproduce.sh` and the experiments do not need the install: they always run from the checkout.
+
+## Research Release 10.2 (documentation only)
+r10.2 changes documentation and release metadata only (PROVENANCE.md, Research Release 10.2). Every command in this file is unchanged, and so is every expected output; the newest manifest is `releases/r10.2/EXPORT-MANIFEST.json`.
 
 ## Research Release 10.1 (maintenance; no result changed)
 r10.1 changes documentation, metadata, one default path, the release verifier and the claims checker (PROVENANCE.md, Research Release 10.1). The commands above and below are unchanged, with one exception:
@@ -119,4 +122,4 @@ All of these runs were made by the project's own tooling; none is an independent
 The full pre-registered E7 run (`run_e7_engine.py --full`, 20 units) was reproduced byte for byte on CPython 3.14.0 and 3.9.6 (EXPERIMENTS.md). r1 and r2 were additionally run in a Linux virtual machine (Alpine 3.24, aarch64, CPython 3.14).
 
 ## If a check fails
-E0/E2 hash difference: report interpreter, OS and the first differing line. E3 hash mismatch: the files were altered; fetch them again and compare with the release manifest (`releases/r10.1/EXPORT-MANIFEST.json`).
+E0/E2 hash difference: report interpreter, OS and the first differing line. E3 hash mismatch: the files were altered; fetch them again and compare with the release manifest (`releases/r10.2/EXPORT-MANIFEST.json`).

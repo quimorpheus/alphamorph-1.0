@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "degenbrain"
-version = "0.10.1"
-description = "AlphaMorph Research: evaluation-integrity tooling and reproducible synthetic studies of an evolving circuit decision engine (Research Release 10.1)"
+version = "0.10.2"
+description = "AlphaMorph Research: evaluation-integrity tooling and reproducible synthetic studies of an evolving circuit decision engine (Research Release 10.2)"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = []

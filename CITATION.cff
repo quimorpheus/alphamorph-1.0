@@ -5,7 +5,7 @@ type: software
 authors:
   - name: "AlphaMorph Research"
 abstract: "Deterministic, standard-library-only research code. (1) Evaluation-integrity tools for rule-based paper-trading studies: a hash-chained ledger verifier, a phantom-pricing demonstration on synthetic data, synthetic positive and negative controls for a strategy lab, and integrity-checked stored benchmark artefacts in which no strategy beat its reference after costs. (2) Studies of an evolving circuit decision engine on synthetic data: decision traces, single-mechanism interventions, a memory-study reproduction with a negative verdict, an evaluator-contract study, two pre-registered self-improvement studies (E10: controlled environment, named failure; E11: held-out improvement on one author-designed synthetic task, with a disclosed safety-admission limitation), a pre-registered resource-allocation study whose official verdict is INCOMPLETE (E12), and an exploratory, inconclusive follow-on (E13). Not evidence of profitable trading or of any real-market performance. Developed with extensive AI assistance; reviews were run by the project with AI reviewers, with no human or external review (AI_ASSISTANCE.md)."
-version: "r10.1"
-date-released: "2026-12-01"
+version: "r10.2"
+date-released: "2026-12-03"
 license: Apache-2.0
 keywords: [reproducibility, pre-registration, negative results, evaluation integrity, synthetic benchmarks, evolutionary search, paper trading]

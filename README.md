@@ -1,8 +1,127 @@
-# AlphaMorph Research
+# AlphaMorph
+
+AlphaMorph is building an evolving artificial brain: a decision system assembled from brain-inspired circuits, whose wiring and parameters are encoded in a genome that bounded evolutionary search can change. This repository is AlphaMorph's open-source home. It contains the published circuit brain and its evolutionary machinery, the deterministic decision engine behind a null model port, and the controlled, reproducible studies of **AlphaMorph Research**, the project's scientific publication programme.
+
+> **Research Release 10.2 (r10.2)** is a documentation-only release on top of r10.1. It reorganises this README so that the technology is described before the studies, and updates the release metadata and release lists. No code, test, registered result, pre-registration, experiment input, fixture or stored output changed, and no study finding, qualifier or disclosure was removed from this README ([PROVENANCE.md, Research Release 10.2](PROVENANCE.md#research-release-102-r102-documentation-only)). The latest scientific content is r10 (E12, E13).
+
+**This release does not demonstrate profitable trading or any other real-market or trading performance, successful evolutionary learning on real-market data, or the project's full architecture.** The only market-related performance numbers it contains are stored benchmark results in which no strategy beat its reference after costs. E11 reports a synthetic held-out improvement, only under the scope stated in its headline (one author-designed synthetic task, human-written modules, a fixed external optimiser; CLAIMS.md C42).
+
+**Contents:** [What AlphaMorph is building](#what-alphamorph-is-building) · [Architecture at a glance](#architecture-at-a-glance) · [Implemented brain mechanisms](#implemented-brain-mechanisms) · [What you can run today](#what-you-can-run-today) · [What is open source, and what is not](#what-is-open-source-and-what-is-not) · [AlphaMorph Research](#alphamorph-research-programme-and-published-findings) · [Reproduce, verify, cite](#reproduce-verify-cite)
+
+## What AlphaMorph is building
+The question behind AlphaMorph is whether an artificial system can improve its own decision architecture (which circuits it has, how they are connected, what they attend to and what they remember) through variation, selection and memory, while the rules that evaluate it and the limits that constrain it stay outside its reach. AlphaMorph's first target environment is on-chain token markets. In this repository the brain runs on synthetic observations only, with no network access, no credentials and no trading.
+
+What this repository contains today:
+- **A circuit brain.** Nine named circuits (thalamus, prefrontal, hippocampus, amygdala, basal-ganglia Go and No-Go, ACC, cerebellum, dopamine) exchange weighted excitatory and inhibitory signals and settle each decision deterministically, in integer arithmetic.
+- **A genome.** Each brain is a validated, hashed genome: its connection graph (weight, sign and decay per edge, at most 24 edges), attention settings, decision thresholds, memory parameters, specialist allocation and market regime.
+- **Memory and learning.** Episodic recall of similar past outcomes without look-ahead, and reward-prediction-error weight updates after closed paper outcomes.
+- **Evolution and selection.** Seeded, bounded mutation, including topology edits; generations of candidate brains; promotion only through explicit statistical evidence rules against frozen baselines.
+- **Instruments.** Decision traces, single-mechanism interventions, deterministic record-and-replay, and integrity tooling for ledgers and stored results.
+
+What the studies found, including negative, incomplete and inconclusive results, is in [AlphaMorph Research](#alphamorph-research-programme-and-published-findings) below.
+
+## Architecture at a glance
+```
+observation (synthetic in this repository)
+  -> signals: flow, momentum, curve, provenance, sniper and whale share         degenbrain/signals.py
+  -> thalamus: top-k salience routing of evidence channels (attention)          degenbrain/circuits/engine.py
+  -> prefrontal: plan from the specialist votes blended with the sensory proposal
+  -> hippocampus: recall of similar past outcomes, no look-ahead                degenbrain/circuits/memory.py
+  -> amygdala: threat   ACC: conflict and uncertainty   cerebellum: execution friction
+  -> basal ganglia: Go against No-Go with mutual inhibition, at most 4 settle iterations
+  -> vetoes and thresholds -> decision (enter or abstain), hash-chained record and circuit messages
+on each closed paper outcome: dopamine reward-prediction error updates weights; the episode enters memory
+across generations: mutate genomes -> run candidates -> evidence-based promotion against frozen baselines
+```
+
+| Layer | Code | Introduced |
+|---|---|---|
+| Circuit brain core: genome model, integer engine, memory, learning, bounded evolution, shadow runtime | `degenbrain/circuits/` | r2 ([docs/BRAIN-CORE.md](docs/BRAIN-CORE.md)) |
+| Selection and evaluation: evidence-based selection, minimum-evidence rule, walk-forward evaluation, ensemble voting | `degenbrain/selection.py`, `evidence_rule.py`, `research_eval.py`, `ensemble.py`, `evolution.py` | r2 |
+| Deterministic decision engine behind a null model port (no hosted model is called) | `degenbrain/brain.py`, `degenbrain/modelport.py` | r3 ([docs/INTERVENTIONS.md](docs/INTERVENTIONS.md)) |
+| Synthetic harness: feeds, host, traces, interventions, record and replay | `degenbrain/braincore/` | r2, r3 |
+| Offline strategy lab with leakage guards and synthetic controls | `degenbrain/lab/` | r0 |
+| Evaluation-integrity tooling: hash-chained ledger, observation validator, paper pricing | `degenbrain/store.py`, `quality.py`, `paper.py`, `tools/ledger/verify_ledger.py`, `tools/verify_release.py`, `tools/claim_check.py` | r0, r1 |
+| Studies E0-E13, including study-level architecture search (E11 `cf2/`) | `experiments/` | r0-r10 |
+
+The full module map, data flow and the list of deliberately absent components are in [ARCHITECTURE.md](ARCHITECTURE.md).
+
+## Implemented brain mechanisms
+| Circuit or mechanism | What the code does | Module |
+|---|---|---|
+| Thalamus | Attention gate: top-k salience routing of evidence channels | `circuits/engine.py` |
+| Prefrontal | Planner: combines the three specialist votes with the sensory proposal | `circuits/engine.py` |
+| Hippocampus | Episodic memory: nearest-neighbour recall of past closed outcomes, own episodes first and baseline episodes as a weaker prior; a bad memory can inhibit Go | `circuits/memory.py`, `circuits/engine.py` |
+| Amygdala | Threat from provenance, whale and sniper share, tax, snipe window and a nearly full curve; an absolute veto above its threshold | `circuits/engine.py` |
+| Basal ganglia (Go, No-Go) | Go/No-Go competition with shunting mutual inhibition and recurrent feedback | `circuits/engine.py`, `circuits/model.py` |
+| ACC | Conflict monitor: specialist spread and prediction error; can force abstention | `circuits/engine.py` |
+| Cerebellum | Execution calibration: predicted fee and slippage friction | `circuits/learning.py`, `circuits/engine.py` |
+| Dopamine | Reward prediction error (realised paper return minus predicted) driving weight updates | `circuits/learning.py`, `circuits/engine.py` |
+| Specialists | Three specialist inputs (awareness, timing, risk). In this repository they are deterministic stand-ins computed from the signals, not model output | `braincore/`, `ensemble.py` |
+| Genome | Node catalogue, default connections, genome bounds, validation and hash | `circuits/model.py` |
+| Evolution | Seeded bounded mutation (weights, thresholds, attention, memory, allocation, regime, at most one topology edge per child), research mutation families, Welch and confidence-bound promotion checks | `circuits/evolve.py` |
+| Runtime | Shadow runtime: decisions, hash chain, generations, retirement, promotion | `circuits/runtime.py` |
+| Selection | Baseline-anchored lower-confidence-bound selection and a minimum-evidence rule | `selection.py`, `evidence_rule.py` |
+
+Apart from the synthetic harness `degenbrain/braincore/`, which was written for publication, these modules are the project's own code, copied verbatim at their original paths from the release the project audited for publication, with two docstring lines changed ([docs/BRAIN-CORE.md](docs/BRAIN-CORE.md)). In this repository they run on synthetic data only.
+
+## What you can run today
+Requirements: CPython 3.9 or later. Standard library only: no network, no credentials, no database, no GPU.
+Run every command from the repository root; nothing needs to be installed. These commands show how the mechanisms work on synthetic data; they are not evidence of performance.
+```bash
+# Build the default genome, mutate it once and compare the genome hashes
+python3 -c 'from degenbrain.circuits import model, evolve; g = model.default_genome(); model.validate_genome(g); child, mut = evolve.mutate(g, "demo-1"); print(mut["kind"], model.genome_hash(g)[:12], "->", model.genome_hash(child)[:12])'
+
+# Run the circuit brain end to end on synthetic token worlds (E6) and compare with the stored outputs (under a minute)
+python3 experiments/E6_brain_core/run_e6.py --check
+
+# Explain one decision: signals, memory, threat, conflict, the inputs to Go and No-Go, and the reason
+python3 tools/decision_trace.py --outcome INHIBITED --reason threat_veto --limit 1
+
+# Change one mechanism of one recorded decision of the deterministic engine and see whether the outcome changes (identity and placebo controls included)
+python3 tools/intervene.py --engine --stratum INHIBITED/nogo
+
+# Record a run of the deterministic engine and replay it to identical hashes
+d="$(mktemp -d)"; python3 tools/engine_replay.py record --n-tokens 40 --log "$d/log.json" --out "$d/rec.json" --every 200 && python3 tools/engine_replay.py replay "$d/rec.json" --log "$d/log.json"
+
+# Evolve circuit architectures on the E11 synthetic task at MINI scale (writes only to the directory passed with --out)
+python3 experiments/E11_architectural_self_improvement/suite.py search --out "$(mktemp -d)" --mini
+
+# Offline strategy lab with planted-edge and null synthetic controls (E2)
+python3 -m degenbrain.lab synth-check --seed 1
+```
+
+### All entry points
+| Capability | Entry point |
+|---|---|
+| Verify a hash-chained ledger read-only; find the first bad entry | `tools/ledger/verify_ledger.py`, `degenbrain.store.verify_ledger` (E0) |
+| Show phantom profit from an unvalidated pool state, and the validator plus capped pricing that stops it | `experiments/E1_phantom_close/` |
+| Run the offline strategy lab with planted-edge and null synthetic controls | `python3 -m degenbrain.lab synth-check --seed 1` (E2, E4) |
+| Check stored benchmark artefacts against their recorded hashes | `experiments/E3_benchmark_results/verify_results.py` |
+| Trace why each circuit decision was accepted, inhibited or rejected | `tools/decision_trace.py` (E6) |
+| Change one internal mechanism of one recorded decision, with identity and placebo controls | `tools/intervene.py` (E7) |
+| Record an engine run and replay it to identical hashes; detect a changed run | `tools/engine_replay.py` |
+| Re-compute the E11 held-out scores from the published seal salts (exploratory) | `tools/e11_heldout_recompute.py` |
+| Re-execute the completed E12 confirm stage from the consumed salts (archival, not independent) | `tools/e12_archival_reproduction.py` |
+| Verify a release tree against its manifest | `tools/verify_release.py` |
+
+## What is open source, and what is not
+**Open source in this repository** (code Apache-2.0; documents and results CC-BY-4.0; synthetic fixtures CC0): the circuit brain core, genome, memory, learning, evolution and selection; the deterministic engine behind a null model port; the synthetic harness, traces, interventions and replay; the offline strategy lab; the evaluation-integrity tools; and the studies: their code, pre-registrations where they exist, stored outputs and tests.
+
+**Not included:**
+- the hosted language-model specialists and the hosted-model path behind the model port (here: deterministic stand-in votes and a null port);
+- the tournament and model-lifecycle modules;
+- the HTTP service and its control API, and the project's hosted services;
+- every live-execution, signing, wallet, treasury and receipt component;
+- deployment and operations material;
+- the fitted execution parameters, every real-trade aggregate and every raw market observation ([DATA.md](DATA.md)).
+
+This repository has no connection to live markets or hosted models. The excluded components are described only by their absence ([ARCHITECTURE.md](ARCHITECTURE.md), [PROVENANCE.md](PROVENANCE.md)).
+
+## AlphaMorph Research: programme and published findings
+AlphaMorph Research is the name under which AlphaMorph publishes its studies. Negative, incomplete and inconclusive results are reported as such.
 
 Deterministic, standard-library-only research code with two strands: **evaluation-integrity tooling** for rule-based paper-trading studies, and **pre-registered synthetic studies** of an evolving circuit decision engine. Every experiment can be re-run offline. What is checked automatically, and what is not, is listed under [What is verified, and by whom](#what-is-verified-and-by-whom).
-
-> **Research Release 10.1 (r10.1)** is a documentation and maintenance release on top of r10. It changes no registered result, pre-registration, experiment input, fixture or stored output. It updates this README and the citation, version and security metadata, removes a default path in E11 that pointed outside the checkout, extends the release verifier to maintenance-release names, tightens the claims checker, adds a minimal CI workflow and adds maintenance tests ([PROVENANCE.md, Research Release 10.1](PROVENANCE.md#research-release-101-r101-documentation-and-maintenance)). The latest scientific content is r10 (E12, E13), summarised below unchanged.
 
 > **Research Release 10: Computational Resource Allocation in an Evolving Artificial Brain. An incomplete registered study and an exploratory investigation of economic perception.** E12 (study AM-0054) is a pre-registered synthetic study of computational resource allocation: under a fixed simulated budget, which policy spends cheap and expensive cognitive resources best: the existing circuit brain, an evolved circuit brain, or price-aware routers? **Official registered study verdict: INCOMPLETE.** The transfer stage was terminated by the operating system's out-of-memory killer after its sealed panel had been opened, so every claim, commercial and module decision word is suppressed. The completed registered confirm stage is reported descriptively. [AM-0054 (registered confirm stage; study INCOMPLETE)](experiments/E12_resource_allocation_registered/PUBLICATION-WORDING.md): the evolved brain scored 0.473 against 0.084 for the existing default, and all four searched price-aware routers scored higher than the evolved brain (0.616-0.642).
 >
@@ -31,9 +150,7 @@ The releases address fourteen questions an outside reader should be able to test
 13. Under a fixed simulated budget, which policy allocates cheap and expensive cognitive resources best: the existing circuit brain, an evolved circuit brain, or price-aware routers, and what happens when a registered study cannot finish? (E12)
 14. Can the architectural resource-allocation question be made decidable within budget once the brain perceives prices, budget and availability? (E13, EXPLORATORY — INCONCLUSIVE)
 
-**This release does not demonstrate profitable trading or any other real-market or trading performance, successful evolutionary learning on real-market data, or the project's full architecture.** The only market-related performance numbers it contains are stored benchmark results in which no strategy beat its reference after costs. E11 reports a synthetic held-out improvement, only under the scope stated in its headline (one author-designed synthetic task, human-written modules, a fixed external optimiser; CLAIMS.md C42).
-
-## What each experiment shows and does not show
+### What each experiment shows and does not show
 | ID | Shows | Does **not** show |
 |---|---|---|
 | E0 ledger integrity | A synthetic 200-entry hash chain verifies read-only; a byte flip, swapped content or a deleted row is detected at the first bad sequence number. Same head on CPython 3.9, 3.12, 3.14. | Anything about a production ledger. |
@@ -51,20 +168,20 @@ The releases address fourteen questions an outside reader should be able to test
 | E13 economic perception, exploratory (r10) | **EXPLORATORY — INCONCLUSIVE**. A reviewed implementation (60 tests) and a design-key power and adequacy pilot: the architecture contrasts need 42-90 runs per arm at point variance (NOT_FEASIBLE within budget); economic-information adequacy UNDETERMINED; the study was stopped and classified exploratory, inconclusive. | Any registered result; evidence for or against architectural evolution. |
 | E11 architectural self-improvement (r9) | Under a frozen protocol on the author-designed synthetic CF2 task, a fixed external evolutionary optimiser selected and composed human-written module genes and topology edits. Its champions improved held-out primary score over the original and equal-evaluation-budget fixed-architecture, random and one-step controls. On the sealed FINAL set (200 episodes per scenario): EVO_ARCH 0.686 against the original brain 0.439, fixed architecture 0.638, random search 0.548 and Best-of-N 0.508 (registered H1 `IMPROVEMENT_ON_HELD_OUT`); reverting the architectural changes costs 0.065 (H2); in 3 of 8 lineages two inherited innovations accumulated (H3, registered enum `RECURSIVE_IMPROVEMENT`: accumulation, not compounding); transfer +0.0505 on a shifted family (H4). | Search did not diagnose weaknesses, invent modules, improve its own optimiser, demonstrate general recursive acceleration, establish safety preservation, or demonstrate trading skill. Also not shown: generality beyond this author-designed task family, or that safety admission holds after accumulated history (it does not: CLAIMS.md C47). |
 
-## Quick start
-Requirements: CPython 3.9 or later. Standard library only: no network, no credentials, no database, no GPU.
+## Reproduce, verify, cite
+### Quick start
 ```bash
 # PREREQUISITE for the full suite: a git checkout outside /tmp and /var/folders. The E12 and E13 study tests fail in a
 # tarball extracted under /tmp (2 E12 errors, 1 E13 failure); for the Hugging Face tarball move the extracted folder
 # out of /tmp and run: git init -q && git add -A && git -c user.name=r -c user.email=r@r.invalid commit -qm r
-python3 tools/verify_release.py                                   # files match releases/r10.1/EXPORT-MANIFEST.json (problems: 0)
+python3 tools/verify_release.py                                   # files match releases/r10.2/EXPORT-MANIFEST.json (problems: 0)
 python3 tools/check_stdlib_only.py && python3 tools/claim_check.py # imports are stdlib-only; a fixed list of quoted claims and numbers matches the stored outputs
 bash reproduce.sh                                                  # E0-E13 against the stored expected outputs (E4: seeds 1-3; FULL_E4=1 for 50; E8: quick configuration; E10-E13: quick checks)
 python3 -m unittest discover -s tests -t . -p 'test_*.py'          # unit tests (517), about 20-60 minutes (REPRODUCING.md)
 ```
-Run everything from the repository root. Nothing needs to be installed. `python3 -m pip install .` is optional: it installs the `degenbrain` package with the release version as metadata (`importlib.metadata.version("degenbrain")` gives `0.10.1`). The tests and experiments always run from the checkout. Interpreters tested, timings, the full E4/E8/E9 runs, the E11 held-out re-computation and the E12 archival reproduction are in [REPRODUCING.md](REPRODUCING.md). Claims and their evidence: [CLAIMS.md](CLAIMS.md). Methods and limits per experiment: [EXPERIMENTS.md](EXPERIMENTS.md).
+Run everything from the repository root. Nothing needs to be installed. `python3 -m pip install .` is optional: it installs the `degenbrain` package with the release version as metadata (`importlib.metadata.version("degenbrain")` gives `0.10.2`). The tests and experiments always run from the checkout. Interpreters tested, timings, the full E4/E8/E9 runs, the E11 held-out re-computation and the E12 archival reproduction are in [REPRODUCING.md](REPRODUCING.md). Claims and their evidence: [CLAIMS.md](CLAIMS.md). Methods and limits per experiment: [EXPERIMENTS.md](EXPERIMENTS.md).
 
-## What is verified, and by whom
+### What is verified, and by whom
 | Kind of check | What it covers | What it does not cover |
 |---|---|---|
 | Claim-level check (`tools/claim_check.py`, also run as a unit test) | (1) CLAIMS.md rows. Each row has a known status word. Backticked evidence paths exist, except in rows that the checker lists by id as having their evidence outside the repository (currently C5, a private report). Supported and Negative rows cite an experiment, test or tool. (2) A fixed list of strings, each of which must be present: in README.md, EXPERIMENTS.md, CLAIMS.md, `docs/TECHNICAL-REPORT.md`, `docs/INTERVENTIONS.md`, PROVENANCE.md, the E7 and E11 pre-registrations, the E8, E9 and E11 READMEs, the E10/E11 reports and E11 `DIAGNOSIS.md`. Most strings are numbers formatted from the stored experiment outputs, including the E12 confirm-stage scores, stage labels and bounds and the E13 power and adequacy figures in EXPERIMENTS.md. A few are fixed expected texts written into the checker itself, for example the E11 headline, the E11 safety-limitation numbers, two phrases of E11 `DIAGNOSIS.md` and "No deviation from the protocol"; for these the checker compares each named document with a text written into the checker, not with a stored output. (3) Each string checked in README.md must occur there exactly once, as a whole token sequence in the Markdown source. These edits of a checked string fail the check: repeating it, changing it, extending one of its numbers by an adjacent digit (`0/50` to `10/50`, `0.439` to `0.4391`), placing, flipping or removing a single sign directly before it (`+` to `-`), and appending a percent, per-mille or multiplication sign directly or after one space (`0.439` to `0.439%`). (4) The E11 interval labels and statuses, the E12 verdict word, and that the E11 seal salts match the pre-registered commitments. | It verifies specified textual representations of selected claims and catches the edit classes listed in (3). It is not a complete numerical, semantic or document-wide verification. Edits outside those classes can pass, for example Markdown markup or invisible characters inserted between digits (`0.439**1**`), a second sign before a string that already starts with a sign, or a unit written as a word or after more than one space. Not every number or sentence is checked. A string outside the list can change without the check noticing. For example, in this README the E8 ratio 0.8982, the E9 rejection rates, the module and replicate counts, the E12 and E13 figures, the test count and the E11 "did not" sentence are not in its README list. For r10.1 the E8 and E9 numbers were checked by hand against `experiments/E8_memory_port/report.json` (`port.closure.n_modules`, 0.8982) and `experiments/E9_evaluator_contract/report.json` (3000 replicates, 0.495, 0.049), and the test count by test discovery. The whole-token rule (3) applies to README.md only; in the other documents a checked string is accepted wherever it occurs, also inside a longer number. It checks text, not meaning: a sentence added elsewhere that contradicts or retracts a claim, or an altered version placed next to the intact one, is not detected. Human scientific review remains necessary. It compares text with stored outputs or fixed texts; it re-runs nothing |
@@ -73,24 +190,17 @@ Run everything from the repository root. Nothing needs to be installed. `python3
 | Held-out and archival re-computation (`tools/e11_heldout_recompute.py`, `tools/e12_archival_reproduction.py`) | E11: re-scores the FINAL set from the published salts and compares with the stored scores (exploratory label). E12: same-code re-execution of the completed confirm stage from the consumed FINAL/ABL salts, compared with the stored values | E11 ABL, SHIFTED and the bootstrap statistics unless `--full` is used; E12 transfer (never completed) and the unreleased SHIFTED salt. An archival re-execution is not an independent replication |
 | Independent reproduction | **None so far.** Every run reported in this repository was made by the project's own tooling; no external party has reproduced any result | — |
 
-## What you can run
-| Capability | Entry point |
-|---|---|
-| Verify a hash-chained ledger read-only; find the first bad entry | `tools/ledger/verify_ledger.py`, `degenbrain.store.verify_ledger` (E0) |
-| Show phantom profit from an unvalidated pool state, and the validator plus capped pricing that stops it | `experiments/E1_phantom_close/` |
-| Run the offline strategy lab with planted-edge and null synthetic controls | `python3 -m degenbrain.lab synth-check --seed 1` (E2, E4) |
-| Check stored benchmark artefacts against their recorded hashes | `experiments/E3_benchmark_results/verify_results.py` |
-| Trace why each circuit decision was accepted, inhibited or rejected | `tools/decision_trace.py` (E6) |
-| Change one internal mechanism of one recorded decision, with identity and placebo controls | `tools/intervene.py` (E7) |
-| Record an engine run and replay it to identical hashes; detect a changed run | `tools/engine_replay.py` |
-| Re-compute the E11 held-out scores from the published seal salts (exploratory) | `tools/e11_heldout_recompute.py` |
-| Re-execute the completed E12 confirm stage from the consumed salts (archival, not independent) | `tools/e12_archival_reproduction.py` |
-| Verify a release tree against its manifest | `tools/verify_release.py` |
+### Limitations
+- Synthetic data only; the specialist votes are deterministic stand-ins ([docs/BRAIN-CORE.md](docs/BRAIN-CORE.md), Limitations).
+- No independent reproduction and no human or external review (table above; [AI_ASSISTANCE.md](AI_ASSISTANCE.md)).
+- Releases are unsigned; their integrity rests on published hashes ([RELEASE-KEYS.md](RELEASE-KEYS.md)).
+- Study limitations, including the E11 safety-admission limitation, the incomplete E12 and the inconclusive E13, are stated with each study above and in [CLAIMS.md](CLAIMS.md), [EXPERIMENTS.md](EXPERIMENTS.md) and [SECURITY.md](SECURITY.md).
+- Where scripts write files, including the E12 default seal directory outside the checkout: [REPRODUCING.md](REPRODUCING.md) and [ARCHITECTURE.md](ARCHITECTURE.md).
 
-## Layout
+### Layout
 `degenbrain/` library (store and ledger, paper book, validator, cost model, `lab/`) · `tools/` (ledger verifier, checks, synthetic-parameter generator, release verifier) · `experiments/` E0-E13 · `docs/` (technical report, benchmark tables, brain-core guide, interventions guide) · `degenbrain/circuits/`, `degenbrain/braincore/` brain core and its synthetic harness · `fixtures/phantom/` synthetic token history · `results/` published benchmark artefacts · `tests/` · `hf/` artefact-card drafts · `releases/<tag>/` per-release export manifests · `.github/workflows/ci.yml` minimal CI (read-only permissions, no secrets).
 
-## Release history
+### Release history
 | release | content | status |
 |---|---|---|
 | r0 | evaluation-integrity toolkit: E0-E3, published benchmark artefacts | published |
@@ -101,19 +211,20 @@ Run everything from the repository root. Nothing needs to be installed. `python3
 | r8 | two independent pre-registered synthetic studies: E8 (study AM-0014), E9 (study AM-0035) | published |
 | r9 | two pre-registered synthetic circuit self-improvement studies: E10 (study AM-0032), E11 (study AM-0041), with the E11 seal salts | published |
 | r10 | Computational resource allocation: E12 (study AM-0054, registered, verdict INCOMPLETE, with errata and the FINAL per-episode tables), E13 (study ACRA-2, EXPLORATORY — INCONCLUSIVE) | published |
-| r10.1 | documentation and maintenance: README, citation and version metadata, security policy, E11 seal-directory default, release-name ordering in the verifier, claims-checker rules, CI, maintenance tests; no result changed | this tree |
+| r10.1 | documentation and maintenance: README, citation and version metadata, security policy, E11 seal-directory default, release-name ordering in the verifier, claims-checker rules, CI, maintenance tests; no result changed | tag `r10.1`; parent of this tree |
+| r10.2 | documentation only: README reorganised to describe the technology first, release metadata and release lists; no code, test or result changed | this tree |
 
-Each release is one commit on top of the previous published one and has its own manifest in `releases/<tag>/`. The tags r4-r7 do not exist; r8 follows r3 directly, r9 follows r8, r10 follows r9, and r10.1 follows r10. Earlier commits and tags are never rewritten. Study identifiers such as `AM-0054` are the project's internal study numbers; each experiment folder maps them to E-numbers. A maintenance candidate on top of r9, named r9.1, was prepared but not published; its changes are carried into r10.1 (PROVENANCE.md).
+Each release is one commit on top of the previous published one and has its own manifest in `releases/<tag>/`. The tags r4-r7 do not exist; r8 follows r3 directly, r9 follows r8, r10 follows r9, r10.1 follows r10, and r10.2 follows r10.1. Earlier commits and tags are never rewritten. Study identifiers such as `AM-0054` are the project's internal study numbers; each experiment folder maps them to E-numbers. A maintenance candidate on top of r9, named r9.1, was prepared but not published; its changes are carried into r10.1 (PROVENANCE.md).
 
-## Versioning and names
+### Versioning and names
 - **Release names.** Releases are `rN`; `rN.M` is a maintenance release of `rN`.
-- **Version numbers.** The package version in `pyproject.toml` is `0.N.M` (`0.10.1` = r10.1), and `CITATION.cff` carries the release name.
+- **Version numbers.** The package version in `pyproject.toml` is `0.N.M` (`0.10.2` = r10.2), and `CITATION.cff` carries the release name.
 - **Historical names.** The import package `degenbrain` keeps its historical name. The docstring and `__version__` (`0.1.0`) of `degenbrain/__init__.py` also date from the private project's earlier working name and version. That file is byte-pinned by the E8 reproduction (`experiments/E8_memory_port/public_manifest.json`) and by the provenance records, so it is left unchanged. Use the release name or the installed package metadata, not `degenbrain.__version__`.
 
-## How to cite
+### How to cite
 See [CITATION.cff](CITATION.cff). Cite the release name and its commit id or tree hash (RELEASE-KEYS.md).
 
-## Licence, provenance, AI assistance, security
+### Licence, provenance, AI assistance, security
 - **Licences.** Code is Apache-2.0; documentation and results are CC-BY-4.0; synthetic fixtures are CC0 ([NOTICE](NOTICE), [DATA.md](DATA.md)).
 - **Origin.** This repository is a curated export from a larger private project. The private development history is not published ([PROVENANCE.md](PROVENANCE.md)).
 - **AI assistance and review.** The code and documents were produced with extensive AI assistance. Reviews were run by the project with AI reviewers; there has been no human or external review ([AI_ASSISTANCE.md](AI_ASSISTANCE.md)).
