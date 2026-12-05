@@ -1,0 +1,46 @@
+{
+ "cases": [
+  {
+   "args": [
+    "--release",
+    "r901",
+    "--tarball",
+    "@published/releases/r901/alphamorph-research-r901.tar.gz"
+   ],
+   "cmd": "release",
+   "description": "TEST release key set revoked (compromise) by a newer root-signed list",
+   "envelope": "@published/releases/r901/r901.release.intoto.dsse.json",
+   "expected": "E_REVOKED",
+   "id": "revoked-key",
+   "trust": "trust-revoked"
+  },
+  {
+   "args": [
+    "--release",
+    "r901",
+    "--signature-only"
+   ],
+   "cmd": "release",
+   "description": "pre-signed TEST root revocation presented (deny-pin)",
+   "envelope": "@published/releases/r901/r901.release.intoto.dsse.json",
+   "expected": "E_ROOT_REVOKED",
+   "id": "root-revoked",
+   "trust": "trust-root-revoked"
+  },
+  {
+   "args": [
+    "--release",
+    "r901",
+    "--tarball",
+    "@published/releases/r901/alphamorph-research-r901.tar.gz"
+   ],
+   "cmd": "release",
+   "description": "TEST operational (checkpoint) key set signs a release statement",
+   "envelope": "ops-signed-release.dsse.json",
+   "expected": "E_SCOPE",
+   "id": "wrong-role-signer",
+   "trust": "@published/trust"
+  }
+ ],
+ "note": "TEST-ONLY / NOT AN ALPHAMORPH ATTESTATION: signed with disposable keys"
+}

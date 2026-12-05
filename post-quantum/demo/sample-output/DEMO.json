@@ -1,0 +1,12 @@
+{
+ "checkpoint_origin": "test-only.invalid/NOT-AN-ALPHAMORPH-ATTESTATION",
+ "generated_at": "2026-12-05T21:45:12Z",
+ "marker": "TEST-ONLY / NOT AN ALPHAMORPH ATTESTATION",
+ "note": "Disposable demo keys; every private key was deleted at generation. These pins identify nothing but this TEST output. The AlphaMorph Research root key id is published separately (Milestone B).",
+ "ops_keyset_id": "sha256:b9b85f3622ec117c2e63c0aa8af7828c6fd260e4ea9ca567bdab1cf71da800f5",
+ "recovery_keyid": "sha256:78a68af3734948216668bc8a55a42b2dd3a40146ea94f97f928d43ec807f7633",
+ "rel_keyset_id": "sha256:7533200ee5dc3ecf7454ebf845a6926358024d77368c879b60b9c294338cf64d",
+ "root_keyid": "sha256:4ede1801cf47975c00a80b261b73ffde88bf4d217882214f5bd421f7579049a8",
+ "test_urn": "urn:alphamorph:test-only",
+ "verify_at": "2026-12-05T22:45:12Z"
+}

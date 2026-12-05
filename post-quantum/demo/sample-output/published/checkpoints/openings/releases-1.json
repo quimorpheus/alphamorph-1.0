@@ -1,0 +1,16 @@
+{
+ "log_id": "releases#1",
+ "mode": "public",
+ "proof": [
+  "a6987c0f73777bab9760e8d14660f0de59c6ebdb96cda299fa57f66429802393",
+  "2118655b963ebcf0a6d6297f7ece83420456ab593b1dd79ecc33fba9ece9a96e"
+ ],
+ "row": {
+  "row_sha": "0603d0daf318a8d8399cee66fa542d198e395a635d802652f091ddc1abd89af3",
+  "source_id": 11
+ },
+ "row_hash": "7cc9e05977b8ac75b568bd8dbc53568de765b4830d0a7eb87f7c4a47d3a250e4",
+ "salt": null,
+ "seq": 1,
+ "size": 3
+}

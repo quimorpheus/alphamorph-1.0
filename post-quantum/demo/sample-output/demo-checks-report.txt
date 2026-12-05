@@ -1,0 +1,43 @@
+TEST-ONLY / NOT AN ALPHAMORPH ATTESTATION
+
+id                                       expected                  python                          go                              result
+-------------------------------------------------------------------------------------------------------------------------------------------
+pin-required                             usage error (exit 2)      USAGE  (exit 2)                 USAGE  (exit 2)                 PASS
+demo-pin:release r901                    ARTIFACT_VERIFIED         ARTIFACT_VERIFIED OK (exit 0)   ARTIFACT_VERIFIED OK (exit 0)   PASS
+other-pin:zero:release                   FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:random-0:release               FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:random-1:release               FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:random-2:release               FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:random-3:release               FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:random-4:release               FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:recovery-as-root:release       FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:rel-keyset-as-root:release     FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+demo-pin:ledger                          SIGNATURE_ONLY            SIGNATURE_ONLY OK (exit 4)      SIGNATURE_ONLY OK (exit 4)      PASS
+other-pin:zero:ledger                    FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:random-0:ledger                FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:random-1:ledger                FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:random-2:ledger                FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:random-3:ledger                FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:random-4:ledger                FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:recovery-as-root:ledger        FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:rel-keyset-as-root:ledger      FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+demo-pin:checkpoint (envelope)           SIGNATURE_ONLY            SIGNATURE_ONLY OK (exit 4)      SIGNATURE_ONLY OK (exit 4)      PASS
+other-pin:zero:checkpoint                FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:random-0:checkpoint            FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:random-1:checkpoint            FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:random-2:checkpoint            FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:random-3:checkpoint            FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:random-4:checkpoint            FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:recovery-as-root:checkpoint    FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+other-pin:rel-keyset-as-root:checkpoint  FAIL E_ROOT_UNTRUSTED     FAIL E_ROOT_UNTRUSTED (exit 1)  FAIL E_ROOT_UNTRUSTED (exit 1)  PASS
+test-only-predicate:rel:release          FAIL E_STATEMENT|E_SCOPE  FAIL E_STATEMENT (exit 1)       FAIL E_STATEMENT (exit 1)       PASS
+test-only-predicate:rel:paper            FAIL E_STATEMENT|E_SCOPE  FAIL E_STATEMENT (exit 1)       FAIL E_STATEMENT (exit 1)       PASS
+test-only-predicate:rel:checkpoint       FAIL E_STATEMENT|E_SCOPE  FAIL E_STATEMENT (exit 1)       FAIL E_STATEMENT (exit 1)       PASS
+test-only-predicate:ops:release          FAIL E_STATEMENT|E_SCOPE  FAIL E_STATEMENT (exit 1)       FAIL E_STATEMENT (exit 1)       PASS
+test-only-predicate:ops:paper            FAIL E_STATEMENT|E_SCOPE  FAIL E_STATEMENT (exit 1)       FAIL E_STATEMENT (exit 1)       PASS
+test-only-predicate:ops:checkpoint       FAIL E_STATEMENT|E_SCOPE  FAIL E_STATEMENT (exit 1)       FAIL E_STATEMENT (exit 1)       PASS
+markers                                  all marked                -                               -                               PASS
+no-private-keys                          none                      -                               -                               PASS
+
+demo checks: 36 rows, 36 PASS, 0 FAIL
+DEMO ISOLATION: PASS

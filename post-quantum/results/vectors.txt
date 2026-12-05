@@ -1,0 +1,20 @@
+Conformance vectors, both lineages (2026-12-05; macOS arm64; Python 3.12.3 + pyca/cryptography 51.0.0; OpenSSL 3.6.5; go1.27.4)
+
+== python vectors/pqr3-conformance-v2.json
+154 cases, 0 mismatches (pqr-verify-py/2.2)
+== python(openssl-cli) vectors/pqr3-conformance-v2.json
+154 cases, 0 mismatches (pqr-verify-py/2.2)
+== go vectors/pqr3-conformance-v2.json
+154 cases, 0 mismatches (pqr-verify-go/2.2)
+== python vectors/pqr3-state-scenarios-v1.json
+23 cases, 0 mismatches (pqr-verify-py/2.2)
+== python(openssl-cli) vectors/pqr3-state-scenarios-v1.json
+23 cases, 0 mismatches (pqr-verify-py/2.2)
+== go vectors/pqr3-state-scenarios-v1.json
+23 cases, 0 mismatches (pqr-verify-go/2.2)
+== post-quantum/vectors copies identical to verifier/vectors:
+pqr3-conformance-v2.json: OK
+pqr3-state-scenarios-v1.json: OK
+acvp/PROVENANCE.txt: OK
+acvp/SLH-DSA-sigVer-FIPS205.internalProjection.json: OK
+identical

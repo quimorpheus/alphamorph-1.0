@@ -1,0 +1,4 @@
+# NIST ACVP SLH-DSA-SHA2-256s sigVer groups (internal, external/pure, external/preHash), copied verbatim from
+# ACVP subset: test groups for our parameter sets only, extracted verbatim (group objects unchanged) from
+# https://github.com/usnistgov/ACVP-Server commit c719d09ba78c58c8a2083f0967c23fafb2e088bc gen-val/json-files/<dir>/internalProjection.json
+fc63f0985992bad1e68d24a74b3eec2b82199b4a94b06ba7195b61c44ec092d0  30797642  SLH-DSA-sigVer-FIPS205.internalProjection.json  6918aa56c29bce3f048e14848af1ae87734b5f9644d2b95494f02527eb04c887

@@ -1,0 +1,16 @@
+{
+ "families": {
+  "engine_ledger": {
+   "kind": "chain",
+   "mode": "salted"
+  },
+  "releases": {
+   "kind": "rowlog",
+   "mode": "public"
+  }
+ },
+ "keyset_ids": [
+  "sha256:b9b85f3622ec117c2e63c0aa8af7828c6fd260e4ea9ca567bdab1cf71da800f5"
+ ],
+ "origin": "test-only.invalid/NOT-AN-ALPHAMORPH-ATTESTATION"
+}

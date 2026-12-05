@@ -1,0 +1,20 @@
+{
+ "alg": "slh-dsa-sha2-256s",
+ "ceremony_record_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+ "created": "2026-12-05",
+ "created_is_a_claim": true,
+ "fingerprint": "SLH-DSA-SHA2-256S 4EDE 1801 CF47 975C 00A8 0B26 1B73 FFDE 88BF 4D21 7882 214F 5BD4 21F7 5790 49A8",
+ "keyid": "sha256:4ede1801cf47975c00a80b261b73ffde88bf4d217882214f5bd421f7579049a8",
+ "label": "TEST-ONLY / NOT AN ALPHAMORPH ATTESTATION (disposable demo root, generated 2026-12-05T21:45:12Z)",
+ "recovery": [
+  {
+   "alg": "slh-dsa-sha2-256s",
+   "fingerprint": "SLH-DSA-SHA2-256S 78A6 8AF3 7349 4821 6668 BC8A 55A4 2B2D D3A4 0146 EA94 F97F 928D 43EC 807F 7633",
+   "keyid": "sha256:78a68af3734948216668bc8a55a42b2dd3a40146ea94f97f928d43ec807f7633",
+   "spki": "MFAwCwYJYIZIAWUDBAMYA0EAoN+p2L7AtVPlUV6q6OUF5MubO4SK6k61lvQ5P5sNV0jEZMUTRokidGOklEA3X/Kk2Q8sHb+UtcY6WeUqjxwyxA=="
+  }
+ ],
+ "recovery_threshold": 1,
+ "spki": "MFAwCwYJYIZIAWUDBAMYA0EA3ddXdaJKc7Xv1MfufLK5nyLhhE3TRfcyNDThA8rB3wZbQV8Unz5EHp+WgM4w9u7rp0nqQz/glIAUcVuc0d9SIw==",
+ "supersedes": null
+}

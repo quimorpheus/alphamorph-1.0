@@ -1,0 +1,60 @@
+alphamorph-verify package self-test (selftest/run_selftest.sh -> acceptance.sh --require-all), disposable TEST keys, 2026-12-05
+host: macOS 27 arm64; Python 3.12.3, pyca/cryptography 51.0.0; OpenSSL 3.6.5; go1.27.4
+
+id                                expected                                  python                                      go                                          result
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+vectors:pqr3-conformance-v2       0 mismatches                              154 cases, 0 mismatches (pqr-verify-py/2    154 cases, 0 mismatches (pqr-verify-go/2    PASS
+vectors:pqr3-state-scenarios-v1   0 mismatches                              23 cases, 0 mismatches (pqr-verify-py/2.    23 cases, 0 mismatches (pqr-verify-go/2.    PASS
+trust                             TRUST_RESOLVED                            TRUST_RESOLVED OK (exit 0)                  TRUST_RESOLVED OK (exit 0)                  PASS
+release:r900                      ARTIFACT_VERIFIED                         ARTIFACT_VERIFIED OK (exit 0)               ARTIFACT_VERIFIED OK (exit 0)               PASS
+release-tree:r900                 ARTIFACT_VERIFIED                         ARTIFACT_VERIFIED OK (exit 0)               ARTIFACT_VERIFIED OK (exit 0)               PASS
+release:r901                      ARTIFACT_VERIFIED                         ARTIFACT_VERIFIED OK (exit 0)               ARTIFACT_VERIFIED OK (exit 0)               PASS
+release-tree:r901                 ARTIFACT_VERIFIED                         ARTIFACT_VERIFIED OK (exit 0)               ARTIFACT_VERIFIED OK (exit 0)               PASS
+ledger                            ARTIFACT_VERIFIED/SIGNATURE_ONLY          ARTIFACT_VERIFIED OK (exit 0)               ARTIFACT_VERIFIED OK (exit 0)               PASS
+checkpoint-log                    ARTIFACT_VERIFIED                         ARTIFACT_VERIFIED OK (exit 0)               ARTIFACT_VERIFIED OK (exit 0)               PASS
+payload-byte-flip:release         FAIL E_BAD_SIGNATURE                      FAIL E_BAD_SIGNATURE (exit 1)               FAIL E_BAD_SIGNATURE (exit 1)               PASS
+sig-flip-mldsa:release            FAIL E_BAD_SIGNATURE                      FAIL E_BAD_SIGNATURE (exit 1)               FAIL E_BAD_SIGNATURE (exit 1)               PASS
+sig-flip-ed25519:release          FAIL E_BAD_SIGNATURE                      FAIL E_BAD_SIGNATURE (exit 1)               FAIL E_BAD_SIGNATURE (exit 1)               PASS
+strip-mldsa:release               FAIL E_MISSING_COMPONENT                  FAIL E_MISSING_COMPONENT (exit 1)           FAIL E_MISSING_COMPONENT (exit 1)           PASS
+strip-ed25519:release             FAIL E_MISSING_COMPONENT                  FAIL E_MISSING_COMPONENT (exit 1)           FAIL E_MISSING_COMPONENT (exit 1)           PASS
+strip-all:release                 FAIL E_NO_SIGNATURES                      FAIL E_NO_SIGNATURES (exit 1)               FAIL E_NO_SIGNATURES (exit 1)               PASS
+payload-byte-flip:ledger          FAIL E_BAD_SIGNATURE                      FAIL E_BAD_SIGNATURE (exit 1)               FAIL E_BAD_SIGNATURE (exit 1)               PASS
+sig-flip-mldsa:ledger             FAIL E_BAD_SIGNATURE                      FAIL E_BAD_SIGNATURE (exit 1)               FAIL E_BAD_SIGNATURE (exit 1)               PASS
+sig-flip-ed25519:ledger           FAIL E_BAD_SIGNATURE                      FAIL E_BAD_SIGNATURE (exit 1)               FAIL E_BAD_SIGNATURE (exit 1)               PASS
+strip-mldsa:ledger                FAIL E_MISSING_COMPONENT                  FAIL E_MISSING_COMPONENT (exit 1)           FAIL E_MISSING_COMPONENT (exit 1)           PASS
+strip-ed25519:ledger              FAIL E_MISSING_COMPONENT                  FAIL E_MISSING_COMPONENT (exit 1)           FAIL E_MISSING_COMPONENT (exit 1)           PASS
+strip-all:ledger                  FAIL E_NO_SIGNATURES                      FAIL E_NO_SIGNATURES (exit 1)               FAIL E_NO_SIGNATURES (exit 1)               PASS
+payload-byte-flip:checkpoint      FAIL E_BAD_SIGNATURE                      FAIL E_BAD_SIGNATURE (exit 1)               FAIL E_BAD_SIGNATURE (exit 1)               PASS
+sig-flip-mldsa:checkpoint         FAIL E_BAD_SIGNATURE                      FAIL E_BAD_SIGNATURE (exit 1)               FAIL E_BAD_SIGNATURE (exit 1)               PASS
+sig-flip-ed25519:checkpoint       FAIL E_BAD_SIGNATURE                      FAIL E_BAD_SIGNATURE (exit 1)               FAIL E_BAD_SIGNATURE (exit 1)               PASS
+strip-mldsa:checkpoint            FAIL E_MISSING_COMPONENT                  FAIL E_MISSING_COMPONENT (exit 1)           FAIL E_MISSING_COMPONENT (exit 1)           PASS
+strip-ed25519:checkpoint          FAIL E_MISSING_COMPONENT                  FAIL E_MISSING_COMPONENT (exit 1)           FAIL E_MISSING_COMPONENT (exit 1)           PASS
+strip-all:checkpoint              FAIL E_NO_SIGNATURES                      FAIL E_NO_SIGNATURES (exit 1)               FAIL E_NO_SIGNATURES (exit 1)               PASS
+wrong-keyset:relabel              FAIL E_MISSING_SIGNATURE|E_BAD_SIGNATURE  FAIL E_MISSING_SIGNATURE (exit 1)           FAIL E_MISSING_SIGNATURE (exit 1)           PASS
+wrong-keyset:withheld             FAIL E_NOT_DELEGATED                      FAIL E_NOT_DELEGATED (exit 1)               FAIL E_NOT_DELEGATED (exit 1)               PASS
+wrong-root                        FAIL E_ROOT_UNTRUSTED                     FAIL E_ROOT_UNTRUSTED (exit 1)              FAIL E_ROOT_UNTRUSTED (exit 1)              PASS
+wrong-role:release-as-checkpoint  FAIL E_STATEMENT                          FAIL E_STATEMENT (exit 1)                   FAIL E_STATEMENT (exit 1)                   PASS
+wrong-role:checkpoint-as-release  FAIL E_STATEMENT                          FAIL E_STATEMENT (exit 1)                   FAIL E_STATEMENT (exit 1)                   PASS
+wrong-role:ledger-as-release      FAIL E_STATEMENT                          FAIL E_STATEMENT (exit 1)                   FAIL E_STATEMENT (exit 1)                   PASS
+expired-delegation                FAIL E_DELEGATION_EXPIRED                 FAIL E_DELEGATION_EXPIRED (exit 1)          FAIL E_DELEGATION_EXPIRED (exit 1)          PASS
+stale-revocation                  FAIL E_REVOCATION_STALE                   FAIL E_REVOCATION_STALE (exit 1)            FAIL E_REVOCATION_STALE (exit 1)            PASS
+trust-rollback                    FAIL E_REVOCATION_ROLLBACK                FAIL E_REVOCATION_ROLLBACK (exit 1)         FAIL E_REVOCATION_ROLLBACK (exit 1)         PASS
+revocations-withheld              FAIL E_REVOCATION_MISSING                 FAIL E_REVOCATION_MISSING (exit 1)          FAIL E_REVOCATION_MISSING (exit 1)          PASS
+replayed-old-release:min-index    FAIL E_RELEASE_ROLLBACK                   FAIL E_RELEASE_ROLLBACK (exit 1)            FAIL E_RELEASE_ROLLBACK (exit 1)            PASS
+replayed-old-release              FAIL E_RELEASE_ROLLBACK                   FAIL E_RELEASE_ROLLBACK (exit 1)            FAIL E_RELEASE_ROLLBACK (exit 1)            PASS
+archival-mismatch                 FAIL E_RELEASE_MISMATCH                   FAIL E_RELEASE_MISMATCH (exit 1)            FAIL E_RELEASE_MISMATCH (exit 1)            PASS
+tarball-byte-flip                 FAIL E_SUBJECT_MISMATCH                   FAIL E_SUBJECT_MISMATCH (exit 1)            FAIL E_SUBJECT_MISMATCH (exit 1)            PASS
+trust-file-tampered               FAIL E_ROOT_UNTRUSTED                     FAIL E_ROOT_UNTRUSTED (exit 1)              FAIL E_ROOT_UNTRUSTED (exit 1)              PASS
+ledger-identifier-mismatch:git    FAIL E_IDENTIFIER_MISMATCH                FAIL E_IDENTIFIER_MISMATCH (exit 1)         FAIL E_IDENTIFIER_MISMATCH (exit 1)         PASS
+ledger-tarball-byte-flip          FAIL E_SUBJECT_MISMATCH                   FAIL E_SUBJECT_MISMATCH (exit 1)            FAIL E_SUBJECT_MISMATCH (exit 1)            PASS
+checkpoint-min-statements         FAIL E_LOG_ROLLBACK                       FAIL E_LOG_ROLLBACK (exit 1)                FAIL E_LOG_ROLLBACK (exit 1)                PASS
+checkpoint-statement-dropped      FAIL E_LOG_INVALID                        FAIL E_LOG_INVALID (exit 1)                 FAIL E_LOG_INVALID (exit 1)                 PASS
+checkpoint-proof-withheld         FAIL E_LOG_UNVERIFIED_CONSISTENCY         FAIL E_LOG_UNVERIFIED_CONSISTENCY (exit 1)  FAIL E_LOG_UNVERIFIED_CONSISTENCY (exit 1)  PASS
+checkpoint-opening-tampered       FAIL E_OPENING_INVALID                    FAIL E_OPENING_INVALID (exit 1)             FAIL E_OPENING_INVALID (exit 1)             PASS
+revoked-key                       FAIL E_REVOKED                            FAIL E_REVOKED (exit 1)                     FAIL E_REVOKED (exit 1)                     PASS
+root-revoked                      FAIL E_ROOT_REVOKED                       FAIL E_ROOT_REVOKED (exit 1)                FAIL E_ROOT_REVOKED (exit 1)                PASS
+wrong-role-signer                 FAIL E_SCOPE                              FAIL E_SCOPE (exit 1)                       FAIL E_SCOPE (exit 1)                       PASS
+
+rows 51: positive PASS 9, negative PASS (rejected as required) 42, FAIL 0, N/A 0
+required negative classes exercised: 11/11
+ACCEPTANCE: PASS

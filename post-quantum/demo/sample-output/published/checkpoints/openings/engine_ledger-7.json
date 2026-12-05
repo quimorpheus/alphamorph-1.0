@@ -1,0 +1,19 @@
+{
+ "log_id": "engine_ledger#1",
+ "mode": "salted",
+ "proof": [
+  "7945059d78dbe335828074625b17925307c4263a5a7aa3689e66048aab3a2723",
+  "d00a072de315ffb50bf97add9ab9e2075938d03e3d7593d550ae1fcad09d5991",
+  "fcd4a289dc1232927fd39c2ada50c28f29e5a1adc1a53680497d4442f21c0c3e",
+  "26e1b53d3356ca060a8d699e25f2e619cc5bcd47da573da3343db054ae475eea",
+  "a0ddbb57f40d9b05ee8536276a12189c4f753efe04fb1c5d6cdb4430d3294102"
+ ],
+ "row": {
+  "body": "{\"body\":{\"x\":489830},\"label\":\"SYNTHETIC_TEST\",\"seq\":7,\"ts\":1700000007,\"type\":\"birth\"}",
+  "prev": "5c0f34870b078d4c53e8f2fe46c27facbd9145b5c855e24415d66f71561aa48e"
+ },
+ "row_hash": "2ed9d9f261f2f5b621c1b76cbf11a25dccd88c105a02b462636bf7ca60794aef",
+ "salt": "a09272a4bde37abb57dad20fcc18ec42ba6d052ee41cbd5277eefe01f90a1a9f",
+ "seq": 7,
+ "size": 20
+}

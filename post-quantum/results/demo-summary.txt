@@ -1,0 +1,29 @@
+TEST-ONLY / NOT AN ALPHAMORPH ATTESTATION
+post-quantum/demo/run-demo.sh on a fresh copy of the tree (fresh disposable keys, deleted during the run), 2026-12-05
+
+== 4. summary (TEST-ONLY)
+check (both lineages: Python and Go)                    result
+--------------------------------------------------------------------------
+vectors (154 conformance + 23 state steps)              PASS (2 rows)
+TEST release r900/r901 verified (tarball, tree)         PASS (2 rows)
+TEST ledger verified                                    PASS (1 row)
+TEST checkpoint log verified                            PASS (1 row)
+payload byte flip -> FAIL                               PASS (3 rows)
+ML-DSA signature flip -> FAIL                           PASS (3 rows)
+Ed25519 signature flip -> FAIL                          PASS (3 rows)
+strip ML-DSA -> classical-only FAIL                     PASS (3 rows)
+strip Ed25519 -> pq-only FAIL                           PASS (3 rows)
+wrong root pin -> FAIL                                  PASS (1 row)
+wrong role -> FAIL                                      PASS (3 rows)
+wrong-role signer (OPS signs release) -> FAIL           PASS (1 row)
+expired delegation -> FAIL                              PASS (1 row)
+revoked key -> FAIL                                     PASS (1 row)
+root revoked -> FAIL                                    PASS (1 row)
+revocation rollback -> FAIL                             PASS (1 row)
+replayed old release -> FAIL                            PASS (2 rows)
+no pin -> refused                                       PASS (1 row)
+any other root pin -> FAIL                              PASS (24 rows)
+urn:alphamorph:test-only predicate -> FAIL (all modes)  PASS (6 rows)
+all payloads marked TEST-ONLY                           PASS (1 row)
+no private key material left                            PASS (1 row)
+DEMO: PASS (TEST-ONLY)

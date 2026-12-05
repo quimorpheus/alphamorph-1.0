@@ -229,6 +229,9 @@ Each release up to r11 is one commit on top of an earlier release, r11.1 is one 
 ### How to cite
 See [CITATION.cff](CITATION.cff). Cite the release name and its commit id or tree hash (RELEASE-KEYS.md).
 
+### Post-quantum authentication
+Architecture, specification, two independent verifier implementations (Python, Go), conformance vectors, the Merkle-log reference implementation and a TEST-ONLY demo for post-quantum signatures (SLH-DSA root, Ed25519 + ML-DSA-65 hybrid): [POST-QUANTUM.md](POST-QUANTUM.md) and `post-quantum/` (Milestone A). No AlphaMorph Research signing key exists yet; the releases above stay unsigned until the offline key ceremony (Milestone B). This addition is not a research release and changes no result; verify a release at its tag (RELEASE-KEYS.md).
+
 ### Licence, provenance, verification, security
 - **Licences.** Code is Apache-2.0; documentation and results are CC-BY-4.0; synthetic fixtures are CC0 ([NOTICE](NOTICE), [DATA.md](DATA.md)).
 - **Origin.** This repository is a curated export from a larger private project. The private development history is not published ([PROVENANCE.md](PROVENANCE.md)).

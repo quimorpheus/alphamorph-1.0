@@ -1,0 +1,9 @@
+build.sh --check (2026-12-05; macOS 27 arm64): every target built twice (second build from a copy at another absolute path, separate empty caches) and compared with bin/
+
+alphamorph-verify-linux-amd64  build1 51e627eae647dfab4711d7a593a87a7d7e20236c2bcd5a3ae0446e2079b86493  build2 51e627eae647dfab4711d7a593a87a7d7e20236c2bcd5a3ae0446e2079b86493  identical; matches bin/
+alphamorph-verify-linux-arm64  build1 577ea189cd2ff1b39996dc7578cd6574215d2da336b3cbb362e4fc7d0bb6afaa  build2 577ea189cd2ff1b39996dc7578cd6574215d2da336b3cbb362e4fc7d0bb6afaa  identical; matches bin/
+alphamorph-verify-darwin-arm64  build1 166e286ba70c30e330d9b8054f54400933979ceb9ae1c4b497a51b9a6956ea44  build2 166e286ba70c30e330d9b8054f54400933979ceb9ae1c4b497a51b9a6956ea44  identical; matches bin/
+go go1.27.4 darwin/arm64; flags CGO_ENABLED=0 -mod=readonly -trimpath -buildvcs=false -ldflags=-s -w -buildid=
+REPRODUCIBLE: yes
+go vet: no diagnostics
+gofmt -l: none
