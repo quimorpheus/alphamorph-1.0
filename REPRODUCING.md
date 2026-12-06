@@ -1,4 +1,4 @@
-# Reproducing the AlphaMorph Research releases (this tree: r11.1)
+# Reproducing the AlphaMorph Research releases (this tree: r11.2)
 
 Requirements: CPython >= 3.9, standard library only. No network, no credentials, no database, no GPU. The unit tests, E0 and `reproduce.sh` write only temporary files. The commands documented below for E8, E9, E10, E11, `tools/e11_heldout_recompute.py` and `tools/e12_archival_reproduction.py` write to the output or scratch directories you pass. Other scripts in the tree have other defaults ("Where other scripts write", below). This is a description of the code, not a security boundary.
 
@@ -15,10 +15,19 @@ python3 experiments/E9_evaluator_contract/run_study.py --registered --out-dir /t
 ```
 `reproduce.sh` accepts `PYTHON=/path/to/python`. Use a fresh interpreter (`python -I` is not required; the scripts add the checkout to `sys.path` themselves).
 
-**Optional install.** `python3 -m pip install .` (in a virtual environment) installs the `degenbrain` package with version `0.11.1`. The package has no runtime dependencies; pip fetches only the build backend (`setuptools>=61`). The tests, `reproduce.sh` and the experiments do not need the install: they always run from the checkout.
+**Optional install.** `python3 -m pip install .` (in a virtual environment) installs the `degenbrain` package with version `0.11.2`. The package has no runtime dependencies; pip fetches only the build backend (`setuptools>=61`). The tests, `reproduce.sh` and the experiments do not need the install: they always run from the checkout.
 
 ## Research Release 11.1 (merge of r11 and r10.2)
 r11.1 adds r11 (E14) to this history (PROVENANCE.md, Research Release 11.1). The commands in this file and their expected outputs are unchanged; the newest manifest is `releases/r11.1/EXPORT-MANIFEST.json`. E14's own verification procedure cannot currently be executed from the public release alone (`experiments/E14_eim_behavioural_integrity/ERRATA.md`).
+
+r11.2 adds the E14 files that r11 omitted and an E14 verification command (PROVENANCE.md, Research Release 11.2; `experiments/E14_eim_behavioural_integrity/ERRATA-r11.2.md`). The other commands in this file and their expected outputs are unchanged; the newest manifest is `releases/r11.2/EXPORT-MANIFEST.json`. E14 label recomputation from the published raw evidence (standard library only, a few seconds, writes only to a temporary directory; `--rerun` adds the re-execution of the validation, several CPU-minutes):
+
+```bash
+python3 -B experiments/E14_eim_behavioural_integrity/code/tools/e14_verify.py              # last line: ALL MATCH
+python3 -B experiments/E14_eim_behavioural_integrity/code/tools/e14_verify.py --rerun      # adds the re-run
+```
+
+The E14 study README's own step 1 (`tools/validate_v52.py verify ../evidence/runs`) still stops, because the P6 raw files are withheld, and it would write inside the checkout; use the command above. Its limits are listed in the erratum update.
 
 ## Research Release 10.2 (documentation only)
 r10.2 changes documentation and release metadata only (PROVENANCE.md, Research Release 10.2). Every command in this file is unchanged, and so is every expected output; the newest manifest is `releases/r10.2/EXPORT-MANIFEST.json`.
@@ -125,4 +134,4 @@ All of these runs were made by the project's own tooling; none is an independent
 The full pre-registered E7 run (`run_e7_engine.py --full`, 20 units) was reproduced byte for byte on CPython 3.14.0 and 3.9.6 (EXPERIMENTS.md). r1 and r2 were additionally run in a Linux virtual machine (Alpine 3.24, aarch64, CPython 3.14).
 
 ## If a check fails
-E0/E2 hash difference: report interpreter, OS and the first differing line. E3 hash mismatch: the files were altered; fetch them again and compare with the release manifest (`releases/r11.1/EXPORT-MANIFEST.json`).
+E0/E2 hash difference: report interpreter, OS and the first differing line. E3 hash mismatch: the files were altered; fetch them again and compare with the release manifest (`releases/r11.2/EXPORT-MANIFEST.json`).

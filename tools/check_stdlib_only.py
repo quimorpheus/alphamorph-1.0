@@ -57,8 +57,9 @@ SIBLING_DIRS.update({
 # r11.1: E14 imports its own package eim (under code/), the E11 package cf2 (eim/c2.py and eim/planted.py load it from
 # the E11 folder) and the test helper v51_cases (not shipped in r11; see the E14 ERRATA.md). Exactly these names count as
 # local, for exactly these paths; network and third-party modules stay forbidden there as everywhere else.
+# r11.2: two of the E14 modules that r11 omitted, eim/c2_replay.py and eim/stateschema.py, also load cf2.
 E14 = "experiments/E14_eim_behavioural_integrity/code/"
-STUDY_LOCAL = {"eim": (E14,), "cf2": (E14 + "eim/c2.py", E14 + "eim/planted.py"),
+STUDY_LOCAL = {"eim": (E14,), "cf2": (E14 + "eim/c2.py", E14 + "eim/planted.py", E14 + "eim/c2_replay.py", E14 + "eim/stateschema.py"),
                "v51_cases": (E14 + "tests/test_eim_c2v52.py",)}
 
 
