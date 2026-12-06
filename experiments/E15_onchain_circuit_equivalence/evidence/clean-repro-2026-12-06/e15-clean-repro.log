@@ -1,0 +1,32 @@
+disk ok: 11 GB free (floor 6)
+disk ok: 11 GB free (floor 6)
+31a885dca5330b8a93ab538ef44dc1d00f9c2139
+sha_not_ok=0
+e1b4f678abf4a3cfb7707e5bede07d5fc1e3ccd9a1527d3a1fd7c9fe112dbc49  ../../degenbrain/circuits/engine.py
+9d6c1671686be5b35682d8a14b0d0771146c5eb1af576696238ac63a06cf2bab  ../../degenbrain/circuits/memory.py
+8542dd9c09134609dd348dd7846a342e443f493dd0db8b624ceb89b5ea3126b1  ../../degenbrain/circuits/model.py
+ec5ba78b18bde8d5cc6c472b62410374f63ac6a953629c182ad024d23a5ca11f  ../../degenbrain/circuits/evolve.py
+c41487221be81aee98c8818c6e053fd820ab61e386bbb86f244d4d71896c6d97  ../../degenbrain/circuits/learning.py
+=== /Library/Developer/CommandLineTools/usr/bin/python3
+ }
+}
+== 4. vector file digests
+diff_results.json OK
+vectors_memory.jsonl.gz OK
+vectors_real_digest.json OK
+vectors_synthetic.jsonl.gz OK
+E15 public verification: PASS
+=== ~/.local/bin/python3.12
+ }
+}
+== 4. vector file digests
+diff_results.json OK
+vectors_memory.jsonl.gz OK
+vectors_real_digest.json OK
+vectors_synthetic.jsonl.gz OK
+E15 public verification: PASS
+=== mutation control
+cp: ./code/out/AlphaCircuit.sol is a directory (not copied).
+Can't do inplace edit: ./code/out/AlphaCircuit.sol is not a regular file.
+mutant rc=0 (expect nonzero)
+cp: /tmp/sol.bak: No such file or directory

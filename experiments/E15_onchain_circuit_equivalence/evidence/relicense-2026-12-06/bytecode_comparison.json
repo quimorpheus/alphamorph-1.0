@@ -1,0 +1,55 @@
+{
+ "checks": {
+  "all_differences_inside_cbor_tail": true,
+  "cbor_tail_starts_at": 13591,
+  "mit_vs_orig_differing_byte_positions": [
+   13601,
+   13632
+  ],
+  "mit_vs_orig_exec_part_identical": true,
+  "mit_vs_orig_full_runtime_identical": false,
+  "mit_vs_orig_runtime_len_equal": true,
+  "nohash_builds_identical_creation": true,
+  "nohash_builds_identical_runtime": true,
+  "orig_creation_equals_recorded_artifact": true,
+  "orig_runtime_equals_recorded_artifact": true,
+  "reviewed_vs_final_exec_identical": false
+ },
+ "mit": {
+  "creation_sha256": "a3fafc7b93df8cc3edaf6511e1b9adc83dab6575425b7046bdd92f121e0dc869",
+  "metadata_license": "MIT",
+  "metadata_source_keccak": "0xa190b804d1b93ab6338797146661ff1aa57198e90fb6c3c10554660229825be7",
+  "runtime_cbor_hex": "a26469706673582212209b97e7116b9e8ae8f35f437c0e84f6d2583afd4ff7ffdb0b625b4cb758a841a064736f6c634300081c0033",
+  "runtime_exec_sha256": "26450573a4db958c46f28a157e9e3b1da63f3413848d9368f431b73d84c8d2b8",
+  "runtime_len": 13644,
+  "runtime_sha256": "d270a7523af2743809f0f6f5566a2509aa4892e6509e2f2a5a35307edbf60834"
+ },
+ "mit_nohash": {
+  "creation_sha256": "fdaa6cb13f5dfb65ce8501938eb9b4715c4571e9435dc8cad59a0291a0abc5f9",
+  "runtime_len": 13590,
+  "runtime_sha256": "7882dbe4700913cba09b1e59d2b6108d764d1944f20da3215f7e7187f7fd679a"
+ },
+ "orig": {
+  "creation_sha256": "ccfc4cea1ef1be31c74cac95bcbb3d7be3750038a8dff5fa215989bb9e3b5050",
+  "metadata_license": "UNLICENSED",
+  "metadata_source_keccak": "0x232977b3b21c4b946b78f7d0a782f86cc70e05836adae3e94bc1a3f29eb41df8",
+  "runtime_cbor_hex": "a2646970667358221220f9a346e9f59173a59be2d51d79f9282e096f4335dc09158713f29483438448ac64736f6c634300081c0033",
+  "runtime_exec_sha256": "26450573a4db958c46f28a157e9e3b1da63f3413848d9368f431b73d84c8d2b8",
+  "runtime_len": 13644,
+  "runtime_sha256": "e6dcc8ca6ce79e1c189bb78c76fe0a670d58164792c4178c6b9d1b4438967fab"
+ },
+ "orig_nohash": {
+  "creation_sha256": "fdaa6cb13f5dfb65ce8501938eb9b4715c4571e9435dc8cad59a0291a0abc5f9",
+  "runtime_len": 13590,
+  "runtime_sha256": "7882dbe4700913cba09b1e59d2b6108d764d1944f20da3215f7e7187f7fd679a"
+ },
+ "reviewed": {
+  "creation_sha256": "3dd25682d3c3633499181f12f9098ebc770d4f5acd8debd284b4686fc0244ef1",
+  "metadata_license": "UNLICENSED",
+  "metadata_source_keccak": "0x095a8c0cfeee571a8d1ee68d72f299f40c69dbec534d5b6cc959585681e00789",
+  "runtime_cbor_hex": "a2646970667358221220a5cfafeb844e5585d20f84c8cc308330af2cb612d7f6a5bb8ce4805e0cb2c1a764736f6c634300081c0033",
+  "runtime_exec_sha256": "f71e1d92ca99ef782a8a22995483d9caaeebfa8b009e45c2640de692fa79b4d5",
+  "runtime_len": 13477,
+  "runtime_sha256": "b32cfc0c59232d1a3618d45ce0395c13946909d78a61d4c3067844eef1e58cba"
+ }
+}

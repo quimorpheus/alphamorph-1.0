@@ -1,0 +1,33 @@
+{
+ "_doc": "Named source mutations for code/scripts/mutation_control.sh. Each 'old' string must occur EXACTLY once in code/src/AlphaCircuit.sol; 'target' names the input transform in code/tools/mutation_behaviour.py that drives inputs through the mutated code; 'expect' is DIVERGE (a real semantic change) or EQUIVALENT (known semantically equivalent mutant, kept as a negative control: its bytecode changes but no behavioural divergence is expected).",
+ "mutations": [
+  {"name": "threat_snipe_age_le_to_lt", "region": "amygdala threat components (_threat, snipe component, line 150)",
+   "old": "if (_has(x, S_AGE) && x[S_AGE] <= 5) c[3]", "new": "if (_has(x, S_AGE) && x[S_AGE] < 5) c[3]",
+   "target": "age_eq_5", "expect": "DIVERGE"},
+  {"name": "acc_gate_strict", "region": "decision order (evaluate, ACC abstain gate, line 325)",
+   "old": "else if (act[6] >= x[I_G + 11]) why = 3;", "new": "else if (act[6] > x[I_G + 11]) why = 3;",
+   "target": "acc_abstain_eq_acc_act", "expect": "DIVERGE"},
+  {"name": "hippo_neff_off_by_one", "region": "hippocampal drive (_hippo, line 283)",
+   "old": "if (neff < 2 * PPM) return;", "new": "if (neff <= 2 * PPM) return;",
+   "target": "neff_eq_2ppm", "expect": "DIVERGE"},
+  {"name": "settle_ignores_iter_cap", "region": "settle loop iteration count (_settle, line 189)",
+   "old": "uint256 it = iters > int256(MAX_ITERS) ? MAX_ITERS : uint256(iters);", "new": "uint256 it = MAX_ITERS;",
+   "target": "iters_eq_1", "expect": "DIVERGE"},
+  {"name": "route_tie_prefers_later_channel", "region": "thalamic top-k routing tie-break (_route, line 129)",
+   "old": "if (sal[c] > best) {", "new": "if (sal[c] >= best && sal[c] > 0) {",
+   "target": "salience_ties", "expect": "DIVERGE"},
+  {"name": "noisy_or_unsorted", "region": "amygdala noisy-or ordering (_threat, line 170)",
+   "old": "while (j > 0 && v[j - 1] > k)", "new": "while (false)",
+   "target": "multi_threat_components", "expect": "DIVERGE"},
+  {"name": "lookahead_ts_off_by_one", "region": "episodic retrieval no-look-ahead filter (_near, line 443)",
+   "old": "|| e[off + 3] > q[11]) continue;", "new": "|| e[off + 3] >= q[11]) continue;",
+   "target": "memory_closed_ts_eq_query_ts", "expect": "DIVERGE"},
+  {"name": "memory_tie_break_dropped", "region": "episodic retrieval (dist, id) tie-break (_near, line 449)",
+   "old": " || (dd[pos - 1] == d && ii[pos - 1] > id)", "new": "",
+   "target": "memory_distance_ties", "expect": "DIVERGE"},
+  {"name": "fdiv_to_trunc_in_sensory", "region": "sensory drive floor division (_sensory, line 104)",
+   "old": "return _clamp(_fdiv(3 * flow + 2 * vel + 2 * mom + 2 * curve + prov, 10), 0, PPM);",
+   "new": "return _clamp((3 * flow + 2 * vel + 2 * mom + 2 * curve + prov) / 10, 0, PPM);",
+   "target": "negative_sensory_sum", "expect": "EQUIVALENT"}
+ ]
+}

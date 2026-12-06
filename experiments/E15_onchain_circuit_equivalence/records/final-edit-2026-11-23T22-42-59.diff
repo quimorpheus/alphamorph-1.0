@@ -1,0 +1,11 @@
+--- AlphaCircuit.sol (reconstructed, 23 Nov 22:17:06; version under review)
++++ records/original-2026-11-23/AlphaCircuit.sol (final, 22:42:59)
+@@ -289,6 +289,8 @@
+ 
+     /// @notice evaluate one decision. Pure: identical inputs => identical outputs on every node.
+     function evaluate(int256[] calldata x) public pure returns (int256[] memory o) {
++        // fail closed outside the validate_genome domain (Python would silently do something else; see REPORT §6.5)
++        require(x[I_G] >= 2 && x[I_G] <= 5 && x[I_G + 1] >= 1 && x[I_G + 1] <= int256(MAX_ITERS), "genome bounds");
+         o = new int256[](48);
+         Ctx memory c;
+         c.sens = _sensory(x);

@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-06",
+ "method": "private scan run by the package builder against the withheld real_ctx.json (sha256 2aa1cf5e...6dc0); only aggregate counts are published",
+ "vectors_memory": {
+  "cases_with_unix_timestamp_like_value": 0,
+  "lines_with_0x40hex_address": 0,
+  "n": 400
+ },
+ "vectors_synthetic": {
+  "cases_using_a_real_replay_learned_nondefault_weight_set": 0,
+  "cases_using_the_public_default_c0_weights": 1536,
+  "cases_whose_3_vote_scores_coincide_with_a_real_vote_triple": 1,
+  "cases_whose_signal_dict_equals_a_real_context": 0,
+  "cases_with_unix_timestamp_like_input(1.7e9-1.9e9)": 0,
+  "lines_with_0x40hex_address": 0,
+  "n": 17670,
+  "note_vote_coincidence": "synthetic vote scores are drawn from 0..100 by seeded random generators whose values do not depend on the content of the real contexts (diff_test.py only consumes random draws to sample real items by index); with 53 distinct real triples and ~10^4 synthetic cases with votes, about 0.5 coincidences are expected by chance; it discloses nothing"
+ }
+}

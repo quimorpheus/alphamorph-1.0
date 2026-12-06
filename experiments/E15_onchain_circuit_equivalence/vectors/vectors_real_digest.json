@@ -1,0 +1,5 @@
+{
+ "n_real_origin_cases": 29169,
+ "sha256_canonical_lines": "564a52858f02104fbbfb9d6fed39cbd012b49001437d0ca6e18173ce292a450f",
+ "line_format": "json.dumps({suite,i,x,out}, sort_keys=True, separators=(',',':')) + '\\n'"
+}

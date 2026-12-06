@@ -1,0 +1,49 @@
+oracle repo: <public-r11.1-checkout>
+e1b4f678abf4a3cfb7707e5bede07d5fc1e3ccd9a1527d3a1fd7c9fe112dbc49  <public-r11.1-checkout>/degenbrain/circuits/engine.py
+9d6c1671686be5b35682d8a14b0d0771146c5eb1af576696238ac63a06cf2bab  <public-r11.1-checkout>/degenbrain/circuits/memory.py
+8542dd9c09134609dd348dd7846a342e443f493dd0db8b624ceb89b5ea3126b1  <public-r11.1-checkout>/degenbrain/circuits/model.py
+ec5ba78b18bde8d5cc6c472b62410374f63ac6a953629c182ad024d23a5ca11f  <public-r11.1-checkout>/degenbrain/circuits/evolve.py
+c41487221be81aee98c8818c6e053fd820ab61e386bbb86f244d4d71896c6d97  <public-r11.1-checkout>/degenbrain/circuits/learning.py
+== 1. build + bytecode comparison
+runtime bytes 13644 sha256 d270a7523af2743809f0f6f5566a2509aa4892e6509e2f2a5a35307edbf60834
+runtime identical to shipped artifact: True
+creation identical to shipped artifact: True
+== 1b. relicensing check against the byte-exact study record
+record sha256: 853d7e6bbe3f430f76774a42eeaa2e3f18dddf811598c1249197c5e2006977a5
+differing source lines: [1] | public line 1: // SPDX-License-Identifier: MIT | record line 1: // SPDX-License-Identifier: UNLICENSED
+executable runtime (CBOR metadata stripped) identical to the 23 Nov study artifact: True
+== 2-3. vectors (Python reference + local EVM)
+local devnet contract: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+{
+ "by_suite": {
+  "adversarial_inputs": 6000,
+  "exact_thresholds": 2133,
+  "fuzzed_genomes": 3537,
+  "synthetic_representative": 6000
+ },
+ "evm_decisions": {
+  "n": 17670,
+  "ok": 17670
+ },
+ "evm_memory": {
+  "n": 400,
+  "ok": 400
+ },
+ "failures": [],
+ "n_failures": 0,
+ "python": {
+  "n": 17670,
+  "ok": 17670
+ }
+}
+== 4. vector file digests
+diff_results.json OK
+vectors_memory.jsonl.gz OK
+vectors_real_digest.json OK
+vectors_synthetic.jsonl.gz OK
+== 5. supplementary public checks (veto-only guard, 4,000 synthetic; domain/overflow, synthetic base)
+veto-only guard (synthetic): 4000 / 4000 match; 1303 expected vetoes {'none': 2697, 'risk_veto': 347, 'threat_veto': 956}
+domain first-revert exponents (synthetic base): {'age_blocks': None, 'buy_flow_short_bps': 248, 'creator_prior_launches': None, 'creator_prior_win_bps': None, 'creator_self_buy_bps': 232, 'da_ppm': None, 'first_buyers_conc_bps': 252, 'friction_ppm': 252, 'grad_progress_bps': 248, 'impact_small_bps': 248, 'mean_ret_ppm': 252, 'price_chg_20_bps': 248, 'score': 224, 'sniper_bps': 232, 'trades_per_100b': None, 'whale_bps': 232}
+equal to the study's (withheld real base): {'age_blocks': True, 'buy_flow_short_bps': True, 'creator_prior_launches': True, 'creator_prior_win_bps': True, 'creator_self_buy_bps': True, 'da_ppm': True, 'first_buyers_conc_bps': True, 'friction_ppm': True, 'grad_progress_bps': True, 'impact_small_bps': True, 'mean_ret_ppm': True, 'price_chg_20_bps': True, 'score': True, 'sniper_bps': True, 'trades_per_100b': True, 'whale_bps': True}
+domain mismatches below the revert point: []
+E15 public verification: PASS

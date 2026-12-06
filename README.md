@@ -120,7 +120,9 @@ python3 -m degenbrain.lab synth-check --seed 1
 
 This repository has no connection to live markets or hosted models. The excluded components are described only by their absence ([ARCHITECTURE.md](ARCHITECTURE.md), [PROVENANCE.md](PROVENANCE.md)).
 
-## AlphaMorph Research: programme and published findings
+## AlphaMorph Research
+
+> **Research Release 12 (r12): E15, on-chain computational equivalence.** E15 reports exact Solidity/Python matches on 47,239 historical tested cases, not a proof over all inputs. The public MIT build is checked by executable-bytecode comparison and a local verifier for 17,670 synthetic decisions and 400 memory queries. The private contexts and underlying inputs to 60 retained read-only chain comparisons are withheld. Cost was estimated, not paid; no public contract was deployed. See [E15](experiments/E15_onchain_circuit_equivalence/README.md).: programme and published findings
 AlphaMorph Research is the name under which AlphaMorph publishes its studies. Negative, incomplete and inconclusive results are reported as such.
 
 Deterministic, standard-library-only research code with two strands: **evaluation-integrity tooling** for rule-based paper-trading studies, and **pre-registered synthetic studies** of an evolving circuit decision engine. Every experiment can be re-run offline. What is checked automatically, and what is not, is listed under [What is verified, and by whom](#what-is-verified-and-by-whom).
@@ -180,7 +182,7 @@ The releases address fifteen questions an outside reader should be able to test:
 # PREREQUISITE for the full suite: a git checkout outside /tmp and /var/folders. The E12 and E13 study tests fail in a
 # tarball extracted under /tmp (2 E12 errors, 1 E13 failure); for the Hugging Face tarball move the extracted folder
 # out of /tmp and run: git init -q && git add -A && git -c user.name=r -c user.email=r@r.invalid commit -qm r
-python3 tools/verify_release.py                                   # files match releases/r11.2/EXPORT-MANIFEST.json (problems: 0)
+python3 tools/verify_release.py                                   # files match releases/r12/EXPORT-MANIFEST.json (problems: 0)
 python3 tools/check_stdlib_only.py && python3 tools/claim_check.py # imports are stdlib-only; a fixed list of quoted claims and numbers matches the stored outputs
 bash reproduce.sh                                                  # E0-E13 against the stored expected outputs (E4: seeds 1-3; FULL_E4=1 for 50; E8: quick configuration; E10-E13: quick checks)
 python3 -m unittest discover -s tests -t . -p 'test_*.py'          # unit tests (526), about 20-60 minutes (REPRODUCING.md)
@@ -221,6 +223,7 @@ Run everything from the repository root. Nothing needs to be installed. `python3
 | r10.2 | documentation only: README reorganised to describe the technology first, release metadata and release lists; no code, test or result changed | tag `r10.2`; second parent of r11.1 |
 | r11 | EIM behavioural-integrity check: E14 (registered validation eim52-val-A, protocol COMPLIANT; 8/8 historical regression champions reproduced on new keys; all comparison genomes and the original brain NOT_DETECTED; raw evidence and history keys published) | tag `r11`; first parent of r11.1; erratum in r11.1, update in r11.2 |
 | r11.1 | merge of r11 and r10.2: README, release metadata, E14 erratum, standard-library check registers E14's local modules; no experiment added and no result changed | tag `r11.1`; parent of this tree |
+| r12 | research: E15, Solidity/Python tested-case equivalence; public synthetic vectors and retained historical results |
 | r11.2 | maintenance: the E14 files omitted by r11, the E14 verification command `tools/e14_verify.py` and its unit test, an added E14 erratum update, release metadata; no experiment added and no result changed | this tree |
 
 Each release up to r11 is one commit on top of an earlier release, r11.1 is one merge commit, r11.2 is one commit on top of r11.1, and every release has its own manifest in `releases/<tag>/`. The tags r4-r7 do not exist; r8 follows r3 directly, r9 follows r8, r10 follows r9, r10.1 follows r10, r10.2 follows r10.1, r11 follows r10, r11.1 merges r11 (first parent) and r10.2 (second parent), and r11.2 follows r11.1. Earlier commits and tags are never rewritten. Study identifiers such as `AM-0054` are the project's internal study numbers; each experiment folder maps them to E-numbers. A maintenance candidate on top of r9, named r9.1, was prepared but not published; its changes are carried into r10.1 (PROVENANCE.md).

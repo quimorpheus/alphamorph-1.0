@@ -1,0 +1,13 @@
+{
+ "n": 7239,
+ "match": 7239,
+ "expected_vetoes": 1776,
+ "vetoOnlyTx_gas_real_c0": {
+  "n": 200,
+  "min": 57448,
+  "median": 78303,
+  "p95": 80716,
+  "max": 85001,
+  "mean": 78375
+ }
+}

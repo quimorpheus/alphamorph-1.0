@@ -1,0 +1,15 @@
+{
+ "public_tree": "github.com/quimorpheus/alphamorph-1.0 @ r11.1 (31a885d) via git archive + package",
+ "python": "/usr/bin/python3 3.9.6",
+ "contexts": "private-candidate/real_ctx_redacted.json",
+ "results_vs_original_2026_11_23": {
+  "full/mismatches.json": true,
+  "veto.json": true,
+  "domain.json": true,
+  "deploy.json": true,
+  "mutants/summary.tsv": true,
+  "full/summary": true,
+  "gas.local": true,
+  "mutant_summaries": true
+ }
+}

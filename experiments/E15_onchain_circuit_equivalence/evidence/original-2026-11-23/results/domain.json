@@ -1,0 +1,50 @@
+{
+ "grad_progress_bps": {
+  "first_revert_at_2^": 248
+ },
+ "price_chg_20_bps": {
+  "first_revert_at_2^": 248
+ },
+ "trades_per_100b": {
+  "first_revert_at_2^": null
+ },
+ "creator_self_buy_bps": {
+  "first_revert_at_2^": 232
+ },
+ "first_buyers_conc_bps": {
+  "first_revert_at_2^": 252
+ },
+ "whale_bps": {
+  "first_revert_at_2^": 232
+ },
+ "sniper_bps": {
+  "first_revert_at_2^": 232
+ },
+ "age_blocks": {
+  "first_revert_at_2^": null
+ },
+ "creator_prior_launches": {
+  "first_revert_at_2^": null
+ },
+ "creator_prior_win_bps": {
+  "first_revert_at_2^": null
+ },
+ "buy_flow_short_bps": {
+  "first_revert_at_2^": 248
+ },
+ "impact_small_bps": {
+  "first_revert_at_2^": 248
+ },
+ "friction_ppm": {
+  "first_revert_at_2^": 252
+ },
+ "da_ppm": {
+  "first_revert_at_2^": null
+ },
+ "mean_ret_ppm": {
+  "first_revert_at_2^": 252
+ },
+ "score": {
+  "first_revert_at_2^": 224
+ }
+}

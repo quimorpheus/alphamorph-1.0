@@ -5,3 +5,5 @@ Source code: Apache License, Version 2.0 (see LICENSE).
 Documentation and published results: Creative Commons Attribution 4.0 International (CC-BY-4.0); attribution to "AlphaMorph Research".
 Synthetic fixtures and synthetic parameters: CC0 1.0 Universal.
 See DATA.md for the per-path table.
+
+E15 Solidity source and historical Solidity record are MIT; see experiments/E15_onchain_circuit_equivalence/code/LICENSE-MIT and DATA.md.

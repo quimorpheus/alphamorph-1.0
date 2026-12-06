@@ -1,0 +1,10 @@
+mutation	src_sha_changed	bytecode_changed	exec_bytecode_changed	verify_public_rc	detects_modified_bytecode	targeted_n	reach	orig_match	mut_diverge	behaviour_verdict	expect	as_expected	public_vectors_failures	restored
+threat_snipe_age_le_to_lt	yes	yes	yes	3	yes	400	400	400	325	DIVERGES	DIVERGE	True	360	yes
+acc_gate_strict	yes	yes	yes	3	yes	164	103	164	103	DIVERGES	DIVERGE	True	169	yes
+hippo_neff_off_by_one	yes	yes	yes	3	yes	400	400	400	400	DIVERGES	DIVERGE	True	822	yes
+settle_ignores_iter_cap	yes	yes	yes	3	yes	400	400	400	400	DIVERGES	DIVERGE	True	1141	yes
+route_tie_prefers_later_channel	yes	yes	yes	3	yes	400	400	400	400	DIVERGES	DIVERGE	True	880	yes
+noisy_or_unsorted	yes	yes	yes	3	yes	400	365	400	110	DIVERGES	DIVERGE	True	2826	yes
+lookahead_ts_off_by_one	yes	yes	yes	3	yes	300	171	300	12	DIVERGES	DIVERGE	True	14	yes
+memory_tie_break_dropped	yes	yes	yes	3	yes	300	297	300	32	DIVERGES	DIVERGE	True	9	yes
+fdiv_to_trunc_in_sensory	yes	yes	yes	3	yes	400	400	400	0	NO_DIVERGENCE	EQUIVALENT	True	0	yes

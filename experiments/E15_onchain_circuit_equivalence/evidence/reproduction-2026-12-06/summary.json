@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-06",
+ "host": "macOS arm64 (project Mac), Foundry 1.8.3-Homebrew (cae51ad), solc 0.8.28+commit.7893614a, Python 3.9.6",
+ "network": "no public RPC contacted; ephemeral local anvil only (cancun, 32M gas limit)",
+ "run_1_private_oracle_verbatim_scripts": {
+  "oracle": "private source @50fdd12 (circuit files byte-identical to public r2..r11.1)",
+  "contexts": "original real_ctx.json (sha256 2aa1cf5e...6dc0, withheld)",
+  "identical_to_2026-11-23": {
+   "full/diff_results.json summary": true,
+   "full/mismatches.json": true,
+   "veto.json": true,
+   "domain.json": true,
+   "deploy.json": true,
+   "mutants/summary.tsv": true,
+   "mutants/*/diff_results.json summary": true,
+   "mutants/*/mismatches.json": true,
+   "gas.json local": true,
+   "bytecode (creation+runtime)": true
+  },
+  "robinhood_part": "skipped (RH_RPC unset)",
+  "wall_clock_s": 123
+ },
+ "run_2_vector_export": {
+  "A_private_oracle_original_contexts": "vectors_manifest identical to B",
+  "B_public_oracle_r11.1_redacted_contexts": "vectors_manifest identical to A",
+  "total_cases": 47239,
+  "synthetic_decision": 17670,
+  "memory": 400,
+  "real_origin_digest_only": 29169
+ },
+ "run_3_public_tree": "see public-tree-full-harness.json (package scripts, public r11.1 tree, redacted contexts, /usr/bin/python3 3.9.6): all results identical",
+ "run_4_verify_public.sh": {
+  "python3.9.6": "PASS 17670/17670 python, 17670/17670 evm, 400/400 memory, bytecode identical",
+  "python3.14.0": "PASS (same counts)",
+  "negative_control": "one stored output altered by +1 -> verify_vectors.py exit 1, 1 failure reported"
+ }
+}

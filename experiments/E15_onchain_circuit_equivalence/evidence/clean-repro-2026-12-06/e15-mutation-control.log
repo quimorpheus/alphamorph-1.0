@@ -1,0 +1,10 @@
+oracle repo: ~/.hermes/cache/scratch/e15-clean/am
+e1b4f678abf4a3cfb7707e5bede07d5fc1e3ccd9a1527d3a1fd7c9fe112dbc49  ~/.hermes/cache/scratch/e15-clean/am/degenbrain/circuits/engine.py
+9d6c1671686be5b35682d8a14b0d0771146c5eb1af576696238ac63a06cf2bab  ~/.hermes/cache/scratch/e15-clean/am/degenbrain/circuits/memory.py
+8542dd9c09134609dd348dd7846a342e443f493dd0db8b624ceb89b5ea3126b1  ~/.hermes/cache/scratch/e15-clean/am/degenbrain/circuits/model.py
+ec5ba78b18bde8d5cc6c472b62410374f63ac6a953629c182ad024d23a5ca11f  ~/.hermes/cache/scratch/e15-clean/am/degenbrain/circuits/evolve.py
+c41487221be81aee98c8818c6e053fd820ab61e386bbb86f244d4d71896c6d97  ~/.hermes/cache/scratch/e15-clean/am/degenbrain/circuits/learning.py
+== 1. build + bytecode comparison
+runtime bytes 13643 sha256 d53ce84d407b2d38615951e8b70468071952462b77559c7eac17d71e068c8d3b
+runtime identical to study artifact: False
+creation identical to study artifact: False

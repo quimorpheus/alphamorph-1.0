@@ -1,0 +1,40 @@
+{
+ "codec_py_sha256": "cd106bd67d92a64f49777681d675996917fee9627b08d2d24e27d61e83bd3454",
+ "counts": {
+  "adversarial_inputs": {
+   "synthetic": 6000
+  },
+  "exact_thresholds": {
+   "real": 1867,
+   "synthetic": 2133
+  },
+  "fuzzed_genomes": {
+   "real": 1463,
+   "synthetic": 3537
+  },
+  "memory_retrieval": {
+   "synthetic": 400
+  },
+  "real_replay": {
+   "real": 3239
+  },
+  "real_x_evolved": {
+   "real": 19600
+  },
+  "synthetic_representative": {
+   "synthetic": 6000
+  },
+  "threshold_boundaries": {
+   "real": 3000
+  }
+ },
+ "diff_test_py_sha256": "9290c4e20456f01b247136632ae6da528627ca8e713ff7dc979ac52ba318c048",
+ "files": {
+  "diff_results.json": "3326c8ee4511395b8092fa1f1952243bb09db36b9feaf2e850c5edf4852431da",
+  "vectors_memory.jsonl.gz": "1345876993713509cf9e6aa7c8597ddf25fa6c3e68758d31f23c27da17f7e684",
+  "vectors_real_digest.json": "baa09045f3d7744d3e8cc771b8a62d2516a76fdc97ebe7a447c494ade87706ec",
+  "vectors_synthetic.jsonl.gz": "04ba028cc4f670c031a3698d40403a732a8f7964b1bc583eb4e84c86536a701b"
+ },
+ "harness_rc": 0,
+ "total_cases": 47239
+}

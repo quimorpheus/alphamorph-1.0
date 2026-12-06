@@ -135,3 +135,7 @@ The full pre-registered E7 run (`run_e7_engine.py --full`, 20 units) was reprodu
 
 ## If a check fails
 E0/E2 hash difference: report interpreter, OS and the first differing line. E3 hash mismatch: the files were altered; fetch them again and compare with the release manifest (`releases/r11.2/EXPORT-MANIFEST.json`).
+
+## E15 (r12)
+
+Run `bash experiments/E15_onchain_circuit_equivalence/code/scripts/verify_public.sh` from the repository root with the documented tools and versions in the E15 README. This checks the public synthetic subset, not the withheld historical inputs.

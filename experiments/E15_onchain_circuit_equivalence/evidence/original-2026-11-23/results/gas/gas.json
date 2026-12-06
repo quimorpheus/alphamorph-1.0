@@ -1,0 +1,101 @@
+{
+ "local": {
+  "evaluateCommitted_real_c0": {
+   "max": 289144,
+   "mean": 284983,
+   "median": 284896,
+   "min": 282444,
+   "n": 90,
+   "p95": 287441
+  },
+  "evaluateTx_calldata": {
+   "bytes": 3972,
+   "nonzero_median": 401
+  },
+  "evaluateTx_evolved_genomes": {
+   "max": 295634,
+   "mean": 284885,
+   "median": 282427,
+   "min": 276873,
+   "n": 490,
+   "p95": 293173
+  },
+  "evaluateTx_intrinsic_estimate": {
+   "max": 42156,
+   "mean": 41766,
+   "median": 41700,
+   "min": 41100,
+   "n": 400,
+   "p95": 42072
+  },
+  "evaluateTx_real_c0": {
+   "max": 286536,
+   "mean": 281817,
+   "median": 281843,
+   "min": 277629,
+   "n": 400,
+   "p95": 284323
+  },
+  "evaluateTx_worst_24edges_4iters": {
+   "max": 396927,
+   "mean": 393465,
+   "median": 393632,
+   "min": 389424,
+   "n": 50,
+   "p95": 395451
+  },
+  "evaluate_view_estimate": {
+   "max": 276297,
+   "mean": 272075,
+   "median": 272049,
+   "min": 268680,
+   "n": 100,
+   "p95": 274751
+  },
+  "retrieveTx_by_episodes": {
+   "1024": {
+    "calldata_bytes": 492100,
+    "gas": 4540477
+   },
+   "16": {
+    "calldata_bytes": 8260,
+    "gas": 145868
+   },
+   "256": {
+    "calldata_bytes": 123460,
+    "gas": 1788195
+   },
+   "512": {
+    "calldata_bytes": 246340,
+    "gas": 2969458
+   },
+   "64": {
+    "calldata_bytes": 31300,
+    "gas": 538707
+   }
+  }
+ },
+ "robinhood_readonly": {
+  "block": 121732896,
+  "chain_id": 4663,
+  "errors": [],
+  "eth_call_outputs_match_python": "60/60",
+  "evaluateTx_estimateGas_local_same_inputs": {
+   "max": 285511,
+   "mean": 282468,
+   "median": 282169,
+   "min": 279373,
+   "n": 15,
+   "p95": 284489
+  },
+  "evaluateTx_estimateGas_robinhood": {
+   "max": 288944,
+   "mean": 285877,
+   "median": 285576,
+   "min": 282758,
+   "n": 15,
+   "p95": 287914
+  },
+  "gas_price_wei": 20460000
+ }
+}

@@ -1,0 +1,10 @@
+fdiv_to_trunc_in_sensory	0
+noisy_or_unsorted	2763
+route_tie_prefers_later_channel	238
+hippo_threshold_off_by_one	752
+shunting_inhibition_removed	8571
+acc_gate_strict	28
+settle_no_early_exit	50
+settle_ignores_iter_cap	393
+lookahead_ts_off_by_one	3
+memory_tie_break_dropped	3

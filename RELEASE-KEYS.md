@@ -15,3 +15,5 @@ AlphaMorph Research releases (r0, r1, r2, r3, r8, r9, r10, r10.1, r10.2, r11, r1
 4. **Corrections.** Published releases are not rewritten. A correction is a new release whose manifest names the tree hash it supersedes.
 
 `tools/verify_release.py` can also check an SSH signature over the manifest (`--allowed-signers`, `--sig`). This release does not use that option. If a later release is signed, its public key will be announced on every distribution channel.
+
+Research Release 12 (`r12`) is unsigned and has one parent, `r11.2`. Its manifest is `releases/r12/EXPORT-MANIFEST.json`.

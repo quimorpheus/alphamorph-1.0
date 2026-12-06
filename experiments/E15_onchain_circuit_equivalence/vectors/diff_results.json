@@ -1,0 +1,168 @@
+{
+ "meta": {
+  "cases": 47239,
+  "contract": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "genomes": 49,
+  "quick": false,
+  "real_contexts": 3239,
+  "rpc": "http://127.0.0.1:18778",
+  "seconds": 26.4
+ },
+ "summary": {
+  "adversarial_inputs": {
+   "early_exit": 1,
+   "enter": 90,
+   "iters_lt4": 0,
+   "match": 6000,
+   "mismatch": 0,
+   "n": 6000,
+   "reasons": {
+    "0": 13,
+    "1": 341,
+    "11": 1473,
+    "2": 1427,
+    "3": 598,
+    "4": 77,
+    "5": 169,
+    "6": 1543,
+    "7": 138,
+    "8": 145,
+    "9": 76
+   },
+   "revert": 0
+  },
+  "exact_thresholds": {
+   "early_exit": 0,
+   "enter": 49,
+   "iters_lt4": 0,
+   "match": 4000,
+   "mismatch": 0,
+   "n": 4000,
+   "reasons": {
+    "0": 33,
+    "1": 10,
+    "11": 878,
+    "2": 719,
+    "3": 931,
+    "4": 16,
+    "5": 86,
+    "6": 717,
+    "7": 326,
+    "8": 161,
+    "9": 123
+   },
+   "revert": 0
+  },
+  "fuzzed_genomes": {
+   "early_exit": 332,
+   "enter": 41,
+   "iters_lt4": 2227,
+   "match": 5000,
+   "mismatch": 0,
+   "n": 5000,
+   "reasons": {
+    "0": 18,
+    "1": 72,
+    "11": 2494,
+    "2": 222,
+    "3": 165,
+    "4": 23,
+    "5": 1025,
+    "6": 673,
+    "7": 139,
+    "8": 129,
+    "9": 40
+   },
+   "revert": 0
+  },
+  "memory_retrieval": {
+   "match": 400,
+   "mismatch": 0,
+   "n": 400,
+   "revert": 0
+  },
+  "real_replay": {
+   "early_exit": 0,
+   "enter": 2,
+   "iters_lt4": 0,
+   "match": 3239,
+   "mismatch": 0,
+   "n": 3239,
+   "reasons": {
+    "1": 21,
+    "2": 452,
+    "3": 2,
+    "4": 2,
+    "5": 50,
+    "6": 2071,
+    "7": 612,
+    "8": 13,
+    "9": 16
+   },
+   "revert": 0
+  },
+  "real_x_evolved": {
+   "early_exit": 0,
+   "enter": 141,
+   "iters_lt4": 0,
+   "match": 19600,
+   "mismatch": 0,
+   "n": 19600,
+   "reasons": {
+    "1": 123,
+    "11": 3995,
+    "2": 2178,
+    "3": 30,
+    "4": 141,
+    "5": 409,
+    "6": 10056,
+    "7": 2582,
+    "8": 86
+   },
+   "revert": 0
+  },
+  "synthetic_representative": {
+   "early_exit": 0,
+   "enter": 50,
+   "iters_lt4": 0,
+   "match": 6000,
+   "mismatch": 0,
+   "n": 6000,
+   "reasons": {
+    "0": 31,
+    "1": 461,
+    "11": 1415,
+    "2": 912,
+    "3": 852,
+    "4": 19,
+    "5": 5,
+    "6": 1257,
+    "7": 125,
+    "8": 654,
+    "9": 269
+   },
+   "revert": 0
+  },
+  "threshold_boundaries": {
+   "early_exit": 0,
+   "enter": 32,
+   "iters_lt4": 0,
+   "match": 3000,
+   "mismatch": 0,
+   "n": 3000,
+   "reasons": {
+    "0": 2,
+    "1": 9,
+    "11": 770,
+    "2": 233,
+    "4": 30,
+    "5": 36,
+    "6": 1278,
+    "7": 623,
+    "8": 9,
+    "9": 10
+   },
+   "revert": 0
+  }
+ }
+}

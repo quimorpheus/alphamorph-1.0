@@ -1,0 +1,8 @@
+--- records/original-2026-11-23/AlphaCircuit.sol
++++ code/src/AlphaCircuit.sol
+@@ -1,4 +1,4 @@
+-// SPDX-License-Identifier: UNLICENSED
++// SPDX-License-Identifier: MIT
+ // RESEARCH PROTOTYPE ONLY - not audited, not for deployment. Bit-exact port of
+ // degenbrainos degenbrain/circuits/engine.py evaluate() (circuit VERSION 3, legacy=False, relax=())
+ // plus the runtime off-regime gate, and memory.py Episodic.retrieve(cand=...).

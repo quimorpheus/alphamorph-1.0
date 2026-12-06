@@ -1,0 +1,55 @@
+--- study/poc/py/codec.py
++++ package/code/py/codec.py
+@@ -3,7 +3,7 @@
+ import os
+ import sys
+ 
+-REPO = os.environ.get("AM_REPO", os.path.expanduser("<study-machine path to the private source checkout, redacted>"))
++REPO = os.environ.get("AM_REPO", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
+ sys.path.insert(0, REPO)
+ 
+ from degenbrain.circuits import engine as eng  # noqa: E402
+--- study/poc/py/capture_real.py
++++ package/code/py/capture_real.py
+@@ -7,7 +7,7 @@
+ import os
+ import sys
+ 
+-REPO = os.environ.get("AM_REPO", os.path.expanduser("<study-machine path to the private source checkout, redacted>"))
++REPO = os.environ.get("AM_REPO", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
+ sys.path.insert(0, REPO)
+ 
+ from degenbrain.circuits import benchmark  # noqa: E402
+--- study/poc/scripts/run_all.sh
++++ package/code/scripts/run_all.sh
+@@ -5,8 +5,8 @@
+ set -euo pipefail
+ POC="$(cd "$(dirname "$0")/.." && pwd)"
+ cd "$POC"
+-PY="${PY:-<study-machine venv path, redacted>}"
+-export AM_REPO="${AM_REPO:-<study-machine path, redacted>}"
++PY="${PY:-python3}"
++export AM_REPO="${AM_REPO:-$(cd "$POC/../../.." && pwd)}"
+ RPC=http://127.0.0.1:18777
+ KEY=0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80   # anvil default dev key (public)
+ pyrun() { env -u PYTHONPATH -u PYTHONHOME -u VIRTUAL_ENV PYTHONNOUSERSITE=1 "$PY" -W ignore "$@"; }
+--- study/poc/scripts/mutation_check.sh
++++ package/code/scripts/mutation_check.sh
+@@ -3,7 +3,7 @@
+ # Shows the differential tests are not vacuous. Uses a scratch copy; the real src/ is never modified.
+ set -u
+ POC="$(cd "$(dirname "$0")/.." && pwd)"
+-PY="<study-machine venv path, redacted>"
++PY="${PY:-python3}"
+ RPC=http://127.0.0.1:18777
+ KEY=0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80
+ OUT="$POC/results/mutants"
+@@ -23,7 +23,7 @@
+ )
+ for m in "${mutants[@]}"; do
+   name="${m%%|*}"; expr="${m#*|}"
+-  W="<study-machine scratch path, redacted>/mut-$name"
++  W="${TMPDIR:-/tmp}/e15-mut-$name"
+   rm -rf "$W"; mkdir -p "$W/src"; cp "$POC/foundry.toml" "$W/"
+   sed "$expr" "$POC/src/AlphaCircuit.sol" > "$W/src/AlphaCircuit.sol"
+   if cmp -s "$POC/src/AlphaCircuit.sol" "$W/src/AlphaCircuit.sol"; then echo -e "$name\tNOT_APPLIED" >> "$OUT/summary.tsv"; continue; fi
