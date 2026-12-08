@@ -1,0 +1,5 @@
+contrast,paired_worlds,mean,stratified_se,declared_lower_bound,required_margin,pass
+brain_minus_frozen,384,0.017853,0.003129,0.010031,0.020,false
+brain_minus_conventional,384,-0.030436,0.004389,-0.041409,0.020,false
+brain_minus_contextual,384,-0.031667,0.003088,-0.039388,0.020,false
+brain_minus_adoption_disabled,384,0.010488,0.002058,0.005343,0.020,false

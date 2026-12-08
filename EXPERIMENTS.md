@@ -53,3 +53,7 @@ All experiments are standard-library only, offline and deterministic; expected o
 
 ## Planned, not done (no result claimed)
 Many-seed positive/negative control through the full replay (E4 covers the lab search on synthetic worlds only); cost-aware exit policies against random exits; evolution against random search on real data; replication on another regime or venue.
+
+## E15 On-chain computational equivalence (r12)
+
+E15 reports exact Solidity/Python matches on 47,239 historical tested cases, not a proof over all inputs. Public checks cover executable-bytecode comparison, 17,670 synthetic decisions, and 400 memory queries. Private inputs to the historical replay and 60 retained read-only chain comparisons are withheld. Costs were estimated, not paid; no public contract was deployed. See the [experiment, evidence and limitations](experiments/E15_onchain_circuit_equivalence/README.md).

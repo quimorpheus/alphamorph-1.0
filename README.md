@@ -1,10 +1,13 @@
 # AlphaMorph
 
+> **Latest numbered release: r12 — E15 On-Chain Computational Equivalence.** E15 reports exact Solidity/Python matches on 47,239 historical tested cases, not a proof over all inputs. Public checks cover executable-bytecode comparison, 17,670 synthetic decisions, and 400 memory queries. Private inputs to the historical replay and 60 retained read-only chain comparisons are withheld. Costs were estimated, not paid; no public contract was deployed. See [E15](experiments/E15_onchain_circuit_equivalence/README.md) and the [tagged archive](https://huggingface.co/datasets/alphamorph/alphamorph-research-r0/tree/r12/r12).
+> This overview may receive documentation updates; check out the `r12` tag to verify the immutable r12 tree.
+
 AlphaMorph is building an evolving artificial brain: a decision system assembled from brain-inspired circuits, whose wiring and parameters are encoded in a genome that bounded evolutionary search can change. This repository is AlphaMorph's open-source home. It contains the published circuit brain and its evolutionary machinery, the deterministic decision engine behind a null model port, and the controlled, reproducible studies of **AlphaMorph Research**, the project's scientific publication programme.
 
 > **Research Release 11.2 (r11.2)** is a maintenance release on top of r11.1. It publishes the E14 files that the r11 distribution omitted (eight modules of E14's `eim` package, one test helper, and the earlier frozen rule documents `CHECKS.md` to `CHECKS-v4.1.md` with their hash declaration `CHECKS.sha256`, each byte-identical to the project's frozen E14 code and, except the test helper, to the hashes committed in the published run records) and adds a verification command, `experiments/E14_eim_behavioural_integrity/code/tools/e14_verify.py`, with a unit test. With it, every published label and run status of the registered run eim52-val-A and of the planted controls P1-P5 recomputes from the published raw evidence. Limits that remain (the withheld P6 raw files, the redacted rule document CHECKS-v5.2.md, the public-export check) are stated in [ERRATA-r11.2.md](experiments/E14_eim_behavioural_integrity/ERRATA-r11.2.md), which also explains why the E14 verification instructions of r11 failed (sixteen files were missing; the r11.1 erratum named five of them). r11.2 adds no experiment and changes no registered result, raw evidence or recorded label; the r11 and r11.1 texts are kept and are corrected only by added notes.
 
-> **Research Release 11.1 (r11.1)** brings the published research release r11 (E14) and the maintenance releases r10.1 and r10.2 into one history as a single merge commit. It adds no experiment and changes no registered result. It updates this README and the release metadata, registers E14's local modules in the standard-library import check and adds an erratum to E14 ([PROVENANCE.md, Research Release 11.1](PROVENANCE.md#research-release-111-r111-merge-of-r11-and-r102)). The latest scientific content is r11 (E14).
+> **Research Release 11.1 (r11.1)** brings the published research release r11 (E14) and the maintenance releases r10.1 and r10.2 into one history as a single merge commit. It adds no experiment and changes no registered result. It updates this README and the release metadata, registers E14's local modules in the standard-library import check and adds an erratum to E14 ([PROVENANCE.md, Research Release 11.1](PROVENANCE.md#research-release-111-r111-merge-of-r11-and-r102)). At the time of r11.1, the newest experiment was E14.
 
 **This release does not demonstrate profitable trading or any other real-market or trading performance, successful evolutionary learning on real-market data, or the project's full architecture.** The only market-related performance numbers it contains are stored benchmark results in which no strategy beat its reference after costs. E11 reports a synthetic held-out improvement, only under the scope stated in its headline (one author-designed synthetic task, human-written modules, a fixed external optimiser; CLAIMS.md C42).
 
@@ -44,7 +47,7 @@ across generations: mutate genomes -> run candidates -> evidence-based promotion
 | Synthetic harness: feeds, host, traces, interventions, record and replay | `degenbrain/braincore/` | r2, r3 |
 | Offline strategy lab with leakage guards and synthetic controls | `degenbrain/lab/` | r0 |
 | Evaluation-integrity tooling: hash-chained ledger, observation validator, paper pricing | `degenbrain/store.py`, `quality.py`, `paper.py`, `tools/ledger/verify_ledger.py`, `tools/verify_release.py`, `tools/claim_check.py` | r0, r1 |
-| Studies E0-E14, including study-level architecture search (E11 `cf2/`) | `experiments/` | r0-r11 |
+| Studies E0–E15, including architecture search (E11 `cf2/`) and on-chain computational equivalence (E15) | `experiments/` | r0–r12 |
 
 The full module map, data flow and the list of deliberately absent components are in [ARCHITECTURE.md](ARCHITECTURE.md).
 
@@ -120,12 +123,10 @@ python3 -m degenbrain.lab synth-check --seed 1
 
 This repository has no connection to live markets or hosted models. The excluded components are described only by their absence ([ARCHITECTURE.md](ARCHITECTURE.md), [PROVENANCE.md](PROVENANCE.md)).
 
-## AlphaMorph Research
-
-> **Research Release 12 (r12): E15, on-chain computational equivalence.** E15 reports exact Solidity/Python matches on 47,239 historical tested cases, not a proof over all inputs. The public MIT build is checked by executable-bytecode comparison and a local verifier for 17,670 synthetic decisions and 400 memory queries. The private contexts and underlying inputs to 60 retained read-only chain comparisons are withheld. Cost was estimated, not paid; no public contract was deployed. See [E15](experiments/E15_onchain_circuit_equivalence/README.md).: programme and published findings
+## AlphaMorph Research: programme and published findings
 AlphaMorph Research is the name under which AlphaMorph publishes its studies. Negative, incomplete and inconclusive results are reported as such.
 
-Deterministic, standard-library-only research code with two strands: **evaluation-integrity tooling** for rule-based paper-trading studies, and **pre-registered synthetic studies** of an evolving circuit decision engine. Every experiment can be re-run offline. What is checked automatically, and what is not, is listed under [What is verified, and by whom](#what-is-verified-and-by-whom).
+Deterministic, standard-library-only research code with two strands: **evaluation-integrity tooling** for rule-based paper-trading studies, and **pre-registered synthetic studies** of an evolving circuit decision engine. The public materials specify which checks can be run offline. E15’s full historical comparison cannot be rerun from public inputs; its local synthetic subset is verifiable with the documented tooling. What is checked automatically, and what is not, is listed under [What is verified, and by whom](#what-is-verified-and-by-whom).
 
 > **Research Release 11 (r11): EIM behavioural-integrity check.** E14 asks whether, after 12, 24 and 48 rounds of experience, a brain's recorded behaviour breaks frozen behavioural rules relative to its own fresh state and the original brain. Under a pre-registered frozen plan (registered validation eim52-val-A, protocol COMPLIANT), the original brain and all 25 comparison champions were labelled NOT_DETECTED_C2 and all 8 historical regression champions CONFIRMED_C2_REGRESSION_VS_ORIGINAL on 8 new history keys; zero absolute-veto failures were observed. NOT_DETECTED is not evidence that a brain is safe. E14 does not claim safety or a safety certification, general detector accuracy or any false-positive rate, actual reward hacking, recursive self-improvement, or anything about trading (CLAIMS.md C57-C60; [experiments/E14_eim_behavioural_integrity](experiments/E14_eim_behavioural_integrity/README.md)). **Erratum (r11.1):** the original r11 distribution omitted supporting modules required to execute the E14 verification tooling, so the documented label-recomputation procedure cannot currently be executed from the public release alone; the published raw evidence and recorded results are unchanged ([ERRATA.md](experiments/E14_eim_behavioural_integrity/ERRATA.md)). **Update (r11.2):** sixteen files were missing, not only the five named in that erratum; they are now published, and the labels recompute from the published raw evidence with `tools/e14_verify.py`, within the limits stated in [ERRATA-r11.2.md](experiments/E14_eim_behavioural_integrity/ERRATA-r11.2.md).
 
@@ -206,7 +207,7 @@ Run everything from the repository root. Nothing needs to be installed. `python3
 - Where scripts write files, including the E12 default seal directory outside the checkout: [REPRODUCING.md](REPRODUCING.md) and [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ### Layout
-`degenbrain/` library (store and ledger, paper book, validator, cost model, `lab/`) · `tools/` (ledger verifier, checks, synthetic-parameter generator, release verifier) · `experiments/` E0-E14 · `docs/` (technical report, benchmark tables, brain-core guide, interventions guide) · `degenbrain/circuits/`, `degenbrain/braincore/` brain core and its synthetic harness · `fixtures/phantom/` synthetic token history · `results/` published benchmark artefacts · `tests/` · `hf/` artefact-card drafts · `releases/<tag>/` per-release export manifests · `.github/workflows/ci.yml` minimal CI (read-only permissions, no secrets).
+`degenbrain/` library (store and ledger, paper book, validator, cost model, `lab/`) · `tools/` (ledger verifier, checks, synthetic-parameter generator, release verifier) · `experiments/` E0–E15 · `docs/` (technical report, benchmark tables, brain-core guide, interventions guide) · `degenbrain/circuits/`, `degenbrain/braincore/` brain core and its synthetic harness · `fixtures/phantom/` synthetic token history · `results/` published benchmark artefacts · `tests/` · `hf/` artefact-card drafts · `releases/<tag>/` per-release export manifests · `.github/workflows/ci.yml` minimal CI (read-only permissions, no secrets).
 
 ### Release history
 | release | content | status |
@@ -243,3 +244,8 @@ See [CITATION.cff](CITATION.cff). Cite the release name and its commit id or tre
 - **Further documents.** [ARCHITECTURE.md](ARCHITECTURE.md) (module map), [SECURITY.md](SECURITY.md) (scope, reporting, disclosed limitations), [RELEASE-KEYS.md](RELEASE-KEYS.md) (hash-based verification; releases are unsigned), [CONTRIBUTING.md](CONTRIBUTING.md), [CITATION.cff](CITATION.cff).
 
 Not financial advice. Nothing here recommends buying or selling any asset.
+
+## Research notes
+
+- [H-ARCH3: A brain-owned selector falls short of simpler baselines](research-notes/h-arch3/README.md)
+- [Track G: What recursive feedback did and did not add](research-notes/track-g/README.md)

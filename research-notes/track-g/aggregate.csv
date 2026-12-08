@@ -1,0 +1,5 @@
+study,contrast,paired_units,mean,interval_low,interval_high,unit,positive_pairs,negative_pairs,ties,planned_pairs,pair_files_written,status
+A-OPA1,acquired_maker_advantage,8,0.0013,-0.0092,0.0115,study_utility_scale,,,,,,NOT_MEASURABLE
+G-LES-P8-R1,initial_minus_acquired_terminal_gap,8,1.596353,0.042593,3.150113,normalized_log10_gap,6,2,0,8,,exploratory
+G-LES-FA8,fixed_proposer_minus_feedback_terminal_gap,8,-0.036825,-1.939186,1.865536,normalized_log10_gap,4,3,1,8,,exploratory_inconclusive
+G-LES-FA64,fixed_proposer_minus_feedback_terminal_gap,,,,,normalized_log10_gap,,,,64,25,failed_incomplete_no_estimate
