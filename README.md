@@ -250,3 +250,4 @@ Not financial advice. Nothing here recommends buying or selling any asset.
 - [H-ARCH3: A brain-owned selector falls short of simpler baselines](research-notes/h-arch3/README.md)
 - [Track G: What recursive feedback did and did not add](research-notes/track-g/README.md)
 - [Before Recursive Self-Improvement: Does the Optimizer Actually Matter?](research-notes/track-g-optimizer-sensitivity/README.md) (interim update, exploratory)
+- [Learning to Learn: Do Acquired Learning Rules Improve Decision-Making?](research-notes/h1-learning-to-learn/README.md)
