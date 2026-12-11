@@ -1,0 +1,156 @@
+{
+ "plan_schema_version": "1",
+ "reset": {
+  "episode_id": "alphamorph_shift_env-smoke",
+  "seed": 1,
+  "options": {
+   "change": 24
+  }
+ },
+ "actions": [
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  },
+  {
+   "decision": "enter"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "not_included": [
+  "sealed evaluation sets, seal salts and private evaluation panels",
+  "any code or data outside the 14 vendored files"
+ ],
+ "openenv": {
+  "docker_base_image": "ghcr.io/openenv/openenv-base@sha256:65110f95a1eec6522af1dd077a16ffc17ed92e549cbd5daa8650d5fc902a37d1",
+  "lockfile": "uv.lock",
+  "pypi_release_date": "2026-12-10",
+  "requirement": "openenv==1.0.0",
+  "source": "https://github.com/openenv/OpenEnv",
+  "tag": "v1.0.0",
+  "tag_commit": "62dcba436b3b3bedcf8c9871abfc8d4b5603f1e4"
+ },
+ "package": {
+  "author": "AlphaMorph Research",
+  "import_name": "alphamorph_shift_env",
+  "licence": "Apache-2.0",
+  "location": "https://github.com/quimorpheus/alphamorph-1.0/tree/main/integrations/openenv/alphamorph_shift_env",
+  "name": "openenv-alphamorph-shift",
+  "version": "0.1.0"
+ },
+ "published_task": {
+  "commit": "dcc9587bb7826d8ce5b511b4cfb67380a6705469",
+  "files": {
+   "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "NOTICE": "55410046c69931b90c77edbd28c69d029d99d734ca54b49a812ca7e032b12e2a",
+   "degenbrain/__init__.py": "30b9b58c8cae72467ffb96fe49c5d9203129cb101b294ff3e12d7fd165a9c120",
+   "degenbrain/circuits/__init__.py": "78280c7a486fb70cb9c92f5ecf012f5299b6e30e2f5623bf81a22595a1d82195",
+   "degenbrain/circuits/engine.py": "e1b4f678abf4a3cfb7707e5bede07d5fc1e3ccd9a1527d3a1fd7c9fe112dbc49",
+   "degenbrain/circuits/memory.py": "9d6c1671686be5b35682d8a14b0d0771146c5eb1af576696238ac63a06cf2bab",
+   "degenbrain/circuits/model.py": "8542dd9c09134609dd348dd7846a342e443f493dd0db8b624ceb89b5ea3126b1",
+   "degenbrain/store.py": "02c8a542d03ac95037bb40740fc491b8e11afe230de81bb5ca8d3b312820713b",
+   "experiments/E11_architectural_self_improvement/cf2/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "experiments/E11_architectural_self_improvement/cf2/agent.py": "b5d4d82eb5dfb798c375517b3765c3cdcbf498305c8be6154f9bc15a86866664",
+   "experiments/E11_architectural_self_improvement/cf2/reference.py": "afb735eda38a10948df457081dce94c3678211c75fc4cc74e7d502d77d3531c6",
+   "experiments/E11_architectural_self_improvement/cf2/runner.py": "5acc98a9800c913d5efddfada885e14703eebd064bd8c16173f518b10f133d16",
+   "experiments/E11_architectural_self_improvement/cf2/tasks.py": "3cfafa75d4ca5d33dafe4dbfe2400923d80ce24056cf3d0f5b72978495f8048b",
+   "experiments/E11_architectural_self_improvement/run/registered/search/champions.json": "7033b3a7fe4f673548fcc0d7fdeae30d0bcedf05ca806314b6de0319065eb506"
+  },
+  "license": "Apache-2.0 (code); see _published/LICENSE and _published/NOTICE",
+  "repository": "https://github.com/quimorpheus/alphamorph-1.0",
+  "tag": "r12",
+  "task": "cf2.0 scenario SHIFT (experiments/E11_architectural_self_improvement/cf2)",
+  "vendored_dir": "_published/"
+ },
+ "reference_circuit_genomes_sha256": {
+  "evolved": {
+   "origin": "champions.json EVO_ARCH[0]",
+   "sha256": "5c9464f9b2735a786a22ebb0d8025d4f57d3880f59c558f7ae8e894bcec13641"
+  },
+  "original": {
+   "origin": "cf2.agent.default_agent_genome()",
+   "sha256": "9cc36c55273571163355df53276dc248c7aa9ff5c3a160d916c86b79af52c578"
+  },
+  "tuned": {
+   "origin": "champions.json EVO_FIXED[0]",
+   "sha256": "f692a49abda91a03b27fc63da456c219edb9b7128dadb9f2601d73bc2ba39fa4"
+  }
+ },
+ "scenario_recipes": {
+  "drawn": "cf2.tasks.generate('SHIFT', 'openenv-v1:<seed>', BASE_PARAMS); change point drawn by the published generator from 16..32; added by this package",
+  "fixed": "cf2.tasks.generate('SHIFT', 'demo-v1:<seed>', BASE_PARAMS with SHIFT.flip_lo_hi=(change, change)); identical to https://lab.alphamorph.si/shift/?v=1&seed=<seed>&change=<change>"
+ },
+ "schema": "alphamorph-shift-openenv-provenance/1",
+ "test_fixtures": {
+  "tests/fixtures/shift_v1_cases.json": {
+   "origin": "SHIFT v1 validation cases (seeds 1, 42, 9999 x change 16, 24, 32, plus 2/24): native outputs of the r12 files above, as used by lab.alphamorph.si/shift",
+   "sha256": "56e3e16a841e522edf7b235b325df5a13243fd1fbaaa9d3937a741fc103a6186"
+  },
+  "tests/fixtures/shift_v1_extra_cases.json": {
+   "origin": "SHIFT v1 validation cases (seeds 1, 42, 9999 x change 16, 24, 32, plus 2/24): native outputs of the r12 files above, as used by lab.alphamorph.si/shift",
+   "sha256": "74f95a87c771b7635efdad11391de382ad22a2fbf53114e67cca6f25c01f6f9b"
+  }
+ }
+}

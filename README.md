@@ -110,6 +110,9 @@ python3 -m degenbrain.lab synth-check --seed 1
 | Re-execute the completed E12 confirm stage from the consumed salts (archival, not independent) | `tools/e12_archival_reproduction.py` |
 | Verify a release tree against its manifest | `tools/verify_release.py` |
 
+### Bring your own agent: SHIFT for OpenEnv
+[SHIFT](https://lab.alphamorph.si/shift/) lets anyone compare three published AlphaMorph circuits on the E11 SHIFT task in the browser. [`integrations/openenv/alphamorph_shift_env/`](integrations/openenv/alphamorph_shift_env/README.md) exposes the same task as an [OpenEnv](https://github.com/openenv/OpenEnv) environment, so developers can connect their own agents: enter or abstain on recurring synthetic sources whose quality reverses at a hidden round, with outcomes revealed only for entered rounds. It runs byte-identical copies of the published task code, ships reference policies (including conventional memory baselines and the three circuits) and an evaluator, and runs locally on a CPU. It is a separately versioned package (0.1.0) with its own dependency, `openenv==1.0.0`; the rest of this repository stays standard-library only. It adds no scientific claim, and its public scenarios are not a held-out evaluation.
+
 ## What is open source, and what is not
 **Open source in this repository** (code Apache-2.0; documents and results CC-BY-4.0; synthetic fixtures CC0): the circuit brain core, genome, memory, learning, evolution and selection; the deterministic engine behind a null model port; the synthetic harness, traces, interventions and replay; the offline strategy lab; the evaluation-integrity tools; and the studies: their code, pre-registrations where they exist, stored outputs and tests.
 
@@ -207,7 +210,7 @@ Run everything from the repository root. Nothing needs to be installed. `python3
 - Where scripts write files, including the E12 default seal directory outside the checkout: [REPRODUCING.md](REPRODUCING.md) and [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ### Layout
-`degenbrain/` library (store and ledger, paper book, validator, cost model, `lab/`) · `tools/` (ledger verifier, checks, synthetic-parameter generator, release verifier) · `experiments/` E0–E15 · `docs/` (technical report, benchmark tables, brain-core guide, interventions guide) · `degenbrain/circuits/`, `degenbrain/braincore/` brain core and its synthetic harness · `fixtures/phantom/` synthetic token history · `results/` published benchmark artefacts · `tests/` · `hf/` artefact-card drafts · `releases/<tag>/` per-release export manifests · `.github/workflows/ci.yml` minimal CI (read-only permissions, no secrets).
+`degenbrain/` library (store and ledger, paper book, validator, cost model, `lab/`) · `tools/` (ledger verifier, checks, synthetic-parameter generator, release verifier) · `experiments/` E0–E15 · `docs/` (technical report, benchmark tables, brain-core guide, interventions guide) · `degenbrain/circuits/`, `degenbrain/braincore/` brain core and its synthetic harness · `fixtures/phantom/` synthetic token history · `results/` published benchmark artefacts · `tests/` · `hf/` artefact-card drafts · `releases/<tag>/` per-release export manifests · `.github/workflows/ci.yml` minimal CI (read-only permissions, no secrets) · `integrations/openenv/` SHIFT for OpenEnv, a separately versioned environment package (not part of the numbered release trees), checked by `.github/workflows/openenv-shift.yml`.
 
 ### Release history
 | release | content | status |

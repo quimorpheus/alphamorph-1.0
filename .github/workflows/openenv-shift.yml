@@ -1,0 +1,137 @@
+# OpenEnv integration checks for integrations/openenv/alphamorph_shift_env (SHIFT for OpenEnv).
+# - read-only repository token; no secrets, no environments, no deployment, no publication step
+# - third-party actions pinned to full commit SHAs (same pins as ci.yml); dependencies from the package's uv.lock
+# - package tests on three interpreters; the Docker image built from server/Dockerfile; the official
+#   `openenv validate --level runtime` against it; a hardened container (read-only, non-root, no capabilities,
+#   1 CPU / 1 GiB) serving complete client episodes whose results must equal the in-process results
+name: openenv-shift
+
+on:
+  push:
+    branches: [main]
+    paths: ["integrations/openenv/**", ".github/workflows/openenv-shift.yml"]
+  pull_request:
+    paths: ["integrations/openenv/**", ".github/workflows/openenv-shift.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: openenv-shift-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    working-directory: integrations/openenv/alphamorph_shift_env
+
+jobs:
+  package-tests:
+    name: package tests (CPython ${{ matrix.python }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.12", "3.14"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: install from the lockfile
+        run: |
+          python -m pip install --disable-pip-version-check uv==0.13.14
+          uv sync --frozen --extra dev --python "$(which python)"
+      - name: tests (server started by the tests)
+        run: .venv/bin/python -m pytest -q -p no:cacheprovider tests
+
+  docker:
+    name: docker image, OpenEnv runtime validation, client episodes
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: install the OpenEnv CLI and client from the lockfile
+        run: |
+          python -m pip install --disable-pip-version-check uv==0.13.14
+          uv sync --frozen --extra dev --python "$(which python)"
+      - name: docker build (server/Dockerfile)
+        run: |
+          docker version --format 'docker {{.Server.Version}}'
+          docker build -f server/Dockerfile -t openenv-alphamorph-shift:ci .
+          docker image inspect openenv-alphamorph-shift:ci --format 'image {{.Id}} size {{.Size}}'
+      - name: start a hardened container
+        run: |
+          docker run -d --name shift -p 127.0.0.1:8000:8000 --read-only --tmpfs /tmp --user 65532:65532 \
+            --cap-drop ALL --security-opt no-new-privileges --pids-limit 256 --memory 1g --cpus 1 \
+            openenv-alphamorph-shift:ci
+          for i in $(seq 1 90); do curl -sf http://127.0.0.1:8000/health && break; sleep 1; done
+          curl -sf http://127.0.0.1:8000/health
+      - name: openenv validate --url against the container
+        run: .venv/bin/openenv validate --url http://127.0.0.1:8000
+      - name: quickstart and custom-agent examples against the container
+        run: |
+          .venv/bin/python examples/quickstart.py --base-url http://127.0.0.1:8000 --out "$RUNNER_TEMP/quickstart.json"
+          .venv/bin/python examples/custom_policy.py --base-url http://127.0.0.1:8000 --out-dir "$RUNNER_TEMP/custom"
+      - name: container results equal in-process results (panel shift-page-9 and a drawn panel)
+        run: |
+          for args in "" "--seeds 1-20 --drawn"; do
+            .venv/bin/python -m alphamorph_shift_env.compare --base-url http://127.0.0.1:8000 $args --out "$RUNNER_TEMP/c.json" > /dev/null
+            .venv/bin/python -m alphamorph_shift_env.compare --in-process $args --out "$RUNNER_TEMP/i.json" > /dev/null
+            .venv/bin/python - "$RUNNER_TEMP/c.json" "$RUNNER_TEMP/i.json" <<'EOF'
+          import json, sys
+          a, b = (json.load(open(p)) for p in sys.argv[1:3])
+          key = lambda r: (r["policy_id"], r["scenario_id"])
+          ra = {key(r): (r["per_round"], r["totals"]) for r in a["reports"]}
+          rb = {key(r): (r["per_round"], r["totals"]) for r in b["reports"]}
+          assert ra == rb and len(ra) == len(a["reports"]), "container and in-process results differ"
+          assert all(r["verification"]["run_matches_published_task"] for r in a["reports"])
+          print("::notice title=container equivalence::panel %s: %d runs identical (container vs in-process)" % (a["panel"]["id"], len(ra)))
+          for s in a["summary"]:
+              print("::notice title=panel %s::%s mean total points %.2f" % (a["panel"]["id"], s["policy_id"], s["mean_total_points"]))
+          EOF
+          done
+      - name: container logs and limits
+        if: always()
+        run: |
+          docker logs shift 2>&1 | tail -20 || true
+          docker stats --no-stream shift || true
+          docker rm -f shift || true
+
+  runtime-validation:
+    name: official OpenEnv runtime validation (openenv validate --level runtime)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: install the OpenEnv CLI from the lockfile
+        run: |
+          python -m pip install --disable-pip-version-check uv==0.13.14
+          uv sync --frozen --extra dev --python "$(which python)"
+      - name: openenv validate --level runtime (builds and runs the image itself)
+        run: |
+          set +e
+          .venv/bin/openenv validate --level runtime --output "$RUNNER_TEMP/validate-runtime.json"
+          rc=$?
+          set -e
+          .venv/bin/python - "$RUNNER_TEMP/validate-runtime.json" <<'EOF'
+          import json, sys
+          r = json.load(open(sys.argv[1]))
+          for c in r.get("results", []):
+              print("::notice title=openenv validate runtime::%s %s" % (c["status"].upper(), c["check_id"]))
+          print("::notice title=openenv validate runtime::verdict %s, levels %s" % (r.get("verdict"), r.get("levels_run")))
+          EOF
+          test "$rc" -eq 0
