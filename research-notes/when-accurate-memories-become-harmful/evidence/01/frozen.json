@@ -1,0 +1,45 @@
+{
+  "study": "shift-x-01",
+  "n": 96,
+  "arms": [
+    "augment",
+    "same",
+    "cross",
+    "time",
+    "full",
+    "shuffle",
+    "half",
+    "random",
+    "adaptive",
+    "selective",
+    "reset",
+    "linear",
+    "moment08",
+    "moment16",
+    "moment30",
+    "augment_noanchor",
+    "cross_noanchor",
+    "oracle",
+    "blind"
+  ],
+  "scenarios": [
+    "stable",
+    "perception",
+    "reward",
+    "dynamics",
+    "combined",
+    "partial",
+    "return",
+    "held",
+    "drop"
+  ],
+  "candidate": "cross",
+  "conventional": "moment16",
+  "sources": {
+    "shiftx.py": "c3622e35ebd5e2eb1197e7a36b053c613ede8758cdd576540c79a4d6e22306f7",
+    "run.py": "f8f63d51214ae4c9f3450c7ad98dcdc3385a02c5456224edf093ae8db31d3321",
+    "test_shiftx.py": "88a453eb53ae31953c1eefaabfa95ab0df8b13cee68a6decf73c6ec64667cdee",
+    "analyze.py": "68efc81de0f4b4feec4efb23b929b25e61455669de681803bbd067f5b0fbb1f4",
+    "PROTOCOL.md": "f03abd68965f132f502e44ae5ac8f922e3b87af04f4c7613b387bd9cfcef0619"
+  }
+}

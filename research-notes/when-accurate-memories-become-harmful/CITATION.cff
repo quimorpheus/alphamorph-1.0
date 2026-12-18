@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Cite the consolidated report for programme-level results. Cite the study, contrast and evidence class for a numerical claim."
+title: "When Accurate Memories Become Harmful"
+abstract: "Experimental evidence on knowledge retention, environmental change and adaptation in artificial learners."
+authors:
+  - name: "AlphaMorph Research"
+url: "https://alphamorph.si/when-accurate-memories-become-harmful.html"
+repository-code: "https://github.com/quimorpheus/alphamorph-1.0/tree/main/research-notes/when-accurate-memories-become-harmful"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+type: dataset
+preferred-citation:
+  type: report
+  title: "When Accurate Memories Become Harmful: Experimental evidence on knowledge retention, environmental change and adaptation in artificial learners"
+  authors:
+    - name: "AlphaMorph Research"
+  year: 2026
+  url: "https://alphamorph.si/when-accurate-memories-become-harmful.pdf"

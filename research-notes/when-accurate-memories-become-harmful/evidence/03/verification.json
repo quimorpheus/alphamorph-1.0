@@ -1,0 +1,1059 @@
+{
+  "blocks": 160,
+  "arm_scenarios": 22880,
+  "scored_decisions": 19439615,
+  "verified_contrasts": [
+    {
+      "contrast": [
+        "persistence",
+        "exact",
+        "early_reward",
+        "bank",
+        "a3_exact",
+        0.015
+      ],
+      "delta": 0.040398015081882475,
+      "lo": 0.027827285786624998,
+      "hi": 0.05407510981895032
+    },
+    {
+      "contrast": [
+        "persistence",
+        "exact",
+        "early_reward",
+        "bank",
+        "ema_tuned",
+        0.015
+      ],
+      "delta": 0.035207511857151985,
+      "lo": 0.020047657540999353,
+      "hi": 0.05159220553818159
+    },
+    {
+      "contrast": [
+        "persistence",
+        "exact",
+        "early_reward",
+        "bank",
+        "multi",
+        0.015
+      ],
+      "delta": -0.019135972112417222,
+      "lo": -0.03916411474114284,
+      "hi": 0.0008292256225832279
+    },
+    {
+      "contrast": [
+        "causal_reuse",
+        "exact",
+        "early_reward",
+        "bank_sham",
+        "bank_erase",
+        0.012
+      ],
+      "delta": 0.03775048311799765,
+      "lo": 0.025617480289656668,
+      "hi": 0.05079676687368196
+    },
+    {
+      "contrast": [
+        "robustness",
+        "abrupt",
+        "mid_reward",
+        "bank",
+        "a3_exact",
+        -0.025
+      ],
+      "delta": -0.014430925995111466,
+      "lo": -0.019178927519824356,
+      "hi": -0.010048996591940518
+    },
+    {
+      "contrast": [
+        "robustness",
+        "stable",
+        "reward",
+        "bank",
+        "ema_tuned",
+        -0.022
+      ],
+      "delta": 0.014255102351307869,
+      "lo": 0.012229997843969612,
+      "hi": 0.016383117293007673
+    },
+    {
+      "contrast": [
+        "robustness",
+        "drift",
+        "mid_reward",
+        "bank",
+        "ema_tuned",
+        -0.025
+      ],
+      "delta": 0.0018556114286184312,
+      "lo": -0.0018819667003117503,
+      "hi": 0.005421639991691352
+    },
+    {
+      "contrast": [
+        "robustness",
+        "false_familiar",
+        "early_reward",
+        "bank",
+        "a3_exact",
+        -0.025
+      ],
+      "delta": -0.007102196104824543,
+      "lo": -0.011550970064708963,
+      "hi": -0.0033938127127475953
+    },
+    {
+      "contrast": [
+        "timescales",
+        "drift",
+        "mid_reward",
+        "multi",
+        "ema_tuned",
+        0.012
+      ],
+      "delta": 0.004075181856751442,
+      "lo": -0.001653973967768252,
+      "hi": 0.009918955239700163
+    },
+    {
+      "contrast": [
+        "timescales",
+        "abrupt",
+        "mid_reward",
+        "multi",
+        "a3_exact",
+        -0.025
+      ],
+      "delta": -0.19468936901539563,
+      "lo": -0.2155472185299732,
+      "hi": -0.17510630298638713
+    },
+    {
+      "contrast": [
+        "generalization",
+        "withheld",
+        "early_reward",
+        "bank",
+        "a3_exact",
+        0.015
+      ],
+      "delta": -0.002232667803764343,
+      "lo": -0.005290798675268889,
+      "hi": 0.0005597616196610123
+    },
+    {
+      "contrast": [
+        "generalization",
+        "withheld",
+        "early_reward",
+        "bank",
+        "ema_tuned",
+        0.015
+      ],
+      "delta": -0.002966095134615898,
+      "lo": -0.007758795191766694,
+      "hi": 0.0017717362591065495
+    }
+  ],
+  "verdicts": {
+    "persistence": "Unsupported",
+    "causal_reuse": "Supported",
+    "robustness": "Supported",
+    "timescales": "Unsupported",
+    "generalization": "Unsupported"
+  },
+  "prior_cpu_s": 410.03,
+  "guarded_cpu_s": 2390.749,
+  "analysis_cpu_s": 33.72,
+  "cumulative_cpu_s": 2834.499,
+  "manifest_sha256": "withheld (unpublished private record)",
+  "analysis_sha256": "502b369b7ee2fe7430c948f7972a8a1f6984841ca968a18aa4f6a291d8c9ef44",
+  "ledger_sha256": "withheld (unpublished private record)",
+  "cumulative": {
+    "stable": {
+      "ema_exact": {
+        "expected_reward": 103620.90290830807,
+        "realized_reward": 103631,
+        "regret": 716.6146416761577,
+        "opportunities": 117754
+      },
+      "ema_tuned": {
+        "expected_reward": 99854.15319154311,
+        "realized_reward": 99942,
+        "regret": 4483.364358441062,
+        "opportunities": 117754
+      },
+      "ema_slow": {
+        "expected_reward": 104295.74114486581,
+        "realized_reward": 104329,
+        "regret": 41.77640511847152,
+        "opportunities": 117754
+      },
+      "a3_exact": {
+        "expected_reward": 101434.0526455136,
+        "realized_reward": 101435,
+        "regret": 2903.464904470711,
+        "opportunities": 117754
+      },
+      "multi": {
+        "expected_reward": 104102.90237533074,
+        "realized_reward": 104136,
+        "regret": 234.6151746535197,
+        "opportunities": 117754
+      },
+      "bank": {
+        "expected_reward": 101532.53927084834,
+        "realized_reward": 101529,
+        "regret": 2804.978279135902,
+        "opportunities": 117754
+      },
+      "bank_no_store": {
+        "expected_reward": 101417.13334610882,
+        "realized_reward": 101399,
+        "regret": 2920.3842038754274,
+        "opportunities": 117754
+      },
+      "bank_sham": {
+        "expected_reward": 101532.53927084834,
+        "realized_reward": 101529,
+        "regret": 2804.978279135902,
+        "opportunities": 117754
+      },
+      "bank_erase": {
+        "expected_reward": 101516.76073460125,
+        "realized_reward": 101508,
+        "regret": 2820.756815382981,
+        "opportunities": 117754
+      },
+      "bank_shuffle": {
+        "expected_reward": 100884.63812946607,
+        "realized_reward": 100885,
+        "regret": 3452.879420518155,
+        "opportunities": 117754
+      },
+      "bank_multi": {
+        "expected_reward": 104047.97833396887,
+        "realized_reward": 104086,
+        "regret": 289.53921601540594,
+        "opportunities": 117754
+      },
+      "hmm": {
+        "expected_reward": 103491.78789280001,
+        "realized_reward": 103539,
+        "regret": 845.7296571842924,
+        "opportunities": 117754
+      },
+      "oracle": {
+        "expected_reward": 104337.51754998426,
+        "realized_reward": 104359,
+        "regret": 0.0,
+        "opportunities": 117754
+      }
+    },
+    "abrupt": {
+      "ema_exact": {
+        "expected_reward": 94387.08264723826,
+        "realized_reward": 94521,
+        "regret": 9980.78264979039,
+        "opportunities": 117817
+      },
+      "ema_tuned": {
+        "expected_reward": 95039.77306739413,
+        "realized_reward": 95214,
+        "regret": 9328.09222963452,
+        "opportunities": 117817
+      },
+      "ema_slow": {
+        "expected_reward": 89582.00517276012,
+        "realized_reward": 89693,
+        "regret": 14785.860124268529,
+        "opportunities": 117817
+      },
+      "a3_exact": {
+        "expected_reward": 96574.11720868171,
+        "realized_reward": 96710,
+        "regret": 7793.748088346873,
+        "opportunities": 117817
+      },
+      "multi": {
+        "expected_reward": 93917.61859626879,
+        "realized_reward": 94056,
+        "regret": 10450.246700759815,
+        "opportunities": 117817
+      },
+      "bank": {
+        "expected_reward": 96310.03745246177,
+        "realized_reward": 96435,
+        "regret": 8057.827844566828,
+        "opportunities": 117817
+      },
+      "bank_no_store": {
+        "expected_reward": 96569.08671055299,
+        "realized_reward": 96674,
+        "regret": 7798.778586475605,
+        "opportunities": 117817
+      },
+      "bank_sham": {
+        "expected_reward": 96310.03745246177,
+        "realized_reward": 96435,
+        "regret": 8057.827844566828,
+        "opportunities": 117817
+      },
+      "bank_erase": {
+        "expected_reward": 96369.76821869558,
+        "realized_reward": 96477,
+        "regret": 7998.097078333046,
+        "opportunities": 117817
+      },
+      "bank_shuffle": {
+        "expected_reward": 96014.68411411895,
+        "realized_reward": 96124,
+        "regret": 8353.181182909626,
+        "opportunities": 117817
+      },
+      "bank_multi": {
+        "expected_reward": 94111.31691619725,
+        "realized_reward": 94279,
+        "regret": 10256.548380831357,
+        "opportunities": 117817
+      },
+      "hmm": {
+        "expected_reward": 97049.95302069852,
+        "realized_reward": 97096,
+        "regret": 7317.912276330021,
+        "opportunities": 117817
+      },
+      "oracle": {
+        "expected_reward": 104367.86529702856,
+        "realized_reward": 104558,
+        "regret": 0.0,
+        "opportunities": 117817
+      }
+    },
+    "exact": {
+      "ema_exact": {
+        "expected_reward": 81885.02610559651,
+        "realized_reward": 81791,
+        "regret": 22254.112432516504,
+        "opportunities": 117553
+      },
+      "ema_tuned": {
+        "expected_reward": 85745.74389483799,
+        "realized_reward": 85595,
+        "regret": 18393.39464327505,
+        "opportunities": 117553
+      },
+      "ema_slow": {
+        "expected_reward": 66707.89811815588,
+        "realized_reward": 66354,
+        "regret": 37431.24041995713,
+        "opportunities": 117553
+      },
+      "a3_exact": {
+        "expected_reward": 87225.94811104373,
+        "realized_reward": 87075,
+        "regret": 16913.190427069254,
+        "opportunities": 117553
+      },
+      "multi": {
+        "expected_reward": 82386.23013702406,
+        "realized_reward": 82294,
+        "regret": 21752.908401088953,
+        "opportunities": 117553
+      },
+      "bank": {
+        "expected_reward": 87114.22385184167,
+        "realized_reward": 86916,
+        "regret": 17024.91468627129,
+        "opportunities": 117553
+      },
+      "bank_no_store": {
+        "expected_reward": 87204.90884757586,
+        "realized_reward": 87059,
+        "regret": 16934.229690537126,
+        "opportunities": 117553
+      },
+      "bank_sham": {
+        "expected_reward": 87114.22385184167,
+        "realized_reward": 86916,
+        "regret": 17024.91468627129,
+        "opportunities": 117553
+      },
+      "bank_erase": {
+        "expected_reward": 86821.6445466301,
+        "realized_reward": 86672,
+        "regret": 17317.493991482883,
+        "opportunities": 117553
+      },
+      "bank_shuffle": {
+        "expected_reward": 86563.10734261674,
+        "realized_reward": 86420,
+        "regret": 17576.03119549619,
+        "opportunities": 117553
+      },
+      "bank_multi": {
+        "expected_reward": 82604.4246420318,
+        "realized_reward": 82462,
+        "regret": 21534.71389608122,
+        "opportunities": 117553
+      },
+      "hmm": {
+        "expected_reward": 86287.32191726081,
+        "realized_reward": 86219,
+        "regret": 17851.816620852165,
+        "opportunities": 117553
+      },
+      "oracle": {
+        "expected_reward": 104139.13853811307,
+        "realized_reward": 104037,
+        "regret": 0.0,
+        "opportunities": 117553
+      }
+    },
+    "approximate": {
+      "ema_exact": {
+        "expected_reward": 78555.04682204804,
+        "realized_reward": 78536,
+        "regret": 23070.965563721606,
+        "opportunities": 117553
+      },
+      "ema_tuned": {
+        "expected_reward": 83190.44710282702,
+        "realized_reward": 83028,
+        "regret": 18435.5652829426,
+        "opportunities": 117553
+      },
+      "ema_slow": {
+        "expected_reward": 64734.32150509913,
+        "realized_reward": 64421,
+        "regret": 36891.69088067053,
+        "opportunities": 117553
+      },
+      "a3_exact": {
+        "expected_reward": 84635.0545489829,
+        "realized_reward": 84518,
+        "regret": 16990.957836786718,
+        "opportunities": 117553
+      },
+      "multi": {
+        "expected_reward": 79179.90538009183,
+        "realized_reward": 79157,
+        "regret": 22446.107005677848,
+        "opportunities": 117553
+      },
+      "bank": {
+        "expected_reward": 84279.7793626256,
+        "realized_reward": 84157,
+        "regret": 17346.23302314401,
+        "opportunities": 117553
+      },
+      "bank_no_store": {
+        "expected_reward": 84616.417119512,
+        "realized_reward": 84501,
+        "regret": 17009.59526625768,
+        "opportunities": 117553
+      },
+      "bank_sham": {
+        "expected_reward": 84279.7793626256,
+        "realized_reward": 84157,
+        "regret": 17346.23302314401,
+        "opportunities": 117553
+      },
+      "bank_erase": {
+        "expected_reward": 84215.12310836845,
+        "realized_reward": 84100,
+        "regret": 17410.889277401177,
+        "opportunities": 117553
+      },
+      "bank_shuffle": {
+        "expected_reward": 83957.63230898227,
+        "realized_reward": 83827,
+        "regret": 17668.380076787296,
+        "opportunities": 117553
+      },
+      "bank_multi": {
+        "expected_reward": 79330.71128075778,
+        "realized_reward": 79265,
+        "regret": 22295.30110501188,
+        "opportunities": 117553
+      },
+      "hmm": {
+        "expected_reward": 83205.72695974335,
+        "realized_reward": 83145,
+        "regret": 18420.285426026294,
+        "opportunities": 117553
+      },
+      "oracle": {
+        "expected_reward": 101626.01238576963,
+        "realized_reward": 101553,
+        "regret": 0.0,
+        "opportunities": 117553
+      }
+    },
+    "partial": {
+      "ema_exact": {
+        "expected_reward": 80518.49942172687,
+        "realized_reward": 80493,
+        "regret": 22932.62961965532,
+        "opportunities": 117553
+      },
+      "ema_tuned": {
+        "expected_reward": 84980.33168723652,
+        "realized_reward": 84810,
+        "regret": 18470.79735414575,
+        "opportunities": 117553
+      },
+      "ema_slow": {
+        "expected_reward": 65731.54843529178,
+        "realized_reward": 65394,
+        "regret": 37719.58060609048,
+        "opportunities": 117553
+      },
+      "a3_exact": {
+        "expected_reward": 86497.36372117598,
+        "realized_reward": 86368,
+        "regret": 16953.765320206345,
+        "opportunities": 117553
+      },
+      "multi": {
+        "expected_reward": 81128.70347697192,
+        "realized_reward": 81078,
+        "regret": 22322.425564410387,
+        "opportunities": 117553
+      },
+      "bank": {
+        "expected_reward": 86200.2362913372,
+        "realized_reward": 86045,
+        "regret": 17250.892750045095,
+        "opportunities": 117553
+      },
+      "bank_no_store": {
+        "expected_reward": 86475.80517631155,
+        "realized_reward": 86354,
+        "regret": 16975.3238650707,
+        "opportunities": 117553
+      },
+      "bank_sham": {
+        "expected_reward": 86200.2362913372,
+        "realized_reward": 86045,
+        "regret": 17250.892750045095,
+        "opportunities": 117553
+      },
+      "bank_erase": {
+        "expected_reward": 86077.72193228439,
+        "realized_reward": 85951,
+        "regret": 17373.40710909787,
+        "opportunities": 117553
+      },
+      "bank_shuffle": {
+        "expected_reward": 85829.1470423596,
+        "realized_reward": 85726,
+        "regret": 17621.981999022686,
+        "opportunities": 117553
+      },
+      "bank_multi": {
+        "expected_reward": 81328.1683842617,
+        "realized_reward": 81224,
+        "regret": 22122.96065712057,
+        "opportunities": 117553
+      },
+      "hmm": {
+        "expected_reward": 85227.61585921387,
+        "realized_reward": 85177,
+        "regret": 18223.51318216833,
+        "opportunities": 117553
+      },
+      "oracle": {
+        "expected_reward": 103451.1290413822,
+        "realized_reward": 103331,
+        "regret": 0.0,
+        "opportunities": 117553
+      }
+    },
+    "false_familiar": {
+      "ema_exact": {
+        "expected_reward": 73969.29982713168,
+        "realized_reward": 73818,
+        "regret": 25954.511637263724,
+        "opportunities": 117553
+      },
+      "ema_tuned": {
+        "expected_reward": 81177.5454445321,
+        "realized_reward": 80961,
+        "regret": 18746.266019863328,
+        "opportunities": 117553
+      },
+      "ema_slow": {
+        "expected_reward": 60062.45082707114,
+        "realized_reward": 59759,
+        "regret": 39861.36063732425,
+        "opportunities": 117553
+      },
+      "a3_exact": {
+        "expected_reward": 82675.48772645826,
+        "realized_reward": 82486,
+        "regret": 17248.323737937077,
+        "opportunities": 117553
+      },
+      "multi": {
+        "expected_reward": 74887.7198528167,
+        "realized_reward": 74768,
+        "regret": 25036.091611578686,
+        "opportunities": 117553
+      },
+      "bank": {
+        "expected_reward": 82152.88877230913,
+        "realized_reward": 81959,
+        "regret": 17770.92269208627,
+        "opportunities": 117553
+      },
+      "bank_no_store": {
+        "expected_reward": 82657.96362394263,
+        "realized_reward": 82461,
+        "regret": 17265.84784045274,
+        "opportunities": 117553
+      },
+      "bank_sham": {
+        "expected_reward": 82152.88877230913,
+        "realized_reward": 81959,
+        "regret": 17770.92269208627,
+        "opportunities": 117553
+      },
+      "bank_erase": {
+        "expected_reward": 82223.8570368157,
+        "realized_reward": 82034,
+        "regret": 17699.954427579705,
+        "opportunities": 117553
+      },
+      "bank_shuffle": {
+        "expected_reward": 82736.21941938896,
+        "realized_reward": 82562,
+        "regret": 17187.592045006382,
+        "opportunities": 117553
+      },
+      "bank_multi": {
+        "expected_reward": 75043.5510691543,
+        "realized_reward": 74877,
+        "regret": 24880.260395241065,
+        "opportunities": 117553
+      },
+      "hmm": {
+        "expected_reward": 80591.23252033172,
+        "realized_reward": 80459,
+        "regret": 19332.57894406371,
+        "opportunities": 117553
+      },
+      "oracle": {
+        "expected_reward": 99923.81146439545,
+        "realized_reward": 99812,
+        "regret": 0.0,
+        "opportunities": 117553
+      }
+    },
+    "drift": {
+      "ema_exact": {
+        "expected_reward": 95787.71167155789,
+        "realized_reward": 96024,
+        "regret": 3818.9397108243406,
+        "opportunities": 117611
+      },
+      "ema_tuned": {
+        "expected_reward": 93442.14035822373,
+        "realized_reward": 93750,
+        "regret": 6164.511024158533,
+        "opportunities": 117611
+      },
+      "ema_slow": {
+        "expected_reward": 95494.66906549197,
+        "realized_reward": 95675,
+        "regret": 4111.982316890216,
+        "opportunities": 117611
+      },
+      "a3_exact": {
+        "expected_reward": 94478.44793436187,
+        "realized_reward": 94711,
+        "regret": 5128.203448020428,
+        "opportunities": 117611
+      },
+      "multi": {
+        "expected_reward": 95874.13778457986,
+        "realized_reward": 96050,
+        "regret": 3732.513597802438,
+        "opportunities": 117611
+      },
+      "bank": {
+        "expected_reward": 94526.71161267457,
+        "realized_reward": 94807,
+        "regret": 5079.939769707789,
+        "opportunities": 117611
+      },
+      "bank_no_store": {
+        "expected_reward": 94479.81140358427,
+        "realized_reward": 94727,
+        "regret": 5126.83997879804,
+        "opportunities": 117611
+      },
+      "bank_sham": {
+        "expected_reward": 94526.71161267457,
+        "realized_reward": 94807,
+        "regret": 5079.939769707789,
+        "opportunities": 117611
+      },
+      "bank_erase": {
+        "expected_reward": 94525.45700902294,
+        "realized_reward": 94796,
+        "regret": 5081.194373359392,
+        "opportunities": 117611
+      },
+      "bank_shuffle": {
+        "expected_reward": 93743.84344229991,
+        "realized_reward": 94022,
+        "regret": 5862.807940082414,
+        "opportunities": 117611
+      },
+      "bank_multi": {
+        "expected_reward": 95910.2988598804,
+        "realized_reward": 96093,
+        "regret": 3696.3525225018893,
+        "opportunities": 117611
+      },
+      "hmm": {
+        "expected_reward": 95890.25079263492,
+        "realized_reward": 96146,
+        "regret": 3716.400589747335,
+        "opportunities": 117611
+      },
+      "oracle": {
+        "expected_reward": 99606.65138238233,
+        "realized_reward": 99790,
+        "regret": 0.0,
+        "opportunities": 117611
+      }
+    },
+    "mixed": {
+      "ema_exact": {
+        "expected_reward": 108371.42396087523,
+        "realized_reward": 108486,
+        "regret": 29445.761473893617,
+        "opportunities": 161361
+      },
+      "ema_tuned": {
+        "expected_reward": 113069.21389587928,
+        "realized_reward": 112944,
+        "regret": 24747.97153888961,
+        "opportunities": 161361
+      },
+      "ema_slow": {
+        "expected_reward": 88871.68270848501,
+        "realized_reward": 88841,
+        "regret": 48945.50272628378,
+        "opportunities": 161361
+      },
+      "a3_exact": {
+        "expected_reward": 114925.24077213233,
+        "realized_reward": 114891,
+        "regret": 22891.944662636524,
+        "opportunities": 161361
+      },
+      "multi": {
+        "expected_reward": 108518.24986240698,
+        "realized_reward": 108465,
+        "regret": 29298.93557236186,
+        "opportunities": 161361
+      },
+      "bank": {
+        "expected_reward": 114656.29011026565,
+        "realized_reward": 114568,
+        "regret": 23160.895324503144,
+        "opportunities": 161361
+      },
+      "bank_no_store": {
+        "expected_reward": 114919.8964924452,
+        "realized_reward": 114872,
+        "regret": 22897.2889423237,
+        "opportunities": 161361
+      },
+      "bank_sham": {
+        "expected_reward": 114656.29011026565,
+        "realized_reward": 114568,
+        "regret": 23160.895324503144,
+        "opportunities": 161361
+      },
+      "bank_erase": {
+        "expected_reward": 114557.39074409675,
+        "realized_reward": 114490,
+        "regret": 23259.79469067208,
+        "opportunities": 161361
+      },
+      "bank_shuffle": {
+        "expected_reward": 114366.32556143131,
+        "realized_reward": 114289,
+        "regret": 23450.859873337577,
+        "opportunities": 161361
+      },
+      "bank_multi": {
+        "expected_reward": 108712.22803695868,
+        "realized_reward": 108636,
+        "regret": 29104.957397810133,
+        "opportunities": 161361
+      },
+      "hmm": {
+        "expected_reward": 113478.2093223553,
+        "realized_reward": 113379,
+        "regret": 24338.976112413413,
+        "opportunities": 161361
+      },
+      "oracle": {
+        "expected_reward": 137817.18543476882,
+        "realized_reward": 137907,
+        "regret": 0.0,
+        "opportunities": 161361
+      }
+    },
+    "pressure": {
+      "ema_exact": {
+        "expected_reward": 139303.59261165545,
+        "realized_reward": 139446,
+        "regret": 64712.621691451044,
+        "opportunities": 230192
+      },
+      "ema_tuned": {
+        "expected_reward": 152348.48360935337,
+        "realized_reward": 152232,
+        "regret": 51667.73069375306,
+        "opportunities": 230192
+      },
+      "ema_slow": {
+        "expected_reward": 116169.91958750744,
+        "realized_reward": 116283,
+        "regret": 87846.29471559894,
+        "opportunities": 230192
+      },
+      "a3_exact": {
+        "expected_reward": 153647.1112362274,
+        "realized_reward": 153578,
+        "regret": 50369.10306687903,
+        "opportunities": 230192
+      },
+      "multi": {
+        "expected_reward": 140448.46071368636,
+        "realized_reward": 140576,
+        "regret": 63567.753589420034,
+        "opportunities": 230192
+      },
+      "bank": {
+        "expected_reward": 152878.64454169816,
+        "realized_reward": 152808,
+        "regret": 51137.56976140819,
+        "opportunities": 230192
+      },
+      "bank_no_store": {
+        "expected_reward": 153646.37257696473,
+        "realized_reward": 153547,
+        "regret": 50369.84172614161,
+        "opportunities": 230192
+      },
+      "bank_sham": {
+        "expected_reward": 152878.64454169816,
+        "realized_reward": 152808,
+        "regret": 51137.56976140819,
+        "opportunities": 230192
+      },
+      "bank_erase": {
+        "expected_reward": 152908.77866022234,
+        "realized_reward": 152835,
+        "regret": 51107.43564288406,
+        "opportunities": 230192
+      },
+      "bank_shuffle": {
+        "expected_reward": 152802.50502943678,
+        "realized_reward": 152722,
+        "regret": 51213.70927366962,
+        "opportunities": 230192
+      },
+      "bank_multi": {
+        "expected_reward": 140659.89863094862,
+        "realized_reward": 140811,
+        "regret": 63356.31567215775,
+        "opportunities": 230192
+      },
+      "hmm": {
+        "expected_reward": 148659.8649949444,
+        "realized_reward": 148723,
+        "regret": 55356.34930816195,
+        "opportunities": 230192
+      },
+      "oracle": {
+        "expected_reward": 204016.21430310648,
+        "realized_reward": 204072,
+        "regret": 0.0,
+        "opportunities": 230192
+      }
+    },
+    "novel": {
+      "ema_exact": {
+        "expected_reward": 78228.09470020115,
+        "realized_reward": 78118,
+        "regret": 25933.495775484025,
+        "opportunities": 117553
+      },
+      "ema_tuned": {
+        "expected_reward": 84980.09861685363,
+        "realized_reward": 84787,
+        "regret": 19181.49185883154,
+        "opportunities": 117553
+      },
+      "ema_slow": {
+        "expected_reward": 62961.759143347546,
+        "realized_reward": 62613,
+        "regret": 41199.831332337606,
+        "opportunities": 117553
+      },
+      "a3_exact": {
+        "expected_reward": 86282.80060154243,
+        "realized_reward": 86145,
+        "regret": 17878.789874142716,
+        "opportunities": 117553
+      },
+      "multi": {
+        "expected_reward": 79462.94810863062,
+        "realized_reward": 79355,
+        "regret": 24698.642367054505,
+        "opportunities": 117553
+      },
+      "bank": {
+        "expected_reward": 85846.01143460216,
+        "realized_reward": 85727,
+        "regret": 18315.579041083038,
+        "opportunities": 117553
+      },
+      "bank_no_store": {
+        "expected_reward": 86284.93059152843,
+        "realized_reward": 86164,
+        "regret": 17876.659884156692,
+        "opportunities": 117553
+      },
+      "bank_sham": {
+        "expected_reward": 85846.01143460216,
+        "realized_reward": 85727,
+        "regret": 18315.579041083038,
+        "opportunities": 117553
+      },
+      "bank_erase": {
+        "expected_reward": 85865.16350325423,
+        "realized_reward": 85744,
+        "regret": 18296.42697243098,
+        "opportunities": 117553
+      },
+      "bank_shuffle": {
+        "expected_reward": 85763.33410012457,
+        "realized_reward": 85666,
+        "regret": 18398.256375560562,
+        "opportunities": 117553
+      },
+      "bank_multi": {
+        "expected_reward": 79622.18219482704,
+        "realized_reward": 79479,
+        "regret": 24539.408280858137,
+        "opportunities": 117553
+      },
+      "hmm": {
+        "expected_reward": 84433.86767161232,
+        "realized_reward": 84350,
+        "regret": 19727.722804072862,
+        "opportunities": 117553
+      },
+      "oracle": {
+        "expected_reward": 104161.59047568517,
+        "realized_reward": 104018,
+        "regret": 0.0,
+        "opportunities": 117553
+      }
+    },
+    "withheld": {
+      "ema_exact": {
+        "expected_reward": 100932.47063215313,
+        "realized_reward": 100808,
+        "regret": 35197.84668281954,
+        "opportunities": 162855
+      },
+      "ema_tuned": {
+        "expected_reward": 106018.98295283497,
+        "realized_reward": 105864,
+        "regret": 30111.334362137615,
+        "opportunities": 162855
+      },
+      "ema_slow": {
+        "expected_reward": 86204.64434382584,
+        "realized_reward": 85991,
+        "regret": 49925.6729711468,
+        "opportunities": 162855
+      },
+      "a3_exact": {
+        "expected_reward": 107284.0604564862,
+        "realized_reward": 107078,
+        "regret": 28846.256858486373,
+        "opportunities": 162855
+      },
+      "multi": {
+        "expected_reward": 101079.21647744603,
+        "realized_reward": 100913,
+        "regret": 35051.100837526574,
+        "opportunities": 162855
+      },
+      "bank": {
+        "expected_reward": 107040.24706171533,
+        "realized_reward": 106859,
+        "regret": 29090.07025325737,
+        "opportunities": 162855
+      },
+      "bank_no_store": {
+        "expected_reward": 107266.79638076975,
+        "realized_reward": 107088,
+        "regret": 28863.52093420283,
+        "opportunities": 162855
+      },
+      "bank_sham": {
+        "expected_reward": 107040.24706171533,
+        "realized_reward": 106859,
+        "regret": 29090.07025325737,
+        "opportunities": 162855
+      },
+      "bank_erase": {
+        "expected_reward": 107093.37126775802,
+        "realized_reward": 106919,
+        "regret": 29036.946047214642,
+        "opportunities": 162855
+      },
+      "bank_shuffle": {
+        "expected_reward": 106959.07201798336,
+        "realized_reward": 106777,
+        "regret": 29171.24529698927,
+        "opportunities": 162855
+      },
+      "bank_multi": {
+        "expected_reward": 101394.67000289586,
+        "realized_reward": 101274,
+        "regret": 34735.64731207674,
+        "opportunities": 162855
+      },
+      "hmm": {
+        "expected_reward": 105501.61880851042,
+        "realized_reward": 105334,
+        "regret": 30628.698506462213,
+        "opportunities": 162855
+      },
+      "oracle": {
+        "expected_reward": 136130.3173149726,
+        "realized_reward": 135891,
+        "regret": 0.0,
+        "opportunities": 162855
+      }
+    }
+  }
+}

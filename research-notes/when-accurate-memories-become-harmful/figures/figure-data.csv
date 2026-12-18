@@ -1,0 +1,15 @@
+figure,label,study,evidence_class,condition,metric,arm,comparator,estimate_as_plotted,lo_as_plotted,hi_as_plotted,interval
+01-prediction,R0 · head untrained (weight 0),02,Descriptive,,temporal_loss,R0,,0.13934855376923727,,,
+01-prediction,R3 · head trained,02,Descriptive,,temporal_loss,R3,,0.046857868940989436,,,
+01-prediction,Aligned R2 · reward,02,Frozen,observation,frozen_reward,R2-*,R0-*,0.002914123858014684700,-0.01424121961463240800,0.0213407097746514500,9 adjusted
+01-prediction,Temporal R3 · routing,02,Frozen,observation,frozen_routing,R3-*,R0-*,-0.00226468934367094600,-0.01386516973272798200,0.00666071738426888800,9 adjusted
+02-memory,03 · Exact return,03,Frozen,exact,early_reward,bank_sham,bank_erase,3.77504831179976500,2.561748028965666800,5.07967668736819600,12 adjusted
+02-memory,04 · Exact return,04,Frozen,exact,early_reward,memory_sham,memory_erase,3.29886088812989900,2.412856841775854600,4.25428164790251500,4 memory adjusted
+02-memory,04 · Exact return,04,Exploratory,exact,early_reward,memory_sham,memory_content,5.389935184004051400,4.57453724545692800,6.217966984258964400,95% pointwise
+02-memory,04 · False familiarity,04,Exploratory,false_familiar,early_reward,memory_sham,memory_content,-4.58625404696379400,-5.31222210066126900,-3.88161119871905900,95% pointwise
+03-adaptation,02 · A3 vs fast EMA · abrupt mid,02,Frozen,transition,mid_reward,R0-A3,R0-A4,11.9605678599327800,10.85835569848616900,13.07353977385598300,9 adjusted
+03-adaptation,03 · Multi vs A3 · abrupt mid,03,Frozen,abrupt,mid_reward,multi,a3_exact,-19.46893690153956300,-21.5547218529973200,-17.51063029863871300,12 adjusted
+03-adaptation,04 · Guard vs matched share · abrupt mid,04,Frozen,abrupt,mid_reward,gate,share_matched,1.516739744693040800,1.147552811889909200,1.921111251826265400,12 base adjusted
+03-adaptation,04 · Guard + memory vs guard · exact return early,04,Frozen,exact,early_reward,gate_memory,gate,3.431499144062400,2.51344223756210100,4.403872018530300,4 memory adjusted
+03-adaptation,Guard vs A3,04,Frozen,mixed,reward,gate,a3_exact,-0.1452716865709849700,-0.3015294697667871400,0.01526813688022796500,12 base adjusted
+03-adaptation,Guard + memory vs guard,04,Frozen,mixed,reward,gate_memory,gate,-0.109805459422724600,-0.1741942390799522500,-0.04170416704645108400,4 memory adjusted

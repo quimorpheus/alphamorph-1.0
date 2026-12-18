@@ -1,0 +1,206 @@
+{
+  "schema": 1,
+  "source": "original study records and verified aggregate exhibits; no raw block access; hashes of distributed files only",
+  "studies": {
+    "01": {
+      "results_commit": "withheld (private study repository)",
+      "blocks": 96,
+      "arms": 19,
+      "conditions": 9,
+      "matched_arm_scenario_runs": 16416,
+      "frozen_contrasts": 12,
+      "numpy": "1.26.4",
+      "charged_cpu_seconds": 399.19,
+      "archive_hashes": {
+        "holdout-v2-analysis.json": "85b1961056302062fbb7189368b864b6dcf7cdce9f2ce71a0c1cb386a0de9921",
+        "frozen.json": "060c241a48ba1e5af47ce6321bf6f77de46300489a5fe005ec5c6573cda7b49d"
+      },
+      "aggregate_copies": {
+        "analysis.json": {
+          "source": "holdout-v2-analysis.json",
+          "sha256": "85b1961056302062fbb7189368b864b6dcf7cdce9f2ce71a0c1cb386a0de9921"
+        },
+        "frozen.json": {
+          "source": "frozen.json",
+          "sha256": "060c241a48ba1e5af47ce6321bf6f77de46300489a5fe005ec5c6573cda7b49d"
+        },
+        "protocol.md": {
+          "source": "PROTOCOL.md",
+          "sha256": "f03abd68965f132f502e44ae5ac8f922e3b87af04f4c7613b387bd9cfcef0619"
+        },
+        "units.csv": {
+          "source": "units.csv",
+          "sha256": "431a04570d762a48e933bc380c5fb985b8f0f4cd7a620f28dfe1a4889d12ae81"
+        },
+        "training.json": {
+          "source": "training.json",
+          "sha256": "6cc17ceaf17e22e62d10c811fcdd71379cdf0b278ae2383d22071aba4008348c"
+        }
+      },
+      "code_files": {
+        "analyze.py": "68efc81de0f4b4feec4efb23b929b25e61455669de681803bbd067f5b0fbb1f4",
+        "run.py": "f8f63d51214ae4c9f3450c7ad98dcdc3385a02c5456224edf093ae8db31d3321",
+        "shiftx.py": "c3622e35ebd5e2eb1197e7a36b053c613ede8758cdd576540c79a4d6e22306f7",
+        "test_shiftx.py": "88a453eb53ae31953c1eefaabfa95ab0df8b13cee68a6decf73c6ec64667cdee"
+      }
+    },
+    "02": {
+      "results_commit": "withheld (private study repository)",
+      "blocks": 128,
+      "arms": 36,
+      "conditions": 12,
+      "matched_arm_scenario_runs": 55296,
+      "frozen_contrasts": 9,
+      "numpy": "1.26.4",
+      "charged_cpu_seconds": 2470.9,
+      "archive_hashes": {
+        "confirm-analysis.json": "1ea7483d3cea7f4dff8445a25132a45c5bd2ba4eb83d9d5ddf1c91c7a798937e"
+      },
+      "aggregate_copies": {
+        "analysis.json": {
+          "source": "confirm-analysis.json",
+          "sha256": "1ea7483d3cea7f4dff8445a25132a45c5bd2ba4eb83d9d5ddf1c91c7a798937e"
+        },
+        "frozen.json": {
+          "source": "frozen.json",
+          "sha256": "6348114259cd508f54f0d72551e9ba83f01c8dc53563b01e7cde8b39809a5fee",
+          "redacted_public_copy": true
+        },
+        "protocol.md": {
+          "source": "PROTOCOL.md",
+          "sha256": "eea02ef559b8db48d33a548e0916ccbf600593fb330a5a485da83e9274713199",
+          "redacted_public_copy": true
+        },
+        "cumulative-results.json": {
+          "source": "cumulative-results.json",
+          "sha256": "c30f1c38eee656dbbfd05388446cc7ddf22e5d132aced8bb53f8fc3342d92881"
+        }
+      },
+      "code_files": {
+        "adapt.py": "1615fa4e213a1f6be52e89926892c159cf87d238ccd3324e2ed730a7a4c620b8",
+        "analysis.py": "db5d77b76e791c2f1781488914098862ee0943c58a89a47e43deecd8980a1230",
+        "rep.py": "5054281db0b8aeb9d61327fb5f03e9faf1af1e2352a6208404680a57a38a47a2",
+        "run.py": "0a517615a55157ede83d4592c9315ca856bb98f6aca69af82999e9acdb1a4ca4",
+        "test_adapt.py": "fbca2153ac67286b45da27dca157c0cc6d4378e6ac368c7b6c2031088a72d113",
+        "test_rep.py": "e4e1ddc08341e70ad8ac63cad4baf5b5e9dac8619d8e996303aee275e1db1748",
+        "test_run.py": "8bd5166c1725417ed48b34727e00d5584aad10f032411b67c8895d40de5d1496",
+        "test_world.py": "e0d848a60a41791878174ea6579e848e8a314347422dacd25c13d85938fe7e9d",
+        "verify_results.py": "56b2577f4c025445d2cdced5fc77afc0f5d3e0dd68e536d5620602d7dac70503",
+        "winner_audit.py": "8de00c94978936175ca7fea3b614ad255c9ea846964557a0fbfef635834b812b",
+        "world.py": "82d09a67a3eea53b466dd40f7ad1956425d63fbf4a210f4162c65b7830e2f2df"
+      }
+    },
+    "03": {
+      "results_commit": "withheld (private study repository)",
+      "blocks": 160,
+      "arms": 13,
+      "conditions": 11,
+      "matched_arm_scenario_runs": 22880,
+      "frozen_contrasts": 12,
+      "numpy": "1.26.4",
+      "charged_cpu_seconds": 2834.499,
+      "archive_hashes": {
+        "results/confirm-analysis.json": "502b369b7ee2fe7430c948f7972a8a1f6984841ca968a18aa4f6a291d8c9ef44"
+      },
+      "aggregate_copies": {
+        "analysis.json": {
+          "source": "results/confirm-analysis.json",
+          "sha256": "502b369b7ee2fe7430c948f7972a8a1f6984841ca968a18aa4f6a291d8c9ef44"
+        },
+        "frozen.json": {
+          "source": "frozen.json",
+          "sha256": "dfb244c0f62836e36cd5aae0afd4654450dd1277a3d7e58e007deae7c3d9b3f4",
+          "redacted_public_copy": true
+        },
+        "protocol.md": {
+          "source": "PROTOCOL.md",
+          "sha256": "b40a868f760ff0be6b3c9ec4e21fb36450f9f6d93a65e334335e7007ede62450"
+        },
+        "verification.json": {
+          "source": "verification.json",
+          "sha256": "2873f6b4b2dae5a655e853f4f08c19f48dd8a2c968f16d951f20aa2f78560527",
+          "redacted_public_copy": true
+        }
+      },
+      "code_files": {
+        "analyze03.py": "df01470ff3d7acfd9e607e83376f4270ce3a0d3c4fecdda4b960298b1928059c",
+        "harness03.py": "2ea8551eb3c2356b8afcfc46a76e99ac557029a5de2a1b055bf1496667ab4aa1",
+        "memory03.py": "0671e3e5434bad3364a58d436432e57a536172c7f6ab8284d142d7e36f9437b0",
+        "run03.py": "982e8acfda12415a7d715898e32f9ab02c69940b8b351d180ef720d9919730e5",
+        "sx02/adapt.py": "1615fa4e213a1f6be52e89926892c159cf87d238ccd3324e2ed730a7a4c620b8",
+        "sx02/rep.py": "5054281db0b8aeb9d61327fb5f03e9faf1af1e2352a6208404680a57a38a47a2",
+        "sx02/run.py": "0a517615a55157ede83d4592c9315ca856bb98f6aca69af82999e9acdb1a4ca4",
+        "sx02/world.py": "82d09a67a3eea53b466dd40f7ad1956425d63fbf4a210f4162c65b7830e2f2df",
+        "test_harness03.py": "3f2e694be7d7750a8fd529e44f29aca9cf7c33b18fb377c37a48fa8ff26fdb28",
+        "test_memory03.py": "70781545179760c060248ad89d79a1bb44c7be4f08caf5578d324452ccd921dd",
+        "test_review03.py": "83d53a207f666e9362eff396394f73836e4f18be434f75d7abf41fc12504bfff",
+        "test_world03.py": "d69f59fc231ee95a2b6dd65a737e369685bed4fc81b4c72aa530d3040ef42dbb",
+        "verify03.py": "78b37e38ad70db1a66935649b2fcaf3c7f93f6de158b22fc2f186df7e883307b",
+        "world03.py": "91bbd89c56732e0291dabd411fc1a4dbd76eafd17044af96f4f76f1f01011a53"
+      }
+    },
+    "04": {
+      "results_commit": "withheld (private study repository)",
+      "blocks": 224,
+      "arms": 16,
+      "conditions": 12,
+      "matched_arm_scenario_runs": 43008,
+      "frozen_contrasts": 16,
+      "numpy": "1.26.4",
+      "charged_cpu_seconds": 7584.983,
+      "archive_hashes": {
+        "results/confirm-analysis.json": "b4ac65672fe60138350e07466ea11ea9c0b4c7897469e6350a11c9f499d3d66b"
+      },
+      "aggregate_copies": {
+        "analysis.json": {
+          "source": "results/confirm-analysis.json",
+          "sha256": "b4ac65672fe60138350e07466ea11ea9c0b4c7897469e6350a11c9f499d3d66b"
+        },
+        "frozen.json": {
+          "source": "frozen.json",
+          "sha256": "2ebd6ea5bc91a2902e4f3f13aca610b89f9e60c197e10a50335cbf90a751243b",
+          "redacted_public_copy": true
+        },
+        "protocol.md": {
+          "source": "PROTOCOL.md",
+          "sha256": "405d6d9d876b5e90cd484f200f270850f20bbaa5967475ff86282a437fccab90"
+        },
+        "verification.json": {
+          "source": "verification.json",
+          "sha256": "d0a374ed0a65aed8eb319dd5ef76f301cd21cce8f36fdf6fdca31e0c5c61ae60",
+          "redacted_public_copy": true
+        }
+      },
+      "code_files": {
+        "analyze04.py": "2e35685bb85001c0e273d61e0ae9aee940a66d0f5daba99c8934f5cc8037bbb4",
+        "arb04.py": "ca766f91618b1dc379cc65bca93ca5be317342657cf9287e62523cc89348009e",
+        "audit04.py": "5d1d3aecbe36257644063cd4050ff688bb4998bfa6927ba3211512701ec4c17c",
+        "harness03.py": "2ea8551eb3c2356b8afcfc46a76e99ac557029a5de2a1b055bf1496667ab4aa1",
+        "memory03.py": "0671e3e5434bad3364a58d436432e57a536172c7f6ab8284d142d7e36f9437b0",
+        "run04.py": "be85683adb8014d1271cdfa05647375a33a2f178396fd0c61fedb9010b984b4c",
+        "sx02/adapt.py": "1615fa4e213a1f6be52e89926892c159cf87d238ccd3324e2ed730a7a4c620b8",
+        "sx02/rep.py": "5054281db0b8aeb9d61327fb5f03e9faf1af1e2352a6208404680a57a38a47a2",
+        "sx02/world.py": "82d09a67a3eea53b466dd40f7ad1956425d63fbf4a210f4162c65b7830e2f2df",
+        "test_arb04.py": "5ef241296b5a9032e5b7bac798753ccb027f2a468f90514ce04a9dc3cde34ea4",
+        "test_study04.py": "ae1c1c7e1dd7305e3f7c5dcc376014e5b36e4c8737d55830f4d31b8039a496a3",
+        "test_world04.py": "17d9c333c193d48ab703a7cb5c07361b9d2bd2a0589d3cb84a5e42cdd94b3b14",
+        "verify04.py": "1fa3757ccbf04275cdb77533af9d9a7f9e6920fcc0174ff541d3c79ce1827971",
+        "world03.py": "91bbd89c56732e0291dabd411fc1a4dbd76eafd17044af96f4f76f1f01011a53",
+        "world04.py": "cc015b9b51ae3b060839d0303ab25356845e885e3e9b834c0403b63b9cbb6dfd"
+      }
+    }
+  },
+  "exact_A3_implementation_sha256": "1615fa4e213a1f6be52e89926892c159cf87d238ccd3324e2ed730a7a4c620b8",
+  "charged_total_cpu_seconds": 13289.572,
+  "redacted_public_copies": [
+    "code/03/run03.py",
+    "code/04/run04.py",
+    "evidence/02/frozen.json",
+    "evidence/02/protocol.md",
+    "evidence/03/frozen.json",
+    "evidence/03/verification.json",
+    "evidence/04/frozen.json",
+    "evidence/04/verification.json"
+  ],
+  "redaction_note": "Private study commit ids and digests of unpublished archive records are withheld; see REDACTED-RECORDS.md."
+}

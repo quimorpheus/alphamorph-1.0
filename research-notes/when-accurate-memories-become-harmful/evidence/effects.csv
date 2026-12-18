@@ -1,0 +1,104 @@
+study,kind,group,interval,scenario,metric,arm,comparator,margin,delta,lo,hi,passes,rules_out
+01,Frozen,aligned,12 adjusted,perception,early,cross,augment,0.03,0.009114583333333334,0.0034722222222222225,0.015190972222222225,False,True
+01,Frozen,aligned,12 adjusted,perception,early_minus_pre,cross,augment,0.03,0.009548611111111112,0.00390625,0.015625000000000003,False,True
+01,Frozen,aligned,12 adjusted,reward,early,cross,augment,-0.03,-0.00043402777777777775,-0.0021701388888888886,0.0,True,False
+01,Frozen,aligned,12 adjusted,reward,mid,cross,augment,-0.03,-0.0010850694444444417,-0.0030381944444444406,0.0006510416666666701,True,False
+01,Frozen,aligned,12 adjusted,dynamics,early,cross,augment,-0.03,0.049045138888888895,0.03211805555555556,0.06640625,True,False
+01,Frozen,aligned,12 adjusted,dynamics,mid,cross,augment,-0.03,0.08463541666666667,0.06293402777777778,0.10611979166666667,True,False
+01,Frozen,aligned,12 adjusted,perception,early,cross,moment16,0.03,-0.06901041666666667,-0.09071180555555554,-0.048177083333333336,False,True
+01,Frozen,aligned,12 adjusted,perception,early_minus_pre,cross,moment16,0.03,-0.08723958333333333,-0.1111111111111111,-0.06423611111111112,False,True
+01,Frozen,aligned,12 adjusted,reward,early,cross,moment16,-0.03,-0.4865451388888889,-0.5199652777777778,-0.4522569444444445,False,True
+01,Frozen,aligned,12 adjusted,reward,mid,cross,moment16,-0.03,0.0017361111111111108,-0.011935763888888892,0.014539930555555552,True,False
+01,Frozen,aligned,12 adjusted,dynamics,early,cross,moment16,-0.03,-0.5837673611111112,-0.615162941261574,-0.5528058087384251,False,True
+01,Frozen,aligned,12 adjusted,dynamics,mid,cross,moment16,-0.03,-0.19856770833333334,-0.22395833333333334,-0.17296006944444445,False,True
+02,Frozen,aligned,9 adjusted,observation,frozen_reward,R2-*,R0-*,0.015,0.000029141238580146847,-0.00014241219614632408,0.0002134070977465145,False,True
+02,Frozen,temporal,9 adjusted,stable,frozen_routing,R3-*,R0-*,0.008,-0.0000037532299757003784,-0.000018766149878501892,0.0,False,True
+02,Frozen,temporal,9 adjusted,observation,frozen_routing,R3-*,R0-*,0.012,-0.00002264689343670946,-0.00013865169732727982,0.00006660717384268888,False,True
+02,Frozen,selective,9 adjusted,partial,unchanged_early,R0-A2,R0-A1,0.025,0.0237551755271852,0.01048539213758583,0.039980252692475925,False,False
+02,Frozen,selective,9 adjusted,partial,changed_mid,R0-A2,R0-A1,-0.025,0.07084948022384197,0.04983847132825758,0.09151159645989543,True,False
+02,Frozen,probabilistic,9 adjusted,drift,mid_reward,R0-A3,R0-A4,0.015,-0.014696948695927858,-0.019067964617473385,-0.010330903941454958,False,True
+02,Frozen,probabilistic,9 adjusted,transition,mid_reward,R0-A3,R0-A4,-0.025,0.1196056785993278,0.10858355698486169,0.13073539773855983,True,False
+02,Frozen,generalization,9 adjusted,novel_joint,mid_reward,R0-A3,R0-A4,0.015,0.052402472821995616,0.04261746380555754,0.06251250503313108,True,False
+02,Frozen,generalization,9 adjusted,novel_joint,mid_reward,R0-A3,R0-A2,-0.025,0.07561905705370009,0.06475062192378876,0.08662138590783192,True,False
+02,Exploratory,descriptive contrast,95% pointwise,observation,first_reward,R2-*,R0-*,,0.0023848760562638445,0.0,0.006862969758609931,,
+02,Exploratory,descriptive contrast,95% pointwise,observation,frozen_reward,R2-*,R1-*,,0.000014287497227390318,-0.00010253207486433148,0.00014243011246435727,,
+02,Exploratory,descriptive contrast,95% pointwise,observation,frozen_reward,R3-*,R0-*,,-0.000022646815826494332,-0.00010040979056308352,0.00004232735179054382,,
+02,Exploratory,descriptive contrast,95% pointwise,observation,frozen_reward,R4-*,R2-*,,0.00003178076197703564,-0.00005391984595917334,0.0001240166971304733,,
+02,Exploratory,descriptive contrast,95% pointwise,stable,frozen_reward,R2-*,R0-*,,-0.000027187401428818703,-0.000050910911522805666,-0.000007795635610818863,,
+02,Exploratory,descriptive contrast,95% pointwise,transition,mid_reward,R3-*,R0-*,,0.0001977560265610575,-0.00010327854542993555,0.0004966932940684806,,
+02,Exploratory,descriptive contrast,95% pointwise,partial,unchanged_mid,R0-A5,R0-A1,,0.17469630180858076,0.15657608834444545,0.19289617054746486,,
+02,Exploratory,descriptive contrast,95% pointwise,partial,unchanged_mid,R0-A5,R0-A2,,0.0012177466414868832,0.00005010892637073994,0.0034726449288427826,,
+02,Exploratory,descriptive contrast,95% pointwise,partial,changed_mid,R0-A5,R0-A1,,0.059367312816902995,0.04213813813985325,0.07644746413570828,,
+02,Exploratory,descriptive contrast,95% pointwise,partial,unchanged_early,R0-A2,R0-A0,,-0.0007390924729406834,-0.002199937589466572,0.0,,
+02,Exploratory,descriptive contrast,95% pointwise,partial,unchanged_early,R2-A2,R2-A1,,0.023328701499849558,0.013742801023181529,0.03399904541438445,,
+02,Exploratory,descriptive contrast,95% pointwise,partial,unchanged_early,R2-A2|R2-A1,R0-A2|R0-A1,,-0.00042647402733564377,-0.0015943394973874092,0.00044085457921028137,,
+02,Exploratory,descriptive contrast,95% pointwise,return,return_early,R0-A3,R0-A4,,-0.10603621508926153,-0.11488004185957834,-0.09746183702955022,,
+02,Exploratory,descriptive contrast,95% pointwise,combined,early_reward,R0-A3,R0-A4,,0.03558906551916152,0.024510384650784544,0.04671679259918164,,
+02,Exploratory,descriptive contrast,95% pointwise,stable,overall_reward,R0-A3,R0-A4,,-0.020294370129704475,-0.02249820337165147,-0.01817456412827596,,
+02,Exploratory,descriptive contrast,95% pointwise,held_sine,frozen_reward,R2-*,R0-*,,0.0009348955936729943,0.0006952046921166302,0.0011851601632467213,,
+02,Exploratory,descriptive contrast,95% pointwise,held_envelope,frozen_reward,R2-*,R0-*,,-0.0002218145721902447,-0.0003432305316285537,-0.00011581443056153818,,
+02,Exploratory,descriptive contrast,95% pointwise,held_sine,frozen_reward,R2-A3,C0-A3,,0.029191368725150824,0.026314567599911243,0.032101588940713556,,
+02,Exploratory,descriptive contrast,95% pointwise,held_envelope,frozen_reward,R2-A3,C0-A3,,-0.011274983175098896,-0.013543708121869714,-0.009074617724400014,,
+02,Exploratory,descriptive contrast,95% pointwise,novel_joint,mid_reward,R0-A3,C0-A3,,0.0011599021963775158,0.000058919313596561584,0.0021924109780229626,,
+03,Frozen,persistence,12 adjusted,exact,early_reward,bank,a3_exact,0.015,0.040398015081882475,0.027827285786624998,0.05407510981895032,True,False
+03,Frozen,persistence,12 adjusted,exact,early_reward,bank,ema_tuned,0.015,0.035207511857151985,0.020047657540999353,0.05159220553818159,True,False
+03,Frozen,persistence,12 adjusted,exact,early_reward,bank,multi,0.015,-0.019135972112417222,-0.03916411474114284,0.0008292256225832279,False,True
+03,Frozen,causal_reuse,12 adjusted,exact,early_reward,bank_sham,bank_erase,0.012,0.03775048311799765,0.025617480289656668,0.05079676687368196,True,False
+03,Frozen,robustness,12 adjusted,abrupt,mid_reward,bank,a3_exact,-0.025,-0.014430925995111466,-0.019178927519824356,-0.010048996591940518,True,False
+03,Frozen,robustness,12 adjusted,stable,reward,bank,ema_tuned,-0.022,0.014255102351307869,0.012229997843969612,0.016383117293007673,True,False
+03,Frozen,robustness,12 adjusted,drift,mid_reward,bank,ema_tuned,-0.025,0.0018556114286184312,-0.0018819667003117503,0.005421639991691352,True,False
+03,Frozen,robustness,12 adjusted,false_familiar,early_reward,bank,a3_exact,-0.025,-0.007102196104824543,-0.011550970064708963,-0.0033938127127475953,True,False
+03,Frozen,timescales,12 adjusted,drift,mid_reward,multi,ema_tuned,0.012,0.004075181856751442,-0.001653973967768252,0.009918955239700163,False,True
+03,Frozen,timescales,12 adjusted,abrupt,mid_reward,multi,a3_exact,-0.025,-0.19468936901539563,-0.2155472185299732,-0.17510630298638713,False,True
+03,Frozen,generalization,12 adjusted,withheld,early_reward,bank,a3_exact,0.015,-0.002232667803764343,-0.005290798675268889,0.0005597616196610123,False,True
+03,Frozen,generalization,12 adjusted,withheld,early_reward,bank,ema_tuned,0.015,-0.002966095134615898,-0.007758795191766694,0.0017717362591065495,False,True
+03,Exploratory,descriptive contrast,95% pointwise,exact,early_reward,bank,bank_no_store,,0.03923423197120428,0.030496935723349453,0.048410489810630675,,
+03,Exploratory,descriptive contrast,95% pointwise,exact,early_reward,bank,bank_shuffle,,0.05706941783428192,0.047187141627073284,0.06744309377856553,,
+03,Exploratory,descriptive contrast,95% pointwise,exact,early_reward,bank,bank_multi,,-0.03437344711273908,-0.04655440857633948,-0.02252936909440905,,
+03,Exploratory,descriptive contrast,95% pointwise,exact,early_reward,bank,hmm,,-0.015341554209589959,-0.02411399913020432,-0.006382734351791442,,
+03,Exploratory,descriptive contrast,95% pointwise,approximate,early_reward,bank,a3_exact,,0.01248838696628809,0.007980814375914634,0.017415772159583866,,
+03,Exploratory,descriptive contrast,95% pointwise,approximate,early_reward,bank,ema_tuned,,0.0101587088778615,0.003783502313308418,0.01672498210798949,,
+03,Exploratory,descriptive contrast,95% pointwise,approximate,early_reward,bank,bank_erase,,0.010061146132647992,0.006008852473460138,0.014562690635211767,,
+03,Exploratory,descriptive contrast,95% pointwise,partial,early_reward,bank,a3_exact,,0.02027021870017052,0.013179369219578803,0.0277300414070487,,
+03,Exploratory,descriptive contrast,95% pointwise,partial,early_reward,bank,ema_tuned,,0.01623934106901288,0.008197659123688935,0.02468017517356202,,
+03,Exploratory,descriptive contrast,95% pointwise,partial,early_reward,bank,bank_erase,,0.018379626143723727,0.011552418433129787,0.025685433300677688,,
+03,Exploratory,descriptive contrast,95% pointwise,pressure,early_reward,bank,a3_exact,,-0.00250055892392993,-0.008111771657131613,0.002980000395327805,,
+03,Exploratory,descriptive contrast,95% pointwise,pressure,early_reward,bank,ema_tuned,,-0.002627064287662506,-0.011403017360717058,0.006150155793875455,,
+03,Exploratory,descriptive contrast,95% pointwise,pressure,early_reward,bank,bank_erase,,-0.0015136596746742725,-0.006841974062845111,0.0037783414428122332,,
+03,Exploratory,descriptive contrast,95% pointwise,novel,early_reward,bank,a3_exact,,0.0011577466502785683,-0.003121615410782397,0.00560364831238985,,
+03,Exploratory,descriptive contrast,95% pointwise,novel,early_reward,bank,ema_tuned,,-0.0031492018140852453,-0.011621393207460643,0.005417444508057086,,
+03,Exploratory,descriptive contrast,95% pointwise,novel,early_reward,bank,bank_erase,,0.00036669056862592697,-0.003532242216169834,0.004368422888219357,,
+04,Frozen,cumulative,12 base adjusted,mixed,reward,gate,a3_exact,0.01,-0.0014527168657098497,-0.0030152946976678714,0.00015268136880227965,False,True
+04,Frozen,arbitration,12 base adjusted,mixed,reward,share_matched,fixed,0.004,-0.00037180259823799133,-0.001410163488305573,0.0006238161819055722,False,True
+04,Frozen,arbitration,12 base adjusted,abrupt,mid_reward,gate,share_matched,0.006,0.015167397446930408,0.011475528118899092,0.019211112518262654,True,False
+04,Frozen,arbitration,12 base adjusted,exact,early_reward,gate,share_matched,-0.015,-0.0036864586041441987,-0.007874995047625687,-0.00016101827869923106,True,False
+04,Frozen,robustness,12 base adjusted,abrupt,mid_reward,gate,a3_exact,-0.022,-0.02736411416637046,-0.0333892169666277,-0.021652391639405036,False,False
+04,Frozen,robustness,12 base adjusted,false_familiar,early_reward,gate,a3_exact,-0.02,-0.014491237766508545,-0.02061186362490324,-0.008714153459212438,False,False
+04,Frozen,robustness,12 base adjusted,stable,reward,gate,ema_tuned,-0.02,0.02385939923780305,0.02195677406021527,0.025853495848631225,True,False
+04,Frozen,robustness,12 base adjusted,drift,mid_reward,gate,ema_tuned,-0.02,0.005043500502194677,0.0018219138079855059,0.008324530970172158,True,False
+04,Frozen,recurrence,12 base adjusted,exact,early_reward,gate,a3_exact,0.015,0.013761952718985932,0.007013881657206054,0.02044392673040941,False,False
+04,Frozen,recurrence,12 base adjusted,exact,early_reward,gate,multi,-0.015,-0.03585946100897023,-0.0474322583310173,-0.02397150432641083,False,True
+04,Frozen,generalization,12 base adjusted,held_recur,reward,gate,a3_exact,0.005,-0.004269864144069808,-0.005670113434150283,-0.002865652751643208,False,True
+04,Frozen,generalization,12 base adjusted,held_novel,reward,gate,a3_exact,0.005,-0.0013940211917672838,-0.0022609433441955064,-0.0005027699167840171,False,True
+04,Frozen,memory,4 memory adjusted,mixed,reward,gate_memory,gate,0.005,-0.001098054594227246,-0.0017419423907995225,-0.00041704167046451084,False,True
+04,Frozen,memory,4 memory adjusted,exact,early_reward,gate_memory,gate,0.01,0.034314991440624,0.02513442237562101,0.044038720185303,True,False
+04,Frozen,memory,4 memory adjusted,exact,early_reward,memory_sham,memory_erase,0.01,0.03298860888129899,0.024128568417758546,0.04254281647902515,True,False
+04,Frozen,memory,4 memory adjusted,false_familiar,early_reward,gate_memory,gate,-0.012,-0.004526312329939434,-0.006689900117427376,-0.0027602943799657997,True,False
+04,Exploratory,descriptive contrast,95% pointwise,exact,early_reward,gate_memory,gate,,0.034314991440624,0.027012286549766684,0.04198660301876121,,
+04,Exploratory,descriptive contrast,95% pointwise,exact,early_reward,memory_sham,memory_content,,0.053899351840040514,0.04574537245456928,0.062179669842589644,,
+04,Exploratory,descriptive contrast,95% pointwise,exact,early_reward,gate,a3_exact,,0.013761952718985932,0.00917234913878409,0.01840956286427432,,
+04,Exploratory,descriptive contrast,95% pointwise,approximate,early_reward,gate_memory,gate,,0.011613980600876468,0.007618039440629738,0.015753069616455048,,
+04,Exploratory,descriptive contrast,95% pointwise,approximate,early_reward,memory_sham,memory_content,,0.029290281369217804,0.024075082443388445,0.034634603300530996,,
+04,Exploratory,descriptive contrast,95% pointwise,approximate,early_reward,gate,a3_exact,,0.00677795654961041,0.0029836740344762803,0.010624569820772322,,
+04,Exploratory,descriptive contrast,95% pointwise,partial,early_reward,gate_memory,gate,,0.0195543873789055,0.013899836196963276,0.025620235971707317,,
+04,Exploratory,descriptive contrast,95% pointwise,partial,early_reward,memory_sham,memory_content,,0.03998694329389504,0.03334540057860847,0.04692269086372108,,
+04,Exploratory,descriptive contrast,95% pointwise,partial,early_reward,gate,a3_exact,,0.008631128551704543,0.0046026736231786864,0.012689696604918154,,
+04,Exploratory,descriptive contrast,95% pointwise,pressure,early_reward,gate_memory,gate,,0.001513744770948376,-0.002429593356126653,0.005620086640452168,,
+04,Exploratory,descriptive contrast,95% pointwise,pressure,early_reward,memory_sham,memory_content,,0.0027411789633333683,-0.004747849551495164,0.009772320998100827,,
+04,Exploratory,descriptive contrast,95% pointwise,pressure,early_reward,gate,a3_exact,,-0.004830637148448399,-0.009126530331559479,-0.000399981665291958,,
+04,Exploratory,descriptive contrast,95% pointwise,false_familiar,early_reward,gate_memory,gate,,-0.004526312329939434,-0.006163306264871998,-0.003100890489960356,,
+04,Exploratory,descriptive contrast,95% pointwise,false_familiar,early_reward,memory_sham,memory_content,,-0.04586254046963794,-0.05312222100661269,-0.03881611198719059,,
+04,Exploratory,descriptive contrast,95% pointwise,false_familiar,early_reward,gate,a3_exact,,-0.014491237766508545,-0.01856522112752178,-0.010560682597237506,,
+04,Exploratory,descriptive contrast,95% pointwise,novel,early_reward,gate_memory,gate,,0.00008122676185199193,-0.002673628197849861,0.003064501072679247,,
+04,Exploratory,descriptive contrast,95% pointwise,novel,early_reward,memory_sham,memory_content,,-0.00019126511844141142,-0.007791031995189509,0.007237441977486014,,
+04,Exploratory,descriptive contrast,95% pointwise,novel,early_reward,gate,a3_exact,,-0.005135995136307818,-0.009355258467673723,-0.0008897250418418223,,

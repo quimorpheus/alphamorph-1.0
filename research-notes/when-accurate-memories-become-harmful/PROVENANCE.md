@@ -1,0 +1,3 @@
+# Provenance
+
+This research report and its exhibits consolidate the frozen SHIFT-X 01–04 synthetic studies; they do not represent a new trial or an external peer review. Preparation used AI assistance for writing, packaging and checking; separate-context same-model-family review and internal archival verification are not substitutes for external reviewers. The [manifest](evidence/MANIFEST.json) lists hashes of distributed files only; the [redacted-record note](REDACTED-RECORDS.md) identifies the frozen records distributed as redacted copies. The [precision note](PRECISION.md) is additive. See [licence scope](LICENSING.md) for the material-specific grants intended on authorized release.

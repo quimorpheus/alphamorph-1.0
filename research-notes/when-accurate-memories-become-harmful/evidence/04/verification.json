@@ -1,0 +1,1411 @@
+{
+  "founder_decision": "C",
+  "retain_memory": false,
+  "memory_mixed_cpu_ratio": 1.0877482386356971,
+  "blocks": 224,
+  "arm_scenarios": 43008,
+  "scored_decisions": 38016672,
+  "verified_contrasts": [
+    {
+      "contrast": [
+        "cumulative",
+        "mixed",
+        "reward",
+        "gate",
+        "a3_exact",
+        0.01
+      ],
+      "delta": -0.0014527168657098497,
+      "lo": -0.0030152946976678714,
+      "hi": 0.00015268136880227965
+    },
+    {
+      "contrast": [
+        "arbitration",
+        "mixed",
+        "reward",
+        "share_matched",
+        "fixed",
+        0.004
+      ],
+      "delta": -0.00037180259823799133,
+      "lo": -0.001410163488305573,
+      "hi": 0.0006238161819055722
+    },
+    {
+      "contrast": [
+        "arbitration",
+        "abrupt",
+        "mid_reward",
+        "gate",
+        "share_matched",
+        0.006
+      ],
+      "delta": 0.015167397446930408,
+      "lo": 0.011475528118899092,
+      "hi": 0.019211112518262654
+    },
+    {
+      "contrast": [
+        "arbitration",
+        "exact",
+        "early_reward",
+        "gate",
+        "share_matched",
+        -0.015
+      ],
+      "delta": -0.0036864586041441987,
+      "lo": -0.007874995047625687,
+      "hi": -0.00016101827869923106
+    },
+    {
+      "contrast": [
+        "robustness",
+        "abrupt",
+        "mid_reward",
+        "gate",
+        "a3_exact",
+        -0.022
+      ],
+      "delta": -0.02736411416637046,
+      "lo": -0.0333892169666277,
+      "hi": -0.021652391639405036
+    },
+    {
+      "contrast": [
+        "robustness",
+        "false_familiar",
+        "early_reward",
+        "gate",
+        "a3_exact",
+        -0.02
+      ],
+      "delta": -0.014491237766508545,
+      "lo": -0.02061186362490324,
+      "hi": -0.008714153459212438
+    },
+    {
+      "contrast": [
+        "robustness",
+        "stable",
+        "reward",
+        "gate",
+        "ema_tuned",
+        -0.02
+      ],
+      "delta": 0.02385939923780305,
+      "lo": 0.02195677406021527,
+      "hi": 0.025853495848631225
+    },
+    {
+      "contrast": [
+        "robustness",
+        "drift",
+        "mid_reward",
+        "gate",
+        "ema_tuned",
+        -0.02
+      ],
+      "delta": 0.005043500502194677,
+      "lo": 0.0018219138079855059,
+      "hi": 0.008324530970172158
+    },
+    {
+      "contrast": [
+        "recurrence",
+        "exact",
+        "early_reward",
+        "gate",
+        "a3_exact",
+        0.015
+      ],
+      "delta": 0.013761952718985932,
+      "lo": 0.007013881657206054,
+      "hi": 0.02044392673040941
+    },
+    {
+      "contrast": [
+        "recurrence",
+        "exact",
+        "early_reward",
+        "gate",
+        "multi",
+        -0.015
+      ],
+      "delta": -0.03585946100897023,
+      "lo": -0.0474322583310173,
+      "hi": -0.02397150432641083
+    },
+    {
+      "contrast": [
+        "generalization",
+        "held_recur",
+        "reward",
+        "gate",
+        "a3_exact",
+        0.005
+      ],
+      "delta": -0.004269864144069808,
+      "lo": -0.005670113434150283,
+      "hi": -0.002865652751643208
+    },
+    {
+      "contrast": [
+        "generalization",
+        "held_novel",
+        "reward",
+        "gate",
+        "a3_exact",
+        0.005
+      ],
+      "delta": -0.0013940211917672838,
+      "lo": -0.0022609433441955064,
+      "hi": -0.0005027699167840171
+    },
+    {
+      "contrast": [
+        "memory",
+        "mixed",
+        "reward",
+        "gate_memory",
+        "gate",
+        0.005
+      ],
+      "delta": -0.001098054594227246,
+      "lo": -0.0017419423907995225,
+      "hi": -0.00041704167046451084
+    },
+    {
+      "contrast": [
+        "memory",
+        "exact",
+        "early_reward",
+        "gate_memory",
+        "gate",
+        0.01
+      ],
+      "delta": 0.034314991440624,
+      "lo": 0.02513442237562101,
+      "hi": 0.044038720185303
+    },
+    {
+      "contrast": [
+        "memory",
+        "exact",
+        "early_reward",
+        "memory_sham",
+        "memory_erase",
+        0.01
+      ],
+      "delta": 0.03298860888129899,
+      "lo": 0.024128568417758546,
+      "hi": 0.04254281647902515
+    },
+    {
+      "contrast": [
+        "memory",
+        "false_familiar",
+        "early_reward",
+        "gate_memory",
+        "gate",
+        -0.012
+      ],
+      "delta": -0.004526312329939434,
+      "lo": -0.006689900117427376,
+      "hi": -0.0027602943799657997
+    }
+  ],
+  "verdicts": {
+    "cumulative": "Unsupported",
+    "arbitration": "Unsupported",
+    "robustness": "Inconclusive",
+    "recurrence": "Unsupported",
+    "generalization": "Unsupported",
+    "memory": "Unsupported"
+  },
+  "prior_cpu_s": 575.196,
+  "guarded_cpu_s": 6948.777,
+  "analysis_cpu_s": 61.010000000000005,
+  "cumulative_cpu_s": 7584.983,
+  "manifest_sha256": "withheld (unpublished private record)",
+  "analysis_sha256": "b4ac65672fe60138350e07466ea11ea9c0b4c7897469e6350a11c9f499d3d66b",
+  "ledger_sha256": "withheld (unpublished private record)",
+  "cumulative": {
+    "stable": {
+      "a3_exact": {
+        "expected_reward": 142549.40369871716,
+        "realized_reward": 142491,
+        "regret": 3961.8603508203696,
+        "opportunities": 165090
+      },
+      "multi": {
+        "expected_reward": 146217.82645360444,
+        "realized_reward": 146126,
+        "regret": 293.43759593303315,
+        "opportunities": 165090
+      },
+      "ema_tuned": {
+        "expected_reward": 140286.733563044,
+        "realized_reward": 140186,
+        "regret": 6224.530486493409,
+        "opportunities": 165090
+      },
+      "fixed": {
+        "expected_reward": 144486.47696898112,
+        "realized_reward": 144401,
+        "regret": 2024.7870805563766,
+        "opportunities": 165090
+      },
+      "share": {
+        "expected_reward": 145188.66311398888,
+        "realized_reward": 145104,
+        "regret": 1322.6009355486217,
+        "opportunities": 165090
+      },
+      "legacy_bank": {
+        "expected_reward": 142635.7291084102,
+        "realized_reward": 142538,
+        "regret": 3875.5349411273623,
+        "opportunities": 165090
+      },
+      "legacy_bank_multi": {
+        "expected_reward": 146169.88511848962,
+        "realized_reward": 146072,
+        "regret": 341.3789310478961,
+        "opportunities": 165090
+      },
+      "legacy_hmm": {
+        "expected_reward": 145367.26072683037,
+        "realized_reward": 145271,
+        "regret": 1144.0033227071485,
+        "opportunities": 165090
+      },
+      "share_matched": {
+        "expected_reward": 145164.2222375401,
+        "realized_reward": 145101,
+        "regret": 1347.0418119972717,
+        "opportunities": 165090
+      },
+      "legacy_no_store": {
+        "expected_reward": 142497.91041356482,
+        "realized_reward": 142420,
+        "regret": 4013.353635972717,
+        "opportunities": 165090
+      },
+      "gate": {
+        "expected_reward": 144229.30553844434,
+        "realized_reward": 144162,
+        "regret": 2281.958511093104,
+        "opportunities": 165090
+      },
+      "gate_memory": {
+        "expected_reward": 144260.3210422141,
+        "realized_reward": 144183,
+        "regret": 2250.9430073233375,
+        "opportunities": 165090
+      },
+      "memory_sham": {
+        "expected_reward": 144260.3210422141,
+        "realized_reward": 144183,
+        "regret": 2250.9430073233375,
+        "opportunities": 165090
+      },
+      "memory_erase": {
+        "expected_reward": 144259.24852766588,
+        "realized_reward": 144182,
+        "regret": 2252.0155218715336,
+        "opportunities": 165090
+      },
+      "memory_content": {
+        "expected_reward": 143458.02966723943,
+        "realized_reward": 143393,
+        "regret": 3053.2343822979574,
+        "opportunities": 165090
+      },
+      "oracle": {
+        "expected_reward": 146511.2640495376,
+        "realized_reward": 146432,
+        "regret": 0.0,
+        "opportunities": 165090
+      }
+    },
+    "abrupt": {
+      "a3_exact": {
+        "expected_reward": 135040.80372771493,
+        "realized_reward": 135090,
+        "regret": 11319.979175894716,
+        "opportunities": 164945
+      },
+      "multi": {
+        "expected_reward": 131257.79909919784,
+        "realized_reward": 131271,
+        "regret": 15102.983804411866,
+        "opportunities": 164945
+      },
+      "ema_tuned": {
+        "expected_reward": 132612.66759800073,
+        "realized_reward": 132572,
+        "regret": 13748.115305608984,
+        "opportunities": 164945
+      },
+      "fixed": {
+        "expected_reward": 135150.5681993665,
+        "realized_reward": 135206,
+        "regret": 11210.214704243159,
+        "opportunities": 164945
+      },
+      "share": {
+        "expected_reward": 135696.91118360858,
+        "realized_reward": 135724,
+        "regret": 10663.871720001081,
+        "opportunities": 164945
+      },
+      "legacy_bank": {
+        "expected_reward": 134762.84195307887,
+        "realized_reward": 134801,
+        "regret": 11597.940950530747,
+        "opportunities": 164945
+      },
+      "legacy_bank_multi": {
+        "expected_reward": 131480.3636164096,
+        "realized_reward": 131512,
+        "regret": 14880.419287200142,
+        "opportunities": 164945
+      },
+      "legacy_hmm": {
+        "expected_reward": 135955.07222445466,
+        "realized_reward": 136031,
+        "regret": 10405.710679154994,
+        "opportunities": 164945
+      },
+      "share_matched": {
+        "expected_reward": 135626.56170593473,
+        "realized_reward": 135690,
+        "regret": 10734.221197674937,
+        "opportunities": 164945
+      },
+      "legacy_no_store": {
+        "expected_reward": 135013.86433484516,
+        "realized_reward": 135056,
+        "regret": 11346.918568764573,
+        "opportunities": 164945
+      },
+      "gate": {
+        "expected_reward": 135399.92661167454,
+        "realized_reward": 135425,
+        "regret": 10960.85629193507,
+        "opportunities": 164945
+      },
+      "gate_memory": {
+        "expected_reward": 135212.48807646136,
+        "realized_reward": 135228,
+        "regret": 11148.294827148386,
+        "opportunities": 164945
+      },
+      "memory_sham": {
+        "expected_reward": 135212.48807646136,
+        "realized_reward": 135228,
+        "regret": 11148.294827148386,
+        "opportunities": 164945
+      },
+      "memory_erase": {
+        "expected_reward": 135292.45473778024,
+        "realized_reward": 135306,
+        "regret": 11068.328165829513,
+        "opportunities": 164945
+      },
+      "memory_content": {
+        "expected_reward": 134902.70292067627,
+        "realized_reward": 134910,
+        "regret": 11458.079982933501,
+        "opportunities": 164945
+      },
+      "oracle": {
+        "expected_reward": 146360.78290360968,
+        "realized_reward": 146413,
+        "regret": 0.0,
+        "opportunities": 164945
+      }
+    },
+    "drift": {
+      "a3_exact": {
+        "expected_reward": 132268.26495348164,
+        "realized_reward": 132008,
+        "regret": 7416.992088573909,
+        "opportunities": 165006
+      },
+      "multi": {
+        "expected_reward": 134162.03027231657,
+        "realized_reward": 133917,
+        "regret": 5523.226769739089,
+        "opportunities": 165006
+      },
+      "ema_tuned": {
+        "expected_reward": 130707.811626354,
+        "realized_reward": 130490,
+        "regret": 8977.445415701548,
+        "opportunities": 165006
+      },
+      "fixed": {
+        "expected_reward": 133597.06968670015,
+        "realized_reward": 133385,
+        "regret": 6088.187355355489,
+        "opportunities": 165006
+      },
+      "share": {
+        "expected_reward": 134235.44652428268,
+        "realized_reward": 134012,
+        "regret": 5449.810517772859,
+        "opportunities": 165006
+      },
+      "legacy_bank": {
+        "expected_reward": 132322.59409792616,
+        "realized_reward": 132082,
+        "regret": 7362.662944129337,
+        "opportunities": 165006
+      },
+      "legacy_bank_multi": {
+        "expected_reward": 134179.23577710916,
+        "realized_reward": 133922,
+        "regret": 5506.021264946344,
+        "opportunities": 165006
+      },
+      "legacy_hmm": {
+        "expected_reward": 134346.27365288362,
+        "realized_reward": 134143,
+        "regret": 5338.983389171955,
+        "opportunities": 165006
+      },
+      "share_matched": {
+        "expected_reward": 134225.08980734862,
+        "realized_reward": 133956,
+        "regret": 5460.1672347070635,
+        "opportunities": 165006
+      },
+      "legacy_no_store": {
+        "expected_reward": 132289.00965893862,
+        "realized_reward": 132018,
+        "regret": 7396.247383117008,
+        "opportunities": 165006
+      },
+      "gate": {
+        "expected_reward": 133446.4884838435,
+        "realized_reward": 133161,
+        "regret": 6238.768558212043,
+        "opportunities": 165006
+      },
+      "gate_memory": {
+        "expected_reward": 133430.2927488561,
+        "realized_reward": 133143,
+        "regret": 6254.96429319941,
+        "opportunities": 165006
+      },
+      "memory_sham": {
+        "expected_reward": 133430.2927488561,
+        "realized_reward": 133143,
+        "regret": 6254.96429319941,
+        "opportunities": 165006
+      },
+      "memory_erase": {
+        "expected_reward": 133437.48524387012,
+        "realized_reward": 133144,
+        "regret": 6247.771798185412,
+        "opportunities": 165006
+      },
+      "memory_content": {
+        "expected_reward": 132519.66017108076,
+        "realized_reward": 132235,
+        "regret": 7165.596870974899,
+        "opportunities": 165006
+      },
+      "oracle": {
+        "expected_reward": 139685.25704205557,
+        "realized_reward": 139432,
+        "regret": 0.0,
+        "opportunities": 165006
+      }
+    },
+    "exact": {
+      "a3_exact": {
+        "expected_reward": 122919.74067171008,
+        "realized_reward": 123112,
+        "regret": 24101.814058424225,
+        "opportunities": 165750
+      },
+      "multi": {
+        "expected_reward": 115966.97336411751,
+        "realized_reward": 116212,
+        "regret": 31054.58136601677,
+        "opportunities": 165750
+      },
+      "ema_tuned": {
+        "expected_reward": 120551.64616683596,
+        "realized_reward": 120734,
+        "regret": 26469.908563298308,
+        "opportunities": 165750
+      },
+      "fixed": {
+        "expected_reward": 121933.09137918157,
+        "realized_reward": 122205,
+        "regret": 25088.46335095279,
+        "opportunities": 165750
+      },
+      "share": {
+        "expected_reward": 121994.83427073598,
+        "realized_reward": 122253,
+        "regret": 25026.72045939833,
+        "opportunities": 165750
+      },
+      "legacy_bank": {
+        "expected_reward": 122837.35655515076,
+        "realized_reward": 123006,
+        "regret": 24184.19817498355,
+        "opportunities": 165750
+      },
+      "legacy_bank_multi": {
+        "expected_reward": 116325.16830917484,
+        "realized_reward": 116571,
+        "regret": 30696.386420959487,
+        "opportunities": 165750
+      },
+      "legacy_hmm": {
+        "expected_reward": 121485.81949140043,
+        "realized_reward": 121757,
+        "regret": 25535.735238733872,
+        "opportunities": 165750
+      },
+      "share_matched": {
+        "expected_reward": 121758.79545420287,
+        "realized_reward": 122069,
+        "regret": 25262.759275931418,
+        "opportunities": 165750
+      },
+      "legacy_no_store": {
+        "expected_reward": 122939.66530769865,
+        "realized_reward": 123114,
+        "regret": 24081.88942243559,
+        "opportunities": 165750
+      },
+      "gate": {
+        "expected_reward": 122236.30998482568,
+        "realized_reward": 122507,
+        "regret": 24785.244745308606,
+        "opportunities": 165750
+      },
+      "gate_memory": {
+        "expected_reward": 122239.94826744948,
+        "realized_reward": 122520,
+        "regret": 24781.60646268472,
+        "opportunities": 165750
+      },
+      "memory_sham": {
+        "expected_reward": 122239.94826744948,
+        "realized_reward": 122520,
+        "regret": 24781.60646268472,
+        "opportunities": 165750
+      },
+      "memory_erase": {
+        "expected_reward": 121874.57909167175,
+        "realized_reward": 122140,
+        "regret": 25146.975638462463,
+        "opportunities": 165750
+      },
+      "memory_content": {
+        "expected_reward": 121540.00017636616,
+        "realized_reward": 121806,
+        "regret": 25481.554553768055,
+        "opportunities": 165750
+      },
+      "oracle": {
+        "expected_reward": 147021.5547301343,
+        "realized_reward": 147161,
+        "regret": 0.0,
+        "opportunities": 165750
+      }
+    },
+    "approximate": {
+      "a3_exact": {
+        "expected_reward": 118834.60267956773,
+        "realized_reward": 119052,
+        "regret": 23280.737959603837,
+        "opportunities": 165750
+      },
+      "multi": {
+        "expected_reward": 111210.80776197495,
+        "realized_reward": 111430,
+        "regret": 30904.532877196652,
+        "opportunities": 165750
+      },
+      "ema_tuned": {
+        "expected_reward": 116543.30704431175,
+        "realized_reward": 116706,
+        "regret": 25572.03359485982,
+        "opportunities": 165750
+      },
+      "fixed": {
+        "expected_reward": 117605.97634203448,
+        "realized_reward": 117872,
+        "regret": 24509.36429713703,
+        "opportunities": 165750
+      },
+      "share": {
+        "expected_reward": 117696.31971339132,
+        "realized_reward": 117967,
+        "regret": 24419.02092578023,
+        "opportunities": 165750
+      },
+      "legacy_bank": {
+        "expected_reward": 118404.73133539462,
+        "realized_reward": 118597,
+        "regret": 23710.609303777,
+        "opportunities": 165750
+      },
+      "legacy_bank_multi": {
+        "expected_reward": 111422.05017644216,
+        "realized_reward": 111646,
+        "regret": 30693.290462729332,
+        "opportunities": 165750
+      },
+      "legacy_hmm": {
+        "expected_reward": 116783.69137118345,
+        "realized_reward": 116951,
+        "regret": 25331.649267988087,
+        "opportunities": 165750
+      },
+      "share_matched": {
+        "expected_reward": 117433.14586432256,
+        "realized_reward": 117751,
+        "regret": 24682.194774848944,
+        "opportunities": 165750
+      },
+      "legacy_no_store": {
+        "expected_reward": 118844.3229434071,
+        "realized_reward": 119048,
+        "regret": 23271.01769576453,
+        "opportunities": 165750
+      },
+      "gate": {
+        "expected_reward": 117965.48764318025,
+        "realized_reward": 118248,
+        "regret": 24149.8529959912,
+        "opportunities": 165750
+      },
+      "gate_memory": {
+        "expected_reward": 117711.05865630781,
+        "realized_reward": 118006,
+        "regret": 24404.281982863737,
+        "opportunities": 165750
+      },
+      "memory_sham": {
+        "expected_reward": 117711.05865630781,
+        "realized_reward": 118006,
+        "regret": 24404.281982863737,
+        "opportunities": 165750
+      },
+      "memory_erase": {
+        "expected_reward": 117577.37103260183,
+        "realized_reward": 117855,
+        "regret": 24537.96960656973,
+        "opportunities": 165750
+      },
+      "memory_content": {
+        "expected_reward": 117265.58569603234,
+        "realized_reward": 117532,
+        "regret": 24849.75494313922,
+        "opportunities": 165750
+      },
+      "oracle": {
+        "expected_reward": 142115.34063917154,
+        "realized_reward": 142328,
+        "regret": 0.0,
+        "opportunities": 165750
+      }
+    },
+    "partial": {
+      "a3_exact": {
+        "expected_reward": 120490.49080879104,
+        "realized_reward": 120637,
+        "regret": 23571.5584007402,
+        "opportunities": 165750
+      },
+      "multi": {
+        "expected_reward": 113171.93090471093,
+        "realized_reward": 113388,
+        "regret": 30890.11830482028,
+        "opportunities": 165750
+      },
+      "ema_tuned": {
+        "expected_reward": 118160.57162624366,
+        "realized_reward": 118281,
+        "regret": 25901.47758328753,
+        "opportunities": 165750
+      },
+      "fixed": {
+        "expected_reward": 119322.38857070467,
+        "realized_reward": 119540,
+        "regret": 24739.660638826612,
+        "opportunities": 165750
+      },
+      "share": {
+        "expected_reward": 119439.97537800144,
+        "realized_reward": 119664,
+        "regret": 24622.073831529833,
+        "opportunities": 165750
+      },
+      "legacy_bank": {
+        "expected_reward": 120189.20606122712,
+        "realized_reward": 120325,
+        "regret": 23872.843148304117,
+        "opportunities": 165750
+      },
+      "legacy_bank_multi": {
+        "expected_reward": 113471.09679768558,
+        "realized_reward": 113667,
+        "regret": 30590.95241184574,
+        "opportunities": 165750
+      },
+      "legacy_hmm": {
+        "expected_reward": 118752.62046163745,
+        "realized_reward": 118955,
+        "regret": 25309.428747893886,
+        "opportunities": 165750
+      },
+      "share_matched": {
+        "expected_reward": 119179.0926178411,
+        "realized_reward": 119435,
+        "regret": 24882.9565916902,
+        "opportunities": 165750
+      },
+      "legacy_no_store": {
+        "expected_reward": 120497.08316526574,
+        "realized_reward": 120631,
+        "regret": 23564.966044265482,
+        "opportunities": 165750
+      },
+      "gate": {
+        "expected_reward": 119688.45200483411,
+        "realized_reward": 119915,
+        "regret": 24373.597204697195,
+        "opportunities": 165750
+      },
+      "gate_memory": {
+        "expected_reward": 119513.44124917671,
+        "realized_reward": 119724,
+        "regret": 24548.60796035466,
+        "opportunities": 165750
+      },
+      "memory_sham": {
+        "expected_reward": 119513.44124917671,
+        "realized_reward": 119724,
+        "regret": 24548.60796035466,
+        "opportunities": 165750
+      },
+      "memory_erase": {
+        "expected_reward": 119304.60536922133,
+        "realized_reward": 119521,
+        "regret": 24757.443840309945,
+        "opportunities": 165750
+      },
+      "memory_content": {
+        "expected_reward": 118971.99556702394,
+        "realized_reward": 119179,
+        "regret": 25090.053642507268,
+        "opportunities": 165750
+      },
+      "oracle": {
+        "expected_reward": 144062.04920953128,
+        "realized_reward": 144207,
+        "regret": 0.0,
+        "opportunities": 165750
+      }
+    },
+    "false_familiar": {
+      "a3_exact": {
+        "expected_reward": 116947.46511102111,
+        "realized_reward": 117067,
+        "regret": 24222.67595953846,
+        "opportunities": 165750
+      },
+      "multi": {
+        "expected_reward": 106004.56217506586,
+        "realized_reward": 106145,
+        "regret": 35165.57889549374,
+        "opportunities": 165750
+      },
+      "ema_tuned": {
+        "expected_reward": 114453.60464528351,
+        "realized_reward": 114592,
+        "regret": 26716.536425276103,
+        "opportunities": 165750
+      },
+      "fixed": {
+        "expected_reward": 114874.6056497764,
+        "realized_reward": 115058,
+        "regret": 26295.535420783337,
+        "opportunities": 165750
+      },
+      "share": {
+        "expected_reward": 115076.17053355252,
+        "realized_reward": 115284,
+        "regret": 26093.97053700709,
+        "opportunities": 165750
+      },
+      "legacy_bank": {
+        "expected_reward": 116186.87973011576,
+        "realized_reward": 116257,
+        "regret": 24983.261340443834,
+        "opportunities": 165750
+      },
+      "legacy_bank_multi": {
+        "expected_reward": 106230.29505242912,
+        "realized_reward": 106370,
+        "regret": 34939.84601813061,
+        "opportunities": 165750
+      },
+      "legacy_hmm": {
+        "expected_reward": 113874.50399872403,
+        "realized_reward": 113993,
+        "regret": 27295.63707183555,
+        "opportunities": 165750
+      },
+      "share_matched": {
+        "expected_reward": 114703.64403273199,
+        "realized_reward": 114933,
+        "regret": 26466.497037827703,
+        "opportunities": 165750
+      },
+      "legacy_no_store": {
+        "expected_reward": 116970.17168366749,
+        "realized_reward": 117072,
+        "regret": 24199.96938689217,
+        "opportunities": 165750
+      },
+      "gate": {
+        "expected_reward": 115478.24051454564,
+        "realized_reward": 115713,
+        "regret": 25691.900556014,
+        "opportunities": 165750
+      },
+      "gate_memory": {
+        "expected_reward": 114937.19935805797,
+        "realized_reward": 115165,
+        "regret": 26232.941712501597,
+        "opportunities": 165750
+      },
+      "memory_sham": {
+        "expected_reward": 114937.19935805797,
+        "realized_reward": 115165,
+        "regret": 26232.941712501597,
+        "opportunities": 165750
+      },
+      "memory_erase": {
+        "expected_reward": 115027.28774109228,
+        "realized_reward": 115245,
+        "regret": 26142.85332946725,
+        "opportunities": 165750
+      },
+      "memory_content": {
+        "expected_reward": 115512.68637088571,
+        "realized_reward": 115739,
+        "regret": 25657.45469967388,
+        "opportunities": 165750
+      },
+      "oracle": {
+        "expected_reward": 141170.14107055953,
+        "realized_reward": 141288,
+        "regret": 0.0,
+        "opportunities": 165750
+      }
+    },
+    "novel": {
+      "a3_exact": {
+        "expected_reward": 121571.29863933401,
+        "realized_reward": 121777,
+        "regret": 25407.189008683537,
+        "opportunities": 165750
+      },
+      "multi": {
+        "expected_reward": 111963.83225047585,
+        "realized_reward": 112250,
+        "regret": 35014.65539754182,
+        "opportunities": 165750
+      },
+      "ema_tuned": {
+        "expected_reward": 119398.54534189872,
+        "realized_reward": 119625,
+        "regret": 27579.9423061189,
+        "opportunities": 165750
+      },
+      "fixed": {
+        "expected_reward": 119926.49604637681,
+        "realized_reward": 120213,
+        "regret": 27051.991601640788,
+        "opportunities": 165750
+      },
+      "share": {
+        "expected_reward": 120029.13556395698,
+        "realized_reward": 120378,
+        "regret": 26949.35208406053,
+        "opportunities": 165750
+      },
+      "legacy_bank": {
+        "expected_reward": 120938.86741598969,
+        "realized_reward": 121140,
+        "regret": 26039.620232027897,
+        "opportunities": 165750
+      },
+      "legacy_bank_multi": {
+        "expected_reward": 112251.11221427322,
+        "realized_reward": 112552,
+        "regret": 34727.37543374438,
+        "opportunities": 165750
+      },
+      "legacy_hmm": {
+        "expected_reward": 118858.15321589446,
+        "realized_reward": 119136,
+        "regret": 28120.334432123174,
+        "opportunities": 165750
+      },
+      "share_matched": {
+        "expected_reward": 119747.83439145406,
+        "realized_reward": 120084,
+        "regret": 27230.653256563568,
+        "opportunities": 165750
+      },
+      "legacy_no_store": {
+        "expected_reward": 121603.91826706938,
+        "realized_reward": 121819,
+        "regret": 25374.569380948047,
+        "opportunities": 165750
+      },
+      "gate": {
+        "expected_reward": 120371.36369083042,
+        "realized_reward": 120673,
+        "regret": 26607.12395718726,
+        "opportunities": 165750
+      },
+      "gate_memory": {
+        "expected_reward": 119937.75147851634,
+        "realized_reward": 120239,
+        "regret": 27040.736169501266,
+        "opportunities": 165750
+      },
+      "memory_sham": {
+        "expected_reward": 119937.75147851634,
+        "realized_reward": 120239,
+        "regret": 27040.736169501266,
+        "opportunities": 165750
+      },
+      "memory_erase": {
+        "expected_reward": 119959.71753889117,
+        "realized_reward": 120264,
+        "regret": 27018.770109126424,
+        "opportunities": 165750
+      },
+      "memory_content": {
+        "expected_reward": 119842.22566026759,
+        "realized_reward": 120169,
+        "regret": 27136.261987750033,
+        "opportunities": 165750
+      },
+      "oracle": {
+        "expected_reward": 146978.48764801762,
+        "realized_reward": 147118,
+        "regret": 0.0,
+        "opportunities": 165750
+      }
+    },
+    "mixed": {
+      "a3_exact": {
+        "expected_reward": 172929.44022338075,
+        "realized_reward": 173212,
+        "regret": 35613.150934574034,
+        "opportunities": 242090
+      },
+      "multi": {
+        "expected_reward": 162677.793679085,
+        "realized_reward": 162684,
+        "regret": 45864.797478869805,
+        "opportunities": 242090
+      },
+      "ema_tuned": {
+        "expected_reward": 170873.2732216008,
+        "realized_reward": 171195,
+        "regret": 37669.31793635396,
+        "opportunities": 242090
+      },
+      "fixed": {
+        "expected_reward": 171986.47047734208,
+        "realized_reward": 172188,
+        "regret": 36556.1206806128,
+        "opportunities": 242090
+      },
+      "share": {
+        "expected_reward": 172267.02939676875,
+        "realized_reward": 172461,
+        "regret": 36275.56176118613,
+        "opportunities": 242090
+      },
+      "legacy_bank": {
+        "expected_reward": 172537.53869532383,
+        "realized_reward": 172747,
+        "regret": 36005.05246263104,
+        "opportunities": 242090
+      },
+      "legacy_bank_multi": {
+        "expected_reward": 162985.96062252004,
+        "realized_reward": 162995,
+        "regret": 45556.63053543486,
+        "opportunities": 242090
+      },
+      "legacy_hmm": {
+        "expected_reward": 169841.47894043563,
+        "realized_reward": 169969,
+        "regret": 38701.11221751925,
+        "opportunities": 242090
+      },
+      "share_matched": {
+        "expected_reward": 171940.24857178555,
+        "realized_reward": 172170,
+        "regret": 36602.34258616941,
+        "opportunities": 242090
+      },
+      "legacy_no_store": {
+        "expected_reward": 172976.56596433694,
+        "realized_reward": 173253,
+        "regret": 35566.02519361788,
+        "opportunities": 242090
+      },
+      "gate": {
+        "expected_reward": 172577.22725624236,
+        "realized_reward": 172826,
+        "regret": 35965.363901712495,
+        "opportunities": 242090
+      },
+      "gate_memory": {
+        "expected_reward": 172307.6389816085,
+        "realized_reward": 172506,
+        "regret": 36234.952176346276,
+        "opportunities": 242090
+      },
+      "memory_sham": {
+        "expected_reward": 172307.6389816085,
+        "realized_reward": 172506,
+        "regret": 36234.952176346276,
+        "opportunities": 242090
+      },
+      "memory_erase": {
+        "expected_reward": 172327.4361382574,
+        "realized_reward": 172540,
+        "regret": 36215.15501969734,
+        "opportunities": 242090
+      },
+      "memory_content": {
+        "expected_reward": 172088.2920508177,
+        "realized_reward": 172278,
+        "regret": 36454.299107137165,
+        "opportunities": 242090
+      },
+      "oracle": {
+        "expected_reward": 208542.59115795488,
+        "realized_reward": 208536,
+        "regret": 0.0,
+        "opportunities": 242090
+      }
+    },
+    "pressure": {
+      "a3_exact": {
+        "expected_reward": 234519.05192712508,
+        "realized_reward": 234655,
+        "regret": 81230.56111253369,
+        "opportunities": 355942
+      },
+      "multi": {
+        "expected_reward": 214355.01285782648,
+        "realized_reward": 214685,
+        "regret": 101394.60018183205,
+        "opportunities": 355942
+      },
+      "ema_tuned": {
+        "expected_reward": 232768.76927996989,
+        "realized_reward": 232944,
+        "regret": 82980.84375968864,
+        "opportunities": 355942
+      },
+      "fixed": {
+        "expected_reward": 231265.82644373446,
+        "realized_reward": 231516,
+        "regret": 84483.78659592419,
+        "opportunities": 355942
+      },
+      "share": {
+        "expected_reward": 231239.43567326132,
+        "realized_reward": 231614,
+        "regret": 84510.17736639737,
+        "opportunities": 355942
+      },
+      "legacy_bank": {
+        "expected_reward": 233413.067951161,
+        "realized_reward": 233608,
+        "regret": 82336.5450884976,
+        "opportunities": 355942
+      },
+      "legacy_bank_multi": {
+        "expected_reward": 214621.9722800067,
+        "realized_reward": 215026,
+        "regret": 101127.64075965199,
+        "opportunities": 355942
+      },
+      "legacy_hmm": {
+        "expected_reward": 226625.24600465677,
+        "realized_reward": 227038,
+        "regret": 89124.36703500165,
+        "opportunities": 355942
+      },
+      "share_matched": {
+        "expected_reward": 230526.91892097064,
+        "realized_reward": 230801,
+        "regret": 85222.69411868797,
+        "opportunities": 355942
+      },
+      "legacy_no_store": {
+        "expected_reward": 234470.7237976419,
+        "realized_reward": 234634,
+        "regret": 81278.88924201654,
+        "opportunities": 355942
+      },
+      "gate": {
+        "expected_reward": 231839.17740789455,
+        "realized_reward": 232077,
+        "regret": 83910.43563176386,
+        "opportunities": 355942
+      },
+      "gate_memory": {
+        "expected_reward": 231120.66432604846,
+        "realized_reward": 231384,
+        "regret": 84628.94871361028,
+        "opportunities": 355942
+      },
+      "memory_sham": {
+        "expected_reward": 231120.66432604846,
+        "realized_reward": 231384,
+        "regret": 84628.94871361028,
+        "opportunities": 355942
+      },
+      "memory_erase": {
+        "expected_reward": 231142.59565313184,
+        "realized_reward": 231414,
+        "regret": 84607.01738652693,
+        "opportunities": 355942
+      },
+      "memory_content": {
+        "expected_reward": 231006.60176580935,
+        "realized_reward": 231248,
+        "regret": 84743.0112738493,
+        "opportunities": 355942
+      },
+      "oracle": {
+        "expected_reward": 315749.6130396586,
+        "realized_reward": 315807,
+        "regret": 0.0,
+        "opportunities": 355942
+      }
+    },
+    "held_recur": {
+      "a3_exact": {
+        "expected_reward": 162510.80221934526,
+        "realized_reward": 162666,
+        "regret": 50183.120131865806,
+        "opportunities": 239778
+      },
+      "multi": {
+        "expected_reward": 154136.8519732882,
+        "realized_reward": 154336,
+        "regret": 58557.07037792274,
+        "opportunities": 239778
+      },
+      "ema_tuned": {
+        "expected_reward": 160699.2520592786,
+        "realized_reward": 160897,
+        "regret": 51994.67029193248,
+        "opportunities": 239778
+      },
+      "fixed": {
+        "expected_reward": 161329.3967330051,
+        "realized_reward": 161471,
+        "regret": 51364.52561820599,
+        "opportunities": 239778
+      },
+      "share": {
+        "expected_reward": 161213.5967373811,
+        "realized_reward": 161345,
+        "regret": 51480.32561382993,
+        "opportunities": 239778
+      },
+      "legacy_bank": {
+        "expected_reward": 162534.50151138974,
+        "realized_reward": 162726,
+        "regret": 50159.42083982143,
+        "opportunities": 239778
+      },
+      "legacy_bank_multi": {
+        "expected_reward": 154603.17200322854,
+        "realized_reward": 154874,
+        "regret": 58090.75034798258,
+        "opportunities": 239778
+      },
+      "legacy_hmm": {
+        "expected_reward": 160364.4259616247,
+        "realized_reward": 160586,
+        "regret": 52329.49638958642,
+        "opportunities": 239778
+      },
+      "share_matched": {
+        "expected_reward": 160938.6381393465,
+        "realized_reward": 161114,
+        "regret": 51755.284211864586,
+        "opportunities": 239778
+      },
+      "legacy_no_store": {
+        "expected_reward": 162514.14317440666,
+        "realized_reward": 162692,
+        "regret": 50179.77917680449,
+        "opportunities": 239778
+      },
+      "gate": {
+        "expected_reward": 161491.7342269752,
+        "realized_reward": 161647,
+        "regret": 51202.1881242359,
+        "opportunities": 239778
+      },
+      "gate_memory": {
+        "expected_reward": 161619.54112034658,
+        "realized_reward": 161836,
+        "regret": 51074.381230864485,
+        "opportunities": 239778
+      },
+      "memory_sham": {
+        "expected_reward": 161619.54112034658,
+        "realized_reward": 161836,
+        "regret": 51074.381230864485,
+        "opportunities": 239778
+      },
+      "memory_erase": {
+        "expected_reward": 161491.85211297183,
+        "realized_reward": 161697,
+        "regret": 51202.07023823921,
+        "opportunities": 239778
+      },
+      "memory_content": {
+        "expected_reward": 161105.6119847829,
+        "realized_reward": 161337,
+        "regret": 51588.310366428195,
+        "opportunities": 239778
+      },
+      "oracle": {
+        "expected_reward": 212693.92235121096,
+        "realized_reward": 212741,
+        "regret": 0.0,
+        "opportunities": 239778
+      }
+    },
+    "held_novel": {
+      "a3_exact": {
+        "expected_reward": 124311.36486074816,
+        "realized_reward": 124207,
+        "regret": 22344.341518284687,
+        "opportunities": 214441
+      },
+      "multi": {
+        "expected_reward": 121608.7731325183,
+        "realized_reward": 121547,
+        "regret": 25046.93324651445,
+        "opportunities": 214441
+      },
+      "ema_tuned": {
+        "expected_reward": 124016.05121105236,
+        "realized_reward": 123892,
+        "regret": 22639.65516798045,
+        "opportunities": 214441
+      },
+      "fixed": {
+        "expected_reward": 124096.32074073903,
+        "realized_reward": 123996,
+        "regret": 22559.385638293817,
+        "opportunities": 214441
+      },
+      "share": {
+        "expected_reward": 124101.02170247652,
+        "realized_reward": 123981,
+        "regret": 22554.684676556342,
+        "opportunities": 214441
+      },
+      "legacy_bank": {
+        "expected_reward": 123866.0587879214,
+        "realized_reward": 123821,
+        "regret": 22789.647591111367,
+        "opportunities": 214441
+      },
+      "legacy_bank_multi": {
+        "expected_reward": 121574.89958970752,
+        "realized_reward": 121536,
+        "regret": 25080.806789325266,
+        "opportunities": 214441
+      },
+      "legacy_hmm": {
+        "expected_reward": 122510.31397363338,
+        "realized_reward": 122535,
+        "regret": 24145.392405399463,
+        "opportunities": 214441
+      },
+      "share_matched": {
+        "expected_reward": 124000.71985206786,
+        "realized_reward": 123898,
+        "regret": 22654.986526964985,
+        "opportunities": 214441
+      },
+      "legacy_no_store": {
+        "expected_reward": 124315.03653717392,
+        "realized_reward": 124219,
+        "regret": 22340.669841858846,
+        "opportunities": 214441
+      },
+      "gate": {
+        "expected_reward": 123997.98636727883,
+        "realized_reward": 123883,
+        "regret": 22657.72001175409,
+        "opportunities": 214441
+      },
+      "gate_memory": {
+        "expected_reward": 123662.22306037635,
+        "realized_reward": 123581,
+        "regret": 22993.483318656457,
+        "opportunities": 214441
+      },
+      "memory_sham": {
+        "expected_reward": 123662.22306037635,
+        "realized_reward": 123581,
+        "regret": 22993.483318656457,
+        "opportunities": 214441
+      },
+      "memory_erase": {
+        "expected_reward": 123696.81964126926,
+        "realized_reward": 123612,
+        "regret": 22958.886737763536,
+        "opportunities": 214441
+      },
+      "memory_content": {
+        "expected_reward": 123567.3905736148,
+        "realized_reward": 123476,
+        "regret": 23088.31580541801,
+        "opportunities": 214441
+      },
+      "oracle": {
+        "expected_reward": 146655.70637903284,
+        "realized_reward": 146433,
+        "regret": 0.0,
+        "opportunities": 214441
+      }
+    }
+  }
+}

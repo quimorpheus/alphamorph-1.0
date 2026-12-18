@@ -1,0 +1,73 @@
+{
+  "study": "shift-x-03",
+  "namespace": "confirm-v3",
+  "n": 160,
+  "arms": [
+    "ema_exact",
+    "ema_tuned",
+    "ema_slow",
+    "a3_exact",
+    "multi",
+    "bank",
+    "bank_no_store",
+    "bank_sham",
+    "bank_erase",
+    "bank_shuffle",
+    "bank_multi",
+    "hmm",
+    "oracle"
+  ],
+  "scenarios": [
+    "stable",
+    "abrupt",
+    "exact",
+    "approximate",
+    "partial",
+    "false_familiar",
+    "drift",
+    "mixed",
+    "pressure",
+    "novel",
+    "withheld"
+  ],
+  "working_cpu_hours": 1.5,
+  "wall_seconds": 4200,
+  "selection": {
+    "ema_tuned": "ema_036",
+    "bank_capacity": 2,
+    "hmm_capacity": 2,
+    "utilities": {
+      "ema_008": 0.5726011656410993,
+      "ema_012": 0.5971279077790678,
+      "ema_024": 0.6264914282597601,
+      "ema_036": 0.6277080023288727,
+      "bank2": 0.6416933003813028,
+      "bank4": 0.6415488629043102,
+      "bank8": 0.6361343365162612,
+      "hmm2": 0.6348988411948084,
+      "hmm4": 0.6292854575254024,
+      "hmm8": 0.6285121492668987
+    }
+  },
+  "sources": {
+    "harness03.py": "2ea8551eb3c2356b8afcfc46a76e99ac557029a5de2a1b055bf1496667ab4aa1",
+    "run03.py": "withheld (unredacted original; the shipped copy is redacted)",
+    "analyze03.py": "df01470ff3d7acfd9e607e83376f4270ce3a0d3c4fecdda4b960298b1928059c",
+    "memory03.py": "0671e3e5434bad3364a58d436432e57a536172c7f6ab8284d142d7e36f9437b0",
+    "world03.py": "91bbd89c56732e0291dabd411fc1a4dbd76eafd17044af96f4f76f1f01011a53",
+    "test_harness03.py": "3f2e694be7d7750a8fd529e44f29aca9cf7c33b18fb377c37a48fa8ff26fdb28",
+    "test_memory03.py": "70781545179760c060248ad89d79a1bb44c7be4f08caf5578d324452ccd921dd",
+    "test_world03.py": "d69f59fc231ee95a2b6dd65a737e369685bed4fc81b4c72aa530d3040ef42dbb",
+    "sx02/adapt.py": "1615fa4e213a1f6be52e89926892c159cf87d238ccd3324e2ed730a7a4c620b8",
+    "sx02/rep.py": "5054281db0b8aeb9d61327fb5f03e9faf1af1e2352a6208404680a57a38a47a2",
+    "sx02/world.py": "82d09a67a3eea53b466dd40f7ad1956425d63fbf4a210f4162c65b7830e2f2df",
+    "PROTOCOL.md": "b40a868f760ff0be6b3c9ec4e21fb36450f9f6d93a65e334335e7007ede62450",
+    "run-on-vps.sh": "withheld (unpublished private record)",
+    "test_review03.py": "83d53a207f666e9362eff396394f73836e4f18be434f75d7abf41fc12504bfff"
+  },
+  "accounting": {
+    "ledger": "withheld (unpublished private record)",
+    "ledger_helper": "withheld (unpublished private record)",
+    "cpu_guard": "withheld (unpublished private record)"
+  }
+}

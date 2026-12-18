@@ -1,0 +1,2186 @@
+{
+  "stable": {
+    "R0-A0": {
+      "cumulative_expected_regret": 0.1661614636577773,
+      "cumulative_expected_reward": 433.41242332803085,
+      "cumulative_realized_reward": 433.5234375
+    },
+    "R0-A1": {
+      "cumulative_expected_regret": 13.589626781635161,
+      "cumulative_expected_reward": 419.9889580057352,
+      "cumulative_realized_reward": 420.140625
+    },
+    "R0-A2": {
+      "cumulative_expected_regret": 0.31796272874271864,
+      "cumulative_expected_reward": 433.2606220423477,
+      "cumulative_realized_reward": 433.40625
+    },
+    "R0-A3": {
+      "cumulative_expected_regret": 12.327966868939257,
+      "cumulative_expected_reward": 421.25061800016556,
+      "cumulative_realized_reward": 421.0625
+    },
+    "R0-A4": {
+      "cumulative_expected_regret": 2.428373338665553,
+      "cumulative_expected_reward": 431.1502114816103,
+      "cumulative_realized_reward": 431.375
+    },
+    "R0-A5": {
+      "cumulative_expected_regret": 0.17510429207687173,
+      "cumulative_expected_reward": 433.40348049998283,
+      "cumulative_realized_reward": 433.5078125
+    },
+    "R1-A0": {
+      "cumulative_expected_regret": 0.1686387914851415,
+      "cumulative_expected_reward": 433.4099460002035,
+      "cumulative_realized_reward": 433.5234375
+    },
+    "R1-A1": {
+      "cumulative_expected_regret": 13.519574530197133,
+      "cumulative_expected_reward": 420.0590102542774,
+      "cumulative_realized_reward": 420.171875
+    },
+    "R1-A2": {
+      "cumulative_expected_regret": 0.32044005657008284,
+      "cumulative_expected_reward": 433.2581447145203,
+      "cumulative_realized_reward": 433.40625
+    },
+    "R1-A3": {
+      "cumulative_expected_regret": 12.323623115156806,
+      "cumulative_expected_reward": 421.254961754079,
+      "cumulative_realized_reward": 421.0703125
+    },
+    "R1-A4": {
+      "cumulative_expected_regret": 2.427990351348855,
+      "cumulative_expected_reward": 431.15059446846135,
+      "cumulative_realized_reward": 431.359375
+    },
+    "R1-A5": {
+      "cumulative_expected_regret": 0.17758161990423593,
+      "cumulative_expected_reward": 433.40100317215547,
+      "cumulative_realized_reward": 433.5078125
+    },
+    "R2-A0": {
+      "cumulative_expected_regret": 0.17092679307461855,
+      "cumulative_expected_reward": 433.407657998614,
+      "cumulative_realized_reward": 433.5234375
+    },
+    "R2-A1": {
+      "cumulative_expected_regret": 13.598601380766922,
+      "cumulative_expected_reward": 419.97998339962214,
+      "cumulative_realized_reward": 420.1015625
+    },
+    "R2-A2": {
+      "cumulative_expected_regret": 0.32331908547712856,
+      "cumulative_expected_reward": 433.25526568538044,
+      "cumulative_realized_reward": 433.3984375
+    },
+    "R2-A3": {
+      "cumulative_expected_regret": 12.34406803831007,
+      "cumulative_expected_reward": 421.2345168305328,
+      "cumulative_realized_reward": 421.0625
+    },
+    "R2-A4": {
+      "cumulative_expected_regret": 2.435922220127397,
+      "cumulative_expected_reward": 431.14266259945,
+      "cumulative_realized_reward": 431.3515625
+    },
+    "R2-A5": {
+      "cumulative_expected_regret": 0.17758161990423593,
+      "cumulative_expected_reward": 433.40100317215547,
+      "cumulative_realized_reward": 433.5078125
+    },
+    "R3-A0": {
+      "cumulative_expected_regret": 0.15904960275293467,
+      "cumulative_expected_reward": 433.41953518847004,
+      "cumulative_realized_reward": 433.53125
+    },
+    "R3-A1": {
+      "cumulative_expected_regret": 13.546362664117623,
+      "cumulative_expected_reward": 420.0322221191891,
+      "cumulative_realized_reward": 420.1953125
+    },
+    "R3-A2": {
+      "cumulative_expected_regret": 0.31372989674492174,
+      "cumulative_expected_reward": 433.264854873647,
+      "cumulative_realized_reward": 433.40625
+    },
+    "R3-A3": {
+      "cumulative_expected_regret": 12.331630257602228,
+      "cumulative_expected_reward": 421.24695461115334,
+      "cumulative_realized_reward": 421.0703125
+    },
+    "R3-A4": {
+      "cumulative_expected_regret": 2.431969708191902,
+      "cumulative_expected_reward": 431.1466151115019,
+      "cumulative_realized_reward": 431.3671875
+    },
+    "R3-A5": {
+      "cumulative_expected_regret": 0.1679924311720291,
+      "cumulative_expected_reward": 433.410592360422,
+      "cumulative_realized_reward": 433.515625
+    },
+    "R4-A0": {
+      "cumulative_expected_regret": 0.17092679307461855,
+      "cumulative_expected_reward": 433.407657998614,
+      "cumulative_realized_reward": 433.5234375
+    },
+    "R4-A1": {
+      "cumulative_expected_regret": 13.556184207252954,
+      "cumulative_expected_reward": 420.02240057490417,
+      "cumulative_realized_reward": 420.1328125
+    },
+    "R4-A2": {
+      "cumulative_expected_regret": 0.32331908547712856,
+      "cumulative_expected_reward": 433.25526568538044,
+      "cumulative_realized_reward": 433.3984375
+    },
+    "R4-A3": {
+      "cumulative_expected_regret": 12.351852730953397,
+      "cumulative_expected_reward": 421.2267321391264,
+      "cumulative_realized_reward": 421.046875
+    },
+    "R4-A4": {
+      "cumulative_expected_regret": 2.4370655665516114,
+      "cumulative_expected_reward": 431.14151925384067,
+      "cumulative_realized_reward": 431.3515625
+    },
+    "R4-A5": {
+      "cumulative_expected_regret": 0.17758161990423593,
+      "cumulative_expected_reward": 433.40100317215547,
+      "cumulative_realized_reward": 433.5078125
+    },
+    "C0-A3": {
+      "cumulative_expected_regret": 11.819344406550954,
+      "cumulative_expected_reward": 421.7592404668685,
+      "cumulative_realized_reward": 421.546875
+    },
+    "C0-A4": {
+      "cumulative_expected_regret": 2.2923063844536977,
+      "cumulative_expected_reward": 431.2862784403842,
+      "cumulative_realized_reward": 431.53125
+    },
+    "oracle": {
+      "cumulative_expected_regret": 4.92227786308419e-15,
+      "cumulative_expected_reward": 433.57858480187133,
+      "cumulative_realized_reward": 433.7265625
+    },
+    "last": {
+      "cumulative_expected_regret": 59.661861586384475,
+      "cumulative_expected_reward": 373.9167230394669,
+      "cumulative_realized_reward": 372.59375
+    },
+    "myopic": {
+      "cumulative_expected_regret": 78.98190609540325,
+      "cumulative_expected_reward": 354.59667871752754,
+      "cumulative_realized_reward": 354.03125
+    },
+    "blind": {
+      "cumulative_expected_regret": 238.77407027987283,
+      "cumulative_expected_reward": 194.80451465488295,
+      "cumulative_realized_reward": 193.0390625
+    }
+  },
+  "observation": {
+    "R0-A0": {
+      "cumulative_expected_regret": 8.362171099070112,
+      "cumulative_expected_reward": 426.7952658405993,
+      "cumulative_realized_reward": 427.671875
+    },
+    "R0-A1": {
+      "cumulative_expected_regret": 27.37291157056461,
+      "cumulative_expected_reward": 407.784525357798,
+      "cumulative_realized_reward": 408.875
+    },
+    "R0-A2": {
+      "cumulative_expected_regret": 9.004691120673671,
+      "cumulative_expected_reward": 426.1527458053315,
+      "cumulative_realized_reward": 426.96875
+    },
+    "R0-A3": {
+      "cumulative_expected_regret": 21.436871584650362,
+      "cumulative_expected_reward": 413.7205653654528,
+      "cumulative_realized_reward": 414.78125
+    },
+    "R0-A4": {
+      "cumulative_expected_regret": 11.233945007137663,
+      "cumulative_expected_reward": 423.92349190544337,
+      "cumulative_realized_reward": 424.953125
+    },
+    "R0-A5": {
+      "cumulative_expected_regret": 8.419819014634415,
+      "cumulative_expected_reward": 426.7376179245766,
+      "cumulative_realized_reward": 427.609375
+    },
+    "R1-A0": {
+      "cumulative_expected_regret": 8.36753480382322,
+      "cumulative_expected_reward": 426.7899021357298,
+      "cumulative_realized_reward": 427.6875
+    },
+    "R1-A1": {
+      "cumulative_expected_regret": 27.340816401359916,
+      "cumulative_expected_reward": 407.8166205242451,
+      "cumulative_realized_reward": 408.90625
+    },
+    "R1-A2": {
+      "cumulative_expected_regret": 9.014508300984746,
+      "cumulative_expected_reward": 426.14292862510774,
+      "cumulative_realized_reward": 426.96875
+    },
+    "R1-A3": {
+      "cumulative_expected_regret": 21.45855732583732,
+      "cumulative_expected_reward": 413.69887962628854,
+      "cumulative_realized_reward": 414.7265625
+    },
+    "R1-A4": {
+      "cumulative_expected_regret": 11.205756540242874,
+      "cumulative_expected_reward": 423.95168037421536,
+      "cumulative_realized_reward": 424.96875
+    },
+    "R1-A5": {
+      "cumulative_expected_regret": 8.417957356105036,
+      "cumulative_expected_reward": 426.7394795836881,
+      "cumulative_realized_reward": 427.6328125
+    },
+    "R2-A0": {
+      "cumulative_expected_regret": 8.335491514662865,
+      "cumulative_expected_reward": 426.8219454274513,
+      "cumulative_realized_reward": 427.7109375
+    },
+    "R2-A1": {
+      "cumulative_expected_regret": 27.305879303021356,
+      "cumulative_expected_reward": 407.8515576253121,
+      "cumulative_realized_reward": 408.953125
+    },
+    "R2-A2": {
+      "cumulative_expected_regret": 8.97907992670662,
+      "cumulative_expected_reward": 426.17835700151045,
+      "cumulative_realized_reward": 427.0078125
+    },
+    "R2-A3": {
+      "cumulative_expected_regret": 21.400323467161797,
+      "cumulative_expected_reward": 413.757113483327,
+      "cumulative_realized_reward": 414.8046875
+    },
+    "R2-A4": {
+      "cumulative_expected_regret": 11.21131878815504,
+      "cumulative_expected_reward": 423.9461181248771,
+      "cumulative_realized_reward": 424.96875
+    },
+    "R2-A5": {
+      "cumulative_expected_regret": 8.389755106320083,
+      "cumulative_expected_reward": 426.7676818354521,
+      "cumulative_realized_reward": 427.6484375
+    },
+    "R3-A0": {
+      "cumulative_expected_regret": 8.343258446679103,
+      "cumulative_expected_reward": 426.8141784928739,
+      "cumulative_realized_reward": 427.71875
+    },
+    "R3-A1": {
+      "cumulative_expected_regret": 27.36016614331311,
+      "cumulative_expected_reward": 407.7972707824374,
+      "cumulative_realized_reward": 408.890625
+    },
+    "R3-A2": {
+      "cumulative_expected_regret": 8.986733566125624,
+      "cumulative_expected_reward": 426.1707033592975,
+      "cumulative_realized_reward": 427.0078125
+    },
+    "R3-A3": {
+      "cumulative_expected_regret": 21.424559821782168,
+      "cumulative_expected_reward": 413.73287712823367,
+      "cumulative_realized_reward": 414.7890625
+    },
+    "R3-A4": {
+      "cumulative_expected_regret": 11.223089147657447,
+      "cumulative_expected_reward": 423.9343477661023,
+      "cumulative_realized_reward": 424.9453125
+    },
+    "R3-A5": {
+      "cumulative_expected_regret": 8.401288087618015,
+      "cumulative_expected_reward": 426.7561488514766,
+      "cumulative_realized_reward": 427.6484375
+    },
+    "R4-A0": {
+      "cumulative_expected_regret": 8.323208951405832,
+      "cumulative_expected_reward": 426.8342279919889,
+      "cumulative_realized_reward": 427.703125
+    },
+    "R4-A1": {
+      "cumulative_expected_regret": 27.31197439643438,
+      "cumulative_expected_reward": 407.84546253239387,
+      "cumulative_realized_reward": 408.84375
+    },
+    "R4-A2": {
+      "cumulative_expected_regret": 8.968068725633204,
+      "cumulative_expected_reward": 426.18936820386443,
+      "cumulative_realized_reward": 427.0
+    },
+    "R4-A3": {
+      "cumulative_expected_regret": 21.3871222855596,
+      "cumulative_expected_reward": 413.77031466312474,
+      "cumulative_realized_reward": 414.8125
+    },
+    "R4-A4": {
+      "cumulative_expected_regret": 11.21347789970605,
+      "cumulative_expected_reward": 423.9439590118127,
+      "cumulative_realized_reward": 424.9453125
+    },
+    "R4-A5": {
+      "cumulative_expected_regret": 8.36819728244882,
+      "cumulative_expected_reward": 426.78923966013826,
+      "cumulative_realized_reward": 427.6640625
+    },
+    "C0-A3": {
+      "cumulative_expected_regret": 27.74819329915408,
+      "cumulative_expected_reward": 407.4092436438659,
+      "cumulative_realized_reward": 408.7109375
+    },
+    "C0-A4": {
+      "cumulative_expected_regret": 18.503232736242353,
+      "cumulative_expected_reward": 416.65420420619193,
+      "cumulative_realized_reward": 417.640625
+    },
+    "oracle": {
+      "cumulative_expected_regret": 5.014218207310961e-15,
+      "cumulative_expected_reward": 435.15743694547564,
+      "cumulative_realized_reward": 435.96875
+    },
+    "last": {
+      "cumulative_expected_regret": 60.27608263341244,
+      "cumulative_expected_reward": 374.88135410589166,
+      "cumulative_realized_reward": 376.0078125
+    },
+    "myopic": {
+      "cumulative_expected_regret": 80.57580110407434,
+      "cumulative_expected_reward": 354.5816357897129,
+      "cumulative_realized_reward": 355.265625
+    },
+    "blind": {
+      "cumulative_expected_regret": 240.2266637137982,
+      "cumulative_expected_reward": 194.93077329470543,
+      "cumulative_realized_reward": 195.140625
+    }
+  },
+  "reward": {
+    "R0-A0": {
+      "cumulative_expected_regret": 150.35581098530747,
+      "cumulative_expected_reward": 278.5668670058076,
+      "cumulative_realized_reward": 276.8203125
+    },
+    "R0-A1": {
+      "cumulative_expected_regret": 98.78804395059888,
+      "cumulative_expected_reward": 330.13463409259566,
+      "cumulative_realized_reward": 329.234375
+    },
+    "R0-A2": {
+      "cumulative_expected_regret": 80.63589873499404,
+      "cumulative_expected_reward": 348.2867792280449,
+      "cumulative_realized_reward": 347.28125
+    },
+    "R0-A3": {
+      "cumulative_expected_regret": 43.76976545556863,
+      "cumulative_expected_reward": 385.1529124646622,
+      "cumulative_realized_reward": 384.2734375
+    },
+    "R0-A4": {
+      "cumulative_expected_regret": 60.96943121694858,
+      "cumulative_expected_reward": 367.95324677586905,
+      "cumulative_realized_reward": 367.140625
+    },
+    "R0-A5": {
+      "cumulative_expected_regret": 98.90092696937427,
+      "cumulative_expected_reward": 330.0217509858485,
+      "cumulative_realized_reward": 329.125
+    },
+    "R1-A0": {
+      "cumulative_expected_regret": 150.3553007552,
+      "cumulative_expected_reward": 278.56737723600236,
+      "cumulative_realized_reward": 276.8203125
+    },
+    "R1-A1": {
+      "cumulative_expected_regret": 98.65054178197715,
+      "cumulative_expected_reward": 330.27213625930017,
+      "cumulative_realized_reward": 329.5234375
+    },
+    "R1-A2": {
+      "cumulative_expected_regret": 80.64663245831434,
+      "cumulative_expected_reward": 348.27604550574324,
+      "cumulative_realized_reward": 347.2734375
+    },
+    "R1-A3": {
+      "cumulative_expected_regret": 43.76168933173358,
+      "cumulative_expected_reward": 385.1609885880898,
+      "cumulative_realized_reward": 384.2734375
+    },
+    "R1-A4": {
+      "cumulative_expected_regret": 60.968176486512675,
+      "cumulative_expected_reward": 367.9545015062613,
+      "cumulative_realized_reward": 367.140625
+    },
+    "R1-A5": {
+      "cumulative_expected_regret": 98.89920444147356,
+      "cumulative_expected_reward": 330.0234735144477,
+      "cumulative_realized_reward": 329.1171875
+    },
+    "R2-A0": {
+      "cumulative_expected_regret": 150.35751552450893,
+      "cumulative_expected_reward": 278.56516246663523,
+      "cumulative_realized_reward": 276.8203125
+    },
+    "R2-A1": {
+      "cumulative_expected_regret": 98.79795875029959,
+      "cumulative_expected_reward": 330.1247192949231,
+      "cumulative_realized_reward": 329.359375
+    },
+    "R2-A2": {
+      "cumulative_expected_regret": 80.6519305975944,
+      "cumulative_expected_reward": 348.27074736423674,
+      "cumulative_realized_reward": 347.265625
+    },
+    "R2-A3": {
+      "cumulative_expected_regret": 43.78737989461115,
+      "cumulative_expected_reward": 385.13529802658013,
+      "cumulative_realized_reward": 384.2734375
+    },
+    "R2-A4": {
+      "cumulative_expected_regret": 60.96948309886284,
+      "cumulative_expected_reward": 367.95319489526446,
+      "cumulative_realized_reward": 367.1484375
+    },
+    "R2-A5": {
+      "cumulative_expected_regret": 98.90287110423014,
+      "cumulative_expected_reward": 330.01980685206945,
+      "cumulative_realized_reward": 329.1171875
+    },
+    "R3-A0": {
+      "cumulative_expected_regret": 150.3566509308912,
+      "cumulative_expected_reward": 278.5660270602966,
+      "cumulative_realized_reward": 276.8203125
+    },
+    "R3-A1": {
+      "cumulative_expected_regret": 98.77082831868029,
+      "cumulative_expected_reward": 330.1518497285142,
+      "cumulative_realized_reward": 329.5390625
+    },
+    "R3-A2": {
+      "cumulative_expected_regret": 80.64922582497638,
+      "cumulative_expected_reward": 348.2734521375096,
+      "cumulative_realized_reward": 347.28125
+    },
+    "R3-A3": {
+      "cumulative_expected_regret": 43.77442020160561,
+      "cumulative_expected_reward": 385.1482577189745,
+      "cumulative_realized_reward": 384.28125
+    },
+    "R3-A4": {
+      "cumulative_expected_regret": 60.976258785794926,
+      "cumulative_expected_reward": 367.94641920676804,
+      "cumulative_realized_reward": 367.1328125
+    },
+    "R3-A5": {
+      "cumulative_expected_regret": 98.9064525946851,
+      "cumulative_expected_reward": 330.0162253610033,
+      "cumulative_realized_reward": 329.1171875
+    },
+    "R4-A0": {
+      "cumulative_expected_regret": 150.35366349424658,
+      "cumulative_expected_reward": 278.56901449678116,
+      "cumulative_realized_reward": 276.8125
+    },
+    "R4-A1": {
+      "cumulative_expected_regret": 98.85130986699915,
+      "cumulative_expected_reward": 330.0713681706984,
+      "cumulative_realized_reward": 329.4375
+    },
+    "R4-A2": {
+      "cumulative_expected_regret": 80.65985561754314,
+      "cumulative_expected_reward": 348.2628223449283,
+      "cumulative_realized_reward": 347.265625
+    },
+    "R4-A3": {
+      "cumulative_expected_regret": 43.805987272660786,
+      "cumulative_expected_reward": 385.11669064845773,
+      "cumulative_realized_reward": 384.2578125
+    },
+    "R4-A4": {
+      "cumulative_expected_regret": 60.980076017298416,
+      "cumulative_expected_reward": 367.94260197642143,
+      "cumulative_realized_reward": 367.125
+    },
+    "R4-A5": {
+      "cumulative_expected_regret": 98.90191389926986,
+      "cumulative_expected_reward": 330.02076405772823,
+      "cumulative_realized_reward": 329.1171875
+    },
+    "C0-A3": {
+      "cumulative_expected_regret": 43.17876053868713,
+      "cumulative_expected_reward": 385.7439173904422,
+      "cumulative_realized_reward": 384.9296875
+    },
+    "C0-A4": {
+      "cumulative_expected_regret": 60.85522046678307,
+      "cumulative_expected_reward": 368.06745753018185,
+      "cumulative_realized_reward": 367.25
+    },
+    "oracle": {
+      "cumulative_expected_regret": 4.96044177955568e-15,
+      "cumulative_expected_reward": 428.922677911818,
+      "cumulative_realized_reward": 428.6171875
+    },
+    "last": {
+      "cumulative_expected_regret": 59.96830041066278,
+      "cumulative_expected_reward": 368.95437733619474,
+      "cumulative_realized_reward": 368.40625
+    },
+    "myopic": {
+      "cumulative_expected_regret": 80.26087250350975,
+      "cumulative_expected_reward": 348.6618054967839,
+      "cumulative_realized_reward": 348.625
+    },
+    "blind": {
+      "cumulative_expected_regret": 229.4470316732186,
+      "cumulative_expected_reward": 199.4756463757658,
+      "cumulative_realized_reward": 197.7265625
+    }
+  },
+  "transition": {
+    "R0-A0": {
+      "cumulative_expected_regret": 79.616938634892,
+      "cumulative_expected_reward": 349.23092622403055,
+      "cumulative_realized_reward": 347.9140625
+    },
+    "R0-A1": {
+      "cumulative_expected_regret": 107.88789105589603,
+      "cumulative_expected_reward": 320.95997384264774,
+      "cumulative_realized_reward": 320.578125
+    },
+    "R0-A2": {
+      "cumulative_expected_regret": 35.90321854659123,
+      "cumulative_expected_reward": 392.9446464609355,
+      "cumulative_realized_reward": 392.15625
+    },
+    "R0-A3": {
+      "cumulative_expected_regret": 26.091292998404242,
+      "cumulative_expected_reward": 402.7565720145358,
+      "cumulative_realized_reward": 402.2890625
+    },
+    "R0-A4": {
+      "cumulative_expected_regret": 46.44442782711485,
+      "cumulative_expected_reward": 382.40343714907067,
+      "cumulative_realized_reward": 381.15625
+    },
+    "R0-A5": {
+      "cumulative_expected_regret": 62.80937306035776,
+      "cumulative_expected_reward": 366.0384918169584,
+      "cumulative_realized_reward": 364.484375
+    },
+    "R1-A0": {
+      "cumulative_expected_regret": 79.61933312774636,
+      "cumulative_expected_reward": 349.22853173152544,
+      "cumulative_realized_reward": 347.9140625
+    },
+    "R1-A1": {
+      "cumulative_expected_regret": 107.78101311327555,
+      "cumulative_expected_reward": 321.0668517770391,
+      "cumulative_realized_reward": 320.7109375
+    },
+    "R1-A2": {
+      "cumulative_expected_regret": 35.906549000472296,
+      "cumulative_expected_reward": 392.94131600810215,
+      "cumulative_realized_reward": 392.1484375
+    },
+    "R1-A3": {
+      "cumulative_expected_regret": 26.085419462644495,
+      "cumulative_expected_reward": 402.76244554982986,
+      "cumulative_realized_reward": 402.28125
+    },
+    "R1-A4": {
+      "cumulative_expected_regret": 46.441080016174965,
+      "cumulative_expected_reward": 382.4067849603598,
+      "cumulative_realized_reward": 381.1640625
+    },
+    "R1-A5": {
+      "cumulative_expected_regret": 62.813356637139805,
+      "cumulative_expected_reward": 366.034508240642,
+      "cumulative_realized_reward": 364.46875
+    },
+    "R2-A0": {
+      "cumulative_expected_regret": 79.62664190586656,
+      "cumulative_expected_reward": 349.2212229541037,
+      "cumulative_realized_reward": 347.9140625
+    },
+    "R2-A1": {
+      "cumulative_expected_regret": 107.82233092224851,
+      "cumulative_expected_reward": 321.0255339654832,
+      "cumulative_realized_reward": 320.796875
+    },
+    "R2-A2": {
+      "cumulative_expected_regret": 35.91776440263493,
+      "cumulative_expected_reward": 392.93010060628876,
+      "cumulative_realized_reward": 392.1484375
+    },
+    "R2-A3": {
+      "cumulative_expected_regret": 26.100424797303276,
+      "cumulative_expected_reward": 402.7474402160151,
+      "cumulative_realized_reward": 402.265625
+    },
+    "R2-A4": {
+      "cumulative_expected_regret": 46.46317319569425,
+      "cumulative_expected_reward": 382.3846917807241,
+      "cumulative_realized_reward": 381.1328125
+    },
+    "R2-A5": {
+      "cumulative_expected_regret": 62.82244593696669,
+      "cumulative_expected_reward": 366.0254189413972,
+      "cumulative_realized_reward": 364.4765625
+    },
+    "R3-A0": {
+      "cumulative_expected_regret": 79.62037669308484,
+      "cumulative_expected_reward": 349.2274881664198,
+      "cumulative_realized_reward": 347.9140625
+    },
+    "R3-A1": {
+      "cumulative_expected_regret": 107.67024861831305,
+      "cumulative_expected_reward": 321.1776162695023,
+      "cumulative_realized_reward": 320.9765625
+    },
+    "R3-A2": {
+      "cumulative_expected_regret": 35.91504233557498,
+      "cumulative_expected_reward": 392.9328226726502,
+      "cumulative_realized_reward": 392.140625
+    },
+    "R3-A3": {
+      "cumulative_expected_regret": 26.091023767367005,
+      "cumulative_expected_reward": 402.7568412454566,
+      "cumulative_realized_reward": 402.296875
+    },
+    "R3-A4": {
+      "cumulative_expected_regret": 46.44885334183709,
+      "cumulative_expected_reward": 382.3990116341156,
+      "cumulative_realized_reward": 381.140625
+    },
+    "R3-A5": {
+      "cumulative_expected_regret": 62.812699508154765,
+      "cumulative_expected_reward": 366.0351653699763,
+      "cumulative_realized_reward": 364.4921875
+    },
+    "R4-A0": {
+      "cumulative_expected_regret": 79.62664190586656,
+      "cumulative_expected_reward": 349.2212229541037,
+      "cumulative_realized_reward": 347.9140625
+    },
+    "R4-A1": {
+      "cumulative_expected_regret": 107.83679650003978,
+      "cumulative_expected_reward": 321.0110683907551,
+      "cumulative_realized_reward": 320.859375
+    },
+    "R4-A2": {
+      "cumulative_expected_regret": 35.925493892340455,
+      "cumulative_expected_reward": 392.9223711164668,
+      "cumulative_realized_reward": 392.140625
+    },
+    "R4-A3": {
+      "cumulative_expected_regret": 26.099383209715597,
+      "cumulative_expected_reward": 402.74848180345725,
+      "cumulative_realized_reward": 402.2734375
+    },
+    "R4-A4": {
+      "cumulative_expected_regret": 46.46277609069148,
+      "cumulative_expected_reward": 382.38508888549404,
+      "cumulative_realized_reward": 381.1171875
+    },
+    "R4-A5": {
+      "cumulative_expected_regret": 62.81968228518963,
+      "cumulative_expected_reward": 366.02818259363994,
+      "cumulative_realized_reward": 364.484375
+    },
+    "C0-A3": {
+      "cumulative_expected_regret": 26.213342470582575,
+      "cumulative_expected_reward": 402.63452254154254,
+      "cumulative_realized_reward": 402.0859375
+    },
+    "C0-A4": {
+      "cumulative_expected_regret": 46.44386648919681,
+      "cumulative_expected_reward": 382.4039984837291,
+      "cumulative_realized_reward": 381.203125
+    },
+    "oracle": {
+      "cumulative_expected_regret": 5.3871837546459744e-15,
+      "cumulative_expected_reward": 428.8478651638143,
+      "cumulative_realized_reward": 428.3125
+    },
+    "last": {
+      "cumulative_expected_regret": 51.06873847718816,
+      "cumulative_expected_reward": 377.7791266317945,
+      "cumulative_realized_reward": 376.4453125
+    },
+    "myopic": {
+      "cumulative_expected_regret": 66.50958273769356,
+      "cumulative_expected_reward": 362.3382823127322,
+      "cumulative_realized_reward": 361.40625
+    },
+    "blind": {
+      "cumulative_expected_regret": 233.81515089624372,
+      "cumulative_expected_reward": 195.0327140131849,
+      "cumulative_realized_reward": 195.8046875
+    }
+  },
+  "partial": {
+    "R0-A0": {
+      "cumulative_expected_regret": 9.43276609902057,
+      "cumulative_expected_reward": 413.6370441399631,
+      "cumulative_realized_reward": 412.6875
+    },
+    "R0-A1": {
+      "cumulative_expected_regret": 49.64092002661624,
+      "cumulative_expected_reward": 373.4288903308916,
+      "cumulative_realized_reward": 372.3125
+    },
+    "R0-A2": {
+      "cumulative_expected_regret": 6.265883374124258,
+      "cumulative_expected_reward": 416.80392690363806,
+      "cumulative_realized_reward": 415.8203125
+    },
+    "R0-A3": {
+      "cumulative_expected_regret": 14.686720206673499,
+      "cumulative_expected_reward": 408.38309005642077,
+      "cumulative_realized_reward": 407.7890625
+    },
+    "R0-A4": {
+      "cumulative_expected_regret": 7.025800709362785,
+      "cumulative_expected_reward": 416.0440095945378,
+      "cumulative_realized_reward": 415.140625
+    },
+    "R0-A5": {
+      "cumulative_expected_regret": 6.647738051528109,
+      "cumulative_expected_reward": 416.4220722306054,
+      "cumulative_realized_reward": 415.5
+    },
+    "R1-A0": {
+      "cumulative_expected_regret": 9.429385490286565,
+      "cumulative_expected_reward": 413.64042474894086,
+      "cumulative_realized_reward": 412.6953125
+    },
+    "R1-A1": {
+      "cumulative_expected_regret": 49.6517400017853,
+      "cumulative_expected_reward": 373.41807036302635,
+      "cumulative_realized_reward": 372.1953125
+    },
+    "R1-A2": {
+      "cumulative_expected_regret": 6.260509578374639,
+      "cumulative_expected_reward": 416.8093006993877,
+      "cumulative_realized_reward": 415.828125
+    },
+    "R1-A3": {
+      "cumulative_expected_regret": 14.688514919109593,
+      "cumulative_expected_reward": 408.38129534426844,
+      "cumulative_realized_reward": 407.7890625
+    },
+    "R1-A4": {
+      "cumulative_expected_regret": 7.0264771123886485,
+      "cumulative_expected_reward": 416.0433331907843,
+      "cumulative_realized_reward": 415.140625
+    },
+    "R1-A5": {
+      "cumulative_expected_regret": 6.644348360292612,
+      "cumulative_expected_reward": 416.4254619218409,
+      "cumulative_realized_reward": 415.5078125
+    },
+    "R2-A0": {
+      "cumulative_expected_regret": 9.43276609902057,
+      "cumulative_expected_reward": 413.6370441399631,
+      "cumulative_realized_reward": 412.6875
+    },
+    "R2-A1": {
+      "cumulative_expected_regret": 49.63785852108953,
+      "cumulative_expected_reward": 373.4319518408156,
+      "cumulative_realized_reward": 372.3359375
+    },
+    "R2-A2": {
+      "cumulative_expected_regret": 6.261202302053733,
+      "cumulative_expected_reward": 416.8086079759523,
+      "cumulative_realized_reward": 415.8203125
+    },
+    "R2-A3": {
+      "cumulative_expected_regret": 14.711360632029255,
+      "cumulative_expected_reward": 408.3584496322437,
+      "cumulative_realized_reward": 407.7578125
+    },
+    "R2-A4": {
+      "cumulative_expected_regret": 7.034577980722987,
+      "cumulative_expected_reward": 416.0352323221159,
+      "cumulative_realized_reward": 415.1328125
+    },
+    "R2-A5": {
+      "cumulative_expected_regret": 6.652217788226268,
+      "cumulative_expected_reward": 416.4175924935844,
+      "cumulative_realized_reward": 415.5
+    },
+    "R3-A0": {
+      "cumulative_expected_regret": 9.430673502877086,
+      "cumulative_expected_reward": 413.6391367361066,
+      "cumulative_realized_reward": 412.6875
+    },
+    "R3-A1": {
+      "cumulative_expected_regret": 49.66193352328975,
+      "cumulative_expected_reward": 373.4078768391337,
+      "cumulative_realized_reward": 372.1328125
+    },
+    "R3-A2": {
+      "cumulative_expected_regret": 6.263756615915498,
+      "cumulative_expected_reward": 416.80605366209056,
+      "cumulative_realized_reward": 415.8203125
+    },
+    "R3-A3": {
+      "cumulative_expected_regret": 14.681327768247002,
+      "cumulative_expected_reward": 408.38848249515286,
+      "cumulative_realized_reward": 407.7890625
+    },
+    "R3-A4": {
+      "cumulative_expected_regret": 7.027904926083694,
+      "cumulative_expected_reward": 416.0419053778169,
+      "cumulative_realized_reward": 415.1328125
+    },
+    "R3-A5": {
+      "cumulative_expected_regret": 6.645642091190099,
+      "cumulative_expected_reward": 416.4241681911517,
+      "cumulative_realized_reward": 415.5
+    },
+    "R4-A0": {
+      "cumulative_expected_regret": 9.435053599645814,
+      "cumulative_expected_reward": 413.6347566394252,
+      "cumulative_realized_reward": 412.6875
+    },
+    "R4-A1": {
+      "cumulative_expected_regret": 49.874594717465754,
+      "cumulative_expected_reward": 373.1952156449843,
+      "cumulative_realized_reward": 372.015625
+    },
+    "R4-A2": {
+      "cumulative_expected_regret": 6.265348845778079,
+      "cumulative_expected_reward": 416.8044614321552,
+      "cumulative_realized_reward": 415.8203125
+    },
+    "R4-A3": {
+      "cumulative_expected_regret": 14.709984142531766,
+      "cumulative_expected_reward": 408.3598261218867,
+      "cumulative_realized_reward": 407.75
+    },
+    "R4-A4": {
+      "cumulative_expected_regret": 7.03873673517768,
+      "cumulative_expected_reward": 416.03107356774854,
+      "cumulative_realized_reward": 415.1328125
+    },
+    "R4-A5": {
+      "cumulative_expected_regret": 6.654505288851511,
+      "cumulative_expected_reward": 416.41530499304645,
+      "cumulative_realized_reward": 415.5
+    },
+    "C0-A3": {
+      "cumulative_expected_regret": 14.235296107916499,
+      "cumulative_expected_reward": 408.83451415767195,
+      "cumulative_realized_reward": 408.2734375
+    },
+    "C0-A4": {
+      "cumulative_expected_regret": 6.831539081930658,
+      "cumulative_expected_reward": 416.23827122169314,
+      "cumulative_realized_reward": 415.3359375
+    },
+    "oracle": {
+      "cumulative_expected_regret": 4.6629367034256575e-15,
+      "cumulative_expected_reward": 423.0698101900052,
+      "cumulative_realized_reward": 422.2734375
+    },
+    "last": {
+      "cumulative_expected_regret": 51.44564993810832,
+      "cumulative_expected_reward": 371.62416010629386,
+      "cumulative_realized_reward": 371.3671875
+    },
+    "myopic": {
+      "cumulative_expected_regret": 69.63203466777873,
+      "cumulative_expected_reward": 353.43777554598637,
+      "cumulative_realized_reward": 352.3828125
+    },
+    "blind": {
+      "cumulative_expected_regret": 226.89968838054926,
+      "cumulative_expected_reward": 196.17012205830542,
+      "cumulative_realized_reward": 197.0546875
+    }
+  },
+  "combined": {
+    "R0-A0": {
+      "cumulative_expected_regret": 133.51196442881337,
+      "cumulative_expected_reward": 288.5950408411736,
+      "cumulative_realized_reward": 288.140625
+    },
+    "R0-A1": {
+      "cumulative_expected_regret": 114.53210201444381,
+      "cumulative_expected_reward": 307.57490327290725,
+      "cumulative_realized_reward": 307.1015625
+    },
+    "R0-A2": {
+      "cumulative_expected_regret": 85.37371149377759,
+      "cumulative_expected_reward": 336.73329383300734,
+      "cumulative_realized_reward": 336.0234375
+    },
+    "R0-A3": {
+      "cumulative_expected_regret": 50.75069140861524,
+      "cumulative_expected_reward": 371.3563138448808,
+      "cumulative_realized_reward": 371.1484375
+    },
+    "R0-A4": {
+      "cumulative_expected_regret": 74.63375175653346,
+      "cumulative_expected_reward": 347.4732534091745,
+      "cumulative_realized_reward": 347.9765625
+    },
+    "R0-A5": {
+      "cumulative_expected_regret": 102.50949528445199,
+      "cumulative_expected_reward": 319.59750989847817,
+      "cumulative_realized_reward": 319.421875
+    },
+    "R1-A0": {
+      "cumulative_expected_regret": 133.48170390821906,
+      "cumulative_expected_reward": 288.6253013621026,
+      "cumulative_realized_reward": 288.1796875
+    },
+    "R1-A1": {
+      "cumulative_expected_regret": 114.65801083139195,
+      "cumulative_expected_reward": 307.44899445353076,
+      "cumulative_realized_reward": 307.1171875
+    },
+    "R1-A2": {
+      "cumulative_expected_regret": 85.37145895553294,
+      "cumulative_expected_reward": 336.73554637204506,
+      "cumulative_realized_reward": 336.015625
+    },
+    "R1-A3": {
+      "cumulative_expected_regret": 50.72143191944997,
+      "cumulative_expected_reward": 371.38557333519566,
+      "cumulative_realized_reward": 371.1875
+    },
+    "R1-A4": {
+      "cumulative_expected_regret": 74.62430324081652,
+      "cumulative_expected_reward": 347.4827019246004,
+      "cumulative_realized_reward": 347.984375
+    },
+    "R1-A5": {
+      "cumulative_expected_regret": 102.49295100273957,
+      "cumulative_expected_reward": 319.61405418108916,
+      "cumulative_realized_reward": 319.46875
+    },
+    "R2-A0": {
+      "cumulative_expected_regret": 133.4944725533278,
+      "cumulative_expected_reward": 288.6125327150512,
+      "cumulative_realized_reward": 288.1171875
+    },
+    "R2-A1": {
+      "cumulative_expected_regret": 114.85106726724734,
+      "cumulative_expected_reward": 307.25593802766525,
+      "cumulative_realized_reward": 306.9375
+    },
+    "R2-A2": {
+      "cumulative_expected_regret": 85.3545975080142,
+      "cumulative_expected_reward": 336.75240781661705,
+      "cumulative_realized_reward": 336.0
+    },
+    "R2-A3": {
+      "cumulative_expected_regret": 50.717323248383764,
+      "cumulative_expected_reward": 371.38968200594536,
+      "cumulative_realized_reward": 371.203125
+    },
+    "R2-A4": {
+      "cumulative_expected_regret": 74.62242565708584,
+      "cumulative_expected_reward": 347.4845795084548,
+      "cumulative_realized_reward": 348.0
+    },
+    "R2-A5": {
+      "cumulative_expected_regret": 102.43783521129444,
+      "cumulative_expected_reward": 319.6691699701478,
+      "cumulative_realized_reward": 319.5
+    },
+    "R3-A0": {
+      "cumulative_expected_regret": 133.51724500521232,
+      "cumulative_expected_reward": 288.58976026493474,
+      "cumulative_realized_reward": 288.1171875
+    },
+    "R3-A1": {
+      "cumulative_expected_regret": 114.79300763966785,
+      "cumulative_expected_reward": 307.3139976465609,
+      "cumulative_realized_reward": 306.9921875
+    },
+    "R3-A2": {
+      "cumulative_expected_regret": 85.36194749711467,
+      "cumulative_expected_reward": 336.74505783154746,
+      "cumulative_realized_reward": 336.0
+    },
+    "R3-A3": {
+      "cumulative_expected_regret": 50.717746436021116,
+      "cumulative_expected_reward": 371.38925881890464,
+      "cumulative_realized_reward": 371.1796875
+    },
+    "R3-A4": {
+      "cumulative_expected_regret": 74.61533542951656,
+      "cumulative_expected_reward": 347.4916697361914,
+      "cumulative_realized_reward": 348.0078125
+    },
+    "R3-A5": {
+      "cumulative_expected_regret": 102.49227048218745,
+      "cumulative_expected_reward": 319.61473470099736,
+      "cumulative_realized_reward": 319.453125
+    },
+    "R4-A0": {
+      "cumulative_expected_regret": 133.48588358180132,
+      "cumulative_expected_reward": 288.62112168755266,
+      "cumulative_realized_reward": 288.140625
+    },
+    "R4-A1": {
+      "cumulative_expected_regret": 114.78407355299714,
+      "cumulative_expected_reward": 307.32293174311053,
+      "cumulative_realized_reward": 306.9609375
+    },
+    "R4-A2": {
+      "cumulative_expected_regret": 85.33914042199649,
+      "cumulative_expected_reward": 336.7678649048612,
+      "cumulative_realized_reward": 336.046875
+    },
+    "R4-A3": {
+      "cumulative_expected_regret": 50.717408329328464,
+      "cumulative_expected_reward": 371.3895969238074,
+      "cumulative_realized_reward": 371.1953125
+    },
+    "R4-A4": {
+      "cumulative_expected_regret": 74.62715784307511,
+      "cumulative_expected_reward": 347.47984732259647,
+      "cumulative_realized_reward": 348.0078125
+    },
+    "R4-A5": {
+      "cumulative_expected_regret": 102.44079538777805,
+      "cumulative_expected_reward": 319.6662097937078,
+      "cumulative_realized_reward": 319.5
+    },
+    "C0-A3": {
+      "cumulative_expected_regret": 55.6057469852276,
+      "cumulative_expected_reward": 366.50125825376017,
+      "cumulative_realized_reward": 366.703125
+    },
+    "C0-A4": {
+      "cumulative_expected_regret": 77.48874467840324,
+      "cumulative_expected_reward": 344.6182604783098,
+      "cumulative_realized_reward": 344.71875
+    },
+    "oracle": {
+      "cumulative_expected_regret": 4.7297235572507645e-15,
+      "cumulative_expected_reward": 422.10700515052304,
+      "cumulative_realized_reward": 421.75
+    },
+    "last": {
+      "cumulative_expected_regret": 50.92760942468885,
+      "cumulative_expected_reward": 371.17939561605453,
+      "cumulative_realized_reward": 370.90625
+    },
+    "myopic": {
+      "cumulative_expected_regret": 65.81971037131734,
+      "cumulative_expected_reward": 356.28729462623596,
+      "cumulative_realized_reward": 355.46875
+    },
+    "blind": {
+      "cumulative_expected_regret": 223.64703610727156,
+      "cumulative_expected_reward": 198.45996907129302,
+      "cumulative_realized_reward": 197.0390625
+    }
+  },
+  "drift": {
+    "R0-A0": {
+      "cumulative_expected_regret": 83.0755358045141,
+      "cumulative_expected_reward": 314.482264205697,
+      "cumulative_realized_reward": 315.5859375
+    },
+    "R0-A1": {
+      "cumulative_expected_regret": 75.04011456231684,
+      "cumulative_expected_reward": 322.5176855128957,
+      "cumulative_realized_reward": 323.6953125
+    },
+    "R0-A2": {
+      "cumulative_expected_regret": 56.4042635431205,
+      "cumulative_expected_reward": 341.15353644883726,
+      "cumulative_realized_reward": 341.953125
+    },
+    "R0-A3": {
+      "cumulative_expected_regret": 36.46482786634339,
+      "cumulative_expected_reward": 361.0929721487919,
+      "cumulative_realized_reward": 361.984375
+    },
+    "R0-A4": {
+      "cumulative_expected_regret": 49.08888531835749,
+      "cumulative_expected_reward": 348.46891472733114,
+      "cumulative_realized_reward": 349.1328125
+    },
+    "R0-A5": {
+      "cumulative_expected_regret": 67.84333134692923,
+      "cumulative_expected_reward": 329.7144686484826,
+      "cumulative_realized_reward": 330.59375
+    },
+    "R1-A0": {
+      "cumulative_expected_regret": 83.07258674544634,
+      "cumulative_expected_reward": 314.4852132644737,
+      "cumulative_realized_reward": 315.578125
+    },
+    "R1-A1": {
+      "cumulative_expected_regret": 75.1531222079716,
+      "cumulative_expected_reward": 322.4046778808406,
+      "cumulative_realized_reward": 323.5546875
+    },
+    "R1-A2": {
+      "cumulative_expected_regret": 56.40546567558605,
+      "cumulative_expected_reward": 341.1523343157023,
+      "cumulative_realized_reward": 341.9609375
+    },
+    "R1-A3": {
+      "cumulative_expected_regret": 36.45677583786061,
+      "cumulative_expected_reward": 361.10102417704184,
+      "cumulative_realized_reward": 361.9765625
+    },
+    "R1-A4": {
+      "cumulative_expected_regret": 49.08525866879848,
+      "cumulative_expected_reward": 348.4725413772976,
+      "cumulative_realized_reward": 349.1484375
+    },
+    "R1-A5": {
+      "cumulative_expected_regret": 67.8439899212105,
+      "cumulative_expected_reward": 329.7138100739685,
+      "cumulative_realized_reward": 330.59375
+    },
+    "R2-A0": {
+      "cumulative_expected_regret": 83.0776093205938,
+      "cumulative_expected_reward": 314.4801906895591,
+      "cumulative_realized_reward": 315.578125
+    },
+    "R2-A1": {
+      "cumulative_expected_regret": 75.13213199815169,
+      "cumulative_expected_reward": 322.4256680896797,
+      "cumulative_realized_reward": 323.609375
+    },
+    "R2-A2": {
+      "cumulative_expected_regret": 56.39952944167718,
+      "cumulative_expected_reward": 341.15827054926194,
+      "cumulative_realized_reward": 341.953125
+    },
+    "R2-A3": {
+      "cumulative_expected_regret": 36.48500236583538,
+      "cumulative_expected_reward": 361.07279764919076,
+      "cumulative_realized_reward": 361.9375
+    },
+    "R2-A4": {
+      "cumulative_expected_regret": 49.09567536534508,
+      "cumulative_expected_reward": 348.4621246800525,
+      "cumulative_realized_reward": 349.1328125
+    },
+    "R2-A5": {
+      "cumulative_expected_regret": 67.83748337111382,
+      "cumulative_expected_reward": 329.7203166235122,
+      "cumulative_realized_reward": 330.5859375
+    },
+    "R3-A0": {
+      "cumulative_expected_regret": 83.07674087667026,
+      "cumulative_expected_reward": 314.4810591334244,
+      "cumulative_realized_reward": 315.5859375
+    },
+    "R3-A1": {
+      "cumulative_expected_regret": 75.117811581656,
+      "cumulative_expected_reward": 322.4399885001767,
+      "cumulative_realized_reward": 323.59375
+    },
+    "R3-A2": {
+      "cumulative_expected_regret": 56.404465123788135,
+      "cumulative_expected_reward": 341.1533348686062,
+      "cumulative_realized_reward": 341.9453125
+    },
+    "R3-A3": {
+      "cumulative_expected_regret": 36.46841866439251,
+      "cumulative_expected_reward": 361.0893813498551,
+      "cumulative_realized_reward": 361.9765625
+    },
+    "R3-A4": {
+      "cumulative_expected_regret": 49.091499662449344,
+      "cumulative_expected_reward": 348.4663003826281,
+      "cumulative_realized_reward": 349.125
+    },
+    "R3-A5": {
+      "cumulative_expected_regret": 67.84334976080635,
+      "cumulative_expected_reward": 329.71445023460547,
+      "cumulative_realized_reward": 330.59375
+    },
+    "R4-A0": {
+      "cumulative_expected_regret": 83.07974154521132,
+      "cumulative_expected_reward": 314.4780584644759,
+      "cumulative_realized_reward": 315.5703125
+    },
+    "R4-A1": {
+      "cumulative_expected_regret": 75.09936018786654,
+      "cumulative_expected_reward": 322.4584398944862,
+      "cumulative_realized_reward": 323.578125
+    },
+    "R4-A2": {
+      "cumulative_expected_regret": 56.42172310764264,
+      "cumulative_expected_reward": 341.13607688318007,
+      "cumulative_realized_reward": 341.921875
+    },
+    "R4-A3": {
+      "cumulative_expected_regret": 36.47873168240664,
+      "cumulative_expected_reward": 361.0790683327941,
+      "cumulative_realized_reward": 361.9453125
+    },
+    "R4-A4": {
+      "cumulative_expected_regret": 49.09235286928982,
+      "cumulative_expected_reward": 348.4654471757822,
+      "cumulative_realized_reward": 349.1328125
+    },
+    "R4-A5": {
+      "cumulative_expected_regret": 67.84239069791573,
+      "cumulative_expected_reward": 329.7154092969722,
+      "cumulative_realized_reward": 330.59375
+    },
+    "C0-A3": {
+      "cumulative_expected_regret": 36.290941280909514,
+      "cumulative_expected_reward": 361.26685872336384,
+      "cumulative_realized_reward": 362.0859375
+    },
+    "C0-A4": {
+      "cumulative_expected_regret": 49.02458233374944,
+      "cumulative_expected_reward": 348.53321771428455,
+      "cumulative_realized_reward": 349.1328125
+    },
+    "oracle": {
+      "cumulative_expected_regret": 4.5167862505746115e-15,
+      "cumulative_expected_reward": 397.55780000286177,
+      "cumulative_realized_reward": 398.203125
+    },
+    "last": {
+      "cumulative_expected_regret": 42.90992122974967,
+      "cumulative_expected_reward": 354.64787865174003,
+      "cumulative_realized_reward": 354.359375
+    },
+    "myopic": {
+      "cumulative_expected_regret": 58.01907704153973,
+      "cumulative_expected_reward": 339.5387228918262,
+      "cumulative_realized_reward": 339.796875
+    },
+    "blind": {
+      "cumulative_expected_regret": 199.44617192542802,
+      "cumulative_expected_reward": 198.11162806034554,
+      "cumulative_realized_reward": 199.046875
+    }
+  },
+  "return": {
+    "R0-A0": {
+      "cumulative_expected_regret": 49.823150913696736,
+      "cumulative_expected_reward": 382.91520616342314,
+      "cumulative_realized_reward": 384.3203125
+    },
+    "R0-A1": {
+      "cumulative_expected_regret": 103.21504776412985,
+      "cumulative_expected_reward": 329.52330926954164,
+      "cumulative_realized_reward": 330.09375
+    },
+    "R0-A2": {
+      "cumulative_expected_regret": 49.71991880610585,
+      "cumulative_expected_reward": 383.01843827287666,
+      "cumulative_realized_reward": 384.3515625
+    },
+    "R0-A3": {
+      "cumulative_expected_regret": 40.93183990705438,
+      "cumulative_expected_reward": 391.8065172677743,
+      "cumulative_realized_reward": 393.5078125
+    },
+    "R0-A4": {
+      "cumulative_expected_regret": 51.31342068892991,
+      "cumulative_expected_reward": 381.42493642831687,
+      "cumulative_realized_reward": 382.8828125
+    },
+    "R0-A5": {
+      "cumulative_expected_regret": 51.48128592727153,
+      "cumulative_expected_reward": 381.2570711153094,
+      "cumulative_realized_reward": 382.375
+    },
+    "R1-A0": {
+      "cumulative_expected_regret": 49.820135867455974,
+      "cumulative_expected_reward": 382.91822121012956,
+      "cumulative_realized_reward": 384.3203125
+    },
+    "R1-A1": {
+      "cumulative_expected_regret": 103.34749290534819,
+      "cumulative_expected_reward": 329.39086412414326,
+      "cumulative_realized_reward": 329.8515625
+    },
+    "R1-A2": {
+      "cumulative_expected_regret": 49.71912101947237,
+      "cumulative_expected_reward": 383.01923605869524,
+      "cumulative_realized_reward": 384.3671875
+    },
+    "R1-A3": {
+      "cumulative_expected_regret": 40.920018119089946,
+      "cumulative_expected_reward": 391.81833905616077,
+      "cumulative_realized_reward": 393.515625
+    },
+    "R1-A4": {
+      "cumulative_expected_regret": 51.31377281035384,
+      "cumulative_expected_reward": 381.42458430689294,
+      "cumulative_realized_reward": 382.8828125
+    },
+    "R1-A5": {
+      "cumulative_expected_regret": 51.48231676073192,
+      "cumulative_expected_reward": 381.256040281849,
+      "cumulative_realized_reward": 382.375
+    },
+    "R2-A0": {
+      "cumulative_expected_regret": 49.82945435424335,
+      "cumulative_expected_reward": 382.9089027226437,
+      "cumulative_realized_reward": 384.3359375
+    },
+    "R2-A1": {
+      "cumulative_expected_regret": 103.49835399505173,
+      "cumulative_expected_reward": 329.24000305953086,
+      "cumulative_realized_reward": 329.90625
+    },
+    "R2-A2": {
+      "cumulative_expected_regret": 49.73199851321988,
+      "cumulative_expected_reward": 383.00635856599547,
+      "cumulative_realized_reward": 384.34375
+    },
+    "R2-A3": {
+      "cumulative_expected_regret": 40.92968351976015,
+      "cumulative_expected_reward": 391.8086736553232,
+      "cumulative_realized_reward": 393.53125
+    },
+    "R2-A4": {
+      "cumulative_expected_regret": 51.32452607523737,
+      "cumulative_expected_reward": 381.41383104224224,
+      "cumulative_realized_reward": 382.8671875
+    },
+    "R2-A5": {
+      "cumulative_expected_regret": 51.488750113792776,
+      "cumulative_expected_reward": 381.24960692902096,
+      "cumulative_realized_reward": 382.3828125
+    },
+    "R3-A0": {
+      "cumulative_expected_regret": 49.828864307375625,
+      "cumulative_expected_reward": 382.9094927695114,
+      "cumulative_realized_reward": 384.3203125
+    },
+    "R3-A1": {
+      "cumulative_expected_regret": 103.36228434519217,
+      "cumulative_expected_reward": 329.3760726899054,
+      "cumulative_realized_reward": 329.7109375
+    },
+    "R3-A2": {
+      "cumulative_expected_regret": 49.72732352965977,
+      "cumulative_expected_reward": 383.01103354943916,
+      "cumulative_realized_reward": 384.3515625
+    },
+    "R3-A3": {
+      "cumulative_expected_regret": 40.92619897422992,
+      "cumulative_expected_reward": 391.81215820036596,
+      "cumulative_realized_reward": 393.515625
+    },
+    "R3-A4": {
+      "cumulative_expected_regret": 51.31388877119025,
+      "cumulative_expected_reward": 381.4244683458237,
+      "cumulative_realized_reward": 382.890625
+    },
+    "R3-A5": {
+      "cumulative_expected_regret": 51.47813610119192,
+      "cumulative_expected_reward": 381.2602209416218,
+      "cumulative_realized_reward": 382.375
+    },
+    "R4-A0": {
+      "cumulative_expected_regret": 49.83061304362491,
+      "cumulative_expected_reward": 382.9077440330293,
+      "cumulative_realized_reward": 384.3359375
+    },
+    "R4-A1": {
+      "cumulative_expected_regret": 103.30692166747394,
+      "cumulative_expected_reward": 329.4314353654481,
+      "cumulative_realized_reward": 330.0
+    },
+    "R4-A2": {
+      "cumulative_expected_regret": 49.735557044972666,
+      "cumulative_expected_reward": 383.0028000343591,
+      "cumulative_realized_reward": 384.3359375
+    },
+    "R4-A3": {
+      "cumulative_expected_regret": 40.92175968835363,
+      "cumulative_expected_reward": 391.81659748690436,
+      "cumulative_realized_reward": 393.5390625
+    },
+    "R4-A4": {
+      "cumulative_expected_regret": 51.318606881621236,
+      "cumulative_expected_reward": 381.41975023492705,
+      "cumulative_realized_reward": 382.890625
+    },
+    "R4-A5": {
+      "cumulative_expected_regret": 51.48568266529037,
+      "cumulative_expected_reward": 381.2526743777562,
+      "cumulative_realized_reward": 382.3828125
+    },
+    "C0-A3": {
+      "cumulative_expected_regret": 41.20500640789396,
+      "cumulative_expected_reward": 391.53335077810334,
+      "cumulative_realized_reward": 393.34375
+    },
+    "C0-A4": {
+      "cumulative_expected_regret": 51.275616972467105,
+      "cumulative_expected_reward": 381.46274014015216,
+      "cumulative_realized_reward": 383.0078125
+    },
+    "oracle": {
+      "cumulative_expected_regret": 5.264018387851621e-15,
+      "cumulative_expected_reward": 432.7383572640829,
+      "cumulative_realized_reward": 434.046875
+    },
+    "last": {
+      "cumulative_expected_regret": 54.59245112584904,
+      "cumulative_expected_reward": 378.1459059990011,
+      "cumulative_realized_reward": 379.46875
+    },
+    "myopic": {
+      "cumulative_expected_regret": 71.99457821168471,
+      "cumulative_expected_reward": 360.7437789803371,
+      "cumulative_realized_reward": 361.859375
+    },
+    "blind": {
+      "cumulative_expected_regret": 238.0417292796228,
+      "cumulative_expected_reward": 194.69662782651721,
+      "cumulative_realized_reward": 194.2421875
+    }
+  },
+  "held_sine": {
+    "R0-A0": {
+      "cumulative_expected_regret": 26.80913571464771,
+      "cumulative_expected_reward": 407.89241566020064,
+      "cumulative_realized_reward": 408.6640625
+    },
+    "R0-A1": {
+      "cumulative_expected_regret": 44.24502876307815,
+      "cumulative_expected_reward": 390.4565226046252,
+      "cumulative_realized_reward": 390.953125
+    },
+    "R0-A2": {
+      "cumulative_expected_regret": 27.39282743527292,
+      "cumulative_expected_reward": 407.30872395657934,
+      "cumulative_realized_reward": 408.234375
+    },
+    "R0-A3": {
+      "cumulative_expected_regret": 38.67547023841689,
+      "cumulative_expected_reward": 396.02608118305216,
+      "cumulative_realized_reward": 396.6015625
+    },
+    "R0-A4": {
+      "cumulative_expected_regret": 29.04662853548143,
+      "cumulative_expected_reward": 405.6549228769727,
+      "cumulative_realized_reward": 406.4921875
+    },
+    "R0-A5": {
+      "cumulative_expected_regret": 26.810047869657865,
+      "cumulative_expected_reward": 407.89150350517593,
+      "cumulative_realized_reward": 408.6796875
+    },
+    "R1-A0": {
+      "cumulative_expected_regret": 26.821076124659157,
+      "cumulative_expected_reward": 407.8804752489086,
+      "cumulative_realized_reward": 408.6953125
+    },
+    "R1-A1": {
+      "cumulative_expected_regret": 44.268698123138165,
+      "cumulative_expected_reward": 390.4328532469517,
+      "cumulative_realized_reward": 390.890625
+    },
+    "R1-A2": {
+      "cumulative_expected_regret": 27.387381908592943,
+      "cumulative_expected_reward": 407.314169480931,
+      "cumulative_realized_reward": 408.28125
+    },
+    "R1-A3": {
+      "cumulative_expected_regret": 38.6660406791525,
+      "cumulative_expected_reward": 396.03551074507413,
+      "cumulative_realized_reward": 396.609375
+    },
+    "R1-A4": {
+      "cumulative_expected_regret": 29.014180285248585,
+      "cumulative_expected_reward": 405.6873711262597,
+      "cumulative_realized_reward": 406.5078125
+    },
+    "R1-A5": {
+      "cumulative_expected_regret": 26.82729317745543,
+      "cumulative_expected_reward": 407.8742581962142,
+      "cumulative_realized_reward": 408.703125
+    },
+    "R2-A0": {
+      "cumulative_expected_regret": 26.593280003973632,
+      "cumulative_expected_reward": 408.10827136947773,
+      "cumulative_realized_reward": 408.90625
+    },
+    "R2-A1": {
+      "cumulative_expected_regret": 44.03183660728246,
+      "cumulative_expected_reward": 390.66971476070466,
+      "cumulative_realized_reward": 391.0546875
+    },
+    "R2-A2": {
+      "cumulative_expected_regret": 27.163782152223575,
+      "cumulative_expected_reward": 407.5377692373004,
+      "cumulative_realized_reward": 408.4921875
+    },
+    "R2-A3": {
+      "cumulative_expected_regret": 38.39754035932492,
+      "cumulative_expected_reward": 396.3040110687725,
+      "cumulative_realized_reward": 396.859375
+    },
+    "R2-A4": {
+      "cumulative_expected_regret": 28.735107570075343,
+      "cumulative_expected_reward": 405.9664438420441,
+      "cumulative_realized_reward": 406.7734375
+    },
+    "R2-A5": {
+      "cumulative_expected_regret": 26.5980970862729,
+      "cumulative_expected_reward": 408.1034542862326,
+      "cumulative_realized_reward": 408.8984375
+    },
+    "R3-A0": {
+      "cumulative_expected_regret": 26.75154544993711,
+      "cumulative_expected_reward": 407.9500059238635,
+      "cumulative_realized_reward": 408.71875
+    },
+    "R3-A1": {
+      "cumulative_expected_regret": 44.14153027263819,
+      "cumulative_expected_reward": 390.5600210988923,
+      "cumulative_realized_reward": 391.0
+    },
+    "R3-A2": {
+      "cumulative_expected_regret": 27.332956978345464,
+      "cumulative_expected_reward": 407.36859441013075,
+      "cumulative_realized_reward": 408.3125
+    },
+    "R3-A3": {
+      "cumulative_expected_regret": 38.627867104904,
+      "cumulative_expected_reward": 396.07368431892246,
+      "cumulative_realized_reward": 396.609375
+    },
+    "R3-A4": {
+      "cumulative_expected_regret": 29.00245667195486,
+      "cumulative_expected_reward": 405.69909474044107,
+      "cumulative_realized_reward": 406.53125
+    },
+    "R3-A5": {
+      "cumulative_expected_regret": 26.754185381432762,
+      "cumulative_expected_reward": 407.9473659917712,
+      "cumulative_realized_reward": 408.734375
+    },
+    "R4-A0": {
+      "cumulative_expected_regret": 26.522271825335338,
+      "cumulative_expected_reward": 408.1792795485817,
+      "cumulative_realized_reward": 408.9921875
+    },
+    "R4-A1": {
+      "cumulative_expected_regret": 44.05413510553626,
+      "cumulative_expected_reward": 390.64741626393516,
+      "cumulative_realized_reward": 391.078125
+    },
+    "R4-A2": {
+      "cumulative_expected_regret": 27.111897930728446,
+      "cumulative_expected_reward": 407.5896534577478,
+      "cumulative_realized_reward": 408.5546875
+    },
+    "R4-A3": {
+      "cumulative_expected_regret": 38.37963336620669,
+      "cumulative_expected_reward": 396.32191805914044,
+      "cumulative_realized_reward": 396.8203125
+    },
+    "R4-A4": {
+      "cumulative_expected_regret": 28.69446910417537,
+      "cumulative_expected_reward": 406.00708231073804,
+      "cumulative_realized_reward": 406.8359375
+    },
+    "R4-A5": {
+      "cumulative_expected_regret": 26.5419248630933,
+      "cumulative_expected_reward": 408.1596265088301,
+      "cumulative_realized_reward": 408.9609375
+    },
+    "C0-A3": {
+      "cumulative_expected_regret": 48.93005181292392,
+      "cumulative_expected_reward": 385.77149961015675,
+      "cumulative_realized_reward": 386.2109375
+    },
+    "C0-A4": {
+      "cumulative_expected_regret": 39.60635734444804,
+      "cumulative_expected_reward": 395.09519407787593,
+      "cumulative_realized_reward": 395.609375
+    },
+    "oracle": {
+      "cumulative_expected_regret": 4.924012586560167e-15,
+      "cumulative_expected_reward": 434.70155137218535,
+      "cumulative_realized_reward": 435.4140625
+    },
+    "last": {
+      "cumulative_expected_regret": 60.52587705827318,
+      "cumulative_expected_reward": 374.1756740945857,
+      "cumulative_realized_reward": 374.34375
+    },
+    "myopic": {
+      "cumulative_expected_regret": 80.3364003568422,
+      "cumulative_expected_reward": 354.3651510544587,
+      "cumulative_realized_reward": 354.65625
+    },
+    "blind": {
+      "cumulative_expected_regret": 239.46628137239168,
+      "cumulative_expected_reward": 195.23527000751346,
+      "cumulative_realized_reward": 195.59375
+    }
+  },
+  "held_envelope": {
+    "R0-A0": {
+      "cumulative_expected_regret": 13.371640722041775,
+      "cumulative_expected_reward": 421.904682346154,
+      "cumulative_realized_reward": 421.234375
+    },
+    "R0-A1": {
+      "cumulative_expected_regret": 34.19284263085865,
+      "cumulative_expected_reward": 401.08348042104626,
+      "cumulative_realized_reward": 400.6484375
+    },
+    "R0-A2": {
+      "cumulative_expected_regret": 13.87221236878031,
+      "cumulative_expected_reward": 421.4041106963414,
+      "cumulative_realized_reward": 420.84375
+    },
+    "R0-A3": {
+      "cumulative_expected_regret": 26.902282058494166,
+      "cumulative_expected_reward": 408.3740410245373,
+      "cumulative_realized_reward": 407.4765625
+    },
+    "R0-A4": {
+      "cumulative_expected_regret": 16.512868711961346,
+      "cumulative_expected_reward": 418.76345437171403,
+      "cumulative_realized_reward": 417.96875
+    },
+    "R0-A5": {
+      "cumulative_expected_regret": 13.39564079901902,
+      "cumulative_expected_reward": 421.88068227027543,
+      "cumulative_realized_reward": 421.2109375
+    },
+    "R1-A0": {
+      "cumulative_expected_regret": 13.356165860204783,
+      "cumulative_expected_reward": 421.9201572081074,
+      "cumulative_realized_reward": 421.25
+    },
+    "R1-A1": {
+      "cumulative_expected_regret": 34.222172621219215,
+      "cumulative_expected_reward": 401.0541504287394,
+      "cumulative_realized_reward": 400.609375
+    },
+    "R1-A2": {
+      "cumulative_expected_regret": 13.86302161463027,
+      "cumulative_expected_reward": 421.4133014513063,
+      "cumulative_realized_reward": 420.84375
+    },
+    "R1-A3": {
+      "cumulative_expected_regret": 26.897592502034968,
+      "cumulative_expected_reward": 408.37873057852266,
+      "cumulative_realized_reward": 407.5
+    },
+    "R1-A4": {
+      "cumulative_expected_regret": 16.526539536080236,
+      "cumulative_expected_reward": 418.7497835495742,
+      "cumulative_realized_reward": 417.9375
+    },
+    "R1-A5": {
+      "cumulative_expected_regret": 13.379650545830373,
+      "cumulative_expected_reward": 421.8966725238133,
+      "cumulative_realized_reward": 421.21875
+    },
+    "R2-A0": {
+      "cumulative_expected_regret": 13.415698030970816,
+      "cumulative_expected_reward": 421.8606250381563,
+      "cumulative_realized_reward": 421.1171875
+    },
+    "R2-A1": {
+      "cumulative_expected_regret": 34.28613689010672,
+      "cumulative_expected_reward": 400.9901861620601,
+      "cumulative_realized_reward": 400.6171875
+    },
+    "R2-A2": {
+      "cumulative_expected_regret": 13.920367885377345,
+      "cumulative_expected_reward": 421.35595518065384,
+      "cumulative_realized_reward": 420.75
+    },
+    "R2-A3": {
+      "cumulative_expected_regret": 26.9774221248299,
+      "cumulative_expected_reward": 408.2989009557641,
+      "cumulative_realized_reward": 407.4453125
+    },
+    "R2-A4": {
+      "cumulative_expected_regret": 16.5631903147696,
+      "cumulative_expected_reward": 418.71313276991714,
+      "cumulative_realized_reward": 417.9140625
+    },
+    "R2-A5": {
+      "cumulative_expected_regret": 13.441834263678174,
+      "cumulative_expected_reward": 421.8344888065476,
+      "cumulative_realized_reward": 421.1015625
+    },
+    "R3-A0": {
+      "cumulative_expected_regret": 13.369465822128404,
+      "cumulative_expected_reward": 421.9068572446704,
+      "cumulative_realized_reward": 421.2421875
+    },
+    "R3-A1": {
+      "cumulative_expected_regret": 34.16251040851057,
+      "cumulative_expected_reward": 401.11381264121155,
+      "cumulative_realized_reward": 400.6796875
+    },
+    "R3-A2": {
+      "cumulative_expected_regret": 13.864992124978016,
+      "cumulative_expected_reward": 421.41133093921235,
+      "cumulative_realized_reward": 420.859375
+    },
+    "R3-A3": {
+      "cumulative_expected_regret": 26.922172058926662,
+      "cumulative_expected_reward": 408.3541510233772,
+      "cumulative_realized_reward": 407.4921875
+    },
+    "R3-A4": {
+      "cumulative_expected_regret": 16.50655183728304,
+      "cumulative_expected_reward": 418.7697712472873,
+      "cumulative_realized_reward": 417.9765625
+    },
+    "R3-A5": {
+      "cumulative_expected_regret": 13.38998071005335,
+      "cumulative_expected_reward": 421.8863423583098,
+      "cumulative_realized_reward": 421.21875
+    },
+    "R4-A0": {
+      "cumulative_expected_regret": 13.436865000294347,
+      "cumulative_expected_reward": 421.83945806883276,
+      "cumulative_realized_reward": 421.0859375
+    },
+    "R4-A1": {
+      "cumulative_expected_regret": 34.28211461973842,
+      "cumulative_expected_reward": 400.99420843235566,
+      "cumulative_realized_reward": 400.65625
+    },
+    "R4-A2": {
+      "cumulative_expected_regret": 13.947688404103246,
+      "cumulative_expected_reward": 421.32863466179697,
+      "cumulative_realized_reward": 420.7109375
+    },
+    "R4-A3": {
+      "cumulative_expected_regret": 27.01089985089493,
+      "cumulative_expected_reward": 408.26542322995374,
+      "cumulative_realized_reward": 407.4140625
+    },
+    "R4-A4": {
+      "cumulative_expected_regret": 16.571137836519483,
+      "cumulative_expected_reward": 418.70518524979707,
+      "cumulative_realized_reward": 417.8984375
+    },
+    "R4-A5": {
+      "cumulative_expected_regret": 13.463732847885694,
+      "cumulative_expected_reward": 421.8125902223401,
+      "cumulative_realized_reward": 421.0703125
+    },
+    "C0-A3": {
+      "cumulative_expected_regret": 22.264963845347665,
+      "cumulative_expected_reward": 413.0113592586713,
+      "cumulative_realized_reward": 412.59375
+    },
+    "C0-A4": {
+      "cumulative_expected_regret": 13.0941984836536,
+      "cumulative_expected_reward": 422.1821246307809,
+      "cumulative_realized_reward": 421.546875
+    },
+    "oracle": {
+      "cumulative_expected_regret": 4.91707369265626e-15,
+      "cumulative_expected_reward": 435.27632306935266,
+      "cumulative_realized_reward": 434.671875
+    },
+    "last": {
+      "cumulative_expected_regret": 61.07785686128773,
+      "cumulative_expected_reward": 374.1984660422895,
+      "cumulative_realized_reward": 373.765625
+    },
+    "myopic": {
+      "cumulative_expected_regret": 80.68089468975086,
+      "cumulative_expected_reward": 354.5954283901956,
+      "cumulative_realized_reward": 353.890625
+    },
+    "blind": {
+      "cumulative_expected_regret": 239.91790371434035,
+      "cumulative_expected_reward": 195.35841938483645,
+      "cumulative_realized_reward": 194.9765625
+    }
+  },
+  "novel_joint": {
+    "R0-A0": {
+      "cumulative_expected_regret": 73.8245046158138,
+      "cumulative_expected_reward": 291.1977963320096,
+      "cumulative_realized_reward": 289.921875
+    },
+    "R0-A1": {
+      "cumulative_expected_regret": 59.46741991679997,
+      "cumulative_expected_reward": 305.55488101008814,
+      "cumulative_realized_reward": 306.203125
+    },
+    "R0-A2": {
+      "cumulative_expected_regret": 44.97258427796646,
+      "cumulative_expected_reward": 320.04971671348903,
+      "cumulative_realized_reward": 319.5546875
+    },
+    "R0-A3": {
+      "cumulative_expected_regret": 35.38962683481837,
+      "cumulative_expected_reward": 329.63267417551833,
+      "cumulative_realized_reward": 329.8671875
+    },
+    "R0-A4": {
+      "cumulative_expected_regret": 38.24147565525226,
+      "cumulative_expected_reward": 326.7808253315743,
+      "cumulative_realized_reward": 326.0859375
+    },
+    "R0-A5": {
+      "cumulative_expected_regret": 54.14023103233069,
+      "cumulative_expected_reward": 310.882069983345,
+      "cumulative_realized_reward": 310.3125
+    },
+    "R1-A0": {
+      "cumulative_expected_regret": 73.83203474975585,
+      "cumulative_expected_reward": 291.19026619935175,
+      "cumulative_realized_reward": 289.8984375
+    },
+    "R1-A1": {
+      "cumulative_expected_regret": 59.45493300957361,
+      "cumulative_expected_reward": 305.567367914191,
+      "cumulative_realized_reward": 306.3984375
+    },
+    "R1-A2": {
+      "cumulative_expected_regret": 44.990069169078424,
+      "cumulative_expected_reward": 320.03223182365764,
+      "cumulative_realized_reward": 319.515625
+    },
+    "R1-A3": {
+      "cumulative_expected_regret": 35.37193095311737,
+      "cumulative_expected_reward": 329.6503700570611,
+      "cumulative_realized_reward": 329.90625
+    },
+    "R1-A4": {
+      "cumulative_expected_regret": 38.24668603228662,
+      "cumulative_expected_reward": 326.77561495499685,
+      "cumulative_realized_reward": 326.125
+    },
+    "R1-A5": {
+      "cumulative_expected_regret": 54.13833100748036,
+      "cumulative_expected_reward": 310.88397000875557,
+      "cumulative_realized_reward": 310.34375
+    },
+    "R2-A0": {
+      "cumulative_expected_regret": 73.83559963667813,
+      "cumulative_expected_reward": 291.1867013127194,
+      "cumulative_realized_reward": 289.828125
+    },
+    "R2-A1": {
+      "cumulative_expected_regret": 59.49558917136767,
+      "cumulative_expected_reward": 305.5267117591575,
+      "cumulative_realized_reward": 306.28125
+    },
+    "R2-A2": {
+      "cumulative_expected_regret": 44.9916651901616,
+      "cumulative_expected_reward": 320.030635801726,
+      "cumulative_realized_reward": 319.53125
+    },
+    "R2-A3": {
+      "cumulative_expected_regret": 35.328441433294515,
+      "cumulative_expected_reward": 329.6938595776155,
+      "cumulative_realized_reward": 329.921875
+    },
+    "R2-A4": {
+      "cumulative_expected_regret": 38.232382413360085,
+      "cumulative_expected_reward": 326.7899185719434,
+      "cumulative_realized_reward": 326.1328125
+    },
+    "R2-A5": {
+      "cumulative_expected_regret": 54.14074640465458,
+      "cumulative_expected_reward": 310.8815546100377,
+      "cumulative_realized_reward": 310.34375
+    },
+    "R3-A0": {
+      "cumulative_expected_regret": 73.83054938557893,
+      "cumulative_expected_reward": 291.19175156374695,
+      "cumulative_realized_reward": 289.8828125
+    },
+    "R3-A1": {
+      "cumulative_expected_regret": 59.457668568471746,
+      "cumulative_expected_reward": 305.56463235610863,
+      "cumulative_realized_reward": 306.421875
+    },
+    "R3-A2": {
+      "cumulative_expected_regret": 44.97548732368,
+      "cumulative_expected_reward": 320.0468136687996,
+      "cumulative_realized_reward": 319.5546875
+    },
+    "R3-A3": {
+      "cumulative_expected_regret": 35.378356039977675,
+      "cumulative_expected_reward": 329.64394497146714,
+      "cumulative_realized_reward": 329.890625
+    },
+    "R3-A4": {
+      "cumulative_expected_regret": 38.2389976790883,
+      "cumulative_expected_reward": 326.78330330806784,
+      "cumulative_realized_reward": 326.078125
+    },
+    "R3-A5": {
+      "cumulative_expected_regret": 54.14059922891704,
+      "cumulative_expected_reward": 310.88170178682776,
+      "cumulative_realized_reward": 310.3203125
+    },
+    "R4-A0": {
+      "cumulative_expected_regret": 73.83525466023548,
+      "cumulative_expected_reward": 291.18704628938576,
+      "cumulative_realized_reward": 289.8125
+    },
+    "R4-A1": {
+      "cumulative_expected_regret": 59.4955406832955,
+      "cumulative_expected_reward": 305.52676023740787,
+      "cumulative_realized_reward": 306.515625
+    },
+    "R4-A2": {
+      "cumulative_expected_regret": 44.98642319127919,
+      "cumulative_expected_reward": 320.03587780206,
+      "cumulative_realized_reward": 319.5390625
+    },
+    "R4-A3": {
+      "cumulative_expected_regret": 35.33725469956583,
+      "cumulative_expected_reward": 329.6850463122537,
+      "cumulative_realized_reward": 329.9296875
+    },
+    "R4-A4": {
+      "cumulative_expected_regret": 38.22476222108986,
+      "cumulative_expected_reward": 326.79753876361065,
+      "cumulative_realized_reward": 326.1328125
+    },
+    "R4-A5": {
+      "cumulative_expected_regret": 54.12717837740672,
+      "cumulative_expected_reward": 310.89512263593497,
+      "cumulative_realized_reward": 310.34375
+    },
+    "C0-A3": {
+      "cumulative_expected_regret": 35.98581104648953,
+      "cumulative_expected_reward": 329.0364899614069,
+      "cumulative_realized_reward": 329.265625
+    },
+    "C0-A4": {
+      "cumulative_expected_regret": 39.06626356645904,
+      "cumulative_expected_reward": 325.95603740477236,
+      "cumulative_realized_reward": 325.625
+    },
+    "oracle": {
+      "cumulative_expected_regret": 4.335941328204029e-15,
+      "cumulative_expected_reward": 365.02230094140396,
+      "cumulative_realized_reward": 364.7578125
+    },
+    "last": {
+      "cumulative_expected_regret": 26.936098686040737,
+      "cumulative_expected_reward": 338.08620226266794,
+      "cumulative_realized_reward": 338.5234375
+    },
+    "myopic": {
+      "cumulative_expected_regret": 38.77491706086914,
+      "cumulative_expected_reward": 326.2473837847356,
+      "cumulative_realized_reward": 325.6484375
+    },
+    "blind": {
+      "cumulative_expected_regret": 153.75756151215853,
+      "cumulative_expected_reward": 211.26473941706354,
+      "cumulative_realized_reward": 211.65625
+    }
+  },
+  "drop": {
+    "R0-A0": {
+      "cumulative_expected_regret": 66.67642301988235,
+      "cumulative_expected_reward": 368.0276597610209,
+      "cumulative_realized_reward": 367.5546875
+    },
+    "R0-A1": {
+      "cumulative_expected_regret": 105.00298293466403,
+      "cumulative_expected_reward": 329.70109979546396,
+      "cumulative_realized_reward": 328.875
+    },
+    "R0-A2": {
+      "cumulative_expected_regret": 66.06806520819009,
+      "cumulative_expected_reward": 368.6360175558948,
+      "cumulative_realized_reward": 368.2109375
+    },
+    "R0-A3": {
+      "cumulative_expected_regret": 73.58333002077416,
+      "cumulative_expected_reward": 361.1207527225488,
+      "cumulative_realized_reward": 360.609375
+    },
+    "R0-A4": {
+      "cumulative_expected_regret": 66.21216659219135,
+      "cumulative_expected_reward": 368.4919161972939,
+      "cumulative_realized_reward": 367.9453125
+    },
+    "R0-A5": {
+      "cumulative_expected_regret": 66.2959244893791,
+      "cumulative_expected_reward": 368.4081583006773,
+      "cumulative_realized_reward": 367.78125
+    },
+    "R1-A0": {
+      "cumulative_expected_regret": 66.67199629537208,
+      "cumulative_expected_reward": 368.032086485764,
+      "cumulative_realized_reward": 367.5546875
+    },
+    "R1-A1": {
+      "cumulative_expected_regret": 104.9855633632069,
+      "cumulative_expected_reward": 329.7185193672194,
+      "cumulative_realized_reward": 328.7734375
+    },
+    "R1-A2": {
+      "cumulative_expected_regret": 66.08789163308029,
+      "cumulative_expected_reward": 368.6161911294912,
+      "cumulative_realized_reward": 368.171875
+    },
+    "R1-A3": {
+      "cumulative_expected_regret": 73.59749948905664,
+      "cumulative_expected_reward": 361.1065832528402,
+      "cumulative_realized_reward": 360.6015625
+    },
+    "R1-A4": {
+      "cumulative_expected_regret": 66.22361994284802,
+      "cumulative_expected_reward": 368.4804628472193,
+      "cumulative_realized_reward": 367.9375
+    },
+    "R1-A5": {
+      "cumulative_expected_regret": 66.31888802686444,
+      "cumulative_expected_reward": 368.38519475911744,
+      "cumulative_realized_reward": 367.8125
+    },
+    "R2-A0": {
+      "cumulative_expected_regret": 66.6091408387656,
+      "cumulative_expected_reward": 368.0949419429526,
+      "cumulative_realized_reward": 367.5390625
+    },
+    "R2-A1": {
+      "cumulative_expected_regret": 105.05685405657277,
+      "cumulative_expected_reward": 329.64722868119134,
+      "cumulative_realized_reward": 328.5703125
+    },
+    "R2-A2": {
+      "cumulative_expected_regret": 66.07234764219538,
+      "cumulative_expected_reward": 368.6317351242178,
+      "cumulative_realized_reward": 368.15625
+    },
+    "R2-A3": {
+      "cumulative_expected_regret": 73.5737126141903,
+      "cumulative_expected_reward": 361.1303701287834,
+      "cumulative_realized_reward": 360.671875
+    },
+    "R2-A4": {
+      "cumulative_expected_regret": 66.21135608152326,
+      "cumulative_expected_reward": 368.4927267070743,
+      "cumulative_realized_reward": 367.953125
+    },
+    "R2-A5": {
+      "cumulative_expected_regret": 66.28394762041717,
+      "cumulative_expected_reward": 368.42013516719453,
+      "cumulative_realized_reward": 367.71875
+    },
+    "R3-A0": {
+      "cumulative_expected_regret": 66.66974316168489,
+      "cumulative_expected_reward": 368.03433962049894,
+      "cumulative_realized_reward": 367.515625
+    },
+    "R3-A1": {
+      "cumulative_expected_regret": 104.99634265057466,
+      "cumulative_expected_reward": 329.7077400838898,
+      "cumulative_realized_reward": 328.7890625
+    },
+    "R3-A2": {
+      "cumulative_expected_regret": 66.05349531785396,
+      "cumulative_expected_reward": 368.65058744634734,
+      "cumulative_realized_reward": 368.171875
+    },
+    "R3-A3": {
+      "cumulative_expected_regret": 73.54039694307721,
+      "cumulative_expected_reward": 361.16368579748087,
+      "cumulative_realized_reward": 360.6484375
+    },
+    "R3-A4": {
+      "cumulative_expected_regret": 66.19298592619089,
+      "cumulative_expected_reward": 368.5110968639492,
+      "cumulative_realized_reward": 367.984375
+    },
+    "R3-A5": {
+      "cumulative_expected_regret": 66.26924119807518,
+      "cumulative_expected_reward": 368.43484159139916,
+      "cumulative_realized_reward": 367.796875
+    },
+    "R4-A0": {
+      "cumulative_expected_regret": 66.62842700436158,
+      "cumulative_expected_reward": 368.07565577491187,
+      "cumulative_realized_reward": 367.53125
+    },
+    "R4-A1": {
+      "cumulative_expected_regret": 105.21467127680808,
+      "cumulative_expected_reward": 329.48941146358266,
+      "cumulative_realized_reward": 328.5078125
+    },
+    "R4-A2": {
+      "cumulative_expected_regret": 66.06435961291936,
+      "cumulative_expected_reward": 368.6397231517476,
+      "cumulative_realized_reward": 368.15625
+    },
+    "R4-A3": {
+      "cumulative_expected_regret": 73.59628000838711,
+      "cumulative_expected_reward": 361.107802732673,
+      "cumulative_realized_reward": 360.6015625
+    },
+    "R4-A4": {
+      "cumulative_expected_regret": 66.23930177523653,
+      "cumulative_expected_reward": 368.46478101360844,
+      "cumulative_realized_reward": 367.921875
+    },
+    "R4-A5": {
+      "cumulative_expected_regret": 66.27079475565552,
+      "cumulative_expected_reward": 368.4332880296279,
+      "cumulative_realized_reward": 367.6953125
+    },
+    "C0-A3": {
+      "cumulative_expected_regret": 69.60208019386118,
+      "cumulative_expected_reward": 365.10200249642367,
+      "cumulative_realized_reward": 364.859375
+    },
+    "C0-A4": {
+      "cumulative_expected_regret": 60.55456524533656,
+      "cumulative_expected_reward": 374.14951752580237,
+      "cumulative_realized_reward": 374.25
+    },
+    "oracle": {
+      "cumulative_expected_regret": 53.7257411434548,
+      "cumulative_expected_reward": 380.9783416381106,
+      "cumulative_realized_reward": 381.0078125
+    },
+    "last": {
+      "cumulative_expected_regret": 73.2070755972527,
+      "cumulative_expected_reward": 361.4970071176067,
+      "cumulative_realized_reward": 361.671875
+    },
+    "myopic": {
+      "cumulative_expected_regret": 80.2640066058375,
+      "cumulative_expected_reward": 354.4400761788711,
+      "cumulative_realized_reward": 355.015625
+    },
+    "blind": {
+      "cumulative_expected_regret": 238.55368500730765,
+      "cumulative_expected_reward": 196.15039780308143,
+      "cumulative_realized_reward": 196.8671875
+    }
+  }
+}

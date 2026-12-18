@@ -256,3 +256,4 @@ Not financial advice. Nothing here recommends buying or selling any asset.
 - [Learning to Learn: Do Acquired Learning Rules Improve Decision-Making?](research-notes/h1-learning-to-learn/README.md)
 - [From Discovery to Capability: Reusing Programs to Solve New Problems](research-notes/h2-discovery-to-capability/README.md)
 - [What Actually Transfers in Self-Improving Systems: Evidence from Six Lines of Study](research-notes/track-g-what-transfers/README.md) (synthesis, exploratory)
+- [When Accurate Memories Become Harmful](research-notes/when-accurate-memories-become-harmful/README.md) — When historical knowledge helps or hurts in four synthetic adaptation studies.
