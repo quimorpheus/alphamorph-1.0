@@ -1,0 +1,315 @@
+{
+ "format": "alphamorph/2.0-alpha5-preview-trace/v3c",
+ "status": "Architecture preview: aggregate trace derived from private records; not an execution log",
+ "milestone": "AlphaMorph 2.0 alpha.5 (private architecture milestone)",
+ "labels": "S1-S6, P0-P2 and K1-K5 are labels local to this preview; private identifiers are withheld",
+ "family": {
+  "design": "2 generations x 1 cycle, frozen before the family was created",
+  "condition": "acquired-proposer condition",
+  "proposer": "Thompson-sampling composition-policy selector",
+  "gate": "protected gate (equal evaluations)",
+  "cpu_budget_per_search_run_s": 50,
+  "search_run_stop": "CPU budget (runs may evaluate beyond the scoring cutoff)",
+  "scoring": "solves counted within a fixed evaluation cutoff",
+  "runner_invocations": 1,
+  "lifecycle_steps": 6,
+  "provenance_chain_ok": true,
+  "family_cpu": "under 6 CPU-minutes in total",
+  "task_overlap": 0,
+  "substrate": "integer-sequence (OEIS) program search on development tasks; identities withheld",
+  "strategy_labels": {
+   "F": "content filter on the search prior",
+   "R": "refit the search prior from stored programs"
+  },
+  "withheld": "task and block sizes, absolute solve counts, exact CPU usage, evaluation cutoffs, internal strategy and gate names, and dates of the private run"
+ },
+ "steps": [
+  {
+   "id": "S1",
+   "previous": "family",
+   "generation": 1,
+   "kind": "init"
+  },
+  {
+   "id": "S2",
+   "previous": "S1",
+   "generation": 1,
+   "kind": "run"
+  },
+  {
+   "id": "S3",
+   "previous": "S2",
+   "generation": 1,
+   "kind": "final"
+  },
+  {
+   "id": "S4",
+   "previous": "S3",
+   "generation": 2,
+   "kind": "init"
+  },
+  {
+   "id": "S5",
+   "previous": "S4",
+   "generation": 2,
+   "kind": "run"
+  },
+  {
+   "id": "S6",
+   "previous": "S5",
+   "generation": 2,
+   "kind": "final"
+  }
+ ],
+ "generations": [
+  {
+   "generation": 1,
+   "parent_generation": null,
+   "proposer_at_start": {
+    "state": "P0",
+    "inherited": false,
+    "selector_state_counter": 0,
+    "thompson_draw_index_used": 1
+   },
+   "proposer_at_end": "P1",
+   "knowledge": {
+    "inherited": 0,
+    "acquired": 1,
+    "retained_at_end": 1,
+    "inherited_labels": [],
+    "acquired_labels": [
+     "K1"
+    ],
+    "retained_labels": [
+     "K1"
+    ]
+   },
+   "cycle_runs": {
+    "incumbent": {
+     "knowledge_items_in_search_prior": 0,
+     "inherited_items_in_search_prior": 0
+    },
+    "candidate": {
+     "knowledge_items_in_search_prior": 1,
+     "inherited_items_in_search_prior": 0
+    }
+   },
+   "proposal": {
+    "strategy": "F",
+    "knowledge_items_in_candidate_prior": 1
+   },
+   "gate": {
+    "rule": "protected gate",
+    "basis": "equal-evaluations",
+    "validity": "valid",
+    "behavioural_thresholds": {
+     "min_net_per_block": 1,
+     "min_net_total": 3
+    },
+    "other_clauses": "validity and cost-matched clauses; the cost clause was not reached because the behavioural thresholds failed",
+    "blocks": {
+     "B1": {
+      "gained": 0,
+      "lost": 0,
+      "net": 0
+     },
+     "B2": {
+      "gained": 0,
+      "lost": 0,
+      "net": 0
+     }
+    },
+    "total_net": 0,
+    "sign_test_p": 1.0,
+    "failing_behavioural_clauses": [
+     "B1 net 0 < 1",
+     "B2 net 0 < 1",
+     "total net 0 < 3"
+    ],
+    "decision": "reject"
+   },
+   "proposer_feedback_net": 0,
+   "adoptions": 0,
+   "rejections": 1,
+   "rollbacks": 0,
+   "monitor_looks": 0,
+   "final_check": {
+    "comparison": "final ACTIVE versus initial ACTIVE on the hold-out block (the same record, because nothing was adopted)",
+    "final_equals_initial": true,
+    "net": 0
+   }
+  },
+  {
+   "generation": 2,
+   "parent_generation": 1,
+   "proposer_at_start": {
+    "state": "P1",
+    "inherited": true,
+    "selector_state_counter": 1,
+    "thompson_draw_index_used": 2
+   },
+   "proposer_at_end": "P2",
+   "knowledge": {
+    "inherited": 1,
+    "acquired": 4,
+    "retained_at_end": 5,
+    "inherited_labels": [
+     "K1"
+    ],
+    "acquired_labels": [
+     "K2",
+     "K3",
+     "K4",
+     "K5"
+    ],
+    "retained_labels": [
+     "K1",
+     "K2",
+     "K3",
+     "K4",
+     "K5"
+    ]
+   },
+   "cycle_runs": {
+    "incumbent": {
+     "knowledge_items_in_search_prior": 0,
+     "inherited_items_in_search_prior": 0
+    },
+    "candidate": {
+     "knowledge_items_in_search_prior": 5,
+     "inherited_items_in_search_prior": 1
+    }
+   },
+   "proposal": {
+    "strategy": "R",
+    "knowledge_items_in_candidate_prior": 5
+   },
+   "gate": {
+    "rule": "protected gate",
+    "basis": "equal-evaluations",
+    "validity": "valid",
+    "behavioural_thresholds": {
+     "min_net_per_block": 1,
+     "min_net_total": 3
+    },
+    "other_clauses": "validity and cost-matched clauses; the cost clause was not reached because the behavioural thresholds failed",
+    "blocks": {
+     "B1": {
+      "gained": 2,
+      "lost": 0,
+      "net": 2
+     },
+     "B2": {
+      "gained": 0,
+      "lost": 0,
+      "net": 0
+     }
+    },
+    "total_net": 2,
+    "sign_test_p": 0.25,
+    "failing_behavioural_clauses": [
+     "B2 net 0 < 1",
+     "total net 2 < 3"
+    ],
+    "decision": "reject"
+   },
+   "proposer_feedback_net": 2,
+   "adoptions": 0,
+   "rejections": 1,
+   "rollbacks": 0,
+   "monitor_looks": 0,
+   "final_check": {
+    "comparison": "final ACTIVE versus initial ACTIVE on the hold-out block (the same record, because nothing was adopted)",
+    "final_equals_initial": true,
+    "net": 0
+   }
+  }
+ ],
+ "transmission": {
+  "knowledge_equal_to_generation_1_final": true,
+  "knowledge_digest_matches_configuration": true,
+  "mechanism_records_byte_identical": 3,
+  "provenance_reverified_against_generation_1_run_record": true
+ },
+ "counterfactual_generation_2_proposal": [
+  {
+   "id": "a",
+   "variant": "recorded: inherited proposer, inherited item present",
+   "selector": "inherited",
+   "bookkeeping": "inherited",
+   "inherited_item_available": true,
+   "draw_index": 2,
+   "last_context": -1,
+   "strategy": "R",
+   "knowledge_items_in_candidate_prior": 5,
+   "inherited_item_in_candidate_prior": true
+  },
+  {
+   "id": "b",
+   "variant": "fresh proposer, inherited item present",
+   "selector": "fresh",
+   "bookkeeping": "fresh",
+   "inherited_item_available": true,
+   "draw_index": 1,
+   "last_context": 0,
+   "strategy": "F",
+   "knowledge_items_in_candidate_prior": 3,
+   "inherited_item_in_candidate_prior": false
+  },
+  {
+   "id": "c",
+   "variant": "inherited proposer, inherited item removed",
+   "selector": "inherited",
+   "bookkeeping": "inherited",
+   "inherited_item_available": false,
+   "draw_index": 2,
+   "last_context": -1,
+   "strategy": "R",
+   "knowledge_items_in_candidate_prior": 4,
+   "inherited_item_in_candidate_prior": false
+  },
+  {
+   "id": "d",
+   "variant": "no inheritance at all",
+   "selector": "fresh",
+   "bookkeeping": "fresh",
+   "inherited_item_available": false,
+   "draw_index": 1,
+   "last_context": 0,
+   "strategy": "F",
+   "knowledge_items_in_candidate_prior": 2,
+   "inherited_item_in_candidate_prior": false
+  },
+  {
+   "id": "e1",
+   "variant": "inherited selector, fresh bookkeeping (synthetic)",
+   "selector": "inherited",
+   "bookkeeping": "fresh",
+   "inherited_item_available": true,
+   "draw_index": 2,
+   "last_context": 0,
+   "strategy": "R",
+   "knowledge_items_in_candidate_prior": 5,
+   "inherited_item_in_candidate_prior": true
+  },
+  {
+   "id": "e2",
+   "variant": "fresh selector, inherited bookkeeping (synthetic)",
+   "selector": "fresh",
+   "bookkeeping": "inherited",
+   "inherited_item_available": true,
+   "draw_index": 1,
+   "last_context": -1,
+   "strategy": "F",
+   "knowledge_items_in_candidate_prior": 3,
+   "inherited_item_in_candidate_prior": false
+  }
+ ],
+ "interpretation": [
+  "Inherited proposer state changed generation 2's selected strategy (R instead of F).",
+  "At this seed the advanced draw index sufficed for that switch, and generation 1's reward feedback was unnecessary for this choice (separate synthetic probes by the verification pass; the six rows here do not by themselves separate the draw index from the posterior update).",
+  "Under R one inherited item entered the candidate's search prior; per-solve use is not identifiable.",
+  "Both candidates failed the gate's behavioural thresholds; nothing was adopted, so monitoring and rollback were not exercised on this run.",
+  "Benefit of inheritance was not measured: neither the alternative candidate nor a matched sibling was run."
+ ]
+}

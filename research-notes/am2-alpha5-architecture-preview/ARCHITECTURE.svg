@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 660" width="1040" height="660" font-family="Inter, Helvetica, Arial, sans-serif" font-size="13">
+  <title>AlphaMorph 2.0 alpha.5 architecture preview: one generation link</title>
+  <desc>Two generations of an AlphaMorph 2.0 research lineage. Each generation contains a proposer, a discovery executor, a knowledge store and a protected gate. A generation link transmits mechanism records (including proposer state) byte-identically and re-verifies the inherited knowledge and its provenance. Monitoring and rollback exist but were verified only on fixtures. The trusted boundary keeps evaluation, budgets and task hygiene outside candidate control.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fa8"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1040" height="660" fill="#ffffff"/>
+  <text x="24" y="34" font-size="19" font-weight="700" fill="#111">AlphaMorph 2.0 · alpha.5 architecture preview</text>
+  <text x="24" y="56" fill="#444">One automatic generation link, as exercised on the private run (2 generations × 1 cycle, development tasks). Source code is private.</text>
+
+  <rect x="16" y="74" width="1008" height="470" rx="10" fill="none" stroke="#8a8a8a" stroke-dasharray="2 4"/>
+  <text x="30" y="94" fill="#555" font-size="12">TRUSTED BOUNDARY · protected evaluator and gate rules, CPU and evaluation budgets, task hygiene, ledger · not modifiable by candidates</text>
+
+  <g>
+    <rect x="34" y="108" width="430" height="414" rx="10" fill="#f6f8fb" stroke="#9aa7b8"/>
+    <text x="50" y="132" font-weight="700" fill="#111">Generation 1</text>
+    <text x="150" y="132" fill="#555" font-size="12">fresh start</text>
+    <rect x="576" y="108" width="430" height="414" rx="10" fill="#f6f8fb" stroke="#9aa7b8"/>
+    <text x="592" y="132" font-weight="700" fill="#111">Generation 2</text>
+    <text x="692" y="132" fill="#555" font-size="12">starts from generation 1's final state</text>
+  </g>
+
+  <g fill="#fff" stroke="#333">
+    <rect x="54" y="148" width="180" height="66" rx="6"/>
+    <rect x="264" y="148" width="180" height="66" rx="6"/>
+    <rect x="54" y="246" width="180" height="78" rx="6"/>
+    <rect x="264" y="246" width="180" height="78" rx="6"/>
+    <rect x="54" y="356" width="390" height="56" rx="6"/>
+    <rect x="54" y="436" width="390" height="66" rx="6" stroke-dasharray="6 4"/>
+  </g>
+  <g fill="#111">
+    <text x="64" y="168" font-weight="700">Proposer</text>
+    <text x="64" y="186" font-size="12">Thompson-sampling selector</text>
+    <text x="64" y="203" font-size="12">state: posterior + draw counter</text>
+    <text x="274" y="168" font-weight="700">Candidate mechanism</text>
+    <text x="274" y="186" font-size="12">strategy chosen: F</text>
+    <text x="274" y="203" font-size="12">(filters the refit prior)</text>
+    <text x="64" y="266" font-weight="700">Discovery executor</text>
+    <text x="64" y="284" font-size="12">program search on integer-</text>
+    <text x="64" y="300" font-size="12">sequence tasks; prior refit</text>
+    <text x="64" y="316" font-size="12">from stored knowledge</text>
+    <text x="274" y="266" font-weight="700">Protected gate</text>
+    <text x="274" y="284" font-size="12">equal evaluations, 2 blocks</text>
+    <text x="274" y="300" font-size="12">needs ≥+1 net per block,</text>
+    <text x="274" y="316" font-size="12">≥+3 total, validity, cost</text>
+    <text x="64" y="376" font-weight="700">Knowledge store + lineage ledger</text>
+    <text x="64" y="394" font-size="12">content-addressed programs + provenance · hash-chained steps</text>
+    <text x="64" y="456" font-weight="700">Post-adoption monitor and rollback</text>
+    <text x="64" y="474" font-size="12">opens only after an adoption · verified on fixtures only;</text>
+    <text x="64" y="490" font-size="12">not exercised in this run (0 adoptions)</text>
+  </g>
+  <g font-size="12">
+    <rect x="270" y="222" width="168" height="18" rx="9" fill="#fde8e8"/><text x="282" y="235" fill="#8a1c1c">net 0 / 0 → reject</text>
+    <rect x="60" y="222" width="168" height="18" rx="9" fill="#e7f3ea"/><text x="72" y="235" fill="#1d5e2c">acquired 1 program</text>
+  </g>
+
+  <g fill="#fff" stroke="#333">
+    <rect x="596" y="148" width="180" height="66" rx="6" stroke="#1f5fa8" stroke-width="2"/>
+    <rect x="806" y="148" width="180" height="66" rx="6"/>
+    <rect x="596" y="246" width="180" height="78" rx="6"/>
+    <rect x="806" y="246" width="180" height="78" rx="6"/>
+    <rect x="596" y="356" width="390" height="56" rx="6" stroke="#1f5fa8" stroke-width="2"/>
+    <rect x="596" y="436" width="390" height="66" rx="6" stroke-dasharray="6 4"/>
+  </g>
+  <g fill="#111">
+    <text x="606" y="168" font-weight="700">Proposer (inherited)</text>
+    <text x="606" y="186" font-size="12">selector counter 1,</text>
+    <text x="606" y="203" font-size="12">so it draws at index 2</text>
+    <text x="816" y="168" font-weight="700">Candidate mechanism</text>
+    <text x="816" y="186" font-size="12">strategy chosen: R</text>
+    <text x="816" y="203" font-size="12">(fresh proposer → F)</text>
+    <text x="606" y="266" font-weight="700">Discovery executor</text>
+    <text x="606" y="284" font-size="12">candidate's prior includes</text>
+    <text x="606" y="300" font-size="12">the inherited program</text>
+    <text x="606" y="316" font-size="12">(5 entries)</text>
+    <text x="816" y="266" font-weight="700">Protected gate</text>
+    <text x="816" y="284" font-size="12">block nets +2 and 0;</text>
+    <text x="816" y="300" font-size="12">total +2 &lt; 3</text>
+    <text x="816" y="316" font-size="12">→ reject</text>
+    <text x="606" y="376" font-weight="700">Knowledge store + lineage ledger</text>
+    <text x="606" y="394" font-size="12">1 inherited + 4 acquired = 5 retained · parent → generation 1</text>
+    <text x="606" y="456" font-weight="700">Post-adoption monitor and rollback</text>
+    <text x="606" y="474" font-size="12">not exercised (0 adoptions)</text>
+    <text x="606" y="490" font-size="12">harm → rollback verified on a planted fixture only</text>
+  </g>
+  <g font-size="12">
+    <rect x="812" y="222" width="168" height="18" rx="9" fill="#fde8e8"/><text x="824" y="235" fill="#8a1c1c">net +2 / 0 → reject</text>
+    <rect x="602" y="222" width="168" height="18" rx="9" fill="#e7f3ea"/><text x="614" y="235" fill="#1d5e2c">acquired 4 programs</text>
+  </g>
+
+  <g stroke="#333" stroke-width="1.4" fill="none" marker-end="url(#a)">
+    <path d="M234 181 L262 181"/><path d="M234 285 L262 285"/>
+    <path d="M144 324 L144 354"/><path d="M776 181 L804 181"/><path d="M776 285 L804 285"/><path d="M686 324 L686 354"/>
+  </g>
+  <text x="168" y="342" font-size="11" fill="#555">acquire W-block solves</text>
+  <text x="710" y="342" font-size="11" fill="#555">acquire W-block solves</text>
+
+  <g stroke="#1f5fa8" stroke-width="3" fill="none" marker-end="url(#b)">
+    <path d="M464 384 L594 384"/>
+    <path d="M464 176 C 520 176 540 176 594 176"/>
+  </g>
+  <rect x="468" y="262" width="104" height="84" rx="6" fill="#eaf1fb" stroke="#1f5fa8"/>
+  <text x="520" y="280" text-anchor="middle" font-weight="700" fill="#1f5fa8" font-size="11.5">generation link</text>
+  <text x="520" y="296" text-anchor="middle" fill="#1f5fa8" font-size="10.5">records byte-</text>
+  <text x="520" y="310" text-anchor="middle" fill="#1f5fa8" font-size="10.5">identical; knowledge</text>
+  <text x="520" y="324" text-anchor="middle" fill="#1f5fa8" font-size="10.5">and provenance</text>
+  <text x="520" y="338" text-anchor="middle" fill="#1f5fa8" font-size="10.5">re-verified</text>
+
+  <g font-size="12.5" fill="#222">
+    <text x="24" y="572" font-weight="700">What the trace shows</text>
+    <text x="24" y="592">• After calibration, freeze and family creation, one runner invocation ran both generations; state crossed the boundary exactly and was used.</text>
+    <text x="24" y="610">• Inherited state changed generation 2's proposal; at this seed the inherited draw position sufficed and generation 1's feedback was unnecessary for it.</text>
+    <text x="24" y="628">• Both candidates were rejected by the protected gate. Benefit of inheritance was not measured (no knowledge-off sibling was run).</text>
+    <text x="24" y="648" fill="#555">Solid boxes: exercised on the real run. Dashed: implemented and verified on fixtures only. Blue: what crossed the generation boundary.</text>
+  </g>
+</svg>

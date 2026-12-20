@@ -257,3 +257,4 @@ Not financial advice. Nothing here recommends buying or selling any asset.
 - [From Discovery to Capability: Reusing Programs to Solve New Problems](research-notes/h2-discovery-to-capability/README.md)
 - [What Actually Transfers in Self-Improving Systems: Evidence from Six Lines of Study](research-notes/track-g-what-transfers/README.md) (synthesis, exploratory)
 - [When Accurate Memories Become Harmful](research-notes/when-accurate-memories-become-harmful/README.md) — When historical knowledge helps or hurts in four synthetic adaptation studies.
+- [AlphaMorph 2.0 alpha.5 — architecture preview](research-notes/am2-alpha5-architecture-preview/README.md) (documents and aggregate trace; source private; no software release)
