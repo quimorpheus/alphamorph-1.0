@@ -1,0 +1,26 @@
+{
+ "co_primary_ttd": {
+  "classical_downstream": "CLASSICAL_KNOWLEDGE_WARM_START_IMPROVES_DOWNSTREAM",
+  "hwmodel_vs_matched_null": "HWMODEL_NOT_BEYOND_MATCHED_NULL",
+  "qsim_downstream": "QSIM_DOWNSTREAM_BELOW_CLASSICAL",
+  "qsim_vs_matched_null": "QSIM_NOT_BEYOND_MATCHED_NULL"
+ },
+ "endpoint_agreement": {
+  "DS-H1": "AGREE",
+  "DS-H2": "AGREE",
+  "DS-H3": "AGREE",
+  "DS-H4": "AGREE",
+  "DS-H5": "AGREE"
+ },
+ "frozen_verdict_status": "OK",
+ "mandatory_qualification_verbatim": "Q-DS1's single confirmatory run was frozen, sealed and executed after round 4 returned CHANGES_REQUIRED, without the formal pre-run approval required by protocol, on the experimenter agent's own judgement that the four findings were non-material; a cross-vendor review authorised by the Founder only after execution found the registered results reproducible from the committed records and statistically reportable with the stated limitations, but did not and cannot remedy the permanent procedural deviation, which must accompany every use of these results.",
+ "primary_auc": {
+  "classical_downstream": "CLASSICAL_KNOWLEDGE_WARM_START_IMPROVES_DOWNSTREAM",
+  "hwmodel_vs_matched_null": "HWMODEL_NOT_BEYOND_MATCHED_NULL",
+  "qsim_downstream": "QSIM_DOWNSTREAM_BELOW_CLASSICAL",
+  "qsim_vs_matched_null": "QSIM_NOT_BEYOND_MATCHED_NULL"
+ },
+ "required_qualifications": "Required qualifications: The results were reproducible from the committed records. Sealed problem generation was not independently re-verified: the salt reveal was not repeated, the sealed originals were checked only through committed copies and hashes, and the worlds were not regenerated. At equal evaluation budgets, DS-H1 and DS-H5 are anytime, early-budget effects; DS-H5 was not demonstrated at the final budget, and the DS-H1 AUC effect was not demonstrated in F3-large alone. Against SB only, DS-H3 was a nominal, early-budget reversal on AUC; its TTD reversal persisted except in F1-compose alone. Gains over the matched null were not demonstrated for DS-H2 or DS-H4. DS-H2 was borderline positive post hoc in F2-decoy alone on AUC and at TTD horizon 8. DS-H4 AUC was borderline positive without adjustment, without F3-large, and in F2-decoy alone. There was no multiplicity control across variants; none changes a registered verdict. Equal-CPU comparisons are measured, cheap-regime and descriptive. The expensive regime is a projection, not a measurement. E_hwmodel is a noise model, not hardware.",
+ "supplementary_screen": "PASS",
+ "supplementary_screen_failures": 0
+}

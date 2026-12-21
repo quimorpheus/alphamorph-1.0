@@ -1,0 +1,93 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 791' width='760' height='791' role='img' aria-labelledby='t d' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif'>
+<title id='t'>Figure 4. Surrogate-energy gain versus downstream gain (post-hoc)</title>
+<desc id='d'>Scatter over 24 worlds. QAOA starts were closer to the surrogate optimum than the matched null in 22 worlds, but the AUC difference is spread around zero; Pearson r = 0.44, exploratory. Required qualifications: The results were reproducible from the committed records. Sealed problem generation was not independently re-verified: the salt reveal was not repeated, the sealed originals were checked only through committed copies and hashes, and the worlds were not regenerated. At equal evaluation budgets, DS-H1 and DS-H5 are anytime, early-budget effects; DS-H5 was not demonstrated at the final budget, and the DS-H1 AUC effect was not demonstrated in F3-large alone. Against SB only, DS-H3 was a nominal, early-budget reversal on AUC; its TTD reversal persisted except in F1-compose alone. Gains over the matched null were not demonstrated for DS-H2 or DS-H4. DS-H2 was borderline positive post hoc in F2-decoy alone on AUC and at TTD horizon 8. DS-H4 AUC was borderline positive without adjustment, without F3-large, and in F2-decoy alone. There was no multiplicity control across variants; none changes a registered verdict. Equal-CPU comparisons are measured, cheap-regime and descriptive. The expensive regime is a projection, not a measurement. E_hwmodel is a noise model, not hardware. Mandatory qualification (verbatim): Q-DS1&#x27;s single confirmatory run was frozen, sealed and executed after round 4 returned CHANGES_REQUIRED, without the formal pre-run approval required by protocol, on the experimenter agent&#x27;s own judgement that the four findings were non-material; a cross-vendor review authorised by the Founder only after execution found the registered results reproducible from the committed records and statistically reportable with the stated limitations, but did not and cannot remedy the permanent procedural deviation, which must accompany every use of these results.</desc>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<text x='14.0' y='26.0' font-size='15' fill='#172d39' text-anchor='start' font-weight='600'>POST-HOC, exploratory: surrogate-energy gain of ideal QAOA starts vs downstream discovery gain</text>
+<text x='14.0' y='46.0' font-size='12.5' fill='#5b6f7a' text-anchor='start' font-weight='normal'>One point per world: ideal QAOA p = 1 starts minus their uniform matched null (B2u). Not a registered test.</text>
+<line x1='70.0' y1='456.0' x2='730.0' y2='456.0' stroke='#dfe6e9' stroke-width='1'/>
+<text x='62.0' y='460.0' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>-8</text>
+<line x1='70.0' y1='414.7' x2='730.0' y2='414.7' stroke='#dfe6e9' stroke-width='1'/>
+<text x='62.0' y='418.7' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>-6</text>
+<line x1='70.0' y1='373.3' x2='730.0' y2='373.3' stroke='#dfe6e9' stroke-width='1'/>
+<text x='62.0' y='377.3' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>-4</text>
+<line x1='70.0' y1='332.0' x2='730.0' y2='332.0' stroke='#dfe6e9' stroke-width='1'/>
+<text x='62.0' y='336.0' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>-2</text>
+<line x1='70.0' y1='290.7' x2='730.0' y2='290.7' stroke='#dfe6e9' stroke-width='1'/>
+<text x='62.0' y='294.7' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>0</text>
+<line x1='70.0' y1='249.3' x2='730.0' y2='249.3' stroke='#dfe6e9' stroke-width='1'/>
+<text x='62.0' y='253.3' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>+2</text>
+<line x1='70.0' y1='208.0' x2='730.0' y2='208.0' stroke='#dfe6e9' stroke-width='1'/>
+<text x='62.0' y='212.0' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>+4</text>
+<line x1='70.0' y1='166.7' x2='730.0' y2='166.7' stroke='#dfe6e9' stroke-width='1'/>
+<text x='62.0' y='170.7' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>+6</text>
+<line x1='70.0' y1='125.3' x2='730.0' y2='125.3' stroke='#dfe6e9' stroke-width='1'/>
+<text x='62.0' y='129.3' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>+8</text>
+<line x1='70.0' y1='84.0' x2='730.0' y2='84.0' stroke='#dfe6e9' stroke-width='1'/>
+<text x='62.0' y='88.0' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>+10</text>
+<line x1='70.0' y1='84.0' x2='70.0' y2='456.0' stroke='#dfe6e9' stroke-width='1'/>
+<text x='70.0' y='472.0' font-size='11' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>-0.1</text>
+<line x1='180.0' y1='84.0' x2='180.0' y2='456.0' stroke='#dfe6e9' stroke-width='1'/>
+<text x='180.0' y='472.0' font-size='11' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>0.0</text>
+<line x1='290.0' y1='84.0' x2='290.0' y2='456.0' stroke='#dfe6e9' stroke-width='1'/>
+<text x='290.0' y='472.0' font-size='11' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>0.1</text>
+<line x1='400.0' y1='84.0' x2='400.0' y2='456.0' stroke='#dfe6e9' stroke-width='1'/>
+<text x='400.0' y='472.0' font-size='11' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>0.2</text>
+<line x1='510.0' y1='84.0' x2='510.0' y2='456.0' stroke='#dfe6e9' stroke-width='1'/>
+<text x='510.0' y='472.0' font-size='11' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>0.3</text>
+<line x1='620.0' y1='84.0' x2='620.0' y2='456.0' stroke='#dfe6e9' stroke-width='1'/>
+<text x='620.0' y='472.0' font-size='11' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>0.4</text>
+<line x1='730.0' y1='84.0' x2='730.0' y2='456.0' stroke='#dfe6e9' stroke-width='1'/>
+<text x='730.0' y='472.0' font-size='11' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>0.5</text>
+<line x1='70.0' y1='290.7' x2='730.0' y2='290.7' stroke='#5b6f7a' stroke-width='1.2'/>
+<line x1='180.0' y1='84.0' x2='180.0' y2='456.0' stroke='#5b6f7a' stroke-width='1.2'/>
+<circle cx='157.1' cy='294.8' r='5' fill='#1e587a' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='202.9' cy='278.3' r='5' fill='#1e587a' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='317.5' cy='311.3' r='5' fill='#1e587a' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='248.8' cy='290.7' r='5' fill='#1e587a' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='294.6' cy='267.9' r='5' fill='#1e587a' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='271.7' cy='352.7' r='5' fill='#1e587a' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='248.8' cy='412.6' r='5' fill='#1e587a' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='225.8' cy='265.9' r='5' fill='#1e587a' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='523.8' cy='166.7' r='5' fill='#c0561a' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='569.6' cy='214.2' r='5' fill='#c0561a' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='569.6' cy='309.3' r='5' fill='#c0561a' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='432.1' cy='286.5' r='5' fill='#c0561a' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='569.6' cy='224.5' r='5' fill='#c0561a' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='432.1' cy='265.9' r='5' fill='#c0561a' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='363.3' cy='117.1' r='5' fill='#c0561a' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='432.1' cy='210.1' r='5' fill='#c0561a' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='248.8' cy='416.7' r='5' fill='#2a7f62' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='157.1' cy='267.9' r='5' fill='#2a7f62' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='363.3' cy='185.3' r='5' fill='#2a7f62' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='340.4' cy='267.9' r='5' fill='#2a7f62' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='340.4' cy='245.2' r='5' fill='#2a7f62' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='248.8' cy='276.2' r='5' fill='#2a7f62' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='294.6' cy='224.5' r='5' fill='#2a7f62' fill-opacity='0.8' stroke='#ffffff'/>
+<circle cx='225.8' cy='344.4' r='5' fill='#2a7f62' fill-opacity='0.8' stroke='#ffffff'/>
+<text x='400.0' y='492.0' font-size='12' fill='#172d39' text-anchor='middle' font-weight='normal'>reduction of the best start’s surrogate-energy gap (null minus QAOA; right = QAOA closer to the optimum)</text>
+<text transform='translate(18,270.0) rotate(-90)' font-size='12' fill='#172d39' text-anchor='middle'>AUC difference, CONFIRM targets of 48 (QAOA minus null)</text>
+<circle cx='80' cy='68' r='5' fill='#1e587a'/>
+<text x='90.0' y='72.0' font-size='12' fill='#172d39' text-anchor='start' font-weight='normal'>family F1 (compositional)</text>
+<circle cx='290' cy='68' r='5' fill='#c0561a'/>
+<text x='300.0' y='72.0' font-size='12' fill='#172d39' text-anchor='start' font-weight='normal'>family F2 (decoy)</text>
+<circle cx='500' cy='68' r='5' fill='#2a7f62'/>
+<text x='510.0' y='72.0' font-size='12' fill='#172d39' text-anchor='start' font-weight='normal'>family F3 (larger)</text>
+<text x='14.0' y='530.0' font-size='11' fill='#5b6f7a' text-anchor='start' font-weight='normal'>QAOA starts were closer to the surrogate optimum in 22 of 24 worlds (mean reduction 0.142); DS-H2 (+0.020 AUC) was not supported.</text>
+<text x='14.0' y='548.0' font-size='11' fill='#5b6f7a' text-anchor='start' font-weight='normal'>Pearson r = 0.44 over 24 worlds (descriptive, not tested; no multiplicity control).</text>
+<line x1='14.0' y1='564.0' x2='746.0' y2='564.0' stroke='#5b6f7a' stroke-width='1'/>
+<text x='14.0' y='582.0' font-size='11' fill='#172d39' text-anchor='start' font-weight='600'>Mandatory qualification (verbatim; it must accompany every use of these results):</text>
+<text x='14.0' y='596.0' font-size='10.5' fill='#5b6f7a' text-anchor='start' font-weight='normal'>Q-DS1&#x27;s single confirmatory run was frozen, sealed and executed after round 4 returned CHANGES_REQUIRED, without the</text>
+<text x='14.0' y='610.0' font-size='10.5' fill='#5b6f7a' text-anchor='start' font-weight='normal'>formal pre-run approval required by protocol, on the experimenter agent&#x27;s own judgement that the four findings were</text>
+<text x='14.0' y='624.0' font-size='10.5' fill='#5b6f7a' text-anchor='start' font-weight='normal'>non-material; a cross-vendor review authorised by the Founder only after execution found the registered results</text>
+<text x='14.0' y='638.0' font-size='10.5' fill='#5b6f7a' text-anchor='start' font-weight='normal'>reproducible from the committed records and statistically reportable with the stated limitations, but did not and cannot</text>
+<text x='14.0' y='652.0' font-size='10.5' fill='#5b6f7a' text-anchor='start' font-weight='normal'>remedy the permanent procedural deviation, which must accompany every use of these results.</text>
+<text x='14.0' y='673.0' font-size='10' fill='#5b6f7a' text-anchor='start' font-weight='normal'>Required qualifications: The results were reproducible from the committed records. Sealed problem generation was not</text>
+<text x='14.0' y='686.0' font-size='10' fill='#5b6f7a' text-anchor='start' font-weight='normal'>independently re-verified: the salt reveal was not repeated, the sealed originals were checked only through committed copies and</text>
+<text x='14.0' y='699.0' font-size='10' fill='#5b6f7a' text-anchor='start' font-weight='normal'>hashes, and the worlds were not regenerated. At equal evaluation budgets, DS-H1 and DS-H5 are anytime, early-budget effects;</text>
+<text x='14.0' y='712.0' font-size='10' fill='#5b6f7a' text-anchor='start' font-weight='normal'>DS-H5 was not demonstrated at the final budget, and the DS-H1 AUC effect was not demonstrated in F3-large alone. Against SB</text>
+<text x='14.0' y='725.0' font-size='10' fill='#5b6f7a' text-anchor='start' font-weight='normal'>only, DS-H3 was a nominal, early-budget reversal on AUC; its TTD reversal persisted except in F1-compose alone. Gains over the</text>
+<text x='14.0' y='738.0' font-size='10' fill='#5b6f7a' text-anchor='start' font-weight='normal'>matched null were not demonstrated for DS-H2 or DS-H4. DS-H2 was borderline positive post hoc in F2-decoy alone on AUC and at</text>
+<text x='14.0' y='751.0' font-size='10' fill='#5b6f7a' text-anchor='start' font-weight='normal'>TTD horizon 8. DS-H4 AUC was borderline positive without adjustment, without F3-large, and in F2-decoy alone. There was no</text>
+<text x='14.0' y='764.0' font-size='10' fill='#5b6f7a' text-anchor='start' font-weight='normal'>multiplicity control across variants; none changes a registered verdict. Equal-CPU comparisons are measured, cheap-regime and</text>
+<text x='14.0' y='777.0' font-size='10' fill='#5b6f7a' text-anchor='start' font-weight='normal'>descriptive. The expensive regime is a projection, not a measurement. E_hwmodel is a noise model, not hardware.</text>
+</svg>

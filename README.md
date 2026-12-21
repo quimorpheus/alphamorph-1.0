@@ -259,3 +259,4 @@ Not financial advice. Nothing here recommends buying or selling any asset.
 - [When Accurate Memories Become Harmful](research-notes/when-accurate-memories-become-harmful/README.md) — When historical knowledge helps or hurts in four synthetic adaptation studies.
 - [AlphaMorph 2.0 alpha.5 — architecture preview](research-notes/am2-alpha5-architecture-preview/README.md) (documents and aggregate trace; source private; no software release)
 - [From Classical Discovery to Quantum Computation](research-notes/quantum-assisted-discovery/README.md) (Track Q: simulation, IBM hardware calibration, feasibility)
+- [Does Acquired Knowledge Improve Computational Discovery? A Qualified Synthetic Test (Q-DS1)](research-notes/acquired-knowledge-discovery/README.md) (Track Q: Q-DS1 registered synthetic study, reported with a permanent procedural deviation)
