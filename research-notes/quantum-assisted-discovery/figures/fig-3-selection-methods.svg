@@ -1,0 +1,82 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 560' width='760' height='560' role='img' aria-labelledby='t d' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif'>
+<title id='t'>Figure 3. Quantum and classical candidate-selection methods in simulation</title>
+<desc id='d'>Arm means: simulated bifurcation 46.00, warm-start QAOA 45.70, exact optimization 45.50, classical relaxation 45.15, random right-size subsets 43.17, QAOA p=3 42.94, simulated annealing on history 42.37, QAOA p=1 40.80, uniform samples 36.65, conventional default 31.91, random 27.48, QAOA first samples 27.31, shuffled history 25.56.</desc>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<text x='14.0' y='26.0' font-size='15' fill='#172d39' text-anchor='start' font-weight='600'>Q-WARM1 · how the 8 starting libraries were chosen (all simulated; same downstream search)</text>
+<text x='14.0' y='46.0' font-size='12.5' fill='#5b6f7a' text-anchor='start' font-weight='normal'>Mean verified held-out discoveries after 8 evaluations, of 48 · 18 worlds · 95% bootstrap intervals (descriptive)</text>
+<line x1='300.0' x2='300.0' y1='68' y2='490' stroke='#dfe6e9'/>
+<text x='300.0' y='506.0' font-size='12' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>20</text>
+<line x1='360.0' x2='360.0' y1='68' y2='490' stroke='#dfe6e9'/>
+<text x='360.0' y='506.0' font-size='12' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>24</text>
+<line x1='420.0' x2='420.0' y1='68' y2='490' stroke='#dfe6e9'/>
+<text x='420.0' y='506.0' font-size='12' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>28</text>
+<line x1='480.0' x2='480.0' y1='68' y2='490' stroke='#dfe6e9'/>
+<text x='480.0' y='506.0' font-size='12' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>32</text>
+<line x1='540.0' x2='540.0' y1='68' y2='490' stroke='#dfe6e9'/>
+<text x='540.0' y='506.0' font-size='12' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>36</text>
+<line x1='600.0' x2='600.0' y1='68' y2='490' stroke='#dfe6e9'/>
+<text x='600.0' y='506.0' font-size='12' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>40</text>
+<line x1='660.0' x2='660.0' y1='68' y2='490' stroke='#dfe6e9'/>
+<text x='660.0' y='506.0' font-size='12' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>44</text>
+<line x1='720.0' x2='720.0' y1='68' y2='490' stroke='#dfe6e9'/>
+<text x='720.0' y='506.0' font-size='12' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>48</text>
+<text x='288.0' y='94.0' font-size='12.5' fill='#172d39' text-anchor='end' font-weight='normal'>Shuffled history (control)</text>
+<line x1='340.0' x2='424.7' y1='90.0' y2='90.0' stroke='#8c9aa3' stroke-width='2'/>
+<circle cx='383.3' cy='90.0' r='5.5' fill='#8c9aa3'/>
+<text x='432.7' y='94.0' font-size='12' fill='#172d39' text-anchor='start' font-weight='normal'>25.56</text>
+<text x='288.0' y='126.0' font-size='12.5' fill='#172d39' text-anchor='end' font-weight='normal'>Simulated QAOA p=1, first 8 samples</text>
+<line x1='374.4' x2='443.6' y1='122.0' y2='122.0' stroke='#7b4bb0' stroke-width='2'/>
+<circle cx='409.7' cy='122.0' r='5.5' fill='#7b4bb0'/>
+<text x='451.6' y='126.0' font-size='12' fill='#172d39' text-anchor='start' font-weight='normal'>27.31</text>
+<text x='288.0' y='158.0' font-size='12.5' fill='#172d39' text-anchor='end' font-weight='normal'>Random starting libraries</text>
+<line x1='380.8' x2='443.6' y1='154.0' y2='154.0' stroke='#8c9aa3' stroke-width='2'/>
+<circle cx='412.2' cy='154.0' r='5.5' fill='#8c9aa3'/>
+<text x='451.6' y='158.0' font-size='12' fill='#172d39' text-anchor='start' font-weight='normal'>27.48</text>
+<text x='288.0' y='190.0' font-size='12.5' fill='#172d39' text-anchor='end' font-weight='normal'>Conventional default library</text>
+<line x1='418.3' x2='538.9' y1='186.0' y2='186.0' stroke='#8c9aa3' stroke-width='2'/>
+<circle cx='478.6' cy='186.0' r='5.5' fill='#8c9aa3'/>
+<text x='546.9' y='190.0' font-size='12' fill='#172d39' text-anchor='start' font-weight='normal'>31.91</text>
+<text x='288.0' y='222.0' font-size='12.5' fill='#172d39' text-anchor='end' font-weight='normal'>Uniform samples, best 8 by score</text>
+<line x1='525.6' x2='571.7' y1='218.0' y2='218.0' stroke='#8c9aa3' stroke-width='2'/>
+<circle cx='549.7' cy='218.0' r='5.5' fill='#8c9aa3'/>
+<text x='579.7' y='222.0' font-size='12' fill='#172d39' text-anchor='start' font-weight='normal'>36.65</text>
+<text x='288.0' y='254.0' font-size='12.5' fill='#172d39' text-anchor='end' font-weight='normal'>Simulated QAOA p=1, best 8 by score</text>
+<line x1='592.2' x2='631.7' y1='250.0' y2='250.0' stroke='#7b4bb0' stroke-width='2'/>
+<circle cx='611.9' cy='250.0' r='5.5' fill='#7b4bb0'/>
+<text x='639.7' y='254.0' font-size='12' fill='#172d39' text-anchor='start' font-weight='normal'>40.80</text>
+<text x='288.0' y='286.0' font-size='12.5' fill='#172d39' text-anchor='end' font-weight='normal'>Simulated annealing on history score</text>
+<line x1='605.3' x2='664.4' y1='282.0' y2='282.0' stroke='#1e587a' stroke-width='2'/>
+<circle cx='635.6' cy='282.0' r='5.5' fill='#1e587a'/>
+<text x='672.4' y='286.0' font-size='12' fill='#172d39' text-anchor='start' font-weight='normal'>42.37</text>
+<text x='288.0' y='318.0' font-size='12.5' fill='#172d39' text-anchor='end' font-weight='normal'>Simulated QAOA p=3, best 8</text>
+<line x1='622.2' x2='667.5' y1='314.0' y2='314.0' stroke='#7b4bb0' stroke-width='2'/>
+<circle cx='644.2' cy='314.0' r='5.5' fill='#7b4bb0'/>
+<text x='675.5' y='318.0' font-size='12' fill='#172d39' text-anchor='start' font-weight='normal'>42.94</text>
+<text x='288.0' y='350.0' font-size='12.5' fill='#172d39' text-anchor='end' font-weight='normal'>Random right-size subsets, best 8</text>
+<line x1='621.7' x2='673.1' y1='346.0' y2='346.0' stroke='#1e587a' stroke-width='2'/>
+<circle cx='647.5' cy='346.0' r='5.5' fill='#1e587a'/>
+<text x='681.1' y='350.0' font-size='12' fill='#172d39' text-anchor='start' font-weight='normal'>43.17</text>
+<text x='288.0' y='382.0' font-size='12.5' fill='#172d39' text-anchor='end' font-weight='normal'>Classical relaxation samples, best 8</text>
+<line x1='655.6' x2='696.9' y1='378.0' y2='378.0' stroke='#1e587a' stroke-width='2'/>
+<circle cx='677.2' cy='378.0' r='5.5' fill='#1e587a'/>
+<text x='704.9' y='382.0' font-size='12' fill='#172d39' text-anchor='start' font-weight='normal'>45.15</text>
+<text x='288.0' y='414.0' font-size='12.5' fill='#172d39' text-anchor='end' font-weight='normal'>Exact optimization (8 best)</text>
+<line x1='657.5' x2='705.0' y1='410.0' y2='410.0' stroke='#1e587a' stroke-width='2'/>
+<circle cx='682.5' cy='410.0' r='5.5' fill='#1e587a'/>
+<text x='713.0' y='414.0' font-size='12' fill='#172d39' text-anchor='start' font-weight='normal'>45.50</text>
+<text x='288.0' y='446.0' font-size='12.5' fill='#172d39' text-anchor='end' font-weight='normal'>Simulated warm-start QAOA p=1</text>
+<line x1='660.8' x2='706.7' y1='442.0' y2='442.0' stroke='#7b4bb0' stroke-width='2'/>
+<circle cx='685.6' cy='442.0' r='5.5' fill='#7b4bb0'/>
+<text x='714.7' y='446.0' font-size='12' fill='#172d39' text-anchor='start' font-weight='normal'>45.70</text>
+<text x='288.0' y='478.0' font-size='12.5' fill='#172d39' text-anchor='end' font-weight='normal'>Simulated bifurcation (quantum-inspired)</text>
+<line x1='667.8' x2='709.2' y1='474.0' y2='474.0' stroke='#1e587a' stroke-width='2'/>
+<circle cx='690.0' cy='474.0' r='5.5' fill='#1e587a'/>
+<text x='717.2' y='478.0' font-size='12' fill='#172d39' text-anchor='start' font-weight='normal'>46.00</text>
+<circle cx='20' cy='526' r='5' fill='#1e587a'/>
+<text x='30.0' y='530.0' font-size='12' fill='#172d39' text-anchor='start' font-weight='normal'>classical method</text>
+<circle cx='157' cy='526' r='5' fill='#7b4bb0'/>
+<text x='167.2' y='530.0' font-size='12' fill='#172d39' text-anchor='start' font-weight='normal'>simulated quantum (noiseless statevector)</text>
+<circle cx='474' cy='526' r='5' fill='#8c9aa3'/>
+<text x='484.4' y='530.0' font-size='12' fill='#172d39' text-anchor='start' font-weight='normal'>control / baseline</text>
+<text x='14.0' y='550.0' font-size='11' fill='#5b6f7a' text-anchor='start' font-weight='normal'>Plotted intervals are descriptive arm intervals; see H1–H5 for the registered paired contrasts. Some arms had &lt; 8 distinct starts.</text>
+</svg>

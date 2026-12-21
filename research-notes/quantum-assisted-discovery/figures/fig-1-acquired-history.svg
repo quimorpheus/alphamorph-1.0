@@ -1,0 +1,106 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 450' width='760' height='450' role='img' aria-labelledby='t d' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif'>
+<title id='t'>Figure 1. Acquired history versus random and shuffled history</title>
+<desc id='d'>Mean verified held-out discoveries at 8 evaluations: acquired history 42.37, random starting libraries 27.48, shuffled history 25.56, out of 48; 18 synthetic worlds; history higher in all 18 worlds against both controls.</desc>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<text x='18.0' y='26.0' font-size='15' fill='#172d39' text-anchor='start' font-weight='600'>Q-WARM1 · 18 synthetic worlds · registered primary endpoint</text>
+<text x='18.0' y='46.0' font-size='12.5' fill='#5b6f7a' text-anchor='start' font-weight='normal'>Verified discoveries on 48 held-out problems after 8 evaluations (mean of 3 search seeds per world)</text>
+<line x1='70' x2='730' y1='360.0' y2='360.0' stroke='#dfe6e9'/>
+<text x='62.0' y='364.0' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>10</text>
+<line x1='70' x2='730' y1='283.7' y2='283.7' stroke='#dfe6e9'/>
+<text x='62.0' y='287.7' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>20</text>
+<line x1='70' x2='730' y1='207.4' y2='207.4' stroke='#dfe6e9'/>
+<text x='62.0' y='211.4' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>30</text>
+<line x1='70' x2='730' y1='131.1' y2='131.1' stroke='#dfe6e9'/>
+<text x='62.0' y='135.1' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>40</text>
+<line x1='70' x2='730' y1='70.0' y2='70.0' stroke='#5b6f7a' stroke-dasharray='4 3'/>
+<text x='730.0' y='64.0' font-size='11' fill='#5b6f7a' text-anchor='end' font-weight='normal'>maximum 48</text>
+<polyline points='160.0,230.3 400.0,217.5 640.0,179.4' fill='none' stroke='#c9d3d8' stroke-width='1'/>
+<polyline points='160.0,273.5 400.0,265.9 640.0,123.4' fill='none' stroke='#c9d3d8' stroke-width='1'/>
+<polyline points='160.0,174.3 400.0,225.2 640.0,108.2' fill='none' stroke='#c9d3d8' stroke-width='1'/>
+<polyline points='160.0,217.5 400.0,276.1 640.0,105.6' fill='none' stroke='#c9d3d8' stroke-width='1'/>
+<polyline points='160.0,171.8 400.0,240.4 640.0,72.5' fill='none' stroke='#c9d3d8' stroke-width='1'/>
+<polyline points='160.0,225.2 400.0,230.3 640.0,146.3' fill='none' stroke='#c9d3d8' stroke-width='1'/>
+<polyline points='160.0,204.8 400.0,260.8 640.0,169.2' fill='none' stroke='#c9d3d8' stroke-width='1'/>
+<polyline points='160.0,248.1 400.0,143.8 640.0,70.0' fill='none' stroke='#c9d3d8' stroke-width='1'/>
+<polyline points='160.0,288.8 400.0,357.5 640.0,70.0' fill='none' stroke='#c9d3d8' stroke-width='1'/>
+<polyline points='160.0,258.2 400.0,237.9 640.0,70.0' fill='none' stroke='#c9d3d8' stroke-width='1'/>
+<polyline points='160.0,204.8 400.0,276.1 640.0,70.0' fill='none' stroke='#c9d3d8' stroke-width='1'/>
+<polyline points='160.0,271.0 400.0,278.6 640.0,138.7' fill='none' stroke='#c9d3d8' stroke-width='1'/>
+<polyline points='160.0,240.4 400.0,235.4 640.0,110.7' fill='none' stroke='#c9d3d8' stroke-width='1'/>
+<polyline points='160.0,260.8 400.0,227.7 640.0,131.1' fill='none' stroke='#c9d3d8' stroke-width='1'/>
+<polyline points='160.0,181.9 400.0,230.3 640.0,110.7' fill='none' stroke='#c9d3d8' stroke-width='1'/>
+<polyline points='160.0,230.3 400.0,174.3 640.0,110.7' fill='none' stroke='#c9d3d8' stroke-width='1'/>
+<polyline points='160.0,199.7 400.0,181.9 640.0,115.8' fill='none' stroke='#c9d3d8' stroke-width='1'/>
+<polyline points='160.0,197.2 400.0,283.7 640.0,131.1' fill='none' stroke='#c9d3d8' stroke-width='1'/>
+<circle cx='162.3' cy='230.3' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='167.1' cy='273.5' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='165.0' cy='174.3' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='155.1' cy='217.5' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='156.4' cy='171.8' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='166.7' cy='225.2' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='151.1' cy='204.8' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='165.8' cy='248.1' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='165.3' cy='288.8' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='159.4' cy='258.2' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='156.5' cy='204.8' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='156.0' cy='271.0' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='155.6' cy='240.4' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='159.0' cy='260.8' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='160.1' cy='181.9' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='161.0' cy='230.3' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='168.9' cy='199.7' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='165.3' cy='197.2' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<line x1='186.0' x2='186.0' y1='242.4' y2='210.8' stroke='#172d39' stroke-width='2.5'/>
+<rect x='181.0' y='221.6' width='10' height='10' fill='#8c9aa3' stroke='#172d39'/>
+<text x='196.0' y='231.6' font-size='14' fill='#172d39' text-anchor='start' font-weight='700'>27.48</text>
+<text x='160.0' y='386.0' font-size='12.5' fill='#172d39' text-anchor='middle' font-weight='600'>Random starting</text>
+<text x='160.0' y='402.0' font-size='11.5' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>libraries</text>
+<circle cx='402.2' cy='217.5' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='408.8' cy='265.9' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='394.9' cy='225.2' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='393.9' cy='276.1' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='402.0' cy='240.4' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='391.8' cy='230.3' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='391.6' cy='260.8' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='400.3' cy='143.8' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='399.4' cy='357.5' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='407.5' cy='237.9' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='402.3' cy='276.1' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='400.3' cy='278.6' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='399.9' cy='235.4' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='395.5' cy='227.7' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='391.2' cy='230.3' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='394.5' cy='174.3' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='403.5' cy='181.9' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<circle cx='394.6' cy='283.7' r='3.6' fill='#8c9aa3' fill-opacity='0.75'/>
+<line x1='426.0' x2='426.0' y1='262.8' y2='220.1' stroke='#172d39' stroke-width='2.5'/>
+<rect x='421.0' y='236.3' width='10' height='10' fill='#8c9aa3' stroke='#172d39'/>
+<text x='436.0' y='246.3' font-size='14' fill='#172d39' text-anchor='start' font-weight='700'>25.56</text>
+<text x='400.0' y='386.0' font-size='12.5' fill='#172d39' text-anchor='middle' font-weight='600'>Shuffled history</text>
+<text x='400.0' y='402.0' font-size='11.5' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>(shuffled-label control)</text>
+<circle cx='637.7' cy='179.4' r='3.6' fill='#2a7f62' fill-opacity='0.75'/>
+<circle cx='631.1' cy='123.4' r='3.6' fill='#2a7f62' fill-opacity='0.75'/>
+<circle cx='645.9' cy='108.2' r='3.6' fill='#2a7f62' fill-opacity='0.75'/>
+<circle cx='633.8' cy='105.6' r='3.6' fill='#2a7f62' fill-opacity='0.75'/>
+<circle cx='635.8' cy='72.5' r='3.6' fill='#2a7f62' fill-opacity='0.75'/>
+<circle cx='646.8' cy='146.3' r='3.6' fill='#2a7f62' fill-opacity='0.75'/>
+<circle cx='640.2' cy='169.2' r='3.6' fill='#2a7f62' fill-opacity='0.75'/>
+<circle cx='646.2' cy='70.0' r='3.6' fill='#2a7f62' fill-opacity='0.75'/>
+<circle cx='642.5' cy='70.0' r='3.6' fill='#2a7f62' fill-opacity='0.75'/>
+<circle cx='644.4' cy='70.0' r='3.6' fill='#2a7f62' fill-opacity='0.75'/>
+<circle cx='632.6' cy='70.0' r='3.6' fill='#2a7f62' fill-opacity='0.75'/>
+<circle cx='640.7' cy='138.7' r='3.6' fill='#2a7f62' fill-opacity='0.75'/>
+<circle cx='640.1' cy='110.7' r='3.6' fill='#2a7f62' fill-opacity='0.75'/>
+<circle cx='646.7' cy='131.1' r='3.6' fill='#2a7f62' fill-opacity='0.75'/>
+<circle cx='637.5' cy='110.7' r='3.6' fill='#2a7f62' fill-opacity='0.75'/>
+<circle cx='641.8' cy='110.7' r='3.6' fill='#2a7f62' fill-opacity='0.75'/>
+<circle cx='632.1' cy='115.8' r='3.6' fill='#2a7f62' fill-opacity='0.75'/>
+<circle cx='638.0' cy='131.1' r='3.6' fill='#2a7f62' fill-opacity='0.75'/>
+<line x1='666.0' x2='666.0' y1='128.2' y2='98.3' stroke='#172d39' stroke-width='2.5'/>
+<rect x='661.0' y='108.0' width='10' height='10' fill='#2a7f62' stroke='#172d39'/>
+<text x='676.0' y='118.0' font-size='14' fill='#172d39' text-anchor='start' font-weight='700'>42.37</text>
+<text x='640.0' y='386.0' font-size='12.5' fill='#172d39' text-anchor='middle' font-weight='600'>Acquired history</text>
+<text x='640.0' y='402.0' font-size='11.5' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>(history-informed)</text>
+<text x='18.0' y='426.0' font-size='11' fill='#5b6f7a' text-anchor='start' font-weight='normal'>Dots: individual worlds; grey lines join the same world. Squares: means; bars: 95% bootstrap intervals over worlds.</text>
+<text x='18.0' y='442.0' font-size='11' fill='#5b6f7a' text-anchor='start' font-weight='normal'>Acquired history scored higher than both controls in 18 of 18 worlds.</text>
+</svg>

@@ -1,0 +1,4 @@
+job,backend,processor,processor_qubits,circuits,optimization_circuits,readout_check_circuits,shots_per_circuit,shots_total,optimization_shots,charged_resource_units,date_utc,dynamical_decoupling,twirling,error_mitigation
+A,ibm_kingston,Heron r2,156,10,8,2,2048,20480,16384,0.126164,2026-12-21,XpXm,False,none
+B,ibm_kingston,Heron r2,156,10,8,2,2048,20480,16384,0.127218,2026-12-21,XpXm,False,none
+C,ibm_fez,Heron r2,156,6,4,2,2048,12288,8192,0.089394,2026-12-21,XpXm,False,none

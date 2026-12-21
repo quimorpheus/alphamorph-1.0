@@ -1,0 +1,45 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 470' width='760' height='470' role='img' aria-labelledby='t d' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif'>
+<title id='t'>Figure 4. Conceptual illustration of resource selection</title>
+<desc id='d'>Diagram: acquired history feeds a resource policy that could choose between an exact classical solver, classical heuristics, quantum simulation and a quantum processor, each with a cost; the search returns verified discoveries that feed back into the history. Conceptual only; not part of the reported studies and not in production.</desc>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<text x='20.0' y='28.0' font-size='15' fill='#172d39' text-anchor='start' font-weight='600'>Conceptual illustration — not a measured result and not part of AlphaMorph 2.0</text>
+<text x='20.0' y='48.0' font-size='12.5' fill='#5b6f7a' text-anchor='start' font-weight='normal'>How choosing a computational resource could become one learned decision inside an evolving discovery system</text>
+<defs><marker id='ah' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#5b6f7a'/></marker></defs>
+<rect x='20' y='150' width='170' height='90' rx='10' fill='#fff' stroke='#2a7f62' stroke-width='2'/>
+<text x='105.0' y='174.0' font-size='13.5' fill='#2a7f62' text-anchor='middle' font-weight='700'>Acquired history</text>
+<text x='105.0' y='194.0' font-size='11.5' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>results of earlier</text>
+<text x='105.0' y='210.0' font-size='11.5' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>discovery attempts</text>
+<rect x='240' y='150' width='170' height='90' rx='10' fill='#fff' stroke='#172d39' stroke-width='2' stroke-dasharray='6 4'/>
+<text x='325.0' y='174.0' font-size='13.5' fill='#172d39' text-anchor='middle' font-weight='700'>Resource policy</text>
+<text x='325.0' y='194.0' font-size='11.5' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>chooses a method and</text>
+<text x='325.0' y='210.0' font-size='11.5' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>pays its cost</text>
+<rect x='470' y='70' width='175' height='62' rx='10' fill='#fff' stroke='#1e587a' stroke-width='2'/>
+<text x='557.5' y='94.0' font-size='13.5' fill='#1e587a' text-anchor='middle' font-weight='700'>Exact classical solver</text>
+<text x='557.5' y='114.0' font-size='11.5' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>highest or tied in Q-HW1</text>
+<line x1='410' y1='195' x2='468' y2='101' stroke='#5b6f7a' stroke-width='1.8' marker-end='url(#ah)'/>
+<rect x='470' y='150' width='175' height='62' rx='10' fill='#fff' stroke='#1e587a' stroke-width='2'/>
+<text x='557.5' y='174.0' font-size='13.5' fill='#1e587a' text-anchor='middle' font-weight='700'>Classical heuristics</text>
+<text x='557.5' y='194.0' font-size='11.5' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>annealing, bifurcation</text>
+<line x1='410' y1='195' x2='468' y2='181' stroke='#5b6f7a' stroke-width='1.8' marker-end='url(#ah)'/>
+<rect x='470' y='230' width='175' height='62' rx='10' fill='#fff' stroke='#7b4bb0' stroke-width='2'/>
+<text x='557.5' y='254.0' font-size='13.5' fill='#7b4bb0' text-anchor='middle' font-weight='700'>Quantum simulation</text>
+<text x='557.5' y='274.0' font-size='11.5' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>noiseless, small sizes</text>
+<line x1='410' y1='195' x2='468' y2='261' stroke='#5b6f7a' stroke-width='1.8' marker-end='url(#ah)'/>
+<rect x='470' y='310' width='175' height='62' rx='10' fill='#fff' stroke='#c0561a' stroke-width='2'/>
+<text x='557.5' y='334.0' font-size='13.5' fill='#c0561a' text-anchor='middle' font-weight='700'>Quantum processor</text>
+<text x='557.5' y='354.0' font-size='11.5' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>measured cost, noisy</text>
+<line x1='410' y1='195' x2='468' y2='341' stroke='#5b6f7a' stroke-width='1.8' marker-end='url(#ah)'/>
+<line x1='190' y1='195' x2='238' y2='195' stroke='#5b6f7a' stroke-width='1.8' marker-end='url(#ah)'/>
+<rect x='660' y='150' width='90' height='90' rx='10' fill='#fff' stroke='#2a7f62' stroke-width='2'/>
+<text x='705.0' y='174.0' font-size='13.5' fill='#2a7f62' text-anchor='middle' font-weight='700'>Search</text>
+<text x='705.0' y='194.0' font-size='11.5' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>verified</text>
+<text x='705.0' y='210.0' font-size='11.5' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>discoveries</text>
+<line x1='645' y1='101' x2='658' y2='195' stroke='#5b6f7a' stroke-width='1.8' marker-end='url(#ah)'/>
+<line x1='645' y1='181' x2='658' y2='195' stroke='#5b6f7a' stroke-width='1.8' marker-end='url(#ah)'/>
+<line x1='645' y1='261' x2='658' y2='195' stroke='#5b6f7a' stroke-width='1.8' marker-end='url(#ah)'/>
+<line x1='645' y1='341' x2='658' y2='195' stroke='#5b6f7a' stroke-width='1.8' marker-end='url(#ah)'/>
+<path d='M705,240 L705,398 L105,398 L105,244' fill='none' stroke='#5b6f7a' stroke-width='1.5' stroke-dasharray='5 4' marker-end='url(#ah)'/>
+<text x='405.0' y='391.0' font-size='11.5' fill='#5b6f7a' text-anchor='middle' font-weight='normal' font-style='italic'>outcomes feed back into the history (an open research question)</text>
+<text x='20.0' y='442.0' font-size='11' fill='#5b6f7a' text-anchor='start' font-weight='normal'>Not part of the studies reported here, and nothing shown here runs in production.</text>
+<text x='20.0' y='458.0' font-size='11' fill='#5b6f7a' text-anchor='start' font-weight='normal'>The results reported here suggest such a policy should usually avoid the quantum options at this problem scale.</text>
+</svg>

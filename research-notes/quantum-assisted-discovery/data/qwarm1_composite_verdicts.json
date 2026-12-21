@@ -1,0 +1,5 @@
+{
+ "classical_knowledge_warm_start": "SUPPORTED",
+ "qsim_vs_direct_optimisation": "EXACT_BEATS_QSIM",
+ "simulated_quantum_warm_start": "QSIM_MIXED"
+}

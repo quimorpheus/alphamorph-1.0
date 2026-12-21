@@ -1,0 +1,6 @@
+hypothesis,arm,comparator,delta_registered,mean_difference,ci95_low,ci95_high,wins,ties,losses,p_holm,registered_verdict,comparator_at_ceiling_worlds
+H1,C_sa,B_rand,2,14.8889,12.0741,17.8519,18,0,0,0.000249988,SUPPORTED,0
+H2,C_sa,C_shuf,2,16.8148,13.537,20.4815,18,0,0,0.000249988,SUPPORTED,0
+H3,E_qaoa1,B2u_randfilt,0,4.14815,2.37037,5.87037,15,2,1,0.000249988,SUPPORTED,0
+H4,E_qaoa1,X_exact,0,-4.7037,-6.68519,-2.7963,2,2,14,1.0,REVERSED,12
+H5,E_wsqaoa1,B3_relax,0,0.555556,-0.537037,1.61111,5,11,2,0.323984,NOT_SUPPORTED,8

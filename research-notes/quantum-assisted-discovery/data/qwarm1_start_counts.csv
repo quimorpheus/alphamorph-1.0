@@ -1,0 +1,14 @@
+arm,runs,runs_with_fewer_than_8_distinct_starts,min_distinct_starts
+A_conv,54,0,8
+B_rand,54,0,8
+B2_randfilt,54,0,8
+B2u_randfilt,54,0,8
+B3_relax,54,0,8
+C_sa,54,3,3
+C_shuf,54,3,2
+D_sb,54,15,2
+E_qaoa1,54,0,8
+E_qaoa1_raw,54,0,8
+E_wsqaoa1,54,0,8
+E_qaoa3,54,0,8
+X_exact,54,0,8

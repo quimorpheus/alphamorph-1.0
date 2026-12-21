@@ -1,0 +1,72 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 490' width='760' height='490' role='img' aria-labelledby='t d' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif'>
+<title id='t'>Figure 2. Ideal optimization improvement retained on IBM Kingston and IBM Fez</title>
+<desc id='d'>Median retention 0.81 on IBM Kingston and 0.62 on IBM Fez for 16-variable instances, and 0.62 on IBM Kingston for 12-variable instances, where two instances were unstable. 1 means all of the ideal noiseless improvement over random guessing survived; 0 means none.</desc>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<text x='18.0' y='26.0' font-size='15' fill='#172d39' text-anchor='start' font-weight='600'>Q-HW1 · physical IBM Heron r2 processors · no error mitigation</text>
+<text x='18.0' y='46.0' font-size='12.5' fill='#5b6f7a' text-anchor='start' font-weight='normal'>Share of the ideal (noiseless) improvement over random guessing that survived on hardware</text>
+<text x='18.0' y='62.0' font-size='11.5' fill='#5b6f7a' text-anchor='start' font-weight='normal'>retention = (uniform mean energy − hardware mean energy) ÷ (uniform mean energy − ideal mean energy)</text>
+<line x1='70' x2='730' y1='353.2' y2='353.2' stroke='#dfe6e9'/>
+<text x='62.0' y='357.2' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>-0.25</text>
+<line x1='70' x2='730' y1='301.9' y2='301.9' stroke='#5b6f7a' stroke-dasharray='4 3'/>
+<text x='62.0' y='305.9' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>0</text>
+<line x1='70' x2='730' y1='250.5' y2='250.5' stroke='#dfe6e9'/>
+<text x='62.0' y='254.5' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>0.25</text>
+<line x1='70' x2='730' y1='199.2' y2='199.2' stroke='#dfe6e9'/>
+<text x='62.0' y='203.2' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>0.5</text>
+<line x1='70' x2='730' y1='147.9' y2='147.9' stroke='#dfe6e9'/>
+<text x='62.0' y='151.9' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>0.75</text>
+<line x1='70' x2='730' y1='96.5' y2='96.5' stroke='#5b6f7a' stroke-dasharray='4 3'/>
+<text x='62.0' y='100.5' font-size='12' fill='#5b6f7a' text-anchor='end' font-weight='normal'>1</text>
+<text x='76.0' y='90.5' font-size='11' fill='#5b6f7a' text-anchor='start' font-weight='normal'>1 = all of the ideal improvement</text>
+<text x='76.0' y='316.9' font-size='11' fill='#5b6f7a' text-anchor='start' font-weight='normal'>0 = no better than random guessing</text>
+<line x1='114.0' x2='114.0' y1='142.0' y2='131.9' stroke='#c0561a' stroke-width='2'/>
+<circle cx='114.0' cy='136.7' r='5' fill='#c0561a'/>
+<text x='114.0' y='400.0' font-size='11' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>a</text>
+<line x1='158.0' x2='158.0' y1='140.2' y2='131.2' stroke='#c0561a' stroke-width='2'/>
+<circle cx='158.0' cy='135.4' r='5' fill='#c0561a'/>
+<text x='158.0' y='400.0' font-size='11' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>b</text>
+<line x1='202.0' x2='202.0' y1='138.3' y2='130.4' stroke='#c0561a' stroke-width='2'/>
+<circle cx='202.0' cy='134.3' r='5' fill='#c0561a'/>
+<text x='202.0' y='400.0' font-size='11' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>c</text>
+<line x1='246.0' x2='246.0' y1='139.7' y2='132.1' stroke='#c0561a' stroke-width='2'/>
+<circle cx='246.0' cy='135.9' r='5' fill='#c0561a'/>
+<text x='246.0' y='400.0' font-size='11' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>d</text>
+<line x1='92.0' x2='268.0' y1='135.6' y2='135.6' stroke='#172d39' stroke-width='2' stroke-dasharray='6 3'/>
+<text x='180.0' y='126.6' font-size='13' fill='#172d39' text-anchor='middle' font-weight='700'>median 0.81</text>
+<text x='180.0' y='422.0' font-size='12.5' fill='#172d39' text-anchor='middle' font-weight='600'>IBM Kingston</text>
+<text x='180.0' y='437.0' font-size='11.5' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>16 variables</text>
+<line x1='334.0' x2='334.0' y1='183.1' y2='170.7' stroke='#c0561a' stroke-width='2'/>
+<circle cx='334.0' cy='176.5' r='5' fill='#c0561a'/>
+<text x='334.0' y='400.0' font-size='11' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>a</text>
+<line x1='378.0' x2='378.0' y1='177.7' y2='165.9' stroke='#c0561a' stroke-width='2'/>
+<circle cx='378.0' cy='171.8' r='5' fill='#c0561a'/>
+<text x='378.0' y='400.0' font-size='11' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>b</text>
+<line x1='422.0' x2='422.0' y1='177.6' y2='167.3' stroke='#c0561a' stroke-width='2'/>
+<circle cx='422.0' cy='172.5' r='5' fill='#c0561a'/>
+<text x='422.0' y='400.0' font-size='11' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>c</text>
+<line x1='466.0' x2='466.0' y1='184.4' y2='173.4' stroke='#c0561a' stroke-width='2'/>
+<circle cx='466.0' cy='179.0' r='5' fill='#c0561a'/>
+<text x='466.0' y='400.0' font-size='11' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>d</text>
+<line x1='312.0' x2='488.0' y1='174.5' y2='174.5' stroke='#172d39' stroke-width='2' stroke-dasharray='6 3'/>
+<text x='400.0' y='165.5' font-size='13' fill='#172d39' text-anchor='middle' font-weight='700'>median 0.62</text>
+<text x='400.0' y='422.0' font-size='12.5' fill='#172d39' text-anchor='middle' font-weight='600'>IBM Fez</text>
+<text x='400.0' y='437.0' font-size='11.5' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>16 variables</text>
+<line x1='554.0' x2='554.0' y1='136.4' y2='125.2' stroke='#c0561a' stroke-width='2'/>
+<circle cx='554.0' cy='130.8' r='5' fill='#c0561a'/>
+<text x='554.0' y='400.0' font-size='11' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>a</text>
+<line x1='598.0' x2='598.0' y1='126.8' y2='117.2' stroke='#c0561a' stroke-width='2'/>
+<circle cx='598.0' cy='121.9' r='5' fill='#c0561a'/>
+<text x='598.0' y='400.0' font-size='11' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>b</text>
+<line x1='642.0' x2='642.0' y1='366.5' y2='203.2' stroke='#c0561a' stroke-width='2'/>
+<circle cx='642.0' cy='284.5' r='5' fill='#c0561a'/>
+<text x='642.0' y='400.0' font-size='11' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>c</text>
+<line x1='686.0' x2='686.0' y1='295.5' y2='147.5' stroke='#c0561a' stroke-width='2'/>
+<circle cx='686.0' cy='218.7' r='5' fill='#c0561a'/>
+<text x='686.0' y='400.0' font-size='11' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>d</text>
+<line x1='532.0' x2='708.0' y1='174.8' y2='174.8' stroke='#172d39' stroke-width='2' stroke-dasharray='6 3'/>
+<text x='620.0' y='165.8' font-size='13' fill='#172d39' text-anchor='middle' font-weight='700'>median 0.62</text>
+<text x='620.0' y='422.0' font-size='12.5' fill='#172d39' text-anchor='middle' font-weight='600'>IBM Kingston</text>
+<text x='620.0' y='437.0' font-size='11.5' fill='#5b6f7a' text-anchor='middle' font-weight='normal'>12 variables</text>
+<text x='18.0' y='466.0' font-size='11' fill='#5b6f7a' text-anchor='start' font-weight='normal'>Dots: individual synthetic instances (a–d); bars: 95% shot-bootstrap intervals; dashed line: median.</text>
+<text x='18.0' y='482.0' font-size='11' fill='#5b6f7a' text-anchor='start' font-weight='normal'>Instances c and d at 12 variables had small ideal-versus-uniform gaps, which made their ratios unstable.</text>
+</svg>
